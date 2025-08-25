@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>选择功能测试</title>
+    <style>
+        .knowledge-item {
+            border: 2px solid #e9ecef;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .knowledge-item:hover {
+            border-color: #007bff;
+            transform: translateY(-2px);
+        }
+        
+        .knowledge-item.selected {
+            border-color: #007bff;
+            background: rgba(0, 123, 255, 0.05);
+            box-shadow: 0 4px 12px rgba(0, 123, 255, 0.2);
+            position: relative;
+        }
+        
+        .knowledge-item.selected::before {
+            content: "✓";
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            width: 24px;
+            height: 24px;
+            background: #007bff;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        
+        .action-btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        
+        .select-btn {
+            background: #007bff;
+            color: white;
+        }
+        
+        .delete-btn {
+            background: #dc3545;
+            color: white;
+        }
+        
+        #status {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+    </style>
+</head>
+<body>
+    <h1>选择功能测试</h1>
+    
+    <div id="knowledge-grid">
+        <div class="knowledge-item" data-doc-id="test1">
+            <div class="knowledge-header">
+                <div class="knowledge-icon">📦</div>
+                <div>
+                    <div class="knowledge-title">测试文档1</div>
+                    <div class="knowledge-description">这是测试文档1的描述</div>
+                </div>
+            </div>
+            <div class="knowledge-meta">
+                <span>1 documents</span>
+                <span>Updated recently</span>
+            </div>
+            <div class="document-actions">
+                <button class="action-btn select-btn" onclick="selectDocument('test1')">Select</button>
+                <button class="action-btn delete-btn" onclick="deleteDocument('test1')">Delete</button>
+            </div>
+        </div>
+        
+        <div class="knowledge-item" data-doc-id="test2">
+            <div class="knowledge-header">
+                <div class="knowledge-icon">📦</div>
+                <div>
+                    <div class="knowledge-title">测试文档2</div>
+                    <div class="knowledge-description">这是测试文档2的描述</div>
+                </div>
+            </div>
+            <div class="knowledge-meta">
+                <span>1 documents</span>
+                <span>Updated recently</span>
+            </div>
+            <div class="document-actions">
+                <button class="action-btn select-btn" onclick="selectDocument('test2')">Select</button>
+                <button class="action-btn delete-btn" onclick="deleteDocument('test2')">Delete</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="status">
+        <h3>状态信息</h3>
+        <p>当前选中的文档: <span id="current-selected">无</span></p>
+        <p>所有文档ID: <span id="all-doc-ids"></span></p>
+        <p>选中的卡片元素: <span id="selected-card-info">无</span></p>
+    </div>
+    
+    <script>
+        let currentSelected = null;
+        
+        function selectDocument(docId) {
+            console.log('选择文档:', docId);
+            
+            // 移除之前的选中状态
+            document.querySelectorAll('.knowledge-item').forEach(item => {
+                item.classList.remove('selected');
+            });
+            
+            // 添加选中状态
+            const selectedCard = document.querySelector(`[data-doc-id="${docId}"]`);
+            console.log('找到的卡片:', selectedCard);
+            
+            if (selectedCard) {
+                selectedCard.classList.add('selected');
+                currentSelected = docId;
+                document.getElementById('current-selected').textContent = docId;
+                document.getElementById('selected-card-info').textContent = selectedCard.outerHTML.substring(0, 100) + '...';
+                console.log('文档选择成功:', docId);
+            } else {
+                console.error('未找到文档卡片:', docId);
+                document.getElementById('selected-card-info').textContent = '未找到';
+            }
+            
+            updateStatus();
+        }
+        
+        function deleteDocument(docId) {
+            console.log('删除文档:', docId);
+            alert(`删除文档: ${docId}`);
+        }
+        
+        function updateStatus() {
+            const allDocIds = Array.from(document.querySelectorAll('.knowledge-item')).map(item => item.dataset.docId);
+            document.getElementById('all-doc-ids').textContent = allDocIds.join(', ');
+        }
+        
+        // 页面加载完成后更新状态
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('页面加载完成');
+            updateStatus();
+            
+            // 为所有卡片添加点击事件
+            document.querySelectorAll('.knowledge-item').forEach(item => {
+                item.addEventListener('click', function(e) {
+                    // 如果点击的是按钮，不处理
+                    if (e.target.tagName === 'BUTTON') {
+                        return;
+                    }
+                    
+                    const docId = this.getAttribute('data-doc-id');
+                    console.log('点击卡片:', docId);
+                    selectDocument(docId);
+                });
+            });
+        });
+        
+        // 测试函数
+        function testSelect() {
+            selectDocument('test1');
+        }
+        
+        function testSelect2() {
+            selectDocument('test2');
+        }
+    </script>
+    
+    <div style="margin-top: 20px;">
+        <button onclick="testSelect()">测试选择文档1</button>
+        <button onclick="testSelect2()">测试选择文档2</button>
+    </div>
+</body>
+</html> 

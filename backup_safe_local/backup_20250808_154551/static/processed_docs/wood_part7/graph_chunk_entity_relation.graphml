@@ -1,0 +1,841 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d5" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d4" for="edge" attr.name="description" attr.type="string"/>
+<key id="d3" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d2" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d1" for="node" attr.name="description" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_type" attr.type="string"/>
+<graph edgedefault="undirected"><node id="&quot;FRA&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"Federal Railroad Administration, responsible for overseeing railroad operations and ensuring compliance with federal regulations."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;MATCHING FUNDS REQUIREMENT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The obligation for California to match federal funding as part of the ARRA agreement for the high-speed rail project."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"A state agency established to develop and operate California's high-speed rail project."&lt;SEP&gt;"Agency responsible for overseeing the construction and operation of the California high-speed rail system."&lt;SEP&gt;"The agency responsible for developing and implementing the high-speed rail program in California."&lt;SEP&gt;"The agency responsible for planning and implementing high-speed rail service in California, including all phases of the construction and operation."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876&lt;SEP&gt;chunk-d7afb160a2127122eb482ca91059e0cd&lt;SEP&gt;chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1&lt;SEP&gt;chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;2017 ANNUAL MONITORING REVIEW&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A review conducted by the FRA assessing CHSRA's corrective actions and project management."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;MONITORING REPORTS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Reports issued by the FRA to monitor compliance with agreements and detail any required corrective actions."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;DECEMBER 31, 2020 COMPLETION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The planned completion date for specific construction packages in the Central Valley region of the rail project."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;SERVICE DEVELOPMENT PLANNING&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"CHSRA's efforts to evaluate and plan for the development of train services as part of the high-speed rail initiative."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;ANNUAL MONITORING REVIEW&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A yearly assessment conducted by the FRA to evaluate project compliance and areas of improvement for the CHSRA."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;PROJECT SCHEDULES AND BUDGETS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Documents developed by CHSRA detailing timelines and financial plans for the completion of the high-speed rail project."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;@CAHSRA&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"The official Twitter handle of the California High-Speed Rail Authority used for public announcements and updates."</data>
+  <data key="d2">chunk-c7a16d3d3cce3e8bd87a32dbb5965d82</data>
+</node>
+<node id="&quot;GREENHOUSE GAS REDUCTION FUNDS&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"State funds dedicated to projects that reduce greenhouse gas emissions, part of the funding overall for the high-speed rail project."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</node>
+<node id="&quot;BAKERSFIELD&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"A key city in California, targeted for improved transit connectivity through the high-speed rail project."</data>
+  <data key="d2">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</node>
+<node id="&quot;ENVIRONMENTAL REVIEW APPLICATION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Application filed by CHSRA to conduct environmental reviews under the National Environmental Policy Act concurrent with California's environmental review process."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;CHSRA&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"California High-Speed Rail Authority, responsible for overseeing high-speed rail projects in California."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;FINANCE AND AUDIT COMMITTEE REPORTS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Regular reports provided by the CHSRA's Finance and Audit Committee assessing project expenditures and progress."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;PROGRAM DELIVERY OFFICE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A newly created office within CHSRA to enhance project delivery and improve governance as part of the agency's response to FRA recommendations."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;SB1029 PROJECT UPDATE REPORT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A report providing updates on the SB1029 project, outlining the status and developments related to the project between stakeholders."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;AUGUST 31, 2021 COMPLETION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The planned completion date for another construction package as part of the high-speed rail project."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;RIGHT-OF-WAY ACQUISITIONS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The process through which CHSRA acquires property necessary for the construction of the high-speed rail line."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;MATERIAL BREACH&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"An assertion made by the FRA regarding potential failure by CHSRA to meet agreement specifications or deliverables."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;ARRA GRANT TERMS RENEGOTIATION IN 2012&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Renegotiation of grant terms between FRA and CHSRA following litigation, allowing for a tapered payment arrangement for project funding."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</node>
+<node id="&quot;GOVERNOR GAVIN NEWSOM&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"Governor of California, involved in setting the direction and funding priorities for state infrastructure projects, including high-speed rail."</data>
+  <data key="d2">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</node>
+<node id="&quot;2,600 JOBS CREATED&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"The number of jobs generated by the high-speed rail project in the Central Valley, highlighting its economic impact."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</node>
+<node id="&quot;ALTAMONT CORRIDOR EXPRESS (ACE)&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"A regional rail service in California that will provide transit connectivity to the high-speed rail system."</data>
+  <data key="d2">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</node>
+<node id="&quot;SB1029 PROJECT UPDATE REPORT - MAY 2019&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Report detailing the updates and progress on the California High-Speed Rail project including financial obligations and completion timelines."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;PROJECT REVIEW PROCESS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The ongoing process of reviewing and approving project plans and deliverables essential to the environmental clearance for the high-speed rail project."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;CHIEF OPERATING OFFICER (COO)&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"Executive responsible for overseeing the operational aspects of the California High-Speed Rail project implementation."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;CALIFORNIA HIGH-SPEED RAIL&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"The name commonly used to refer to the high-speed rail initiative in California."</data>
+  <data key="d2">chunk-c7a16d3d3cce3e8bd87a32dbb5965d82</data>
+</node>
+<node id="&quot;CONSTRUCTION PACKAGE PROGRESS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The status updates on various construction packages managed by the CHSRA, highlighting the percentage of property acquisitions completed."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;MS. JAMIE RENNART&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"An individual referenced in the document, likely involved in project oversight or tracking update reports."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;MARCH 31, 2022 COMPLETION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The planned completion date for further construction packages related to the project."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;CALIFORNIA STATE ROUTE 99&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"A major highway in California that intersects with the high-speed rail project, undergoing realignment for construction purposes."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;DELIVERABLES DEFICIENCY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The assertion made by the FRA about inadequacies in specific deliverables submitted by the CHSRA regarding their quality or completeness."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;SLOW DOWN PROJECT CONSTRUCTION AGREEMENT IN LATE 2013&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Mutual agreement between FRA and CHSRA to slow down project construction pending the appeal results of ongoing litigation."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</node>
+<node id="&quot;HIGH-SPEED RAIL GRANT AGREEMENTS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Agreements providing federal funding for the construction of the California high-speed rail system, including specific terms and conditions."</data>
+  <data key="d2">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</node>
+<node id="&quot;FRA’S NOTICE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A formal communication from the FRA that threatens termination of the funding agreement, raising concerns about the project."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</node>
+<node id="&quot;AMTRAK&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"A passenger rail service in the United States, which will be connected to the high-speed rail system to improve intercity transit options."</data>
+  <data key="d2">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</node>
+<node id="&quot;DECEMBER 31, 2022 DEADLINE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The completion deadline set for the California High-Speed Rail project as outlined by CHSRA."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;ENVIRONMENTAL CLEARANCE PROCESS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The process needing federal approval to conduct environmental reviews necessary for project advancement."&lt;SEP&gt;"The process required to obtain approvals related to environmental assessments before advancing project activities."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7&lt;SEP&gt;chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;EXECUTIVE DEPUTY COO&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"Deputy executive role focused on improving project construction productivity."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;GRANT MANAGEMENT&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"The process involved in managing the grants received for the high-speed rail project, including oversight and financial administration."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;CA HIGH-SPEED RAIL AUTHORITY (CAHSRA)&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"The governmental authority responsible for the planning, construction, and operation of the California High-Speed Rail project."</data>
+  <data key="d2">chunk-c7a16d3d3cce3e8bd87a32dbb5965d82</data>
+</node>
+<node id="&quot;FUNDING UNDER ARRA AGREEMENT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Funds allocated under the American Recovery and Reinvestment Act, used to support the project's activities and deliverables."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;CONSTRUCTION PACKAGE 4&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"A specific segment within the high-speed rail project related to property acquisitions and construction activities."&lt;SEP&gt;"One of the contract packages related to the California High-Speed Rail project that is currently facing completion challenges."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876&lt;SEP&gt;chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;CONTRACTOR REPORTING&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Log of contractor expenditures in relation to contract timelines, indicating progress and potential delays."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;SITE MONITORING REVIEW&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"An annual review conducted by both the FRA and the CHSRA to assess site issues, program oversight, and future needs related to construction packages."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;FACEBOOK.COM/CALIFORNIAHIGHSPEEDRAIL&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"The official Facebook page for the California High-Speed Rail project, used for community engagement and information sharing."</data>
+  <data key="d2">chunk-c7a16d3d3cce3e8bd87a32dbb5965d82</data>
+</node>
+<node id="&quot;TERMINATION OF THE FY10 AGREEMENT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A proposed termination of the agreement that supports federal funding for the high-speed rail project, which could have grave consequences."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</node>
+<node id="&quot;PROPOSITION 1A FUNDS&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"State funds allocated through Proposition 1A to support the construction of the high-speed rail project."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</node>
+<node id="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"A federal agency responsible for regulating and overseeing rail transportation in the United States."&lt;SEP&gt;"The federal agency responsible for overseeing railroad safety and supporting rail transportation projects in the United States."&lt;SEP&gt;"The federal agency responsible for overseeing the nation's railroads, including safety, regulations, and funding for railroad projects."&lt;SEP&gt;"U.S. government agency responsible for enforcing rail safety regulations and overseeing rail infrastructure projects."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876&lt;SEP&gt;chunk-d7afb160a2127122eb482ca91059e0cd&lt;SEP&gt;chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1&lt;SEP&gt;chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;CALIFORNIA TAXPAYERS&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"Citizens of California who are stakeholders in the project due to shared financial interests and accountability for public funds."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</node>
+<node id="&quot;GOVERNOR'S STATE OF THE STATE ADDRESS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Governor Newsom's address outlining the vision and immediate focus for the high-speed rail program in California, articulating support for its expansion."</data>
+  <data key="d2">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</node>
+<node id="&quot;CALIFORNIA STATE GOVERNMENT&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"The state government overseeing the funding and support of the California High-Speed Rail project."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;FUNDING CONTRIBUTION PLANS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Documentation that outlines the financial contributions for the high-speed rail project, which are required as part of grant deliverables."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;STRIKE TEAMS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Special teams established to address project challenges, clear work sites, and resolve contractor issues."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;CENTRAL VALLEY&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"A region in California where the high-speed rail project has created jobs and where construction is ongoing."&lt;SEP&gt;"The region in California where significant construction and planning activities for the high-speed rail project are taking place."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1&lt;SEP&gt;chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;NEPA ASSIGNMENT REQUEST&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A request submitted by CHSRA regarding the National Environmental Policy Act assignment, which influences environmental approvals."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;JUNE 2018 BUSINESS PLAN&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A formal document completed by CHSRA outlining updates to cost estimates, schedules, and plans for completing the high-speed rail project."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;PUBLIC FUNDING ACCESS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The process of CHSRA accessing federal funding as per agreements, measured against progress in project completion and adherence to funding conditions."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;CENTRAL VALLEY HIGH-SPEED RAIL PROJECT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Construction project in the Central Valley that forms part of California's high-speed rail system, aiming to enhance statewide mobility and connectivity."</data>
+  <data key="d2">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</node>
+<node id="&quot;PROJECT UPDATE REPORT MAY 2019&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A report detailing progress on the high-speed rail project and implications of potential termination of funding agreements."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</node>
+<node id="&quot;DECADE OF COLLABORATION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The duration of cooperative efforts between FRA and CHSRA in advancing the high-speed rail project."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</node>
+<node id="&quot;MERCED&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"A major city in California, part of the high-speed rail project's expansion plans and connectivity goals in the Central Valley."</data>
+  <data key="d2">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</node>
+<node id="&quot;VISIT FROM FRA OFFICIALS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Proposal for FRA officials to visit California to inspect the high-speed rail project and assess its progress."</data>
+  <data key="d2">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</node>
+<node id="&quot;CALIFORNIA'S TRANSPORTATION POLICY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Framework guiding the state's investment and development priorities in transportation infrastructure, including high-speed rail."</data>
+  <data key="d2">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</node>
+<node id="&quot;AMERICAN RECOVERY AND REINVESTMENT ACT (ARRA)&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"A federal stimulus package aimed at funding various projects, including the California High-Speed Rail project."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;DELAY IN DELIVERABLES&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Delays encountered in the submission of critical project deliverables by the CHSRA, which have been attributed to both the CHSRA and the FRA."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;PROJECT SCHEDULE MONITORING&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Continuous evaluation of the project's construction timeline and delivery schedule."</data>
+  <data key="d2">chunk-05c27043692144608a20b8628a772876</data>
+</node>
+<node id="&quot;FEDERAL GRANT AGREEMENT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"An agreement between CHSRA and FRA that outlines the terms for federal funding and project completion requirements."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;CORRECTIVE ACTION PLAN&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A plan developed by CHSRA in response to findings issued by FRA requiring corrective actions for project compliance."</data>
+  <data key="d2">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</node>
+<node id="&quot;ACTIVE CONSTRUCTION SITES&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Locations where physical construction activities are currently underway as part of the high-speed rail project."</data>
+  <data key="d2">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</node>
+<node id="&quot;CALIFORNIA HIGH-SPEED RAIL PROJECT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A major infrastructure project aimed at developing a high-speed rail system in California, enhancing transportation connectivity across the state."</data>
+  <data key="d2">chunk-c7a16d3d3cce3e8bd87a32dbb5965d82</data>
+</node>
+<node id="&quot;FRESNO&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"A significant city in California that is included in the high-speed rail project, enhancing connectivity within the Central Valley."</data>
+  <data key="d2">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</node>
+<node id="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CAHSRA)&quot;">
+  <data key="d2">chunk-c7a16d3d3cce3e8bd87a32dbb5965d82</data>
+  <data key="d1">"The Twitter handle serves as a communication channel for CAHSRA to engage with the public and share updates about high-speed rail."</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<edge source="&quot;FRA&quot;" target="&quot;ENVIRONMENTAL CLEARANCE PROCESS&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"FRA oversees the necessary steps for the project to achieve environmental clearances, ensuring compliance with regulations."</data>
+  <data key="d5">"environmental oversight, regulatory compliance, project progression"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;FRA&quot;" target="&quot;DELAY IN DELIVERABLES&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"FRA's actions have contributed to delays in review and approval of deliverables essential for project progression."</data>
+  <data key="d5">"delay factors, project continuity, oversight limitations"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;FRA&quot;" target="&quot;MONITORING REPORTS&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"FRA issues monitoring reports to assess CHSRA's compliance with project requirements and identify necessary corrective actions."</data>
+  <data key="d5">"compliance monitoring, oversight, project evaluation"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;FRA&quot;" target="&quot;SB1029 PROJECT UPDATE REPORT&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"FRA oversees the updates and evaluations of project progress reported in the SB1029 update report."</data>
+  <data key="d5">"project tracking, oversight, evaluation reports"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;FRA&quot;" target="&quot;NEPA ASSIGNMENT REQUEST&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"FRA evaluates the NEPA Assignment Request submitted by CHSRA to facilitate appropriate environmental reviews."</data>
+  <data key="d5">"environmental compliance, regulatory process, project approvals"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;FRA&quot;" target="&quot;ANNUAL MONITORING REVIEW&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"FRA conducts an annual monitoring review to assess the project's adherence to specified agreements and regulations."</data>
+  <data key="d5">"annual evaluation, compliance monitoring, project accountability"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;FRA&quot;" target="&quot;MATERIAL BREACH&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"FRA raises the issue of material breach regarding alleged deficiencies identified in CHSRA’s reports and deliverables."</data>
+  <data key="d5">"compliance issues, termination risk, oversight"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;FRA&quot;" target="&quot;DELIVERABLES DEFICIENCY&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"FRA highlights deliverables deficiency as a concern impacting project timelines and compliance standards set within the agreements."</data>
+  <data key="d5">"quality control, compliance evaluation, project standards"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;FRA&quot;" target="&quot;PROJECT REVIEW PROCESS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"FRA is responsible for conducting reviews of project documents necessary for environmental clearance and other approvals."</data>
+  <data key="d5">"project oversight, compliance, federal regulation"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;MATCHING FUNDS REQUIREMENT&quot;" target="&quot;CALIFORNIA STATE GOVERNMENT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The state government is responsible for fulfilling matching funds obligations for federal support."</data>
+  <data key="d5">"funding obligation, state compliance, federal assistance"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;PROGRAM DELIVERY OFFICE&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA established a Program Delivery Office in response to recommendations by the FRA to improve project delivery."</data>
+  <data key="d5">"organizational improvement, project execution, FRA recommendations"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;CONSTRUCTION PACKAGE PROGRESS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA reports progress on construction packages which relate to the FRA's assessments and funding releases."</data>
+  <data key="d5">"construction management, project updates, stakeholder reporting"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;GRANT MANAGEMENT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA manages grants to ensure proper funding allocation and compliance for the high-speed rail project."</data>
+  <data key="d5">"funding management, compliance, project oversight"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;DECADE OF COLLABORATION&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA urged FRA to recognize their long-term collaborative efforts in the high-speed rail project."</data>
+  <data key="d5">"collaboration acknowledgement, stakeholder appeal"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;SB1029 PROJECT UPDATE REPORT - MAY 2019&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA provided important updates on the project's progress and compliance with federal funding obligations through the report."</data>
+  <data key="d5">"project compliance, financial reporting, stakeholder communication"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;SERVICE DEVELOPMENT PLANNING&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA plans train services and operations to ensure effective implementation of the high-speed rail initiative."</data>
+  <data key="d5">"service planning, operational efficiency, project development"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;ENVIRONMENTAL REVIEW APPLICATION&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"CHSRA applied for concurrent environmental reviews to expedite the project and align with federal standards."</data>
+  <data key="d5">"environmental compliance, project acceleration, regulatory process"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;RIGHT-OF-WAY ACQUISITIONS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA is actively involved in acquiring necessary properties to facilitate the construction of the rail line."</data>
+  <data key="d5">"property acquisition, construction support, project advancement"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;CONSTRUCTION PACKAGE 4&quot;">
+  <data key="d3">14.0</data>
+  <data key="d4">"CHSRA oversees the acquisition and construction activities related to this specific construction package."&lt;SEP&gt;"Challenges in completing Construction Package 4 reported by CHSRA could delay the overall project timeline."</data>
+  <data key="d5">"construction challenges, project timelines, stakeholder concern"&lt;SEP&gt;"construction management, project oversight, land acquisition"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876&lt;SEP&gt;chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;DECEMBER 31, 2022 DEADLINE&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"CHSRA committed to meeting the project deadline despite various challenges as outlined in the update."</data>
+  <data key="d5">"project commitment, deadline adherence, stakeholder obligation"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;ACTIVE CONSTRUCTION SITES&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA is responsible for managing and monitoring ongoing activities at various construction sites in the Central Valley."</data>
+  <data key="d5">"construction oversight, project management, site activity"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;FRESNO&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Fresno is part of the planned connections in the high-speed rail project being developed by CHSRA."</data>
+  <data key="d5">"city connection, infrastructure planning, transportation"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;PROJECT SCHEDULES AND BUDGETS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA develops schedules and budgets to track and ensure progress on the high-speed rail project."</data>
+  <data key="d5">"planning documents, project tracking, financial management"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;MERCED&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The CHSRA's expansion efforts include connecting the city of Merced as part of the high-speed rail initiative."</data>
+  <data key="d5">"infrastructure expansion, city connectivity, planning"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;ARRA GRANT TERMS RENEGOTIATION IN 2012&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA engaged with FRA to renegotiate grant terms in response to litigation, showing proactive management of funding issues."</data>
+  <data key="d5">"grant negotiation, proactive management, collaboration"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;FINANCE AND AUDIT COMMITTEE REPORTS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The CHSRA reports financial progress and auditing findings to its committee to ensure accountability."</data>
+  <data key="d5">"financial accountability, project oversight, stakeholder reporting"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;HIGH-SPEED RAIL GRANT AGREEMENTS&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"CHSRA is bound by the terms of the federal grant agreements to manage construction and development of the high-speed rail system according to specified federal guidelines."</data>
+  <data key="d5">"grant management, federal compliance, project funding"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;CHIEF OPERATING OFFICER (COO)&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The COO is tasked with implementing operational strategies to meet project timelines and challenges."</data>
+  <data key="d5">"operational oversight, project management, strategic implementation"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;SLOW DOWN PROJECT CONSTRUCTION AGREEMENT IN LATE 2013&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"CHSRA agreed to slow down construction in cooperation with FRA to align with legal proceedings."</data>
+  <data key="d5">"legal collaboration, project management, mutual agreement"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;EXECUTIVE DEPUTY COO&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The Executive Deputy COO is focused on addressing project challenges and enhancing construction output."</data>
+  <data key="d5">"construction productivity, project improvement, leadership"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;STRIKE TEAMS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA has implemented Strike Teams to tackle specific project issues and expedite completion."</data>
+  <data key="d5">"issue resolution, project efficiency, operational strategy"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;TERMINATION OF THE FY10 AGREEMENT&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"CHSRA urged FRA to reconsider termination to prevent project disruption and job loss in the region, emphasizing the importance of cooperation."</data>
+  <data key="d5">"project stability, cooperation, stakeholder importance"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;PROJECT SCHEDULE MONITORING&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Monitoring project schedules is essential for ensuring completion and identifying delays."</data>
+  <data key="d5">"scheduling, performance monitoring, project management"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;BAKERSFIELD&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The project aims to enhance transit options in Bakersfield through the high-speed rail system."</data>
+  <data key="d5">"connectivity improvement, urban planning, transit expansion"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;ENVIRONMENTAL CLEARANCE PROCESS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA's application for environmental reviews is critical to advancing the project swiftly."</data>
+  <data key="d5">"regulatory compliance, project advancement, environmental oversight"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;ALTAMONT CORRIDOR EXPRESS (ACE)&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The high-speed rail system is designed to provide improved transit connectivity with ACE, enhancing regional transit options in California."</data>
+  <data key="d5">"regional connectivity, transportation integration, rail services"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;PROJECT UPDATE REPORT MAY 2019&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA provided updates on project progress while addressing concerns over funding and cooperation with FRA."</data>
+  <data key="d5">"progress update, funding concerns, stakeholder communication"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;SITE MONITORING REVIEW&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"CHSRA participates in an annual review with FRA to evaluate construction and program progress, demonstrating stakeholder collaboration."</data>
+  <data key="d5">"annual review, stakeholder collaboration, oversight"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;AMTRAK&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The high-speed rail project aims to connect with Amtrak services, improving overall intercity travel options in California."</data>
+  <data key="d5">"intercity connectivity, travel options, rail integration"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;PROPOSITION 1A FUNDS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA utilized Proposition 1A funds as part of the financial strategy to develop the high-speed rail project."</data>
+  <data key="d5">"funding utilization, project financial strategy"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;CENTRAL VALLEY HIGH-SPEED RAIL PROJECT&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"CHSRA oversees and implements construction activities related to the Central Valley High-Speed Rail Project, aiming to deliver statewide mobility benefits."</data>
+  <data key="d5">"infrastructure project management, oversight, state mobility"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;2017 ANNUAL MONITORING REVIEW&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA's responses to the findings in the annual report demonstrate its efforts to address issues raised by the FRA."</data>
+  <data key="d5">"monitoring response, project management, accountability"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;GREENHOUSE GAS REDUCTION FUNDS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA allocated Greenhouse Gas Reduction funds to support sustainability initiatives within the high-speed rail project."</data>
+  <data key="d5">"sustainability funding, project support"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;CENTRAL VALLEY&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"CHSRA's project significantly benefits the Central Valley, creating jobs and improving infrastructure in the region."</data>
+  <data key="d5">"regional impact, job creation"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CHSRA)&quot;" target="&quot;PUBLIC FUNDING ACCESS&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"CHSRA must demonstrate progress on its projects to access federal funding, as mandated by the FRA."</data>
+  <data key="d5">"funding access, progress demonstration, project management"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;MONITORING REPORTS&quot;" target="&quot;CHSRA&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA receives monitoring reports from FRA and must act on the findings to remain compliant with project requirements."</data>
+  <data key="d5">"report evaluation, compliance action, project management"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;@CAHSRA&quot;" target="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CAHSRA)&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The Twitter handle serves as a communication channel for CAHSRA to engage with the public and share updates about high-speed rail."</data>
+  <data key="d5">"social media engagement, public communication, project updates"</data>
+  <data key="d6">chunk-c7a16d3d3cce3e8bd87a32dbb5965d82</data>
+</edge>
+<edge source="&quot;ENVIRONMENTAL REVIEW APPLICATION&quot;" target="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"FRA has not acted on CHSRA's application for environmental review, impacting project timeline."</data>
+  <data key="d5">"regulatory delay, project impact, stakeholder interaction"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CHSRA&quot;" target="&quot;ENVIRONMENTAL CLEARANCE PROCESS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA must navigate through the environmental clearance process with assistance and oversight from the FRA."</data>
+  <data key="d5">"project compliance, environmental assessment, regulatory process"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;CHSRA&quot;" target="&quot;FUNDING CONTRIBUTION PLANS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"CHSRA is responsible for providing funding contribution plans as part of the agreement and project deliverables to the FRA."</data>
+  <data key="d5">"financial documentation, project funding, grant obligations"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;CHSRA&quot;" target="&quot;PROJECT REVIEW PROCESS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"CHSRA engages with the FRA in the review process to advance the environmental clearance of the high-speed rail project."</data>
+  <data key="d5">"project advancement, regulatory engagement, environmental compliance"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;CHSRA&quot;" target="&quot;DELAY IN DELIVERABLES&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA has encountered delays in delivering reports due to external factors such as government shutdown and lack of guidance from FRA."</data>
+  <data key="d5">"submission challenges, timeline issues, project management"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;CHSRA&quot;" target="&quot;FUNDING UNDER ARRA AGREEMENT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA utilized funds under the ARRA Agreement to support various project deliverables as outlined in the contractual obligations."</data>
+  <data key="d5">"funding support, project activities, financial management"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;CHSRA&quot;" target="&quot;CORRECTIVE ACTION PLAN&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"CHSRA developed a Corrective Action Plan in response to monitoring findings provided by the FRA."</data>
+  <data key="d5">"compliance action, oversight response, project management"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;SB1029 PROJECT UPDATE REPORT&quot;" target="&quot;MS. JAMIE RENNART&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Ms. Jamie Rennart is likely involved in compiling or reviewing the SB1029 Project Update Report for stakeholders."</data>
+  <data key="d5">"stakeholder communication, report oversight, project updates"</data>
+  <data key="d6">chunk-c5a64263f12843e73ecd5d66700222c7</data>
+</edge>
+<edge source="&quot;ARRA GRANT TERMS RENEGOTIATION IN 2012&quot;" target="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"FRA collaborated with CHSRA to adjust funding mechanisms under ARRA due to ongoing legal challenges."</data>
+  <data key="d5">"funding adjustment, legal response, regulatory collaboration"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;GOVERNOR GAVIN NEWSOM&quot;" target="&quot;CENTRAL VALLEY HIGH-SPEED RAIL PROJECT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Governor Newsom has emphasized and confirmed support for high-speed rail initiatives, influencing funding and developmental focus on the project."</data>
+  <data key="d5">"leadership, infrastructure support, state policy"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;GOVERNOR GAVIN NEWSOM&quot;" target="&quot;GOVERNOR'S STATE OF THE STATE ADDRESS&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The Governor's address reinforces the commitment to high-speed rail, emphasizing the need for practical action in California's transportation agenda."</data>
+  <data key="d5">"policy direction, leadership commitment, infrastructure focus"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;GOVERNOR GAVIN NEWSOM&quot;" target="&quot;CALIFORNIA'S TRANSPORTATION POLICY&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Governor Newsom's support shapes California's transportation policy priorities, including the high-speed rail initiative."</data>
+  <data key="d5">"policy influence, transportation strategy, infrastructure development"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;2,600 JOBS CREATED&quot;" target="&quot;CENTRAL VALLEY&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The high-speed rail project has generated approximately 2,600 jobs, reflecting its economic impact on the Central Valley."</data>
+  <data key="d5">"economic impact, job generation"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;SB1029 PROJECT UPDATE REPORT - MAY 2019&quot;" target="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"FRA monitored the project's progress as reported by CHSRA, evaluating compliance and potential delays."</data>
+  <data key="d5">"oversight, project evaluation, compliance monitoring"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;SLOW DOWN PROJECT CONSTRUCTION AGREEMENT IN LATE 2013&quot;" target="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"FRA and CHSRA mutually agreed to manage project timelines in light of legal issues surrounding the project."</data>
+  <data key="d5">"project timeline management, legal considerations, stakeholder collaboration"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;HIGH-SPEED RAIL GRANT AGREEMENTS&quot;" target="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"FRA administers the grant agreements that provide funding for CHSRA's high-speed rail projects, ensuring compliance with federal regulations."</data>
+  <data key="d5">"federal regulation, funding administration, agreement management"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;FRA’S NOTICE&quot;" target="&quot;CALIFORNIA TAXPAYERS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"California taxpayers have a vested interest in the high-speed rail project and are affected by potential funding termination."</data>
+  <data key="d5">"financial responsibility, stakeholder interest"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;FRA’S NOTICE&quot;" target="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"FRA's Notice threatens project funding, creating anxiety regarding the project’s future and sustainability."</data>
+  <data key="d5">"funding threat, project uncertainty"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;ENVIRONMENTAL CLEARANCE PROCESS&quot;" target="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The FRA's approval is needed for environmental clearances that directly impact project timelines."</data>
+  <data key="d5">"federal oversight, regulatory approval, environmental impact"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;CA HIGH-SPEED RAIL AUTHORITY (CAHSRA)&quot;" target="&quot;CALIFORNIA HIGH-SPEED RAIL PROJECT&quot;">
+  <data key="d3">20.0</data>
+  <data key="d4">"CAHSRA oversees and manages the California High-Speed Rail Project, facilitating its planning and implementation."</data>
+  <data key="d5">"infrastructure management, transportation project, governmental oversight"</data>
+  <data key="d6">chunk-c7a16d3d3cce3e8bd87a32dbb5965d82</data>
+</edge>
+<edge source="&quot;CONSTRUCTION PACKAGE 4&quot;" target="&quot;PROJECT SCHEDULE MONITORING&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Delays in Construction Package 4 could affect overall project timelines and completion dates."</data>
+  <data key="d5">"construction delays, timeline impact, project dependency"</data>
+  <data key="d6">chunk-05c27043692144608a20b8628a772876</data>
+</edge>
+<edge source="&quot;SITE MONITORING REVIEW&quot;" target="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"FRA conducts annual monitoring reviews alongside CHSRA to oversee the compliance and performance of the high-speed rail project."</data>
+  <data key="d5">"regulatory oversight, stakeholder participation, monitoring"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;FACEBOOK.COM/CALIFORNIAHIGHSPEEDRAIL&quot;" target="&quot;CALIFORNIA HIGH-SPEED RAIL AUTHORITY (CAHSRA)&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The Facebook page is utilized by CAHSRA to disseminate information regarding the California High-Speed Rail project."</data>
+  <data key="d5">"social media, public information, community outreach"</data>
+  <data key="d6">chunk-c7a16d3d3cce3e8bd87a32dbb5965d82</data>
+</edge>
+<edge source="&quot;TERMINATION OF THE FY10 AGREEMENT&quot;" target="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"FRA's decision on the termination of the agreement could significantly impact project completion and funding commitments."</data>
+  <data key="d5">"funding impact, project completion, decision making"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;" target="&quot;VISIT FROM FRA OFFICIALS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Proposal for FRA officials to visit the construction site to better understand project progress and issues."</data>
+  <data key="d5">"site visit, project oversight"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;" target="&quot;FEDERAL GRANT AGREEMENT&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"FRA and CHSRA have a formal agreement that specifies the conditions and requirements for federal funding support."</data>
+  <data key="d5">"federal funding, agreement terms, project conditions"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;" target="&quot;CENTRAL VALLEY HIGH-SPEED RAIL PROJECT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"FRA collaborates with CHSRA to ensure compliance with federal regulations and assist in funding oversight processes for the project."</data>
+  <data key="d5">"federal oversight, collaboration, transportation funding"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+<edge source="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;" target="&quot;PROJECT UPDATE REPORT MAY 2019&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"FRA received updates from CHSRA to assess the viability of the project amid funding discussions."</data>
+  <data key="d5">"viability assessment, funding discussions, stakeholder communication"</data>
+  <data key="d6">chunk-62a9fc52e6e9bd8f2e3661ee1b08d4d1</data>
+</edge>
+<edge source="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;" target="&quot;PUBLIC FUNDING ACCESS&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"FRA provides oversight and requirements that CHSRA must meet to access federal funding for project completions."</data>
+  <data key="d5">"funding oversight, project compliance, federal support"</data>
+  <data key="d6">chunk-ceb2dd48762274fdbe261ad745912d7a</data>
+</edge>
+<edge source="&quot;FEDERAL RAILROAD ADMINISTRATION (FRA)&quot;" target="&quot;CALIFORNIA'S TRANSPORTATION POLICY&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"FRA's regulations impact the development of California's transportation policy, especially in managing federal funding for high-speed rail."</data>
+  <data key="d5">"regulatory impact, funding influence, infrastructure policy"</data>
+  <data key="d6">chunk-d7afb160a2127122eb482ca91059e0cd</data>
+</edge>
+</graph></graphml>

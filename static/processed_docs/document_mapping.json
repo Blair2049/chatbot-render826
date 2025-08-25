@@ -1,0 +1,32 @@
+{
+  "wood_part7": {
+    "working_dir": "static/processed_docs/wood_part7",
+    "file_path": "static/uploads/wood_part7.txt",
+    "processed_at": "2025-07-31T12:52:47.698118",
+    "status": "processed"
+  },
+  "wood_part11": {
+    "working_dir": "static/processed_docs/wood_part11",
+    "file_path": "static/uploads/wood_part11.txt",
+    "processed_at": "2025-08-07T23:21:26.267845",
+    "status": "processed"
+  },
+  "wood_part2": {
+    "working_dir": "static/processed_docs/wood_part2",
+    "file_path": "static/uploads/wood_part2.txt",
+    "processed_at": "2025-08-08T16:10:48.728968",
+    "status": "processed"
+  },
+  "wood_part3": {
+    "working_dir": "static/processed_docs/wood_part3",
+    "file_path": "static/uploads/wood_part3.txt",
+    "processed_at": "2025-08-08T16:19:09.767047",
+    "status": "processed"
+  },
+  "wood_part6": {
+    "working_dir": "static/processed_docs/wood_part6",
+    "file_path": "static/uploads/wood_part6.txt",
+    "processed_at": "2025-08-26T01:58:16.018678",
+    "status": "processed"
+  }
+}

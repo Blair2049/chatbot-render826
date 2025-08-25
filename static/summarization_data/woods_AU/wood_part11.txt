@@ -1,0 +1,1649 @@
+SCARBOROUGH LIGHT MODELLING 
+3 | P a g e  
+2.2 
+Scenarios 
+Four scenarios were modelled: 
+1. Pipelay vessel Casterone at the closest point of the Trunkline Project Area to Rosemary 
+Island (point 1, 14.15 km) 
+2. Pipelay vessel Casterone at the closest point of the Trunkline Project Area to Legendre 
+island (point 2, 12 km) 
+3. TSHD Gateway at the closest point of the Trunkline Project Area to Rosemary Island (point 
+1, 14.15 km) 
+4. TSHD Gateway at the closest point of the Borrow Grounds Project Area to Legendre island 
+(point 3, 6.6 km) 
+Location and coordinates of these location points are provided in Figure 2-1. 
+ 
+ 
+ 
+source points
+--- Page 1055 ---
+SCARBOROUGH LIGHT MODELLING 
+4 | P a g e  
+2.3 
+Interpretation and Limitations 
+In the absence of any published or generally accepted units of measurement, or scale, for 
+measuring the impact of ALAN on marine turtles, moonlight was selected as a proxy and the light 
+model output (radiance, units of Watts/m2/sr) was converted to units of full moon equivalents in 
+an attempt to give the radiance output some biological relevance and to aid interpretation in an 
+environmental impact assessment context. The reasoning used was:  
+ 
+the range of moon brightness across a whole lunar cycle is a realistic scale representative 
+of the ambient light levels that turtle eyes are adapted to, at the lower end of the scale 
+the radiant output is equivalent to no light in the sky while the upper limit is greater than 
+the radiance from a single full moon and  was selected to try to account for the increase 
+in radiance levels that would occur if the light was reflected from clouds (recognizing that 
+cloudy conditions are not the norm for this site). Extending the scale beyond this limit was 
+deemed unnecessary.  
+ 
+the scale for the units “the proportion of radiance of one full moon” was derived from 
+the logarithmic nature of light decay with distance (a function of the inverse square law), 
+e.g. the scale of <0.01, 0.01 – 0.1, 0.1 – 1, 1 – 10 represents a range of radiant brightness 
+from a minimum of <0.01 full moon (so essentially a new moon) to a maximum radiant 
+brightness of the equivalent to 10 full moons.  
+ 
+While the behavioural response of marine turtles to light is relatively well understood 
+(see Witherington and Martin (2003) for review), there is currently no agreed upon 
+intensity limits for determining what the impact of a given light might be.  A large range 
+of factors influence the visibility and impact of light on hatchlings including light intensity, 
+visibility (a function of lamp orientation and shielding), spectral power distribution 
+(wavelength and colour), atmospheric scattering, cloud reflectance, spatial extent of sky 
+glow, duration of exposure, horizon elevation, lunar phase, hatchling swimming speeds, 
+tide and current speeds and flow direction etc. Using the scale of light radiance derived 
+from the calculated decrease in light intensity with distance (proportion radiance of a full 
+moon) and together with our extensive SME experience observing marine turtles and 
+their response to both onshore and offshore construction light in field settings, we have 
+proposed conservative, potential impact criteria for marine turtles based on radiance 
+thresholds relative to moon radiance, as shown in Table 2-1. 
+ 
+ 
+--- Page 1056 ---
+SCARBOROUGH LIGHT MODELLING 
+5 | P a g e  
+Proportion of radiance 
+of a full moon* 
+Impact potential to marine turtles
+1 - 10
+Light or light glow visible and impact likely, represents a very bright 
+light equivalence to up to 10 times the radiance of one moon. This light 
+radiance will override the moderating influence of the ambient full 
+moon at the time of exposure. 
+0.1 - 1
+Light or light glow visible and behavioural impact possible, depending 
+on ambient moon phase at the time of exposure, which will influence 
+the visibility of the artificial light sources, equivalent to the light output. 
+Artificial lights will be more visible to marine turtles under a first 
+quarter moon than under a full moon.   
+0.01 - 0.1
+Light or light glow visible but behavioural impact unlikely (i.e. not 
+biologically relevant). Equivalent to the light output from the first 
+quarter moon to new moon. 
+<0.01
+Light or light glow is considered ambient and no impact expected, 
+equivalent to a new moon  
+*Where 10 equals the radiance of ten full moons and 0.01 equals 100th the radiance of one full moon 
+ 
+--- Page 1057 ---
+SCARBOROUGH LIGHT MODELLING 
+6 | P a g e  
+3 
+RESULTS 
+3.1 
+Pipelay vessel 
+Results from the ILLUMINA model undertaken for the pipelay vessel at point 1 (closest point to 
+Rosemary Island, 14.15) and point 2 (closest point to Legendre Island, 12 km) are summarised in 
+of radiance of a full moon) there is a small difference in distances reported for the same vessel at 
+the two different points, with greater distances from source when modelled at point 2 compared 
+to point 1 (Table 3-1). For example, radiance is equivalent to 0.01 of a full moon at 1,783.80 m 
+when modelled at point 1, but 1,783.97 m when modelled at point 2 (Table 3-1). However, this 
+difference is not detectable when the distance to source is reported in km to one decimal place. 
+Since all other model inputs are identical (e.g. light inventory and cloud reflectance), site-specific 
+differences in surface reflectance, as determined from the satellite imagery model inputs at each 
+location, is the likely cause. Reflectance of the water surface can be influenced by oceanographic 
+variables such as water turbidity, wave height and water depth.  
+When applying the potential impact criteria in Table 2-1 the results show that, at ~5.7 km from 
+the source, radiance has reduced to ambient. At distances between ~ 1.8 km and ~5.7 km from 
+the source, radiance is equivalent to between 0.1 and 0.01 radiance of a full moon and, therefore, 
+light may be visible but unlikely to result in a behavioural impact (i.e. biologically relevant). 
+Impacts may occur within ~1.8 km of the pipelay vessel, depending on moon phase, and are more 
+likely within ~0.6 km of the vessel, when radiance is equivalent to that of one full moon.  
+At the closest point to Rosemary Island (14 km), radiance is equal to 0.002 (0.2%) that of a full 
+moon. At the closest point to Legendre Island (12 km), radiance is equal to 0.003 (0.3%) that of a 
+full moon. 
+Proportion of radiance 
+of a full moon* 
+Distance from pipelay vessel at which equivalent moon radiance is 
+reached (m) 
+Point 1
+(closest point from Trunkline Project 
+Area to Rosemary Island) 
+Point 2
+(closest point from Trunkline Project 
+Area to Legendre Island) 
+10
+178.01
+178.08 
+1 
+563.22
+563.22 
+0.1
+1783.80 
+1783.97
+0.01 
+5730.33 
+5735.81
+*Where 10 equals the radiance of ten full moons and 0.01 equals 100th the radiance of one full moon 
+--- Page 1058 ---
+SCARBOROUGH LIGHT MODELLING 
+7 | P a g e  
+ 
+to Rosemary Island) and b) point 2 (closest point to Legendre Island). Radiance (full moons) of 10 
+equals the radiance of ten full moons and 0.01 equals 100th the radiance of one full moon 
+ 
+3.2 
+TSHD 
+Results from the ILLUMINA model undertaken for the TSHD at point 1 (closest point to Rosemary 
+Island, 14.15 km) and point 3 (closest point to Legendre Island, 6.6 km) are summarised in Table 
+3-2 and presented in Figure 3-2 and Figure 3-3. As with the pipelay vessel, there is a small 
+difference in distances reported at the two different locations, with greater distances from source 
+when modelled at point 3 compared to point 1 (Table 3-2). For example, radiance is equivalent 
+to 0.01 of a full moon at 1,477.98 m when modelled at point 1, but 1,479.49 m when modelled 
+at point 3 (Table 3-2). However, this difference is not detectable when the distance to source is 
+reported in km to one decimal place. As described in Section 3.1 above, this difference is due to 
+variation in surface reflectance at each location which is influenced by oceanographic variables.  
+Applying the potential impact criteria in Table 2-1, the results show that at ~4.7 km from the 
+source light levels have reduced to ambient. At distances between ~ 1.5 km and 4.7 km from the 
+0.01
+0.1
+1
+10
+100
+0
+1000
+2000
+3000
+4000
+5000
+6000
+7000
+Radiance (full moons)
+Disatnce from source (m)
+0.01
+0.1
+1
+10
+100
+0
+1000
+2000
+3000
+4000
+5000
+6000
+7000
+Radiance (full moon)
+Distance from source (m)
+a)
+b)
+--- Page 1059 ---
+SCARBOROUGH LIGHT MODELLING 
+8 | P a g e  
+source, radiance is equivalent to between 0.1 and 0.01 radiance of a full moon and, therefore, 
+light may be visible but unlikely to result in a behavioural impact. Impacts may occur within ~1.5 
+km of the TSHD, depending on moon phase, and are more likely within ~0.5 km of the TSHD, 
+when radiance is equivalent to that of one full moon.  
+At the closest point to Rosemary Island (14 km), radiance is equal to 0.001 (0.1%) that of a full 
+moon. At the closest point to Legendre Island (6.6 km), radiance is equal to 0.005 (0.5%) that of 
+a full moon. 
+Proportion 
+of 
+radiance of a full 
+moon* 
+Distance from TSHD at which equivalent moon radiance is reached 
+(m) 
+Point 1
+(closest point from Trunkline Project 
+Area to Rosemary Island) 
+Point 3
+(closest point from Borrow Grounds 
+Project Area to Legendre Island) 
+10
+147.80 
+147.80
+1 
+467.38 
+467.43
+0.1
+1477.98
+1479.49
+0.01 
+4673.84
+4722.37
+*Where 10 equals the radiance of ten full moons and 0.01 equals 100th the radiance of one full moon 
+--- Page 1060 ---
+SCARBOROUGH LIGHT MODELLING 
+9 | P a g e  
+ 
+Rosemary Island) and b) point 3 (closest point to Legendre Island).. Radiance (full moons) of 10 
+equals the radiance of ten full moons and 0.01 equals 100th the radiance of one full moon. 
+ 
+ 
+0.01
+0.1
+1
+10
+100
+0
+1000
+2000
+3000
+4000
+5000
+6000
+7000
+Radiance (full moons)
+Distance from source (m)
+a)
+0.01
+0.1
+1
+10
+100
+0
+1000
+2000
+3000
+4000
+5000
+6000
+7000
+Radiance (full moons)
+Distance from source (m)
+b)
+--- Page 1061 ---
+SCARBOROUGH LIGHT MODELLING 
+10 | P a g e  
+ 
+proportion radiance of one full moon. Radiance (full moons) of 10 equals the 
+radiance of ten full moons and 0.01 equals 100th the radiance of one full moon. 
+--- Page 1062 ---
+SCARBOROUGH LIGHT MODELLING 
+11 | P a g e  
+4 
+CONCLUSION 
+4.1 
+Model Results 
+ILLUMINA light modelling was undertaken using methodology presented in Aube et al., (2005) for four 
+scenarios associated with the Scarborough trunkline installation activities: 
+1. Pipelay vessel Casterone at the closest point of the Trunkline Project Area to Rosemary 
+Island (point 1, 14.15 km) 
+2. Pipelay vessel Casterone at the closest point of the Trunkline Project Area to Legendre 
+island (point 2, 12 km) 
+3. TSHD Gateway at the closest point of the Trunkline Project Area to Rosemary Island (point 
+1, 14.15 km) 
+4. TSHD Gateway at the closest point of the Borrow Grounds Project Area to Legendre island 
+(point 3, 6.6 km) 
+Model outputs are in radiance (W/m2/sr) and presented as a proportion of the radiance of a full moon 
+as a realistic scale representative of the natural conditions experienced by a marine turtle in the field 
+and to provide biological context.  
+The distance from source at which a given level of radiance was reached (reported as proportion of 
+radiance of a full moon) was greater for the pipelay vessel compared to the TSHD, indicating that light 
+emissions from the pipelay vessel are greater than the TSHD. Modelled light emissions of the same 
+vessel differed between locations due to differences in the ocean reflectance values at each location. 
+However, this difference is not detectable when the distance to source is reported in km to one 
+decimal place.  
+Light emissions were predicted to reduce to ambient levels (0.01, or 1%, radiance of a full moon) at 
+5.7 km and 4.7 km from the pipelay vessel and TSHD, respectively. There is potential for behavioural 
+impacts (more than 0.01, or 1%, radiance of a full moon) to occur within 1.8 km and 1.5 km from the 
+pipelay vessel and TSHD, respectively. Behavioural impacts are more likely (≥ radiance of one full 
+moon) within 0.6 km and 0.5 km of the pipelay vessel and TSHD, respectively. 
+At the closest point to Rosemary Island (14 km), radiance from the pipelay vessel is equal to 0.002 
+(0.2%), and from the TSHD 0.003 (0.3%), that of a full moon. 
+At the closest point to Legendre Island (12 km), radiance from the pipelay vessel is equal to 0.003 
+(0.3%) that of a full moon. From the TSHD (6.6 km), radiance is equal to 0.005 (0.5%) that of a full 
+moon. 
+4.2 
+Impact Assessment 
+A conservative assessment of potential impacts of ALAN on marine turtles was undertaken in absence 
+of light modelling by assuming that potential impacts were credible within 20 km of the light sources 
+(Pendoley Environmental, 2020). The impact assessment concluded that the light emissions from 
+vessel activities in the Trunkline and Borrow Grounds Project Areas would not have a significant impact 
+--- Page 1063 ---
+SCARBOROUGH LIGHT MODELLING 
+12 | P a g e  
+on marine turtle species across the whole life cycle, when assessed against the EPBC Act Matters of 
+National Environmental Significance Significant Impact Guidelines 1.1 (Commonwealth of Australia, 
+2013).  Although behavioural impacts to marine turtles were assessed as credible, it was concluded 
+that these impacts would not be contrary to the priority actions or the measure of success criteria 
+outlined in the Recovery Plan (Commonwealth of Australia, 2017) for the relevant marine turtle 
+genetic stocks, or management of artificial light (Pendoley Environmental, 2020). 
+While this impact assessment is considered conservative, due to the uncertainties associated with 
+predicting light emissions of the vessels without relevant information, light modelling was conducted, 
+as detailed in this report.  
+Results of the light modelling suggest that, given the distance to Rosemary and Legendre Islands at 
+the closest point (14 km and 6.6 km, respectively), light emissions from neither vessels are expected 
+to be visible at nesting beaches of these islands and, therefore, impacts to nesting females and 
+emerging hatchlings are not considered credible.  
+Dispersing hatchlings may be attracted to artificial light within 1.8 km and 1.5 km of the pipelay vessel 
+and TSHD, respectively, but this potential for attraction is expected to be overridden by the radiance 
+of the moon during full moon periods. Attraction of hatchlings to vessel lighting is more likely within 
+0.6 km and 0.5 km of the pipelay vessel and TSHD, respectively. Even assuming the greater distances 
+of 1.8 km and 1.5 km, considering the predominant currents and distances to the nearest important 
+nesting beaches, the proportion of hatchlings vulnerable to attraction is expected to be notably less 
+than that assumed in the conservative impact assessment (Pendoley Environmental, 2020). 
+With consideration to the modelling results outlined in Section 3, the assessment of potential impacts 
+against the Significance Significant Impact Guidelines 1.1 (Commonwealth of Australia, 2013), priority 
+actions and measure of success criteria outlined in the Recovery Plan (Commonwealth of Australia, 
+2017) was reassessed, as summarised in Table 4-1. 
+It is recommended that Woodside consider the proposed control measures described in Section 5 of 
+Pendoley Environmental (2020) in the context of these modelling results. 
+ 
+--- Page 1064 ---
+SCARBOROUGH LIGHT MODELLING 
+13 | P a g e  
+Consideration 
+Conclusion 
+Recovery Plan
+Marine turtles are not displaced from 
+identified habitat critical to the survival 
+Vessel light sources are not expected to be visible from nesting beaches and, therefore, displacement of
+females from nesting habitat will not occur.  
+There is no evidence to suggest that internesting females are impacted by artificial light and, therefore, 
+internesting females will not be displaced from internesting habitat (see Pendoley Environmental (2020) 
+for further discussion). 
+That biologically important behaviour can 
+continue in biologically important areas 
+Vessel light sources are not expected to be visible from nesting beaches and, therefore, disruption to 
+female nesting behaviour, or hatchling emergence behaviour, is not expected to occur.  
+There is no evidence, published or anecdotal, to suggest that internesting turtles are impacted by light 
+from offshore vessels and, therefore, changes to internesting behaviour are not expected to occur (see 
+Pendoley Environmental (2020) for further discussion). 
+While disruption to hatchling dispersal behaviour (e.g. attraction to or trapping by light at a vessel) is 
+credible, the number of hatchlings potentially impacted is expected to be an insignificant proportion of 
+the annual number of hatchlings emerging from a given beach since the predominant currents are 
+unlikely to transport hatchlings towards the Project Areas and that the distance from important nesting 
+beaches to the point at which light emissions could elicit a behavioural response are: 
+ 
+5.1 km from Legendre Island (when determined as the closest point to the Borrow Grounds Project 
+Area (6.6 km) subtracted by the distance from the source at which impacts could occur – i.e. 1.5. 
+km for the TSHD); or  
+--- Page 1065 ---
+SCARBOROUGH LIGHT MODELLING 
+14 | P a g e  
+Consideration 
+Conclusion 
+ 
+12.2 km from Rosemary Island (when determined as the closest point to the Trunkline Project Area 
+(14 km) subtracted by the distance from the source at which impacts could occur – i.e. 1.8. km for 
+the pipelay vessel). 
+In the unlikely event that hatchlings are attracted to vessel lighting, and become entrapped in light spill, 
+following sunrise, any effect of the light sources on hatchlings will be eliminated allowing dispersal 
+behaviour to resume.  
+While behavioural impacts to dispersing turtle hatchlings are credible, it is not expected these impacts 
+will impede recovery of the relevant green (G-NWS), flatback (F-Pil) or hawksbill (H-WA) genetic stocks, 
+or result in a decreasing trend in numbers/abundance and, therefore, the project will not impact the 
+measure of success criteria of the Recovery Plan (Commonwealth of Australia, 2017). 
+Develop and implement best practice light 
+management guidelines for existing and future 
+developments adjacent to turtle nesting beaches
+Additional controls are outlined in Section 5 of Pendoley Environmental (2020) will ensure that the 
+activity is conducted in a manner consistent with the National Light Pollution Guidelines for Wildlife 
+(Commonwealth of Australia, 2020). 
+Identify the cumulative impact on turtles from 
+multiple sources of onshore and offshore light 
+pollution 
+The TSHD and pipelay vessels will not operate concurrently since activities are required to be undertaken 
+sequentially. Although these vessels may be in the Project Areas for up to eight weeks, depending on the 
+activity being undertaken, the continual movement of the vessels will prevent any one specific receptor 
+(e.g. an individual turtle at sea) being exposed for the duration of each activity. Dredging activities in the 
+Borrow Grounds Project Area, and backfill activities in the Trunkline Project Area, will also be undertaken 
+intermittently, with periods of time in which the vessel will be absent (see Pendoley Environmental 
+(2020) for further details on the activity). 
+Additional support vessels may be present during some activities (e.g. pipelay activities), however, given 
+the size of the support vessels in comparison to the pipelay vessel, light emissions from the support 
+vessels are unlikely to contribute significantly to overall light emissions. 
+--- Page 1066 ---
+SCARBOROUGH LIGHT MODELLING 
+15 | P a g e  
+Consideration 
+Conclusion 
+When considered in the context of existing industrial light sources in the region, light emissions from the 
+activities are unlikely to significantly increase light pollution of the Dampier Archipelago. Specifically, at 
+Rosemary Island, visibility of light emissions from the TSHD and pipelay vessels may be limited by existing 
+light emissions from vessels at the designated anchorages (see Pendoley Environmental (2020) for 
+further details on existing light sources). 
+Significant impact criteria
+Lead to a long-term decrease in the size of a 
+population or important population 
+Behavioural impacts are limited to an insignificant proportion of the overall annual number of hatchlings 
+dispersing from nesting beaches and is not considered likely to result in a long-term decrease in the size 
+of a population or important population. 
+Reduce the area of occupancy of important 
+population 
+The activity will not permanently displace marine turtles from habitats occupied during different life 
+stages. 
+Fragment an existing important population 
+into two or more populations 
+Given the temporary nature of the activity (in comparison to a permanent facility, for example), 
+fragmentation of important population is not credible.  
+Adversely affect habitat critical to the survival 
+of a species 
+The activity is not expected to adversely affect nesting or internesting habitat due to the limited spatial 
+extent of potential impact, temporary nature of the activity, and that impacts at the individual level are 
+unlikely. 
+Disrupt the breeding cycle of an important 
+population 
+Behavioural impacts are limited to an insignificant proportion of the overall annual number of hatchlings 
+dispersing from nesting beaches. Disruption to mating, migration, internesting or nesting is not expected.
+Modify, destroy, remove, isolate or decrease 
+the availability or quality of habitat to the 
+extent that the species is likely to decline 
+Given the temporary nature of the activity, the availability or quality of the habitat will not be affected 
+so that marine turtle species may decline. 
+--- Page 1067 ---
+SCARBOROUGH LIGHT MODELLING 
+16 | P a g e  
+Consideration 
+Conclusion 
+Result in invasive species that are harmful to 
+an 
+endangered 
+or 
+vulnerable 
+species 
+becoming established in the species’ habitat 
+Not applicable to light emissions.
+Introduce disease that may cause the species 
+to decline 
+Not applicable to light emissions.
+Substantially interfere with the recovery of 
+the species 
+Behavioural impacts are limited to an insignificant proportion of the overall annual number of hatchlings 
+dispersing from nesting beaches. Such impacts will be temporary in nature and will not interfere with the 
+recovery at neither the species nor genetic stock level. 
+ 
+--- Page 1068 ---
+SCARBOROUGH LIGHT MODELLING 
+17 | P a g e  
+5 
+REFERENCES 
+AUBÉ, M.; FRANCHOMME-FOSSE, L.; ROBERT-STAEHLER, P.; HOULE, V. (2005) Light pollution 
+modelling and detection in a heterogeneous environment: Toward a night-time aerosol optical 
+depth retreival method. Proc. Spie, 5890, 248–256, DOI:10.1117/12.615405. Available at 
+https://www.researchgate.net/publication/265746292_LIGHT_POLLUTION_MODELING_AND_
+DETECTION_IN_A_HETEROGENEOUS_ENVIRONMENT 
+COMMONWEALTH OF AUSTRALIA (2013) EPBC Act Matters of National Environmental Significance 
+Significant Impact Guidelines 1.1  
+COMMONWEALTH OF AUSTRALIA (2017) Recovery Plan for Marine Turtles in Australia (2017-2027). 
+COMMONWEALTH OF AUSTRALIA (2020) National Light Pollution Guidelines for Wildlife Including 
+Marine Turtles, Seabirds and Migratory Shorebirds. January 2020. 
+NASA (2020) https://earthdata.nasa.gov/ [Accessed 13th Feb 2020] 
+NOAA (2020) https://ngdc.noaa.gov/eog/viirs/download_dnb_composites.html [Accessed 13th Feb 
+2020] 
+PENDOLEY ENVIRONMENTAL (2020) Scarborough Desktop Lighting Impact Assessment. Prepared for 
+WITHERINGTON, B. AND R.E. MARTIN (2003) Understanding, Assessing, and Resolving Light-Pollution 
+Problems on Sea Turtle Nesting Beaches. Florida Fish and Wildlife Conservation Commission 
+FMRI Technical Report TR-2: Jensen Beach, Florida. p. 84 
+ 
+--- Page 1069 ---
+SCARBOROUGH LIGHT MODELLING 
+ 
+Annex 1: Vessel light inventory details: Casterone pipelay vessel
+--- Page 1070 ---
+Summary of Vessel light inventory details: Casterone pipelay vessel 
+A summary of the Casterone pipelay vessel light inventory used as a basis for the light modelling is 
+shown in the below table. A series of vessel lighting plans were also provided along with light 
+elevations.  
+Light Type/Brand 
+Luminare Type 
+Wattage 
+Number of  lights 
+Floodlight (Arran) 
+ LED 
+122 W 
+12 
+Floodlight (Aquasignal)  High Pressure Sodium/Metal halide 
+400 W 
+34 
+Light tubing 
+Fluorescent (Cool white Phillips) 
+2 x 36 W 
+2 x 18 W 
+180 
+Floodlight (Aquasignal) LED 
+1000W 
+42 
+--- Page 1071 ---
+SCARBOROUGH LIGHT MODELLING 
+ 
+Annex 2: Vessel light inventory details: Gateway TSHD 
+--- Page 1072 ---
+Summary of Vessel light inventory details: Gateway TSHD 
+A summary of the Gateway TSHD vessel light inventory used as a basis for the light modelling is shown 
+in the below table. A vessel lighting plan was also provided. 
+ 
+Light Type/Brand 
+Luminare Type 
+Wattage 
+Number of lights 
+Light tubing 
+Phillips (yellow) 
+36 W 
+67 
+Light tubing 
+Phillips (yellow)  
+18 W 
+16 
+Floodlight (Aquasignal) 
+R7s Halogen 
+200 W 
+6 
+Floodlight (Aquasignal) 
+SON-t 
+250 W 
+20 
+Floodlight 
+LED  
+100 W x 2 
+3 
+Searchlight (Norselight) 
+Xenon 
+1000 W 
+2 
+Floodlight (Aquasignal) 
+LED 
+100W 
+6 
+ 
+ 
+ 
+ 
+ 
+--- Page 1073 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by 
+any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+Appendix M  
+Scarborough OPP Formal Consultation Report  
+--- Page 1074 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+ 
+ 
+Name 
+Organisation 
+Email address 
+Key comment(s) on proposal (summarised where 
+lengthy comment has been made) - including any 
+objections or claims  
+Woodside assessment of merit of comment(s) and 
+response to comment(s) 
+Changes made to the OPP 
+in response to comment(s) 
+1 
+ 
+Murujuga 
+Aboriginal 
+Corporation (MAC) 
+ 
+“The Murujuga Aboriginal Corporation (MAC) as the 
+approved body corporate for the Burrup and Maitland 
+Industrial Estates Agreement (BMIEA), respectfully requests 
+a two-week extension to allow us time to prepare and 
+finalise a submission on the Scarborough Offshore Project 
+Proposal. 
+MAC is typically reliant on pro bono support to review 
+documents such as this proposal, so we are not able to 
+always respond as quickly as we would like. I should add 
+that we are broadly supportive of the proposed Burrup Hub 
+project and do not seek to unnecessarily delay the process.  
+If our request for an extension until the 13th of September 
+2019 can be granted, it would be most appreciated by 
+MAC’s members who are the cultural custodians of the land 
+and waters which could potentially be impacted by this 
+proposal.” 
+On the afternoon that the OPP public comment period closed on 30 
+August 2019, the Murujuga Aboriginal Corporation (MAC) lodged a 
+request for a two-week extension to comment on the OPP. In response 
+to this request, Woodside's Indigenous Affairs Manager met with 
+MAC's CEO on 2 September 2019. Woodside explained the proposed 
+Scarborough development area and asked whether there was a 
+specific issue MAC had wished to raise. While MAC advised of its 
+intention to make comment on the Dredging and Spoil Disposal 
+Management Plan required by the Western Australian Environmental 
+Protection Authority as part of its assessment of the proposed 
+development, MAC responded that it did not have any particular 
+concerns about the OPP. MAC further advised, the intention for 
+requesting an extension was to reserve its right to comment, if 
+necessary. Consequently, MAC was advised it would be unlikely 
+Woodside would support an extension and MAC confirmed it would 
+accept a decision not to extend the comment period. No further action 
+was recorded. 
+Woodside notes MAC’s purpose is to administer the Burrup and 
+Maitland Industrial Estate Agreement (BMIEA) on behalf of Traditional 
+Owner “contracting parties”.  We further note that the organisation is 
+the representative for joint management of the Murujuga National Park. 
+MAC receives annual funding from Woodside under the BMIEA 
+Agreement to carry out its specific cultural obligations and 
+responsibilities including input on regulatory approvals.  Annual 
+payments in direct benefits are made under the BMIEA (annual lease 
+payment) in addition to Conservation Agreement funds for MAC 
+Rangers other direct financial support provided for related programs 
+and activities. 
+Woodside will continue to work with MAC and Traditional Owner 
+representatives as the proposed Scarborough development is 
+progressed. 
+Record of this engagement has 
+been added to Table 10.5 
+(‘Phase 2 stakeholder 
+consultation activities’).  
+2 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Comments have been compiled by the EDO on behalf of 
+CCWA.  The key issues are summarised below according to 
+the EDO submission section. 
+Subsections of the submission are addressed below. 
+Subsections of the submission 
+are addressed below. 
+2.1 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Background  
+Contains statements about the proposal from the OPP. 
+The statements about the project reflect information in the OPP and do 
+not require a response. 
+The statements about the 
+project reflect information in the 
+OPP and do not require 
+amendment of the document. 
+2.2 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Impact of GHG Emissions (summary section) 
+(EDO submission sections 6-14) * 
+It is submitted that: 
+• 
+the OPP fails to manage the impacts/risks of the 
+Proposal’s GHGe to a level that is acceptable in 
+accordance with the established science of climate 
+change, the EPBC Act or Australia’s international 
+obligations under the Paris Agreement   
+• 
+the OPP and the above controls are insufficient to 
+manage the impacts and risks of the 
+Proposal’s GHGe to an acceptable level or as low 
+as reasonably practicable (ALARP)   
+• 
+changes to the OPP are required to sufficiently 
+manage impacts and risks of Greenhouse Gas 
+emissions (GHGe); and   
+The themes raised in this summary section of the submission are 
+covered in more detail in subsections of the submission. Responses to 
+each subsection are provided below.  
+The themes raised in this 
+summary section of the 
+submission are covered in more 
+detail in subsections of the 
+submission. Changes to the 
+OPP relevant to each 
+subsection are described below. 
+--- Page 1075 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+ 
+ 
+Name 
+Organisation 
+Email address 
+Key comment(s) on proposal (summarised where 
+lengthy comment has been made) - including any 
+objections or claims  
+Woodside assessment of merit of comment(s) and 
+response to comment(s) 
+Changes made to the OPP 
+in response to comment(s) 
+• 
+discussion of risk to Murujuga rock art and controls 
+are included and changes to the OPP are required 
+to sufficiently manage risk.   
+ 2.3 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Insufficient Management and Regulation of Impacts of 
+GHGE to Acceptable Level  
+(EDO submission sections 15-23) * 
+It is submitted that: 
+• 
+national GHG regulation, Woodside’s Climate 
+Change Policy and WA EPA Public Environment 
+Review (PER) documentation do not adequately 
+regulate or manage GHG to acceptable levels.   
+• 
+The Pluto PER documentation is outdated and 
+does not consider processing of Scarborough Gas 
+at Pluto Train 2, and it is therefore inappropriate to 
+rely on this to evaluate and manage scope 2 and 3 
+emissions.   
+• 
+a fresh Commonwealth assessment of risks and 
+impacts associated with processing Scarborough 
+gas through Pluto be undertaken; and   
+• 
+the OPP be amended to include details of 
+additional GHG emitted from processing through 
+the Pluto LNG and introduction of specific control 
+measures that achieve net zero emissions.  
+The Paris Agreement represents global consensus on controls to limit 
+anthropogenic climate change to an acceptable level. The Australian 
+Government has ratified the Paris Agreement and implemented policy 
+mechanisms as described in Section 3.4.1 (which has been added to 
+provide further detail). 
+Compliance with Australian legislation, as described in Sections 3.4.1 
+and 6.5 ensures that GHGe from the Project will be acceptable by 
+keeping GHGe at or below the emissions baselines set by the Clean 
+Energy Regulator or dealing with any excess emissions accordingly. 
+As described in the OPP, raw product from the Scarborough Project 
+will be processed at the onshore Pluto LNG facility. Existing 
+environmental approvals for the Pluto LNG facility already include 
+processing emissions for a second train and scope 3 emissions 
+associated with sold product. Figure 7.6 has been added to section 
+7.1.3 of the OPP to better illustrate how related onshore processing 
+emissions are considered in the existing approved Pluto PER. 
+Pluto is required to have in place management plans including a 
+Greenhouse Gas Abatement Program developed to address the 
+requirements of Ministerial Statement 757, which ensures ongoing 
+regulatory oversight. The Pluto approvals process is out of scope for 
+the OPP.    
+Section 3.4.1 (‘Greenhouse Gas 
+Legislation’) has been added, 
+which describes Australian 
+GHG legislation. 
+A statement in the second 
+paragraph of section 6.2.3 
+(‘Risk Assessment – 
+Environmental Legisation and 
+other requirements’) has been 
+added about Australia’s 
+ratification of the Paris 
+Agreement as a relevant 
+international standard.  
+Paragraph six has been added 
+to Section 6.5  (‘Environmental 
+Perfomance Outcomes and 
+Acceptable Levels’) to link 
+Australia’s implementation of 
+the Paris Agreement via 
+legislation to the acceptability of 
+the project. 
+The part of section 7.1.3 
+(Planned Aspects – Routine 
+Greenhouse Gas Emissions) 
+describing related onshore 
+processing emissions has been 
+expanded, including 
+incorporation of updated 
+assumptions relating to scope 3 
+emissions.  
+Discussion of risks and impacts 
+associated with climate change, 
+including change in habitats, 
+fauna behaviour, injury/mortality 
+to fauna, and social changes 
+has been added in section 
+7.1.3.8 
+ 2.4 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Total Lifecycle GHGe Should be Considered and 
+Managed 
+(EDO submission sections 24-30) * 
+It is submitted that: 
+• 
+the Pluto PER process did not assess and approve 
+Scope 3 emissions and proposes amendment of 
+the OPP to include details and management of total 
+lifecycle GHG, including risk and impact to the 
+environment and rock art using the best available 
+climate science.  
+As described in the OPP, raw product from the Scarborough project will 
+be processed at the onshore Pluto LNG facility. Existing environmental 
+approvals for the Pluto LNG facility already include processing 
+emissions for a second train and scope 3 emissions associated with 
+sold product. Figure 7.6 has been added to section 7.1.3 of the OPP to 
+better illustrate how related onshore processing emissions are 
+considered in the existing approved Pluto PER. 
+The part of section 7.1.3 
+(Routine Greenhouse Gas 
+Emissions) describing indirect 
+GHG emissions has been 
+updated to include a reference 
+to where in the Pluto PER 
+lifecycle emissions are included 
+and recalculation of scope 3 
+emissions attributed to 
+Scarborough with updated 
+assumptions. 
+The new sections 7.1.3.3 
+(Lifecycle and Intensity) and 
+7.1.3.4 (Natural Gas in the 
+Context of Global Emissions) 
+have been added to more 
+comprehensively explain how 
+--- Page 1076 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+ 
+ 
+Name 
+Organisation 
+Email address 
+Key comment(s) on proposal (summarised where 
+lengthy comment has been made) - including any 
+objections or claims  
+Woodside assessment of merit of comment(s) and 
+response to comment(s) 
+Changes made to the OPP 
+in response to comment(s) 
+Scarborough fits into a 
+decarbonising global economy. 
+Discussion of risks and impacts 
+associated with climate change, 
+including change in habitats, 
+fauna behaviour, injury/mortality 
+to fauna, and social changes 
+has been added in section 
+7.1.3.8 
+ 2.5 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Cumulative Impacts Should be Considered and 
+Managed 
+(EDO submission sections 31-44) * 
+It is submitted that: 
+• 
+the OPP does not adequately consider the impacts 
+of the broader Burrup Hub, including cumulative 
+impacts.  
+• 
+given the decision to assess the Burrup Hub 
+projects individually, the cumulative emissions from 
+the proposal should be considered in context of the 
+other projects and global GHG.   
+• 
+There are multiple cases which identify that small 
+incremental increases to emissions as contribute to 
+a broader global impact.  
+Burrup Hub is Woodside’s vision to develop an integrated regional LNG 
+production centre on the Burrup Peninsula. The Burrup Hub is not a 
+proposal for a single activity for impact assessment; it describes 
+Woodside’s vision of several separate but related activities that, subject 
+to respective joint venture approvals and relevant regulatory approvals, 
+may be undertaken. The current allocation of approvals between 
+jurisdictions has been established with all relevant regulatory bodies.  
+As described in the OPP, the contribution of the Scarborough floating 
+petroleum unit (FPU) to Australian and global GHGE is very low. 
+Attempting to model the impact on global climate change is not 
+feasible, and similarly it is not practical to describe associated risk to 
+global receptors.     
+Woodside has determined that 
+the approvals approach in place 
+for the individual Burrup Hub 
+activities are adequate and no 
+changes were made to the 
+document. 
+ 2.6 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Net Zero Emissions Outcome Should be Applied as 
+Environmental Performance Outcome 
+(EDO submission sections 45-54) * 
+It is submitted that: 
+ 
+• 
+the environmental performance outcomes 
+described in the OPP are insufficient to achieve 
+acceptability for GHG emissions, and that a “net 
+zero” performance outcome should be adopted, 
+stating that this should be the fundamental test for 
+environmental acceptability.   
+• 
+by reference to the DOE Report for the Prelude 
+FLNG Facility (2010), the project should result in no 
+net increase in Australia’s GHG emissions, and 
+• 
+the IPCC Special Report on Global Warming 
+statement has established that global GHG must 
+achieve net zero by 2050 to avoid global warming 
+above 1.5°C is relevant.   
+• 
+a carbon budget approach is appropriate and 
+proposes that internationally agreed science has 
+established that the amount of emissions allowable 
+to maintain a safe climate has already been 
+exceeded and therefore all future developments 
+should achieve net zero GHG emissions.   
+• 
+the project requires implementation of technologies 
+such as renewables, all-electric design or carbon 
+capture and storage, or offsets.  
+Achieving “net zero” GHGe abatement goes beyond the Climate 
+Change Authority’s recommendation to achieve that outcome by 2050. 
+The Australian Government has established a 26-28% emissions 
+reduction target by 2030 and the Paris Agreement encourages 
+Australia to submit a new target by 2025. The State of Western 
+Australian Government has also set an aspiration to achieve net zero 
+emissions by 2050. Woodside’s climate policy encourages government 
+to set targets based on climate science. 
+Acceptability for Scarborough project GHGe is achieved by actions 
+taken to achieve compliance with Australian legislation which 
+implements the Paris Agreement by keeping GHGe at or below the 
+emissions baselines set by the Clean Energy Regulator or dealing with 
+any excess emissions accordingly. Further details are provided within 
+the response to 15-23 (Item 2.3). 
+Section 3.4.1 (‘Greenhouse Gas 
+Legislation’) has been added, 
+which describes Australian 
+GHG legislation. 
+A statement in the second 
+paragraph of Section 6.2.3 
+(‘Risk Assessment – 
+Environmental Legisation and 
+other requirements’)  has been 
+added about Australia’s 
+ratification of the Paris 
+Agreement as a relevant 
+international standard. A new 
+section 7.1.3.5 (Customer 
+Commitments under the Paris 
+Agreement) has been included 
+to provide examples of how 
+Scope 3 emissions from 
+Scarborough will fit within the 
+international agreement, 
+Paragraph six has been added 
+to section 6.5 (‘Environmental 
+Perfomance Outcomes and 
+Acceptable Levels’)  to link 
+Australia’s implementation of 
+the Paris Agreement via 
+legislation to the acceptability of 
+the project. 
+The new sections 7.1.3.3 
+(Lifecycle and Intensity) and 
+7.1.3.4 (Natural Gas in the 
+Context of Global Emissions) 
+have been added to more 
+--- Page 1077 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+ 
+ 
+Name 
+Organisation 
+Email address 
+Key comment(s) on proposal (summarised where 
+lengthy comment has been made) - including any 
+objections or claims  
+Woodside assessment of merit of comment(s) and 
+response to comment(s) 
+Changes made to the OPP 
+in response to comment(s) 
+comprehensively explain how 
+Scarborough fits into a 
+decarbonising global economy. 
+ 2.7 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Energy Efficiency Measures Insufficient to Manage 
+Impacts of GHGe to Acceptable Level  
+(EDO submission sections 55-58) * 
+It is submitted that: 
+• 
+the energy efficiency measures listed in the OPP 
+(allowance for battery energy storage system, 
+waste heat recovery unit, gas-gas exchanger, flow 
+coated trunkline, turbine and equipment selection) 
+are not sufficient to achieve the current 
+environmental performance outcome of reducing 
+GHGe to ALARP and Acceptable Levels because 
+there is no inclusion of control measures to avoid, 
+reduce or offset the Proposal’s GHG emissions.  
+The energy efficiency measures presented in section 4.5.4.1 reflect the 
+design decisions taken to date based on ALARP principles. 
+Demonstrations that greenhouse gas emissions have been reduced to 
+ALARP levels in future design decisions will be submitted to 
+NOPSEMA for approval as part of the regular Environment Plan 
+process which will follow approval of this OPP. 
+ 
+A new section in the 
+Assessment of Alternatives 
+section (4.5.4.1 – Energy 
+Efficiencies) has been added to 
+describe measures 
+implemented to date in design 
+phase. A new section 7.1.3.6 
+(Greenhouse Gas Management 
+and Mitigation) has been added 
+to describe relevant controls in 
+a hierarchy, including these 
+design features but also how 
+GHG emissions will be 
+managed during operations.   
+ 2.8 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Specific Control Measures Required to Manage Impacts 
+of GHGe to Acceptable Level  
+(EDO submission sections 59-64) * 
+It is submitted that: 
+• 
+the OPP does not refer to any specific control 
+measures to manage impacts or avoid, reduce or 
+offset. DOE report on Prelude is cited in reference 
+to required measures and offsets that result in no 
+net increase to Australia’s CO2 emissions.   
+• 
+the OPP should consider LNG projects (Kitimat, 
+Gorgon) that are employing renewable energy and 
+carbon capture storage for management of GHG to 
+an acceptable level.  
+The environmental performance outcomes in the OPP are designed to 
+ensure that the risks and impacts associated with the project are 
+acceptable. Compliance with the safeguarding mechanism will ensure 
+that emission reductions implemented through the Emissions 
+Reduction Fund (ERF) are not offset or exceeded by significant GHG 
+emissions (above ‘business-as-usual levels’) emanating from other 
+industrial or economic sectors. The safeguarding mechanism includes 
+a framework to offset emissions if necessary for compliance. 
+ 
+Section 3.4.1 (‘Greenhouse Gas 
+Legislation’) has been added, 
+which describes Australian 
+GHG legislation. 
+A statement in the second 
+paragraph of section 6.2.3 
+(‘Risk Assessment – 
+Environmental Legisation and 
+other requirements’) has been 
+added about Australia’s 
+ratification of the Paris 
+Agreement as a relevant 
+international standard.  
+ 2.9 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Reporting Under NGER Act Insufficient to Manage 
+Impacts of GHGe to Acceptable Level 
+(EDO submission sections 65-69) * 
+Submits that voluntary public reporting should be 
+implemented that includes facility level GHG data, including 
+Scope 3, performance on managing GHG to acceptable and 
+ALARP, publish through a government hosted portal and 
+include data on offsets.  
+The NGER Act requires the Clean Energy Regulator to publish facility 
+level emissions on an annual basis for facilities subject to the 
+Safeguard Mechanism, including the use of Australian Carbon Credit 
+Units. 
+Additionally, Woodside also currently voluntarily participates in the 
+Carbon Disclosure Project which includes publishing scope 3 
+emissions data at an equity, portfolio level. 
+Woodside considers that GHG 
+emissions reporting is 
+adequately described in the 
+document and no changes were 
+made. 
+The new sections 7.1.3.3 
+(Lifecycle and Intensity) and 
+7.1.3.4 (Natural Gas in the 
+Context of Global Emissions) 
+have been added to more 
+comprehensively explain how 
+Scarborough fits into a 
+decarbonising global economy. 
+A new section in the 
+Assessment of Alternatives 
+section (4.5.4.1 – Energy 
+Efficiencies) has been added to 
+describe measures 
+implemented to date in design 
+phase. A new section 7.1.3.6 
+(Greenhouse Gas Management 
+and Mitigation) has been added 
+to describe relevant controls in 
+a hierarchy, including these 
+design features but also how 
+GHG emissions will be 
+--- Page 1078 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+ 
+ 
+Name 
+Organisation 
+Email address 
+Key comment(s) on proposal (summarised where 
+lengthy comment has been made) - including any 
+objections or claims  
+Woodside assessment of merit of comment(s) and 
+response to comment(s) 
+Changes made to the OPP 
+in response to comment(s) 
+managed during operations and 
+reporting.   
+ 2.10 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Argument that LNG Displaces Emission Intensive Fuels 
+Not Substantiated  
+(EDO submission sections 70-79) * 
+It is submitted that: 
+• 
+the statement that LNG is able to displace higher 
+carbon intensity fossil fuels and complements 
+renewables is not valid because it is not aligned 
+with market mechanics and fails to consider policy 
+trends and global market transition away from fossil 
+fuels; and    
+• 
+the Proponent must produce proof that the claim is 
+substantiated and backed with credible evidence, 
+data from customer countries and robust reporting 
+of Scope 3 GHG emissions.  
+Woodside acknowledges that the effect of LNG exports on global 
+GHGe is complex and subject to market mechanisms. However, it does 
+have the potential to play a role in displacing higher carbon intensity 
+fossil fuels and complementing renewables. In 2019, the International 
+Energy Agency concluded that gas use has resulted in over 500 
+MtCO2e emissions savings since 2010, where it had displaced coal 
+power. Providing clean burning LNG as a power source can displace 
+higher emissions energy sources in transport and power generation 
+and provide firming capacity for renewable energy sources in a growing 
+global economy.  
+ 
+The new sections 7.1.3.3 
+(Lifecycle and Intensity) and 
+7.1.3.4 (Natural Gas in the 
+Context of Global Emissions) 
+have been added to more 
+comprehensively explain how 
+Scarborough fits into a 
+decarbonising global economy. 
+ 2.11 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Impact on Rock Art 
+(EDO submission sections 80-86) * 
+It is submitted that: 
+• 
+the OPP does not contain details of risk and impact 
+of the project and related Burrup Hub on Murujuga 
+rock art, or any control measures. 
+• 
+includes reference to NOx and CO2 from the 
+proposal over estimated 2070 life of field and refers 
+to controls for French cave paintings which include 
+mitigation of CO2 from tourists’ breath.  
+The effective management of Aboriginal cultural heritage is critical to 
+Woodside’s continued operations and growth success.   
+Woodside’s preferred development concept is to transport gas from the 
+Scarborough fields through a pipeline for processing at the Woodside 
+operated onshore Pluto LNG Facility.  Emissions from the Pluto LNG 
+Facility will remain within the impact envelope of the existing approval 
+for that facility.  Woodside has contributed to air monitoring studies of 
+the Burrup Peninsula since 2008 and our approach to emissions 
+management practices has been informed by third-party studies 
+including the work undertaken by the Burrup Rock Art Monitoring 
+Management Committee.  Woodside’s approach to protection of rock 
+art on the Burrup Peninsula is further informed by our relationship with 
+the Murujuga Aboriginal Corporation and Traditional Owners and takes 
+into account their vision for the protection and management of cultural 
+heritage.  Woodside is also playing an active and productive role in the 
+Department of Water and Environmental Regulation’s Burrup Rock Art 
+Stakeholder Reference Group, established in 2018. 
+Woodside will continue to focus on emissions reductions from all its 
+operations and support appropriate scientific air emissions monitoring.   
+Woodside considers potential 
+measures described in this 
+comment to be outside the 
+scope of the OPP.  As indicated 
+in the response to this 
+comment, Woodside will 
+continue to work with 
+stakeholders on this issue 
+through the appropriate 
+mechanisms.    
+ 2.12 
+ 
+Environmental 
+Defenders Office 
+(on behalf of 
+CCWA) 
+ 
+Control Measures to Manage Impacts on Rock Art 
+Required 
+(EDO submission sections 87-91) * 
+It is submitted that: 
+• 
+the OPP must include control measures for 
+managing the impacts/risks on rock art and 
+proposes a precautionary approach in context of 
+UNESCO World Heritage nomination for the Burrup 
+Peninsula.  
+Woodside supports the decision of Traditional Owners and the State to 
+pursue World Heritage listing for the Burrup Peninsula.  This support 
+reflects our commitment to the successful co-existence of heritage and 
+industry.  In this context, Woodside also supports the reinstatement of 
+ambient air quality monitoring on the Burrup Peninsula and is working 
+with stakeholders including Traditional Owners and the State on the 
+preferred monitoring options and approach. 
+Woodside considers potential 
+measures described in this 
+comment to be outside the 
+scope of the OPP.  As indicated 
+in response to a related 
+comment above, Woodside will 
+continue to work with 
+stakeholders on this issue 
+through the appropriate 
+mechanisms.    
+3 
+ 
+Western Gas 
+ 
+It is suggested that in relation to Woodside’s statement in 
+the OPP that it is engaging other resource owners on future 
+development opportunities (section 4.1) these opportunities 
+should be included as alternate development options in the 
+OPP. 
+The OPP currently identifies the Equus development as a future 
+proposal in section 5.7.6.  This section has been further updated to 
+show the location of the Equus fields in Figure 5-57 and notes the 
+proposed project in Table 5-11.  
+As per Table 10.5 Woodside has held a series of consultations with 
+Western Gas with regards to alternate development concepts. The 
+merits of these concepts were subject to internal assessment 
+processes and were considered unsuitable for the current development 
+timeline. Details of this assessment process were communicated to 
+Updates have been made to 
+section 5.7.6 (‘Description of the 
+Environment – Industry’) and 
+consultation has been added to 
+the table in section 10.4.2 
+(‘Formal OPP Consultation’). 
+--- Page 1079 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+ 
+ 
+Name 
+Organisation 
+Email address 
+Key comment(s) on proposal (summarised where 
+lengthy comment has been made) - including any 
+objections or claims  
+Woodside assessment of merit of comment(s) and 
+response to comment(s) 
+Changes made to the OPP 
+in response to comment(s) 
+Western Gas along with a commitment to consider future opportunities 
+for cooperation including tie-backs. 
+This consultation has been added to the table in section 10.4.2. 
+4 
+Anonymous 
+ 
+ 
+“It is clear reviewing all combined impacts from the 
+Scarborough project that offsetting residual impacts (e.g. on 
+protected matters impacted including but not limited to 
+pygmy blue whales, other whales/cetaceans, seabirds, 
+whale sharks, turtles, commonwealth marine area) should 
+occur because the project is not delivering net biodiversity 
+benefit.  
+In addition, cumulative impacts of the O&G industry 
+operating on the NW shelf should be taken into account here 
+i.e. considering what's there already and what is planned to 
+come and what may reasonably be expected to come in 
+future, the cumulative impacts on the MNES of the marine 
+environment are nothing short of significant. 
+EPBC policy and international impact assessment process 
+(hierarchy of control) requires offsets to be considered in 
+such circumstances which result in a net biodiversity benefit 
+from the project. 
+Note, I don't think like for like offsets are appropriate or 
+required in the case of Scarborough, however there should 
+be a strong case of indirect offsets which add value to the 
+broader region from a biodiversity perspective. 
+Implementing this will ensure the impact assessment follows 
+EPBC policy 
+(http://www.environment.gov.au/epbc/publications/epbc-act-
+environmental-offsets-policy) and is consistent with 
+international practice for impact assessment (see bottom of 
+page 16 
+https://www.unepfi.org/fileadmin/documents/biodiversity_offs
+ets.pdf and principle 7 of 
+https://www.iaia.org/uploads/pdf/SP3%20Biodiversity%20Ec
+osystem%20Services%2018%20Jan.pdf).  
+These standards, and many more like them apply to setting 
+the acceptable levels of impact of the project as a whole - no 
+net loss of biodiversity.” 
+The Australian Government’s Environmental Protection and 
+Biodiversity Conservation Act 1999 Environmental Offsets Policy, 
+October 2012, refers to ‘environmental offsets’ as measures that 
+compensate for all residual adverse impacts of an action on the 
+environment. The policy states that for assessments under the EPBC 
+Act, offsets are only required if residual impacts are significant, with 
+significance to be as defined in the Matters of National Environmental 
+Significance (MNES) – Significant impact guidelines 1.1. 
+The residual impacts of Scarborough to all MNES has been assessed 
+to not be significant under the significant impact guidelines.   
+In terms of cumulative impacts, in section 8.2.2 (‘Receptor-based 
+Culmulative Impacts’), the cumulative impacts from Pluto, Equus, 
+Fisheries and Shipping were assessed, and it was identified that the 
+aspects that were common to those activities related to vessel 
+movements (i.e. physical presence – displacement, light emissions and 
+vessel discharges).  Cumulative assessment has been undertaken 
+which indicates that residual impacts to species (including MNES) are 
+low. 
+A seventh paragraph was 
+added to section 6.2.3 (‘Risk 
+Assessment – Environmental 
+Legisation and other 
+requirements’) which describes 
+obligations under the 
+Environmental Protection and 
+Biodiversity Conservation act 
+1999 Environmental Offsets 
+Policy. 
+5 
+Possible Spam 
+eupoqala@eerr.namnerbca.c
+om 
+Spurious web link provided.  
+Comment appears to be spam. This comment is not relevant and has 
+not been addressed further. 
+No changes made to the 
+document. 
+6 
+Possible Spam 
+eupoqala@eerr.namnerbca.c
+om 
+Spurious web link provided.  
+Comment appears to be spam. This comment is not relevant and has 
+not been addressed further. 
+No changes made to the 
+document. 
+7 
+ 
+Private 
+“Great to see another project in the planning. W/A and 
+communities like Exmouth need these projects to go ahead 
+to create secure long-term jobs.” 
+Woodside is pleased to note that independent economic modelling 
+indicates its Burrup Hub proposals, of which Scarborough is a key 
+component, will support the creation of an average 4,000 full-time 
+equivalent jobs per annum nationally over a 40-year time-frame.  
+Almost half of these will be located in northern Western Australia. 
+Woodside considers that no 
+modification to the document is 
+necessary. 
+8 
+Anonymous 
+ 
+ 
+“It’s great to see these projects going ahead and delivering 
+much needed employment opportunities and opportunities 
+for local businesses under the company’s local content 
+policy. In particular the Exmouth community has suffered 
+from all this activity happening offshore for many years now 
+yet very little economic benefit to the town or meaningful 
+contracts for the town and its community. “ 
+Woodside welcomes community support for the proposed development 
+of the Scarborough gas field and will work with communities to identify 
+opportunities for local content and employment. 
+Woodside considers that no 
+modification to the document is 
+necessary. 
+--- Page 1080 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+ 
+ 
+Name 
+Organisation 
+Email address 
+Key comment(s) on proposal (summarised where 
+lengthy comment has been made) - including any 
+objections or claims  
+Woodside assessment of merit of comment(s) and 
+response to comment(s) 
+Changes made to the OPP 
+in response to comment(s) 
+“Get it going as soon as possible and push as much work 
+through Exmouth as practicable. Don’t let the loud voices of 
+the minorities drown out the support of the silent majority. 
+The Exmouth community wants it and it is in line with the 
+shire council’s strategic plans.”   
+9 
+ 
+ 
+Private 
+ 
+“The Scarborough development proposal is an excellent 
+opportunity for further expansion of Australia's gas resource 
+potential. 
+This development should be fully endorsed by all Australians 
+for the benefit of all Australians.” 
+Woodside is pleased to note that independent economic modelling 
+indicates its Burrup Hub proposals, of which Scarborough is a key 
+component, will boost Australia’s Gross Domestic Product by $414 
+billion between now and 2063 while tax and royalties payments are 
+estimated to total $82 billion. 
+Woodside considers that no 
+modification to the document is 
+necessary. 
+10 
+ 
+Private 
+ 
+“What capping plan is in place to meet highest risk i.e. a spill 
+results from a leaking well? 
+We know from Macondo failings majority of loss / risk 
+resulted from spill. 
+Why has little been done by operators / regulators to assure 
+that a faster safer capping system is not in place for offshore 
+projects, i.e. a system designed around a Xmas tree that 
+can be kept on site in the field to be able to respond to cap 
+and kill a well in hrs vs days or weeks of spillage that could 
+result to meet worst case needs? 
+There are systems available; e.g. Abel Engineering well 
+control specialists etc. Why is such a safer better cheaper 
+faster response system not to be used?” 
+The OPP process, is in place to allow the regulator to make an 
+assessment of the environmental acceptability of proposed offshore 
+projects.  
+Following OPP acceptance, activity specific Environment Plans (EPs) 
+(and other permissioning documents such as Well Operations 
+Management Plans (WOMPs) will be required to be prepared and 
+accepted.   
+Broadly, the purpose of EPs will be for the titleholder to confirm that the 
+impacts and risks are within the scope of that accepted under the OPP, 
+and to identify the control measures that will manage the impacts and 
+risks ALARP.  The EP will describe the level of performance for these 
+control measures during activities and including emergency situations.   
+An emergency response plan which identifies source control options 
+including capping systems, will be developed and submitted as a part 
+of the activity’s EPs. At this stage of the approval process, there will be 
+consideration of source control methods and technology in order to 
+demonstrate that the impacts and risks will be managed to ALARP 
+levels. 
+Hydrocarbons of the Scarborough, Jupiter and Thebe reservoirs 
+contain no measurable liquid condensate fraction. It is therefore 
+expected that there would be no, or negligible, liquid component in a 
+loss of containment scenario.  In the event of a loss of well control, the 
+response strategy detailed in the EP will be based on the risk, and the 
+properties of the released hydrocarbons. 
+On review of the merit of this 
+comment, Woodside considers 
+that the concern raised is 
+adequately addressed and no 
+modification to the document is 
+required. 
+11 
+ 
+ 
+Private 
+ 
+“I think that this project should go ahead with the caveat that 
+cheaper gas is made available for Western Australia. 
+What would be even better is that the AU government 
+develops the fields, undertake all production and distribution 
+/ sales of LNG.  That way Australia would have a 
+sustainable income for years to come.  Not only that all 
+future exploration and development of fields should be under 
+the control of the Australian government not a foreign 
+government or company.  
+With this then could be the Australian engineering rig/ship 
+building capability to ensure jobs and growth for Australia.” 
+Woodside is proposing to expand the Pluto LNG facility to process 
+Scarborough gas and work is underway on the design of a domestic 
+gas plant at Pluto to facilitate supply to Western Australia.   
+As an Australian company, Woodside has a proud history of developing 
+resources and delivering long term benefits to the country.  
+Independent economic modelling indicates tax and royalties payments 
+from the proposed Burrup Hub projects will add up to $82 billion.   
+Woodside has also developed an Australian Industry Participation Plan 
+for the proposed Scarborough development.  This plan has been 
+approved by the Australian Government and is designed to maximise 
+opportunities for Australian businesses.  
+Woodside considers that no 
+modification to the document is 
+necessary. 
+*EDO’s comments have been summarised and grouped in accordance with section headers provided in EDO’s submission.  
+ 
+--- Page 1081 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by 
+any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+THIS PAGE HAS BEEN INTENTIONALLY LEFT BLANK 
+ 

@@ -1,0 +1,643 @@
+2025-07-30 18:45:52,272 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-30 18:45:52,517 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-30 18:45:52,522 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-30 18:45:52,528 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-30 18:45:52,598 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-30 18:45:52,910 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-30 18:46:51,074 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part3
+2025-07-30 18:46:51,084 - lightrag - INFO - Load KV llm_response_cache with 1 data
+2025-07-30 18:46:51,087 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-30 18:46:51,088 - lightrag - INFO - Load KV text_chunks with 20 data
+2025-07-30 18:46:51,104 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part3/graph_chunk_entity_relation.graphml with 432 nodes, 324 edges
+2025-07-30 18:46:51,136 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-30 18:46:52,179 - lightrag - WARNING - Both high-level and low-level keywords are empty
+2025-07-30 18:46:52,859 - lightrag - WARNING - Both high-level and low-level keywords are empty
+2025-07-30 18:47:03,290 - lightrag - INFO - Local query uses 10 entites, 8 relations, 3 text units
+2025-07-30 18:47:04,140 - lightrag - INFO - Global query uses 16 entites, 10 relations, 3 text units
+2025-07-30 18:47:06,023 - lightrag - INFO - Local query uses 10 entites, 6 relations, 3 text units
+2025-07-30 18:47:06,641 - lightrag - INFO - Global query uses 16 entites, 10 relations, 3 text units
+2025-07-30 18:47:25,200 - lightrag - INFO - Local query uses 10 entites, 10 relations, 3 text units
+2025-07-30 18:47:25,856 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-07-30 18:47:27,876 - lightrag - INFO - Local query uses 10 entites, 9 relations, 3 text units
+2025-07-30 18:47:28,459 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-07-30 19:05:38,328 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-30 19:05:38,509 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-30 19:05:38,513 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-30 19:05:38,519 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-30 19:05:38,581 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-30 19:05:38,862 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-30 19:06:12,932 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-30 19:06:13,140 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-30 19:06:13,144 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-30 19:06:13,149 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-30 19:06:13,344 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-30 19:06:13,609 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-30 19:06:22,347 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part3
+2025-07-30 19:06:22,357 - lightrag - INFO - Load KV llm_response_cache with 2 data
+2025-07-30 19:06:22,358 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-30 19:06:22,359 - lightrag - INFO - Load KV text_chunks with 20 data
+2025-07-30 19:06:22,378 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part3/graph_chunk_entity_relation.graphml with 432 nodes, 324 edges
+2025-07-30 19:06:22,413 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-30 19:06:27,733 - lightrag - INFO - Local query uses 10 entites, 8 relations, 3 text units
+2025-07-30 19:06:28,341 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-07-30 19:06:30,334 - lightrag - INFO - Local query uses 10 entites, 8 relations, 3 text units
+2025-07-30 19:06:30,863 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-07-30 19:06:52,344 - lightrag - INFO - Global query uses 19 entites, 10 relations, 3 text units
+2025-07-30 19:06:55,285 - lightrag - INFO - Local query uses 10 entites, 5 relations, 3 text units
+2025-07-30 19:06:55,828 - lightrag - INFO - Global query uses 19 entites, 10 relations, 3 text units
+2025-07-30 19:10:55,325 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-30 19:10:55,564 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-30 19:10:55,569 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-30 19:10:55,575 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-30 19:10:55,659 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-30 19:10:55,927 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-30 23:12:22,998 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part5
+2025-07-30 23:12:23,000 - lightrag - INFO - Load KV llm_response_cache with 0 data
+2025-07-30 23:12:23,000 - lightrag - INFO - Load KV full_docs with 0 data
+2025-07-30 23:12:23,013 - lightrag - INFO - Load KV text_chunks with 0 data
+2025-07-30 23:12:23,022 - lightrag - INFO - Loaded document status storage with 0 records
+2025-07-30 23:12:23,023 - lightrag - INFO - Processing 1 new unique documents
+2025-07-30 23:12:23,169 - lightrag - INFO - Inserting 5 vectors to chunks
+2025-07-30 23:12:58,810 - lightrag - INFO - Inserting entities into storage...
+2025-07-30 23:12:58,816 - lightrag - INFO - Inserting relationships into storage...
+2025-07-30 23:12:58,819 - lightrag - INFO - Inserting 80 vectors to entities
+2025-07-30 23:13:01,415 - lightrag - INFO - Inserting 43 vectors to relationships
+2025-07-30 23:13:03,552 - lightrag - INFO - Writing graph with 80 nodes, 43 edges
+2025-07-31 08:25:04,736 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 08:25:04,932 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 08:25:04,937 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 08:25:04,942 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 08:25:05,001 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 08:25:05,268 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 08:26:20,051 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part4
+2025-07-31 08:26:20,051 - lightrag - INFO - Load KV llm_response_cache with 0 data
+2025-07-31 08:26:20,052 - lightrag - INFO - Load KV full_docs with 0 data
+2025-07-31 08:26:20,052 - lightrag - INFO - Load KV text_chunks with 0 data
+2025-07-31 08:26:20,053 - lightrag - INFO - Loaded document status storage with 0 records
+2025-07-31 08:26:20,054 - lightrag - INFO - Processing 1 new unique documents
+2025-07-31 08:26:20,142 - lightrag - INFO - Inserting 37 vectors to chunks
+2025-07-31 08:27:47,011 - lightrag - INFO - Inserting entities into storage...
+2025-07-31 08:27:50,080 - lightrag - INFO - Inserting relationships into storage...
+2025-07-31 08:27:50,113 - lightrag - INFO - Inserting 639 vectors to entities
+2025-07-31 08:27:55,575 - lightrag - INFO - Inserting 529 vectors to relationships
+2025-07-31 08:27:59,548 - lightrag - INFO - Writing graph with 643 nodes, 529 edges
+2025-07-31 08:28:59,874 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part9
+2025-07-31 08:28:59,875 - lightrag - INFO - Load KV llm_response_cache with 0 data
+2025-07-31 08:28:59,875 - lightrag - INFO - Load KV full_docs with 0 data
+2025-07-31 08:28:59,875 - lightrag - INFO - Load KV text_chunks with 0 data
+2025-07-31 08:28:59,877 - lightrag - INFO - Loaded document status storage with 0 records
+2025-07-31 08:28:59,878 - lightrag - INFO - Processing 1 new unique documents
+2025-07-31 08:28:59,956 - lightrag - INFO - Inserting 41 vectors to chunks
+2025-07-31 08:30:22,562 - lightrag - INFO - Inserting entities into storage...
+2025-07-31 08:30:22,597 - lightrag - INFO - Inserting relationships into storage...
+2025-07-31 08:30:22,614 - lightrag - INFO - Inserting 538 vectors to entities
+2025-07-31 08:30:26,311 - lightrag - INFO - Inserting 561 vectors to relationships
+2025-07-31 08:30:29,217 - lightrag - INFO - Writing graph with 540 nodes, 561 edges
+2025-07-31 08:30:52,443 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part9
+2025-07-31 08:30:52,458 - lightrag - INFO - Load KV llm_response_cache with 1 data
+2025-07-31 08:30:52,460 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 08:30:52,463 - lightrag - INFO - Load KV text_chunks with 41 data
+2025-07-31 08:30:52,505 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part9/graph_chunk_entity_relation.graphml with 540 nodes, 561 edges
+2025-07-31 08:30:52,564 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 08:30:54,403 - lightrag - INFO - Local query uses 10 entites, 6 relations, 3 text units
+2025-07-31 08:30:54,914 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-07-31 08:30:56,810 - lightrag - INFO - Local query uses 10 entites, 11 relations, 3 text units
+2025-07-31 08:30:57,465 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-07-31 08:34:43,491 - lightrag - INFO - Truncate 10 to 3 chunks
+2025-07-31 08:34:51,657 - lightrag - INFO - kw_prompt result:
+2025-07-31 08:34:51,657 - lightrag - INFO - Using local mode for query processing
+2025-07-31 08:34:52,132 - lightrag - INFO - Local query uses 10 entites, 6 relations, 3 text units
+2025-07-31 08:34:57,847 - lightrag - INFO - kw_prompt result:
+2025-07-31 08:34:57,848 - lightrag - INFO - Using global mode for query processing
+2025-07-31 08:34:58,401 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-07-31 08:35:10,290 - lightrag - INFO - kw_prompt result:
+2025-07-31 08:35:10,290 - lightrag - INFO - Using hybrid mode for query processing
+2025-07-31 08:35:10,859 - lightrag - INFO - Local query uses 10 entites, 7 relations, 3 text units
+2025-07-31 08:35:11,235 - lightrag - INFO - Global query uses 17 entites, 10 relations, 3 text units
+2025-07-31 08:35:19,392 - lightrag - INFO - Local query uses 10 entites, 5 relations, 3 text units
+2025-07-31 08:35:20,139 - lightrag - INFO - Global query uses 17 entites, 10 relations, 3 text units
+2025-07-31 08:48:12,326 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 08:48:12,526 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 08:48:12,531 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 08:48:12,537 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 08:48:12,604 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 08:48:12,874 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 08:49:21,585 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part9
+2025-07-31 08:49:21,594 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 08:49:21,595 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 08:49:21,596 - lightrag - INFO - Load KV text_chunks with 41 data
+2025-07-31 08:49:21,608 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part9/graph_chunk_entity_relation.graphml with 540 nodes, 561 edges
+2025-07-31 08:49:21,653 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 08:49:24,473 - lightrag - INFO - Local query uses 10 entites, 6 relations, 3 text units
+2025-07-31 08:49:25,156 - lightrag - INFO - Global query uses 13 entites, 10 relations, 3 text units
+2025-07-31 08:49:27,788 - lightrag - INFO - Local query uses 10 entites, 7 relations, 3 text units
+2025-07-31 08:49:28,403 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-07-31 09:04:03,316 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 09:04:03,560 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 09:04:03,565 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 09:04:03,571 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 09:04:03,637 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 09:04:03,918 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 09:04:29,847 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part4
+2025-07-31 09:04:29,854 - lightrag - INFO - Load KV llm_response_cache with 1 data
+2025-07-31 09:04:29,856 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 09:04:29,857 - lightrag - INFO - Load KV text_chunks with 37 data
+2025-07-31 09:04:29,875 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part4/graph_chunk_entity_relation.graphml with 643 nodes, 529 edges
+2025-07-31 09:04:29,917 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 09:04:32,526 - lightrag - INFO - Local query uses 10 entites, 5 relations, 3 text units
+2025-07-31 09:04:33,187 - lightrag - INFO - Global query uses 12 entites, 10 relations, 3 text units
+2025-07-31 09:05:12,801 - lightrag - WARNING - Both high-level and low-level keywords are empty
+2025-07-31 09:05:24,282 - lightrag - INFO - Local query uses 10 entites, 7 relations, 3 text units
+2025-07-31 09:05:25,102 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-07-31 09:07:03,333 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 09:07:03,521 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 09:07:03,525 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 09:07:03,531 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 09:07:03,597 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 09:07:03,877 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 09:07:27,171 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part9
+2025-07-31 09:07:27,188 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 09:07:27,190 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 09:07:27,191 - lightrag - INFO - Load KV text_chunks with 41 data
+2025-07-31 09:07:27,209 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part9/graph_chunk_entity_relation.graphml with 540 nodes, 561 edges
+2025-07-31 09:07:27,255 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 09:07:28,374 - lightrag - WARNING - Both high-level and low-level keywords are empty
+2025-07-31 09:09:40,525 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 09:09:40,744 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 09:09:40,749 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 09:09:40,755 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 09:09:40,822 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 09:09:41,119 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 09:09:53,436 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/Energy_Project_Management
+2025-07-31 09:09:53,452 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 09:09:53,453 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 09:09:53,453 - lightrag - INFO - Load KV text_chunks with 2 data
+2025-07-31 09:09:53,455 - lightrag - INFO - Loaded graph from static/processed_docs/Energy_Project_Management/graph_chunk_entity_relation.graphml with 44 nodes, 23 edges
+2025-07-31 09:09:53,459 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 09:13:22,222 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 09:13:22,439 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 09:13:22,444 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 09:13:22,450 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 09:13:22,515 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 09:13:22,798 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 09:13:39,777 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part4
+2025-07-31 09:13:39,794 - lightrag - INFO - Load KV llm_response_cache with 2 data
+2025-07-31 09:13:39,797 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 09:13:39,799 - lightrag - INFO - Load KV text_chunks with 37 data
+2025-07-31 09:13:39,816 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part4/graph_chunk_entity_relation.graphml with 643 nodes, 529 edges
+2025-07-31 09:13:39,863 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 09:13:45,150 - lightrag - INFO - Local query uses 10 entites, 4 relations, 3 text units
+2025-07-31 09:13:45,774 - lightrag - INFO - Global query uses 16 entites, 10 relations, 3 text units
+2025-07-31 09:16:01,727 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 09:16:01,951 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 09:16:01,956 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 09:16:01,962 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 09:16:02,026 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 09:16:02,324 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 09:16:18,496 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part4
+2025-07-31 09:16:18,502 - lightrag - INFO - Load KV llm_response_cache with 2 data
+2025-07-31 09:16:18,503 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 09:16:18,504 - lightrag - INFO - Load KV text_chunks with 37 data
+2025-07-31 09:16:18,514 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part4/graph_chunk_entity_relation.graphml with 643 nodes, 529 edges
+2025-07-31 09:16:18,556 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 09:16:30,394 - lightrag - INFO - Local query uses 10 entites, 5 relations, 3 text units
+2025-07-31 09:16:31,010 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-07-31 09:16:55,857 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part3
+2025-07-31 09:16:55,866 - lightrag - INFO - Load KV llm_response_cache with 2 data
+2025-07-31 09:16:55,868 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 09:16:55,869 - lightrag - INFO - Load KV text_chunks with 20 data
+2025-07-31 09:16:55,882 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part3/graph_chunk_entity_relation.graphml with 432 nodes, 324 edges
+2025-07-31 09:16:55,914 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 09:17:08,237 - lightrag - INFO - Local query uses 10 entites, 9 relations, 3 text units
+2025-07-31 09:17:08,820 - lightrag - INFO - Global query uses 16 entites, 10 relations, 3 text units
+2025-07-31 09:17:26,850 - lightrag - INFO - Local query uses 10 entites, 19 relations, 3 text units
+2025-07-31 09:17:27,640 - lightrag - INFO - Global query uses 12 entites, 10 relations, 3 text units
+2025-07-31 09:32:15,632 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 09:32:15,847 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 09:32:15,852 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 09:32:15,857 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 09:32:15,926 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 09:32:16,206 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 09:32:39,661 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part4
+2025-07-31 09:32:39,677 - lightrag - INFO - Load KV llm_response_cache with 2 data
+2025-07-31 09:32:39,680 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 09:32:39,682 - lightrag - INFO - Load KV text_chunks with 37 data
+2025-07-31 09:32:39,698 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part4/graph_chunk_entity_relation.graphml with 643 nodes, 529 edges
+2025-07-31 09:32:39,744 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 09:32:52,150 - lightrag - INFO - Local query uses 10 entites, 12 relations, 3 text units
+2025-07-31 09:32:53,080 - lightrag - INFO - Global query uses 13 entites, 10 relations, 3 text units
+2025-07-31 10:08:22,993 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 10:08:23,186 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 10:08:23,191 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 10:08:23,196 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 10:08:23,262 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 10:08:23,538 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 10:08:50,809 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part3
+2025-07-31 10:08:50,819 - lightrag - INFO - Load KV llm_response_cache with 2 data
+2025-07-31 10:08:50,821 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 10:08:50,822 - lightrag - INFO - Load KV text_chunks with 20 data
+2025-07-31 10:08:50,845 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part3/graph_chunk_entity_relation.graphml with 432 nodes, 324 edges
+2025-07-31 10:08:50,878 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 10:09:20,156 - lightrag - INFO - Local query uses 10 entites, 7 relations, 3 text units
+2025-07-31 10:09:20,854 - lightrag - INFO - Global query uses 12 entites, 10 relations, 3 text units
+2025-07-31 10:09:57,521 - lightrag - INFO - Local query uses 10 entites, 8 relations, 3 text units
+2025-07-31 10:09:58,056 - lightrag - INFO - Global query uses 11 entites, 10 relations, 2 text units
+2025-07-31 10:13:33,153 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 10:13:33,343 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 10:13:33,352 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 10:13:33,358 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 10:13:33,428 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 10:13:33,710 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 12:27:25,833 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part3
+2025-07-31 12:27:25,840 - lightrag - INFO - Load KV llm_response_cache with 2 data
+2025-07-31 12:27:25,841 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 12:27:25,842 - lightrag - INFO - Load KV text_chunks with 20 data
+2025-07-31 12:27:25,862 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part3/graph_chunk_entity_relation.graphml with 432 nodes, 324 edges
+2025-07-31 12:27:25,899 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 12:27:42,763 - lightrag - INFO - Local query uses 10 entites, 12 relations, 3 text units
+2025-07-31 12:27:43,561 - lightrag - INFO - Global query uses 12 entites, 10 relations, 3 text units
+2025-07-31 12:28:47,146 - lightrag - INFO - Local query uses 10 entites, 16 relations, 3 text units
+2025-07-31 12:28:47,872 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-07-31 12:29:45,405 - lightrag - INFO - Local query uses 10 entites, 7 relations, 3 text units
+2025-07-31 12:29:46,459 - lightrag - INFO - Global query uses 19 entites, 10 relations, 3 text units
+2025-07-31 12:44:56,195 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 12:44:56,391 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 12:44:56,395 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 12:44:56,403 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 12:44:56,479 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 12:44:56,769 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 12:45:05,744 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part3
+2025-07-31 12:45:05,749 - lightrag - INFO - Load KV llm_response_cache with 2 data
+2025-07-31 12:45:05,750 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 12:45:05,750 - lightrag - INFO - Load KV text_chunks with 20 data
+2025-07-31 12:45:05,758 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part3/graph_chunk_entity_relation.graphml with 432 nodes, 324 edges
+2025-07-31 12:45:05,781 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 12:45:23,097 - lightrag - INFO - Local query uses 10 entites, 10 relations, 3 text units
+2025-07-31 12:45:23,830 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-07-31 12:48:31,514 - lightrag - INFO - Local query uses 10 entites, 8 relations, 3 text units
+2025-07-31 12:48:31,948 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-07-31 12:50:16,099 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 12:50:16,321 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 12:50:16,327 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 12:50:16,333 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 12:50:16,401 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 12:50:16,716 - lightrag - INFO - Loaded document status storage with 12 records
+2025-07-31 12:50:28,534 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part4
+2025-07-31 12:50:28,553 - lightrag - INFO - Load KV llm_response_cache with 2 data
+2025-07-31 12:50:28,556 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 12:50:28,557 - lightrag - INFO - Load KV text_chunks with 37 data
+2025-07-31 12:50:28,574 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part4/graph_chunk_entity_relation.graphml with 643 nodes, 529 edges
+2025-07-31 12:50:28,619 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 12:51:08,479 - lightrag - INFO - Local query uses 10 entites, 13 relations, 3 text units
+2025-07-31 12:51:09,300 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-07-31 12:51:13,111 - lightrag - INFO - Local query uses 10 entites, 11 relations, 3 text units
+2025-07-31 12:51:13,632 - lightrag - INFO - Global query uses 12 entites, 10 relations, 3 text units
+2025-07-31 12:52:09,372 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part7
+2025-07-31 12:52:09,374 - lightrag - INFO - Load KV llm_response_cache with 0 data
+2025-07-31 12:52:09,374 - lightrag - INFO - Load KV full_docs with 0 data
+2025-07-31 12:52:09,374 - lightrag - INFO - Load KV text_chunks with 0 data
+2025-07-31 12:52:09,375 - lightrag - INFO - Loaded document status storage with 0 records
+2025-07-31 12:52:09,375 - lightrag - INFO - Processing 1 new unique documents
+2025-07-31 12:52:09,404 - lightrag - INFO - Inserting 6 vectors to chunks
+2025-07-31 12:52:43,962 - lightrag - INFO - Inserting entities into storage...
+2025-07-31 12:52:43,978 - lightrag - INFO - Inserting relationships into storage...
+2025-07-31 12:52:44,009 - lightrag - INFO - Inserting 73 vectors to entities
+2025-07-31 12:52:45,951 - lightrag - INFO - Inserting 77 vectors to relationships
+2025-07-31 12:52:47,611 - lightrag - INFO - Writing graph with 74 nodes, 77 edges
+2025-07-31 12:53:03,960 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part7
+2025-07-31 12:53:03,966 - lightrag - INFO - Load KV llm_response_cache with 1 data
+2025-07-31 12:53:03,968 - lightrag - INFO - Load KV full_docs with 1 data
+2025-07-31 12:53:03,968 - lightrag - INFO - Load KV text_chunks with 6 data
+2025-07-31 12:53:03,973 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part7/graph_chunk_entity_relation.graphml with 74 nodes, 77 edges
+2025-07-31 12:53:03,983 - lightrag - INFO - Loaded document status storage with 1 records
+2025-07-31 12:53:06,091 - lightrag - INFO - Local query uses 10 entites, 13 relations, 3 text units
+2025-07-31 12:53:06,774 - lightrag - INFO - Global query uses 12 entites, 10 relations, 3 text units
+2025-07-31 12:53:08,908 - lightrag - INFO - Local query uses 10 entites, 11 relations, 3 text units
+2025-07-31 12:53:09,671 - lightrag - INFO - Global query uses 12 entites, 10 relations, 3 text units
+2025-07-31 14:19:28,871 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-07-31 14:19:29,102 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-07-31 14:19:29,108 - lightrag - INFO - Load KV full_docs with 12 data
+2025-07-31 14:19:29,114 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-07-31 14:19:29,193 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-07-31 14:19:29,478 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-07 23:17:12,892 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-07 23:17:13,085 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-07 23:17:13,089 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-07 23:17:13,094 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-07 23:17:13,240 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-07 23:17:13,512 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-07 23:19:29,674 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part11
+2025-08-07 23:19:29,677 - lightrag - INFO - Load KV llm_response_cache with 0 data
+2025-08-07 23:19:29,677 - lightrag - INFO - Load KV full_docs with 0 data
+2025-08-07 23:19:29,677 - lightrag - INFO - Load KV text_chunks with 0 data
+2025-08-07 23:19:29,681 - lightrag - INFO - Loaded document status storage with 0 records
+2025-08-07 23:19:29,683 - lightrag - INFO - Processing 1 new unique documents
+2025-08-07 23:19:29,769 - lightrag - INFO - Inserting 24 vectors to chunks
+2025-08-07 23:21:15,816 - lightrag - INFO - Inserting entities into storage...
+2025-08-07 23:21:20,281 - lightrag - INFO - Inserting relationships into storage...
+2025-08-07 23:21:20,301 - lightrag - INFO - Inserting 392 vectors to entities
+2025-08-07 23:21:23,986 - lightrag - INFO - Inserting 265 vectors to relationships
+2025-08-07 23:21:26,249 - lightrag - INFO - Writing graph with 394 nodes, 265 edges
+2025-08-07 23:22:18,805 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part11
+2025-08-07 23:22:18,814 - lightrag - INFO - Load KV llm_response_cache with 1 data
+2025-08-07 23:22:18,815 - lightrag - INFO - Load KV full_docs with 1 data
+2025-08-07 23:22:18,816 - lightrag - INFO - Load KV text_chunks with 24 data
+2025-08-07 23:22:18,832 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part11/graph_chunk_entity_relation.graphml with 394 nodes, 265 edges
+2025-08-07 23:22:18,857 - lightrag - INFO - Loaded document status storage with 1 records
+2025-08-07 23:22:19,805 - lightrag - WARNING - Both high-level and low-level keywords are empty
+2025-08-07 23:22:20,692 - lightrag - WARNING - Both high-level and low-level keywords are empty
+2025-08-07 23:22:26,731 - lightrag - INFO - Local query uses 10 entites, 6 relations, 3 text units
+2025-08-07 23:22:27,232 - lightrag - INFO - Global query uses 18 entites, 10 relations, 3 text units
+2025-08-07 23:22:30,035 - lightrag - INFO - Local query uses 10 entites, 6 relations, 3 text units
+2025-08-07 23:22:30,595 - lightrag - INFO - Global query uses 18 entites, 10 relations, 3 text units
+2025-08-07 23:22:44,186 - lightrag - INFO - Local query uses 10 entites, 9 relations, 3 text units
+2025-08-07 23:22:44,744 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-07 23:22:47,982 - lightrag - INFO - Local query uses 10 entites, 11 relations, 3 text units
+2025-08-07 23:22:48,842 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-07 23:23:21,742 - lightrag - INFO - Local query uses 10 entites, 8 relations, 3 text units
+2025-08-07 23:23:22,468 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-08-07 23:23:25,084 - lightrag - INFO - Local query uses 10 entites, 12 relations, 3 text units
+2025-08-07 23:23:25,797 - lightrag - INFO - Global query uses 16 entites, 10 relations, 3 text units
+2025-08-07 23:24:01,422 - lightrag - INFO - Local query uses 10 entites, 10 relations, 3 text units
+2025-08-07 23:24:02,430 - lightrag - INFO - Global query uses 11 entites, 10 relations, 2 text units
+2025-08-07 23:24:04,640 - lightrag - INFO - Local query uses 10 entites, 12 relations, 3 text units
+2025-08-07 23:24:05,156 - lightrag - INFO - Global query uses 11 entites, 10 relations, 2 text units
+2025-08-07 23:24:45,114 - lightrag - INFO - Truncate 10 to 3 chunks
+2025-08-07 23:25:05,256 - lightrag - INFO - kw_prompt result:
+2025-08-07 23:25:05,256 - lightrag - INFO - Using local mode for query processing
+2025-08-07 23:25:05,797 - lightrag - INFO - Local query uses 10 entites, 7 relations, 3 text units
+2025-08-07 23:25:18,618 - lightrag - INFO - kw_prompt result:
+2025-08-07 23:25:18,620 - lightrag - INFO - Using global mode for query processing
+2025-08-07 23:25:19,834 - lightrag - INFO - Global query uses 16 entites, 10 relations, 3 text units
+2025-08-07 23:25:33,538 - lightrag - INFO - kw_prompt result:
+2025-08-07 23:25:33,540 - lightrag - INFO - Using hybrid mode for query processing
+2025-08-07 23:25:34,088 - lightrag - INFO - Local query uses 10 entites, 7 relations, 3 text units
+2025-08-07 23:25:34,622 - lightrag - INFO - Global query uses 16 entites, 10 relations, 3 text units
+2025-08-07 23:25:50,554 - lightrag - INFO - Local query uses 10 entites, 9 relations, 3 text units
+2025-08-07 23:25:51,250 - lightrag - INFO - Global query uses 16 entites, 10 relations, 3 text units
+2025-08-08 15:29:22,260 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-08 15:29:22,492 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-08 15:29:22,497 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-08 15:29:22,505 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-08 15:29:22,665 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-08 15:29:22,947 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-08 15:30:22,998 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part7
+2025-08-08 15:30:22,999 - lightrag - INFO - Load KV llm_response_cache with 2 data
+2025-08-08 15:30:23,000 - lightrag - INFO - Load KV full_docs with 1 data
+2025-08-08 15:30:23,000 - lightrag - INFO - Load KV text_chunks with 6 data
+2025-08-08 15:30:23,002 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part7/graph_chunk_entity_relation.graphml with 74 nodes, 77 edges
+2025-08-08 15:30:23,008 - lightrag - INFO - Loaded document status storage with 1 records
+2025-08-08 15:30:24,329 - lightrag - WARNING - Both high-level and low-level keywords are empty
+2025-08-08 15:30:26,193 - lightrag - WARNING - Both high-level and low-level keywords are empty
+2025-08-08 15:30:34,831 - lightrag - INFO - Local query uses 10 entites, 12 relations, 3 text units
+2025-08-08 15:30:35,467 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-08 15:30:39,250 - lightrag - INFO - Local query uses 10 entites, 12 relations, 3 text units
+2025-08-08 15:30:40,067 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-08 15:31:11,048 - lightrag - INFO - Local query uses 10 entites, 12 relations, 3 text units
+2025-08-08 15:31:12,051 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-08-08 15:31:14,398 - lightrag - INFO - Local query uses 10 entites, 15 relations, 3 text units
+2025-08-08 15:31:15,010 - lightrag - INFO - Global query uses 16 entites, 10 relations, 3 text units
+2025-08-08 15:31:35,575 - lightrag - INFO - Truncate 6 to 3 chunks
+2025-08-08 15:31:49,163 - lightrag - INFO - kw_prompt result:
+2025-08-08 15:31:49,164 - lightrag - INFO - Using local mode for query processing
+2025-08-08 15:31:49,795 - lightrag - INFO - Local query uses 10 entites, 12 relations, 3 text units
+2025-08-08 15:32:02,288 - lightrag - INFO - kw_prompt result:
+2025-08-08 15:32:02,288 - lightrag - INFO - Using global mode for query processing
+2025-08-08 15:32:02,961 - lightrag - INFO - Global query uses 13 entites, 10 relations, 3 text units
+2025-08-08 15:32:21,781 - lightrag - INFO - kw_prompt result:
+2025-08-08 15:32:21,782 - lightrag - INFO - Using hybrid mode for query processing
+2025-08-08 15:32:22,565 - lightrag - INFO - Local query uses 10 entites, 11 relations, 3 text units
+2025-08-08 15:32:23,276 - lightrag - INFO - Global query uses 13 entites, 10 relations, 3 text units
+2025-08-08 15:32:37,581 - lightrag - INFO - Local query uses 10 entites, 10 relations, 3 text units
+2025-08-08 15:32:38,578 - lightrag - INFO - Global query uses 13 entites, 10 relations, 3 text units
+2025-08-08 15:46:13,541 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-08 15:46:13,794 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-08 15:46:13,798 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-08 15:46:13,807 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-08 15:46:14,028 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-08 15:46:14,341 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-08 15:47:10,813 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part9
+2025-08-08 15:47:10,821 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-08 15:47:10,822 - lightrag - INFO - Load KV full_docs with 1 data
+2025-08-08 15:47:10,824 - lightrag - INFO - Load KV text_chunks with 41 data
+2025-08-08 15:47:10,835 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part9/graph_chunk_entity_relation.graphml with 540 nodes, 561 edges
+2025-08-08 15:47:10,870 - lightrag - INFO - Loaded document status storage with 1 records
+2025-08-08 15:47:13,583 - lightrag - INFO - Local query uses 10 entites, 8 relations, 3 text units
+2025-08-08 15:47:14,682 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-08 15:47:16,929 - lightrag - INFO - Local query uses 10 entites, 8 relations, 3 text units
+2025-08-08 15:47:17,695 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-08-08 15:47:33,112 - lightrag - INFO - Truncate 10 to 3 chunks
+2025-08-08 15:47:48,618 - lightrag - INFO - kw_prompt result:
+2025-08-08 15:47:48,618 - lightrag - INFO - Using local mode for query processing
+2025-08-08 15:47:49,099 - lightrag - INFO - Local query uses 10 entites, 16 relations, 3 text units
+2025-08-08 15:48:00,991 - lightrag - INFO - kw_prompt result:
+2025-08-08 15:48:00,991 - lightrag - INFO - Using global mode for query processing
+2025-08-08 15:48:01,831 - lightrag - INFO - Global query uses 16 entites, 10 relations, 3 text units
+2025-08-08 15:48:16,513 - lightrag - INFO - kw_prompt result:
+2025-08-08 15:48:16,513 - lightrag - INFO - Using hybrid mode for query processing
+2025-08-08 15:48:17,185 - lightrag - INFO - Local query uses 10 entites, 16 relations, 3 text units
+2025-08-08 15:48:17,842 - lightrag - INFO - Global query uses 17 entites, 10 relations, 3 text units
+2025-08-08 15:48:31,908 - lightrag - INFO - Local query uses 10 entites, 12 relations, 3 text units
+2025-08-08 15:48:32,557 - lightrag - INFO - Global query uses 17 entites, 10 relations, 3 text units
+2025-08-08 15:49:09,030 - lightrag - INFO - Local query uses 10 entites, 10 relations, 3 text units
+2025-08-08 15:49:09,620 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-08 15:49:12,305 - lightrag - INFO - Local query uses 10 entites, 16 relations, 3 text units
+2025-08-08 15:49:12,924 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-08 15:50:14,325 - lightrag - INFO - Local query uses 10 entites, 11 relations, 3 text units
+2025-08-08 15:50:14,959 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-08 15:50:24,879 - lightrag - INFO - Local query uses 10 entites, 15 relations, 3 text units
+2025-08-08 15:50:25,438 - lightrag - INFO - Global query uses 16 entites, 10 relations, 3 text units
+2025-08-08 15:50:58,580 - lightrag - INFO - Local query uses 10 entites, 7 relations, 3 text units
+2025-08-08 15:50:59,130 - lightrag - INFO - Global query uses 13 entites, 10 relations, 3 text units
+2025-08-08 15:51:01,722 - lightrag - INFO - Local query uses 10 entites, 10 relations, 3 text units
+2025-08-08 15:51:02,344 - lightrag - INFO - Global query uses 13 entites, 10 relations, 3 text units
+2025-08-08 15:51:42,207 - lightrag - INFO - Truncate 10 to 3 chunks
+2025-08-08 15:51:57,587 - lightrag - INFO - kw_prompt result:
+2025-08-08 15:51:57,589 - lightrag - INFO - Using local mode for query processing
+2025-08-08 15:51:58,179 - lightrag - INFO - Local query uses 10 entites, 14 relations, 3 text units
+2025-08-08 15:52:09,402 - lightrag - INFO - kw_prompt result:
+2025-08-08 15:52:09,403 - lightrag - INFO - Using global mode for query processing
+2025-08-08 15:52:10,223 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-08-08 15:52:21,914 - lightrag - INFO - kw_prompt result:
+2025-08-08 15:52:21,915 - lightrag - INFO - Using hybrid mode for query processing
+2025-08-08 15:52:22,473 - lightrag - INFO - Local query uses 10 entites, 15 relations, 3 text units
+2025-08-08 15:52:23,993 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-08-08 15:52:38,535 - lightrag - INFO - Local query uses 10 entites, 16 relations, 3 text units
+2025-08-08 15:52:39,128 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-08-08 15:53:24,447 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part8
+2025-08-08 15:53:24,449 - lightrag - INFO - Load KV llm_response_cache with 0 data
+2025-08-08 15:53:24,449 - lightrag - INFO - Load KV full_docs with 0 data
+2025-08-08 15:53:24,449 - lightrag - INFO - Load KV text_chunks with 0 data
+2025-08-08 15:53:24,450 - lightrag - INFO - Loaded document status storage with 0 records
+2025-08-08 15:53:24,451 - lightrag - INFO - Processing 1 new unique documents
+2025-08-08 15:53:24,528 - lightrag - INFO - Inserting 53 vectors to chunks
+2025-08-08 15:56:35,954 - lightrag - INFO - Inserting entities into storage...
+2025-08-08 15:56:43,151 - lightrag - INFO - Inserting relationships into storage...
+2025-08-08 15:56:43,187 - lightrag - INFO - Inserting 708 vectors to entities
+2025-08-08 15:56:48,729 - lightrag - INFO - Inserting 649 vectors to relationships
+2025-08-08 15:56:54,725 - lightrag - INFO - Writing graph with 709 nodes, 649 edges
+2025-08-08 16:10:04,091 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part2
+2025-08-08 16:10:04,093 - lightrag - INFO - Load KV llm_response_cache with 0 data
+2025-08-08 16:10:04,093 - lightrag - INFO - Load KV full_docs with 0 data
+2025-08-08 16:10:04,094 - lightrag - INFO - Load KV text_chunks with 0 data
+2025-08-08 16:10:04,097 - lightrag - INFO - Loaded document status storage with 0 records
+2025-08-08 16:10:04,099 - lightrag - INFO - Processing 1 new unique documents
+2025-08-08 16:10:04,114 - lightrag - INFO - Inserting 2 vectors to chunks
+2025-08-08 16:10:44,641 - lightrag - INFO - Inserting entities into storage...
+2025-08-08 16:10:44,646 - lightrag - INFO - Inserting relationships into storage...
+2025-08-08 16:10:44,650 - lightrag - INFO - Inserting 28 vectors to entities
+2025-08-08 16:10:47,228 - lightrag - INFO - Inserting 27 vectors to relationships
+2025-08-08 16:10:48,725 - lightrag - INFO - Writing graph with 29 nodes, 27 edges
+2025-08-08 16:16:12,006 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part3
+2025-08-08 16:16:12,008 - lightrag - INFO - Load KV llm_response_cache with 0 data
+2025-08-08 16:16:12,009 - lightrag - INFO - Load KV full_docs with 0 data
+2025-08-08 16:16:12,009 - lightrag - INFO - Load KV text_chunks with 0 data
+2025-08-08 16:16:12,010 - lightrag - INFO - Loaded document status storage with 0 records
+2025-08-08 16:16:12,011 - lightrag - INFO - Processing 1 new unique documents
+2025-08-08 16:16:12,100 - lightrag - INFO - Inserting 55 vectors to chunks
+2025-08-08 16:18:53,521 - lightrag - INFO - Inserting entities into storage...
+2025-08-08 16:18:59,637 - lightrag - INFO - Inserting relationships into storage...
+2025-08-08 16:18:59,666 - lightrag - INFO - Inserting 869 vectors to entities
+2025-08-08 16:19:04,117 - lightrag - INFO - Inserting 757 vectors to relationships
+2025-08-08 16:19:09,750 - lightrag - INFO - Writing graph with 878 nodes, 757 edges
+2025-08-11 11:19:57,066 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-11 11:19:57,253 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-11 11:19:57,257 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-11 11:19:57,263 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-11 11:19:57,403 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-11 11:19:57,680 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-11 11:20:14,864 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-11 11:20:15,051 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-11 11:20:15,055 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-11 11:20:15,060 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-11 11:20:15,190 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-11 11:20:15,439 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-11 16:58:04,737 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-11 16:58:04,928 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-11 16:58:04,933 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-11 16:58:04,942 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-11 16:58:05,099 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-11 16:58:05,361 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-11 16:58:19,906 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-11 16:58:20,120 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-11 16:58:20,124 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-11 16:58:20,130 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-11 16:58:20,202 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-11 16:58:20,472 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-11 16:59:03,702 - lightrag - INFO - Local query uses 10 entites, 2 relations, 10 text units
+2025-08-11 16:59:07,291 - lightrag - INFO - Global query uses 16 entites, 10 relations, 6 text units
+2025-08-11 16:59:11,786 - lightrag - INFO - Local query uses 10 entites, 3 relations, 15 text units
+2025-08-11 16:59:13,981 - lightrag - INFO - Global query uses 16 entites, 10 relations, 6 text units
+2025-08-11 16:59:58,088 - lightrag - INFO - Truncate 10 to 10 chunks
+2025-08-11 17:00:18,113 - lightrag - INFO - kw_prompt result:
+2025-08-11 17:00:18,114 - lightrag - INFO - Using local mode for query processing
+2025-08-11 17:00:18,735 - lightrag - INFO - Local query uses 10 entites, 1 relations, 7 text units
+2025-08-11 17:00:37,158 - lightrag - INFO - kw_prompt result:
+2025-08-11 17:00:37,160 - lightrag - INFO - Using global mode for query processing
+2025-08-11 17:00:37,989 - lightrag - INFO - Global query uses 17 entites, 10 relations, 7 text units
+2025-08-11 17:00:54,239 - lightrag - INFO - kw_prompt result:
+2025-08-11 17:00:54,240 - lightrag - INFO - Using hybrid mode for query processing
+2025-08-11 17:00:54,828 - lightrag - INFO - Local query uses 10 entites, 0 relations, 7 text units
+2025-08-11 17:00:55,796 - lightrag - INFO - Global query uses 17 entites, 10 relations, 8 text units
+2025-08-11 17:01:14,549 - lightrag - INFO - Local query uses 10 entites, 0 relations, 7 text units
+2025-08-11 17:01:15,117 - lightrag - INFO - Global query uses 17 entites, 10 relations, 8 text units
+2025-08-11 17:39:14,114 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-11 17:39:14,281 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-11 17:39:14,285 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-11 17:39:14,291 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-11 17:39:14,419 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-11 17:39:14,670 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-26 01:04:45,534 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-26 01:04:45,719 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-26 01:04:45,724 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-26 01:04:45,728 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-26 01:04:45,862 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-26 01:04:46,117 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-26 01:25:21,934 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-26 01:25:22,122 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-26 01:25:22,126 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-26 01:25:22,131 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-26 01:25:22,270 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-26 01:25:22,528 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-26 01:26:22,677 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-26 01:26:22,898 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-26 01:26:22,901 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-26 01:26:22,906 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-26 01:26:22,964 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-26 01:26:23,244 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-26 01:27:00,080 - lightrag - INFO - Local query uses 10 entites, 3 relations, 11 text units
+2025-08-26 01:27:01,043 - lightrag - INFO - Global query uses 15 entites, 10 relations, 6 text units
+2025-08-26 01:27:04,394 - lightrag - INFO - Local query uses 10 entites, 4 relations, 3 text units
+2025-08-26 01:27:05,583 - lightrag - INFO - Global query uses 15 entites, 10 relations, 6 text units
+2025-08-26 01:27:53,485 - lightrag - INFO - Local query uses 10 entites, 32 relations, 10 text units
+2025-08-26 01:27:53,923 - lightrag - INFO - Global query uses 12 entites, 10 relations, 3 text units
+2025-08-26 01:27:56,808 - lightrag - INFO - Local query uses 10 entites, 3 relations, 8 text units
+2025-08-26 01:27:57,503 - lightrag - INFO - Global query uses 12 entites, 10 relations, 3 text units
+2025-08-26 01:29:02,935 - lightrag - INFO - Truncate 10 to 10 chunks
+2025-08-26 01:29:16,738 - lightrag - INFO - kw_prompt result:
+2025-08-26 01:29:16,739 - lightrag - INFO - Using local mode for query processing
+2025-08-26 01:29:17,448 - lightrag - INFO - Local query uses 10 entites, 0 relations, 7 text units
+2025-08-26 01:29:38,271 - lightrag - INFO - kw_prompt result:
+2025-08-26 01:29:38,271 - lightrag - INFO - Using global mode for query processing
+2025-08-26 01:29:38,832 - lightrag - INFO - Global query uses 16 entites, 10 relations, 6 text units
+2025-08-26 01:29:51,683 - lightrag - INFO - kw_prompt result:
+2025-08-26 01:29:51,684 - lightrag - INFO - Using hybrid mode for query processing
+2025-08-26 01:29:52,779 - lightrag - INFO - Local query uses 10 entites, 6 relations, 4 text units
+2025-08-26 01:29:53,435 - lightrag - INFO - Global query uses 16 entites, 10 relations, 6 text units
+2025-08-26 01:54:37,943 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-26 01:54:38,139 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-26 01:54:38,143 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-26 01:54:38,148 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-26 01:54:38,279 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-26 01:54:38,557 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-26 01:54:53,881 - lightrag - INFO - Logger initialized for working directory: ./stakeholder_management_rag_sync
+2025-08-26 01:54:54,086 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-26 01:54:54,090 - lightrag - INFO - Load KV full_docs with 12 data
+2025-08-26 01:54:54,095 - lightrag - INFO - Load KV text_chunks with 424 data
+2025-08-26 01:54:54,161 - lightrag - INFO - Loaded graph from ./stakeholder_management_rag_sync/graph_chunk_entity_relation.graphml with 4739 nodes, 3091 edges
+2025-08-26 01:54:54,421 - lightrag - INFO - Loaded document status storage with 12 records
+2025-08-26 01:55:18,659 - lightrag - INFO - Local query uses 10 entites, 6 relations, 14 text units
+2025-08-26 01:55:19,303 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-26 01:55:22,039 - lightrag - INFO - Local query uses 10 entites, 6 relations, 14 text units
+2025-08-26 01:55:22,812 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-26 01:56:18,042 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part6
+2025-08-26 01:56:18,044 - lightrag - INFO - Load KV llm_response_cache with 0 data
+2025-08-26 01:56:18,044 - lightrag - INFO - Load KV full_docs with 0 data
+2025-08-26 01:56:18,044 - lightrag - INFO - Load KV text_chunks with 0 data
+2025-08-26 01:56:18,046 - lightrag - INFO - Loaded document status storage with 0 records
+2025-08-26 01:56:18,048 - lightrag - INFO - Processing 1 new unique documents
+2025-08-26 01:56:18,138 - lightrag - INFO - Inserting 46 vectors to chunks
+2025-08-26 01:58:02,018 - lightrag - INFO - Inserting entities into storage...
+2025-08-26 01:58:06,672 - lightrag - INFO - Inserting relationships into storage...
+2025-08-26 01:58:06,710 - lightrag - INFO - Inserting 685 vectors to entities
+2025-08-26 01:58:11,434 - lightrag - INFO - Inserting 680 vectors to relationships
+2025-08-26 01:58:16,001 - lightrag - INFO - Writing graph with 695 nodes, 680 edges
+2025-08-26 01:58:31,902 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part6
+2025-08-26 01:58:31,918 - lightrag - INFO - Load KV llm_response_cache with 1 data
+2025-08-26 01:58:31,920 - lightrag - INFO - Load KV full_docs with 1 data
+2025-08-26 01:58:31,921 - lightrag - INFO - Load KV text_chunks with 46 data
+2025-08-26 01:58:31,940 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part6/graph_chunk_entity_relation.graphml with 695 nodes, 680 edges
+2025-08-26 01:58:31,995 - lightrag - INFO - Loaded document status storage with 1 records
+2025-08-26 01:58:33,917 - lightrag - INFO - Local query uses 10 entites, 12 relations, 3 text units
+2025-08-26 01:58:34,551 - lightrag - INFO - Global query uses 17 entites, 10 relations, 3 text units
+2025-08-26 01:58:36,586 - lightrag - INFO - Local query uses 10 entites, 10 relations, 3 text units
+2025-08-26 01:58:37,454 - lightrag - INFO - Global query uses 18 entites, 10 relations, 3 text units
+2025-08-26 01:58:57,157 - lightrag - INFO - Truncate 10 to 3 chunks
+2025-08-26 01:59:08,000 - lightrag - INFO - kw_prompt result:
+2025-08-26 01:59:08,001 - lightrag - INFO - Using local mode for query processing
+2025-08-26 01:59:08,472 - lightrag - INFO - Local query uses 10 entites, 8 relations, 3 text units
+2025-08-26 01:59:25,272 - lightrag - INFO - kw_prompt result:
+2025-08-26 01:59:25,274 - lightrag - INFO - Using global mode for query processing
+2025-08-26 01:59:25,659 - lightrag - INFO - Global query uses 14 entites, 10 relations, 3 text units
+2025-08-26 01:59:38,516 - lightrag - INFO - kw_prompt result:
+2025-08-26 01:59:38,516 - lightrag - INFO - Using hybrid mode for query processing
+2025-08-26 01:59:39,146 - lightrag - INFO - Local query uses 10 entites, 8 relations, 3 text units
+2025-08-26 01:59:39,769 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-26 01:59:53,397 - lightrag - INFO - Local query uses 10 entites, 8 relations, 3 text units
+2025-08-26 01:59:54,095 - lightrag - INFO - Global query uses 15 entites, 10 relations, 3 text units
+2025-08-26 02:01:20,221 - lightrag - INFO - Logger initialized for working directory: static/processed_docs/wood_part7
+2025-08-26 02:01:20,225 - lightrag - INFO - Load KV llm_response_cache with 6 data
+2025-08-26 02:01:20,225 - lightrag - INFO - Load KV full_docs with 1 data
+2025-08-26 02:01:20,226 - lightrag - INFO - Load KV text_chunks with 6 data
+2025-08-26 02:01:20,229 - lightrag - INFO - Loaded graph from static/processed_docs/wood_part7/graph_chunk_entity_relation.graphml with 74 nodes, 77 edges
+2025-08-26 02:01:20,239 - lightrag - INFO - Loaded document status storage with 1 records

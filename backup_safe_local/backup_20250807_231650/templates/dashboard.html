@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Stakeholder Management</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 50%, #dee2e6 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(120, 219, 255, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .dashboard-container {
+            max-width: 1200px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: #7f8c8d;
+            font-weight: 400;
+        }
+
+        .cards-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            border: 2px solid #e9ecef;
+            border-radius: 12px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            min-height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .card:hover {
+            border-color: #007bff;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 123, 255, 0.15);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 25px;
+            color: #007bff;
+            font-weight: 300;
+        }
+
+        .card-title {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .card-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .card-link {
+            color: #007bff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+            border: 1px solid transparent;
+        }
+
+        .card-link:hover {
+            background: #f8f9ff;
+            border-color: #007bff;
+            color: #0056b3;
+        }
+
+        .card-link:active {
+            transform: scale(0.98);
+        }
+
+        .bottom-links {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 30px;
+            z-index: 10;
+        }
+
+        .bottom-link {
+            color: #007bff;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 123, 255, 0.2);
+        }
+
+        .bottom-link:hover {
+            background: rgba(0, 123, 255, 0.1);
+            color: #0056b3;
+            transform: translateY(-2px);
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: white;
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 3% auto;
+            padding: 0;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 1000px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px 15px 0 0;
+            position: relative;
+        }
+
+        .modal-title {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .modal-subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .close {
+            position: absolute;
+            right: 25px;
+            top: 25px;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            color: white;
+            transition: all 0.2s ease;
+        }
+
+        .close:hover {
+            transform: scale(1.1);
+            opacity: 0.8;
+        }
+
+        .modal-body {
+            padding: 30px;
+        }
+
+        .workflow-section {
+            margin-bottom: 40px;
+        }
+
+        .workflow-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .workflow-icon {
+            font-size: 2rem;
+            color: #007bff;
+        }
+
+        .workflow-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .workflow-step {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #007bff;
+        }
+
+        .step-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .step-description {
+            color: #6c757d;
+            line-height: 1.6;
+        }
+
+        .process-flow {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .flow-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .flow-diagram {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .flow-step {
+            text-align: center;
+            flex: 1;
+            min-width: 120px;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border: 2px solid #007bff;
+            position: relative;
+        }
+
+        .flow-arrow {
+            font-size: 24px;
+            color: #007bff;
+            font-weight: bold;
+            margin: 0 10px;
+        }
+
+        .flow-text {
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 14px;
+        }
+
+        .process-flow {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 30px;
+            border: 1px solid #dee2e6;
+        }
+
+        .flow-icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #007bff;
+        }
+
+        .flow-text {
+            font-size: 0.9rem;
+            color: #6c757d;
+            font-weight: 500;
+        }
+
+        .flow-arrow {
+            font-size: 1.5rem;
+            color: #007bff;
+            margin: 0 10px;
+        }
+
+        @media (max-width: 768px) {
+            .cards-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .card {
+                min-height: 400px;
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .bottom-links {
+                bottom: 20px;
+                gap: 20px;
+            }
+
+            .modal-content {
+                width: 95%;
+                margin: 10% auto;
+            }
+
+            .flow-diagram {
+                flex-direction: column;
+            }
+
+            .flow-arrow {
+                transform: rotate(90deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <div class="header">
+            <h1>Stakeholder Management</h1>
+            <p>Choose your workspace</p>
+        </div>
+        
+        <div class="cards-container">
+            <div class="card" onclick="window.location.href='/knowledge'">
+                <div class="card-icon">📚</div>
+                <div class="card-title">Knowledge Base</div>
+                <div class="card-links">
+                    <a href="/knowledge" class="card-link">View all knowledge bases</a>
+                </div>
+            </div>
+            
+            <div class="card" onclick="window.location.href='/chat_interface'">
+                <div class="card-icon">💬</div>
+                <div class="card-title">Chat</div>
+                <div class="card-links">
+                    <a href="/chat_interface" class="card-link">Start a new chat</a>
+                </div>
+            </div>
+            
+            <div class="card" onclick="window.location.href='/charts'">
+                <div class="card-icon">📊</div>
+                <div class="card-title">Charts</div>
+                <div class="card-links">
+                    <a href="/charts" class="card-link">View analysis charts</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Links -->
+        <div class="bottom-links">
+            <a href="#" class="bottom-link" onclick="openWorkflowModal(); return false;">About Me</a>
+            <a href="/logout" class="bottom-link">Logout</a>
+        </div>
+
+        <!-- Workflow Modal -->
+        <div id="workflowModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span class="close" onclick="closeWorkflowModal()">&times;</span>
+                    <div class="modal-title">System Workflow</div>
+                    <div class="modal-subtitle">Complete processing pipeline overview</div>
+                </div>
+                <div class="modal-body">
+                    <!-- 流程图放在最上面 -->
+                    <div class="process-flow" style="margin-bottom: 30px;">
+                        <div class="flow-title">Complete Workflow Diagram (Click for details)</div>
+                        <div class="flow-diagram">
+                            <div class="flow-step" onclick="showDetails('upload')" style="cursor: pointer;">
+                                <div class="flow-text">Document Upload</div>
+                                <div style="font-size: 12px; color: #6c757d; margin-top: 5px;">Multi-format Support</div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step" onclick="showDetails('knowledge')" style="cursor: pointer;">
+                                <div class="flow-text">Knowledge Graph Construction</div>
+                                <div style="font-size: 12px; color: #6c757d; margin-top: 5px;">LightRAG + Vector DB</div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step" onclick="showDetails('qa')" style="cursor: pointer;">
+                                <div class="flow-text">Intelligent Q&A</div>
+                                <div style="font-size: 12px; color: #6c757d; margin-top: 5px;">Multi-modal Retrieval</div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step" onclick="showDetails('analysis')" style="cursor: pointer;">
+                                <div class="flow-text">Result Analysis</div>
+                                <div style="font-size: 12px; color: #6c757d; margin-top: 5px;">Quality + Cost Analytics</div>
+                            </div>
+                        </div>
+                        
+                        <!-- 悬浮窗 -->
+                        <div id="detailsModal" style="display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; padding: 25px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); z-index: 1000; max-width: 500px; width: 90%;">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                                <h3 id="modalTitle" style="margin: 0; color: #2c3e50;"></h3>
+                                <button onclick="hideDetails()" style="background: none; border: none; font-size: 24px; cursor: pointer; color: #666;">×</button>
+                            </div>
+                            <div id="modalContent" style="line-height: 1.6; color: #555;"></div>
+                        </div>
+                        
+                        <!-- 背景遮罩 -->
+                        <div id="modalOverlay" onclick="hideDetails()" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 999;"></div>
+                    </div>
+
+                    <!-- 详细解释部分 -->
+                    <div class="workflow-section" style="margin-bottom: 25px;">
+                        <div class="workflow-title">Document Processing & Knowledge Construction</div>
+                        <div class="workflow-steps">
+                            <div class="workflow-step">
+                                <div class="step-title">Document Upload</div>
+                                <div class="step-description">Support multiple document formats (PDF, TXT, DOCX, MD) with automatic parsing and preprocessing.</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="step-title">Intelligent Analysis</div>
+                                <div class="step-description">Use LightRAG technology for document chunking, entity recognition, and relationship extraction to build knowledge graphs.</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="step-title">Vector Storage</div>
+                                <div class="step-description">Convert document content into high-dimensional vectors and establish semantic indexing for fast retrieval and similarity matching.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="workflow-section" style="margin-bottom: 25px;">
+                        <div class="workflow-title">Intelligent Q&A Interaction</div>
+                        <div class="workflow-steps">
+                            <div class="workflow-step">
+                                <div class="step-title">Query Understanding</div>
+                                <div class="step-description">Analyze user questions, identify key concepts and query intent, support mixed language queries.</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="step-title">Multi-modal Retrieval</div>
+                                <div class="step-description">Combine vector retrieval and knowledge graph queries to retrieve the most relevant information fragments.</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="step-title">AI Response Generation</div>
+                                <div class="step-description">Use GPT models to generate accurate and coherent responses, supporting two modes: fast response and high-quality mode.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="workflow-section" style="margin-bottom: 25px;">
+                        <div class="workflow-title">Result Evaluation & Analytics</div>
+                        <div class="workflow-steps">
+                            <div class="workflow-step">
+                                <div class="step-title">Quality Assessment</div>
+                                <div class="step-description">Automatically evaluate response quality including accuracy, relevance, and completeness across multiple dimensions.</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="step-title">Cost Analytics</div>
+                                <div class="step-description">Real-time calculation of token usage and API call costs with detailed expense analysis.</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="step-title">Usage Analytics</div>
+                                <div class="step-description">Provide token usage trend charts, mode comparison analysis, and other visualization features.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="workflow-section" style="margin-bottom: 25px;">
+                        <div class="workflow-title">Interface Features</div>
+                        <div class="workflow-steps">
+                            <div class="workflow-step">
+                                <div class="step-title">Multi-page Navigation</div>
+                                <div class="step-description">Dashboard statistics page, Chat interface, Knowledge graph, Charts analysis.</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="step-title">Theme Switching</div>
+                                <div class="step-description">Support dark/light theme switching for better visual experience.</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="step-title">Responsive Design</div>
+                                <div class="step-description">Adapt to different screen sizes, support desktop and mobile device access.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="workflow-section">
+                        <div class="workflow-title">
+                            Technical Architecture Highlights
+                        </div>
+                        <div class="workflow-steps">
+                            <div class="workflow-step">
+                                <div class="step-title">LightRAG Framework</div>
+                                <div class="step-description">Based on lightweight RAG architecture, combining knowledge graphs and vector retrieval for efficient information retrieval.</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="step-title">Knowledge Graph</div>
+                                <div class="step-description">Automatically build entity relationship graphs, support complex queries and relationship reasoning.</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="step-title">Asynchronous Processing</div>
+                                <div class="step-description">Adopt asynchronous processing mechanism, support real-time progress display and long-term task processing.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openWorkflowModal() {
+            document.getElementById('workflowModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeWorkflowModal() {
+            document.getElementById('workflowModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // 点击模态框外部关闭
+        window.onclick = function(event) {
+            const modal = document.getElementById('workflowModal');
+            if (event.target === modal) {
+                closeWorkflowModal();
+            }
+        }
+
+        // ESC键关闭模态框
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeWorkflowModal();
+            }
+        });
+
+        // 显示详细信息悬浮窗
+        function showDetails(type) {
+            const modal = document.getElementById('detailsModal');
+            const overlay = document.getElementById('modalOverlay');
+            const title = document.getElementById('modalTitle');
+            const content = document.getElementById('modalContent');
+            
+            const details = {
+                'upload': {
+                    title: 'Document Upload Details',
+                    content: `
+                        <div style="margin-bottom: 15px;">
+                            <strong>Supported Formats:</strong>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>PDF documents with text extraction</li>
+                                <li>TXT plain text files</li>
+                                <li>DOCX Microsoft Word documents</li>
+                                <li>MD Markdown files</li>
+                            </ul>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <strong>Processing Features:</strong>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Automatic format detection</li>
+                                <li>Text preprocessing and cleaning</li>
+                                <li>Encoding detection and conversion</li>
+                                <li>Multi-language support</li>
+                            </ul>
+                        </div>
+                    `
+                },
+                'knowledge': {
+                    title: 'Knowledge Graph Construction Details',
+                    content: `
+                        <div style="margin-bottom: 15px;">
+                            <strong>Processing Pipeline:</strong>
+                            <ol style="margin: 10px 0; padding-left: 20px;">
+                                <li><strong>Document Chunking:</strong> Split documents into semantic chunks</li>
+                                <li><strong>Entity Recognition:</strong> Extract key entities and concepts</li>
+                                <li><strong>Relationship Mapping:</strong> Build entity-entity relationships</li>
+                                <li><strong>Graph Building:</strong> Create knowledge graph structure</li>
+                                <li><strong>Vector Storage:</strong> Store embeddings in vector database</li>
+                            </ol>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <strong>Technologies:</strong>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>LightRAG framework for efficient processing</li>
+                                <li>NLP models for entity extraction</li>
+                                <li>Graph database for relationship storage</li>
+                                <li>Vector database for similarity search</li>
+                            </ul>
+                        </div>
+                    `
+                },
+                'qa': {
+                    title: 'Intelligent Q&A Details',
+                    content: `
+                        <div style="margin-bottom: 15px;">
+                            <strong>Response Modes:</strong>
+                            <div style="margin: 10px 0;">
+                                <div style="background: #e8f5e8; padding: 10px; border-radius: 5px; margin-bottom: 8px;">
+                                    <strong>Fast Response Mode:</strong> Quick answers with basic retrieval for simple queries
+                                </div>
+                                <div style="background: #fff3e0; padding: 10px; border-radius: 5px;">
+                                    <strong>High-Quality Mode:</strong> Comprehensive analysis with detailed reasoning for complex questions
+                                </div>
+                            </div>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <strong>Retrieval Methods:</strong>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Vector similarity search</li>
+                                <li>Knowledge graph traversal</li>
+                                <li>Multi-modal information fusion</li>
+                                <li>Context-aware response generation</li>
+                            </ul>
+                        </div>
+                    `
+                },
+                'analysis': {
+                    title: 'Result Analysis Details',
+                    content: `
+                        <div style="margin-bottom: 15px;">
+                            <strong>Quality Assessment:</strong>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Response accuracy evaluation</li>
+                                <li>Relevance scoring</li>
+                                <li>Completeness analysis</li>
+                                <li>User satisfaction metrics</li>
+                            </ul>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <strong>Cost Analytics:</strong>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Token usage tracking</li>
+                                <li>API call cost calculation</li>
+                                <li>Resource utilization monitoring</li>
+                                <li>Budget optimization insights</li>
+                            </ul>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <strong>Usage Analytics:</strong>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Usage trend visualization</li>
+                                <li>Mode comparison analysis</li>
+                                <li>Performance metrics dashboard</li>
+                                <li>System optimization recommendations</li>
+                            </ul>
+                        </div>
+                    `
+                }
+            };
+            
+            title.textContent = details[type].title;
+            content.innerHTML = details[type].content;
+            
+            modal.style.display = 'block';
+            overlay.style.display = 'block';
+        }
+
+        // 隐藏详细信息悬浮窗
+        function hideDetails() {
+            document.getElementById('detailsModal').style.display = 'none';
+            document.getElementById('modalOverlay').style.display = 'none';
+        }
+    </script>
+</body>
+</html> 

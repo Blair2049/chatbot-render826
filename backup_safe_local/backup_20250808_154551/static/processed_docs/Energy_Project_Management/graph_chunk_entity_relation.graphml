@@ -1,0 +1,367 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d5" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d4" for="edge" attr.name="description" attr.type="string"/>
+<key id="d3" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d2" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d1" for="node" attr.name="description" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_type" attr.type="string"/>
+<graph edgedefault="undirected"><node id="&quot;详细工程设计&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目规划阶段的事件，涉及施工承包商和设备供应商的技术规格及设计方案。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;OPERATIONAL SOLAR POWER PLANT&quot;">
+  <data key="d0">"PROJECT"</data>
+  <data key="d1">"运营中的太阳能发电厂，旨在提供可再生能源。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;OPERATIONS TEAM&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"负责太阳能发电厂运营的团队。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;最终调试和交接&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目完成后的交接阶段，确保各利益相关者满意项目交付。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;INDIVIDUAL STAKEHOLDER CONSULTATIONS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"根据需要与各个利益相关者进行单独磋商，以解决特定问题或关注。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;GREEN ENERGY SOLUTIONS INC.&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"作为项目赞助商，负责项目的财务支持和战略方向，关注投资回报、项目进度和合规性。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;SOLARTECH CONSTRUCTION&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"建设承包商，负责项目的实施和建设，关注安全、质量标准和项目进度。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;GREEN VALLEY SOLAR POWER PLANT&quot;">
+  <data key="d0">"PROJECT"</data>
+  <data key="d1">"一个位于Green Valley的50MW太阳能光伏设施项目，旨在促进地区能源安全，支持清洁能源的转型。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;许可和监管审批&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目规划阶段的关键事件，获得所有所需的项目许可和政府批准。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;ONGOING MAINTENANCE&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目的持续维护工作，以确保设备的长期运行和性能。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;电厂运营启动&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"运营和维护阶段的事件，标志着电厂正式投入运营。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;STAKEHOLDER SATISFACTION SURVEYS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"定期进行利益相关者满意度调查，以评估项目影响并识别潜在问题。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;LOCAL COMMUNITY&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"与太阳能发电厂项目相关的地方社区。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;GREEN VALLEY MUNICIPALITY&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"地方政府，负责项目的监管审批和土地使用许可，关注经济发展、就业创造和环境保护。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;SOLARPANEL CORP&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"设备供应商，负责太阳能电池板和设备的提供，关注设备规格、交货时间表和保修条款。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;项目章程审批&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目启动阶段的关键事件，确保项目的目标、背景和范围得到明确。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;现场准备和基础设施&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目施工阶段的事件，涉及现场准备和基础设施建设的初步工作。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;STAKEHOLDER ENGAGEMENT STRATEGY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目的利益相关者参与策略，确保所有相关方在整个项目生命周期内保持沟通。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;性能监测和优化&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"运营和维护阶段的持续过程，确保设备高效运营并提出优化建议。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;ISSUE ESCALATION PROCEDURES&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"问题升级程序，用于处理项目中出现的紧急问题。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;UTILITY COMPANY&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"提供能源基础设施的公用事业公司。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;GREEN VALLEY FARMERS ASSOCIATION&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"土地所有者协会，负责土地租赁协议和物业访问，关注公平赔偿和对农业运营的最低干扰。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;项目启动阶段&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目启动阶段包括项目章程审批、利益相关者识别与分析以及初步环境评估。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;利益相关者识别与分析&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目启动阶段的事件，识别所有相关利益相关者并建立沟通计划。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;太阳能电池板安装&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目施工阶段的关键事件，安装太阳能电池板及配套设备。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;WEEKLY INTERNAL PROJECT TEAM MEETINGS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"内部项目团队每周召开会议，以便于项目进展的沟通和协调。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;PROJECT SPONSOR&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"为项目提供资金和资源支持的赞助方。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;CONFLICT RESOLUTION MECHANISMS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"冲突解决机制，以确保各方的意见能得到合理处理和回应。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;PLANT OPERATIONS COMMENCEMENT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"太阳能发电厂的运营开始，标志着项目的一个重要阶段。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;GREEN VALLEY CONSERVATION SOCIETY&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"环保组织，负责环境监督和倡导，关注野生动物保护、栖息地保护和减少碳足迹。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;项目实施阶段&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目实施阶段包括现场准备、太阳能电池板安装和电气系统与电网连接。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;初步环境评估&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目启动阶段的事件，评估项目对环境的初步影响，防止潜在的环境问题。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;电气系统和电网连接&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目施工阶段的最终任务，完成电气设备的安装并连接到电网。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;MONTHLY STAKEHOLDER PROGRESS REPORTS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"每月向利益相关者报告项目进展的情况，用于信息更新和绩效沟通。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;CHANGE MANAGEMENT PROTOCOLS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"变更管理协议，确保项目变更得到有效管理并及时通知相关利益相关者。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;PERFORMANCE MONITORING AND OPTIMIZATION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"对太阳能发电厂的性能进行监测和优化，确保设施高效运行。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;GREEN VALLEY RESIDENTS&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"当地社区，支持项目并提供社会许可，关注就业机会、基础设施改善和财产价值。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;测试和调试阶段&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"测试和调试阶段包括系统测试和性能验证，以及最终的投产和交接。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;场地选择和土地获取&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目规划阶段的事件，包括与土地所有者的协议和地方政府的土地使用情况。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;系统测试和性能验证&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目完成前的测试阶段，确保系统性能达到设计标准。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;QUARTERLY PUBLIC COMMUNITY MEETINGS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"每季度召开公众社区会议，以提高公众参与并提供项目更新。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;SUCCESS METRICS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"项目成功指标，包括利益相关者满意度、时间表遵循和预算绩效等。"</data>
+  <data key="d2">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</node>
+<node id="&quot;REGIONAL POWER GRID&quot;">
+  <data key="d0">"STAKEHOLDER"</data>
+  <data key="d1">"公用事业公司，负责电网连接和电力采购协议，关注电网稳定性、电力质量和整合成本。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<node id="&quot;运营和维护阶段&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"运营和维护阶段开始后，涵盖了电站的运营启动及后续的性能监测和优化。"</data>
+  <data key="d2">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</node>
+<edge source="&quot;OPERATIONS TEAM&quot;" target="&quot;PERFORMANCE MONITORING AND OPTIMIZATION&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"运营团队负责对太阳能发电厂的性能进行监控和优化，从而确保该设施高效运行。"</data>
+  <data key="d5">"持续优化、性能监测"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;OPERATIONS TEAM&quot;" target="&quot;PLANT OPERATIONS COMMENCEMENT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"运营团队在太阳能发电厂正式投入运营时发挥关键角色。"</data>
+  <data key="d5">"项目启动、运营管理"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;INDIVIDUAL STAKEHOLDER CONSULTATIONS&quot;" target="&quot;STAKEHOLDER ENGAGEMENT STRATEGY&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"利益相关者参与策略包括根据需要与个别利益相关者的沟通。"</data>
+  <data key="d5">"个别沟通、利益相关者关系"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;GREEN ENERGY SOLUTIONS INC.&quot;" target="&quot;项目启动阶段&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"作为项目赞助商，负责阶段的财务支持和战略方向，确保项目章程审批。"</data>
+  <data key="d5">"项目启动, 财务支持, 战略方向"</data>
+  <data key="d6">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</edge>
+<edge source="&quot;SOLARTECH CONSTRUCTION&quot;" target="&quot;项目实施阶段&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"建设承包商负责项目的具体施工和进度管理。"</data>
+  <data key="d5">"项目管理, 建设实施, 工程质量"</data>
+  <data key="d6">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</edge>
+<edge source="&quot;ONGOING MAINTENANCE&quot;" target="&quot;PLANT OPERATIONS COMMENCEMENT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"在发电厂投入运营后，进行持续的维护工作以保持设备性能。"</data>
+  <data key="d5">"项目维护、运营管理"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;STAKEHOLDER SATISFACTION SURVEYS&quot;" target="&quot;STAKEHOLDER ENGAGEMENT STRATEGY&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"利益相关者参与策略中包含定期调查，以评估各方满意度。"</data>
+  <data key="d5">"满意度调查、反馈机制"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;LOCAL COMMUNITY&quot;" target="&quot;PLANT OPERATIONS COMMENCEMENT&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"当地社区在太阳能发电厂投入运营时被告知并参与该过程。"</data>
+  <data key="d5">"社区参与、项目启动"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;GREEN VALLEY MUNICIPALITY&quot;" target="&quot;项目启动阶段&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"负责项目的监管审批，参与项目章程审批和环境评估。"</data>
+  <data key="d5">"监管审批, 环境保护, 项目合规"</data>
+  <data key="d6">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</edge>
+<edge source="&quot;SOLARPANEL CORP&quot;" target="&quot;项目实施阶段&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"设备供应商负责太阳能电池板等设备的交付和安装。"</data>
+  <data key="d5">"设备供应, 施工协调, 项目配合"</data>
+  <data key="d6">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</edge>
+<edge source="&quot;STAKEHOLDER ENGAGEMENT STRATEGY&quot;" target="&quot;QUARTERLY PUBLIC COMMUNITY MEETINGS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"利益相关者参与策略设计了季度社区会议，以增强公众参与。"</data>
+  <data key="d5">"社区参与、项目交流"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;STAKEHOLDER ENGAGEMENT STRATEGY&quot;" target="&quot;CHANGE MANAGEMENT PROTOCOLS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"利益相关者参与策略中包括变更管理协议，以处理变化带来的影响。"</data>
+  <data key="d5">"变更管理、沟通机制"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;STAKEHOLDER ENGAGEMENT STRATEGY&quot;" target="&quot;WEEKLY INTERNAL PROJECT TEAM MEETINGS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"利益相关者参与策略包括定期的内部项目团队会议以促进沟通。"</data>
+  <data key="d5">"沟通策略、利益相关者管理"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;STAKEHOLDER ENGAGEMENT STRATEGY&quot;" target="&quot;MONTHLY STAKEHOLDER PROGRESS REPORTS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"利益相关者参与策略中包括每月的进度报告，以保持透明度。"</data>
+  <data key="d5">"信息透明、利益相关者沟通"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;UTILITY COMPANY&quot;" target="&quot;PLANT OPERATIONS COMMENCEMENT&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"公用事业公司在太阳能发电厂运营开始时提供必要的基础设施支持。"</data>
+  <data key="d5">"基础设施支持、项目启动"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;GREEN VALLEY FARMERS ASSOCIATION&quot;" target="&quot;项目实施阶段&quot;">
+  <data key="d3">1.0</data>
+  <data key="d4">"土地所有者协会通过土地租赁协议参与场地选择和土地获取。"</data>
+  <data key="d5">"土地使用, 租赁协议, 执行"&lt;/|&gt;7</data>
+  <data key="d6">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</edge>
+<edge source="&quot;项目启动阶段&quot;" target="&quot;项目实施阶段&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"两个阶段相互关联，后续阶段依据启动阶段的决策继续执行。"</data>
+  <data key="d5">"项目管理, 进度控制, 阶段关系"</data>
+  <data key="d6">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</edge>
+<edge source="&quot;项目启动阶段&quot;" target="&quot;GREEN VALLEY CONSERVATION SOCIETY&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"提供初步环境评估，确保环保组织参与环境影响评估。"</data>
+  <data key="d5">"环境评估, 保护倡导, 社会责任"</data>
+  <data key="d6">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</edge>
+<edge source="&quot;PROJECT SPONSOR&quot;" target="&quot;PERFORMANCE MONITORING AND OPTIMIZATION&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"项目赞助方要求性能报告，以确保项目符合预期目标。"</data>
+  <data key="d5">"项目绩效、管理监督"</data>
+  <data key="d6">chunk-7ec98b49a29f978d8c903b98dfd50b59</data>
+</edge>
+<edge source="&quot;项目实施阶段&quot;" target="&quot;测试和调试阶段&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"项目实施完成后进入测试和调试阶段，确保系统的有效性。"</data>
+  <data key="d5">"系统测试, 项目启动, 效率验证"</data>
+  <data key="d6">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</edge>
+<edge source="&quot;项目实施阶段&quot;" target="&quot;GREEN VALLEY RESIDENTS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"地方社区支持施工阶段，为项目提供社会许可。"</data>
+  <data key="d5">"社区参与, 社会许可, 项目支持"</data>
+  <data key="d6">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</edge>
+<edge source="&quot;项目实施阶段&quot;" target="&quot;REGIONAL POWER GRID&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"公用事业公司负责项目的电网连接和电力采购协议。"</data>
+  <data key="d5">"电力采购, 电网连通, 基础设施"</data>
+  <data key="d6">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</edge>
+<edge source="&quot;测试和调试阶段&quot;" target="&quot;运营和维护阶段&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"测试和调试阶段结束后，项目进入运营和维护阶段。"</data>
+  <data key="d5">"项目交接, 后续运营, 维护管理"</data>
+  <data key="d6">chunk-3d3398e79ecc02dfe5815f7579179f5f</data>
+</edge>
+</graph></graphml>

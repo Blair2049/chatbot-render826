@@ -1,0 +1,344 @@
+Financial Statements
+HS2 Ltd Annual Report and Accounts 2019 – 2020
+14. Provisions
+Petition 
+undertakings 
+ and assurances 
+£’000
+VAT 
+ £’000
+Other 
+£’000
+Total  
+£’000
+Balance at 31 March 2019
+ 6,182 
+ 21,056 
+ 16 
+ 27,254 
+Provided in the year
+6,413
+–
+1,000
+ 7,413 
+Provisions utilised in the year
+(4,342)
+(12,486)
+(16)
+(16,844)
+Provisions not required written back
+–
+(8,570)
+–
+(8,570)
+Provisions reclassified to accruals
+–
+–
+–
+–
+Balance at 31 March 2020
+8,253
+–
+1,000
+9,253
+At 31 March 2020
+Analysis of expected timing of flows:
+Not later than one year
+8,253 
+–
+1,000 
+9,253 
+Later than one year and not later than five years
+–
+–
+–
+–
+Later than five years
+–
+–
+–
+–
+8,253
+–
+1,000
+9,253
+At 31 March 2019
+Analysis of expected timing of flows:
+Not later than one year
+6,182 
+21,056 
+16 
+27,254 
+Later than one year and not later than five years
+–
+–
+–
+–
+Later than five years
+–
+–
+–
+–
+6,182
+21,056
+16
+27,254
+Petition undertakings and assurances
+As part of the legislative process for the High Speed Rail (London – West Midlands) Act 2017, individuals and 
+organisations were able to raise their objections to the HS2 scheme as petitions.
+As a result, a number of assurances were given to petitioners which will inform the planning, design and 
+future construction of Phase One. In certain cases, the Company is required as ‘nominated undertaker’ 
+to meet these assurances. A form of compensation must be provided to those directly affected by the 
+construction and operation of the railway which does not form part of the design and plans for the railway. 
+As set out in our Company strategy, the Company aspires to be a ‘good neighbour’ and will continually 
+seek to reduce the impact of the railway. Some of the commitments the Company has entered into are 
+recognised as provisions as defined by IAS 37, since at year end there is a present obligation, with a probable 
+outflow of resources which can be reliably estimated.
+99
+--- Page 104 ---
+HS2 Ltd Annual Report and Accounts 2019 – 2020
+VAT
+The Company has fully released the provision made in 2018/19 for default interest on the VAT liability. 
+The initial assessment notice, received from HM Revenue & Customs (HMRC) in June 2019, was settled in 
+July 2019 covering VAT on costs incurred in the design, build and delivery of the HS2 infrastructure to the DfT 
+for the period April 2014 to April 2019. These had been accrued separately as disclosed in Note 13. The final 
+assessment notice, received in February 2020, included a final figure for VAT costs covering the same period 
+plus a final decision on default interest for the VAT liability. Irrecoverable VAT incurred during 2019/20 for the 
+period May 2019 to March 2020 is also included in Note 6 under the sub-heading VAT costs.
+The Company has successfully re-registered for VAT on non-business activity effective 1 April 2020. 
+A Statutory Instrument is now in place to allow HS2 Ltd to reclaim VAT from 1 April 2020, initially under a  
+HM Treasury Interim Direction as agreed with HMRC.
+Other
+The Company has provided for supplier incentive costs that are payable dependent on specific performance 
+criteria being met. These are for amounts where the likelihood of payment has been assessed as probable. 
+15. Non-current liabilities
+31 Mar 
+2020 
+£’000
+31 Mar 
+2019 
+£’000
+Amounts falling due after one year:
+Borrowings
+28,918 
+–
+28,918 
+–
+Analysis of expected timing of flows:
+Later than one year and not later than five years
+13,184 
+–
+Later than five years
+15,734 
+–
+28,918 
+–
+The adoption of IFRS 16, as documented in Note 16, has created lease liabilities that are classified 
+as borrowings. 
+The Company has no other borrowings and is solely funded by capital contribution from the DfT, hence 
+using the HM Treasury discount rate is most appropriate when measuring lease liabilities. The Company 
+aims to maintain minimal holdings of cash equivalents appropriate to its short-term needs and has only 
+one significant third-party receivable being the loan to the National College for Advanced Transport and 
+Infrastructure (NCATI), refer to Note 10. The Company is considered to have no material credit, liquidity, 
+interest rate or market risk.
+Notes to the financial statements continued
+100
+--- Page 105 ---
+Financial Statements
+HS2 Ltd Annual Report and Accounts 2019 – 2020
+16. Lease arrangements
+At the balance sheet date, the Company had outstanding commitments under non-cancellable leases, 
+which fall due as follows:
+31 Mar 
+2020 
+£’000
+Not later than one year
+ 2,198 
+Later than one year and not later than five years
+ 13,184 
+Later than five years
+ 15,734 
+ 31,116 
+The Company occupies business premises in Birmingham and London and these arrangements are treated 
+as lease obligations as shown above, valued in accordance with IFRS 16. The maturity analysis above is 
+consistent with the borrowings disclosed in Note 13 (current) and Note 15 (non-current). 
+In some cases the underlying lease with the third party is in the name of the Secretary of State for Transport 
+rather than the Company, but the substance of the transactions means the Company ultimately bears the 
+risks and rewards of these agreements.
+The total cash outflow in respect of the leases for the current financial year was £3.8 million.
+In the above table, a comparative to the prior year is not available as IFRS 16 was adopted as at 1 April 2019; 
+refer to Note 2.3 for further information.
+17. Financial commitments
+Financial commitments, which were contracted but not provided for in the financial statements were 
+as follows:
+31 Mar 
+2020 
+£’000
+31 Mar 
+2019 
+£’000
+Financial commitments (excluding capital commitments)
+103
+14,967
+Property, plant and equipment
+179,582 
+236,060 
+Intangible assets
+5
+20
+Contracted capital commitments
+179,587
+236,080
+101
+--- Page 106 ---
+HS2 Ltd Annual Report and Accounts 2019 – 2020
+18. Contingent liabilities
+Contingent liabilities do not represent a current liability for the Company at 31 March 2020, but some will 
+result in an obligation to transfer cash in the future, depending on one or more relevant events occurring. 
+They are not recognised in the Statement of Financial Position, but are monitored to ensure that, where 
+a possible obligation or a transfer of economic benefits has become probable, a provision will be made. 
+As such, these are contingent liabilities within the definition of IAS 37 – Provisions, Contingent Liabilities 
+and Contingent Assets.
+Contingent liabilities arise from the following sources:
+•	 As part of the legislative process for the High Speed Rail (London – West Midlands) Act 2017, 
+individuals and organisations were able to raise their objections to the HS2 scheme as petitions. 
+As a result, a number of assurances were given to petitioners which will inform the planning, design and 
+future construction of Phase One. In certain cases, the Company is required as ‘nominated undertaker’ 
+to meet these assurances. The Company has identified a number of undertakings and assurances which 
+lead to contingent liabilities totalling £280.1 million (2018/19: £238.3 million). These are undertakings and 
+assurances where there is uncertainty over whether a ‘present obligation’ (as defined by IAS 37) exists 
+at year end which is likely to lead to expenditure by the Company. The increase year-on-year is primarily 
+driven by progress in the design-led undertakings and assurances, which mature over time and become 
+more certain. 
+•	 As part of its normal course of business, the Company has given indemnities to individuals and companies 
+who could be impacted by the construction of HS2. In all cases, no claims have arisen. It is not possible to 
+quantify the liabilities that may arise in the future with any reliability:
+	
+–	 A Framework Asset Protection Agreement with Network Rail dated 13 January 2015. The agreement 
+includes an uncapped indemnity in relation to all losses suffered by Network Rail because of the 
+Company’s works.
+	
+–	 A number of Protective Provisions Agreements (“PPA”) with either special status or utility companies 
+that include indemnities in relation to the Company’s work as Nominated Undertaker for constructing 
+HS2. These agreements go no further than the provisions made in the High Speed Rail (London – West 
+Midlands) Act 2017 and the Phase 2a hybrid Bill that provide for protection, repair, compensation and 
+indemnification for valid third party claims.
+•	 Agreements providing for access to land and property owned by private individuals and businesses prior 
+to the construction phase. Such agreements provide an indemnity to the property owners for loss or 
+damage caused by the Company in the course of its work.
+•	 Potential legal claims and disputed supplier costs where the likelihood of the Company making payments 
+in the future is less than probable as at 31 March 2020.
+•	 The Company has supplier incentive costs that are payable dependent on specific performance criteria 
+being met. The amounts relating to the period after 31 March 2020 or where the assessment of payment 
+is less than probable have not been provided for.
+•	 A possible obligation to pay additional premium in relation to an Owners Controlled Insurance 
+Programme (OCIP) contract dated July 2017, with the Company as policyholder.
+Notes to the financial statements continued
+102
+--- Page 107 ---
+Financial Statements
+HS2 Ltd Annual Report and Accounts 2019 – 2020
+As set out in Note 2.13, the Company does not have any contingent liability in respect of the potential 
+cost of property that may be acquired in the name of the Secretary of State along the HS2 route. Any such 
+contingent liability will be reported in the DfT’s financial statements.
+19. Related-party transactions	
+HS2 Ltd is an Executive Non-Departmental Public Body sponsored by the DfT Core Department. The DfT 
+is regarded as a controlling related party. The Company’s primary source of funding is through the DfT, 
+based on approved expenditure that is voted on by Parliament. The total amount of funding received from 
+the DfT for the year ended 31 March 2020 amounted to £3,028.7 million (2018/19: £1,730.2 million).
+During the year, the Company had a number of transactions with the DfT Core Department with the 
+amount paid and payable at year end totalling £8.2 million (2018/19: £54.9 million) and receivable at 
+year end totalling £14.5 million (2018/19: £13.6 million). Following adoption of IFRS16, the Company 
+had a number of transactions with the DfT Core Department for leasehold assets between both parties. 
+These included £38.3 million for recognition of new assets, £4.0 million for Depreciation and Finance cost 
+charges, £6.8 million for the outstanding lease liability at the year end and a £30.5 million opening reserves 
+adjustment. All of the transactions with the DfT Core Department are carried out on an arm’s-length basis.
+In total there were transactions with other central government bodies totalling £10.8 million 
+(2018/19: £19.0 million) with all transactions also carried out on an arm’s-length basis. Other than their 
+remuneration and business-related expenses, none of the Board Members or Executive staff have 
+undertaken any material transactions with the Company or its related parties during the year, except as 
+disclosed below, and none has a financial interest in the activities of the Company such as to influence their 
+work with the Company.
+Mark Thurston, the Chief Executive Officer of the Company, was a Board Member of the National College for 
+Advanced Transport & Infrastructure (NCATI) previously named National College for High Speed Rail for part 
+of 2019/20 resigning the Board position in December 2019. Neil Hayward, the HR Director of the company, 
+took up position on the NCATI Board in January 2020. The Company has in the past, when NCATI was started, 
+provided funding in the form of a repayable loan for the value of £3.0 million. 
+The amounts paid to NCATI and loan interest charged to NCATI in 2019/20 was £nil and £0.1 million respectively 
+(2018/19: £nil and £0.1 million respectively). Other transactions paid and payable at year end to NCATI were 
+£0.02 million (2018/19: £0.06 million).
+David Bennett was engaged on 2 September 2019 as the interim Delivery Director with a place on the HS2 
+Executive Committee. The engagement is in the form of a contract between CH2M and HS2 Ltd. Accordingly, 
+Mr Bennett remains an employee of CH2M during the period of the contract. It is acknowledged that Mr 
+Bennett has a conflict of interest with respect to contracts involving CH2M/Jacobs and his engagement was 
+agreed on the basis that a suite of controls is in place to address the conflicts of interest. Other transactions 
+paid and payable at year end to CH2M were £1.3 million (2018/19: £1.6 million).
+Richard Brown, CBE, Non-Executive Director and Deputy Chair of the Company, is a Non-Executive Director 
+of Network Rail Ltd and Network Rail Infrastructure Ltd. The Company is a related party of Network Rail with 
+the total amount paid and payable at year end totalling £275.8 million (2018/19: £235.8 million). 
+Stephen Hughes, Non-Executive Director of the Company, holds the position of Non-Executive Director for 
+the Valuation Office Agency (VOA). The VOA provide valuations and advice on land and property acquisitions 
+to the Company. The amounts paid and payable at year end to VOA was £1.3 million (2018/19: £1.4 million).
+103
+--- Page 108 ---
+HS2 Ltd Annual Report and Accounts 2019 – 2020
+20. Losses and special payments
+Managing Public Money requires the Company to provide a statement showing losses and special payments 
+by value and by type where they exceed £300,000 in total and those that, individually, exceed £300,000.
+Losses statement
+31 Mar 
+2020
+31 Mar 
+2019
+Total number of cases
+7
+6
+Total amount (£’000)
+12,525
+78
+Special payments
+31 Mar 
+2020
+31 Mar 
+2019
+Total number of cases
+2
+6
+Total amount (£’000)
+13
+1,126
+There was one payment above £300,000 during the reporting period under Losses. The payment was made 
+to HMRC for £12.5 million in relation to interest paid on VAT costs incurred during the current and previous 
+financial years.
+21. Events after the reporting period
+These financial statements are laid before the Houses of Parliament. The International Accounting Standards 
+(IAS10) require the Company to disclose the date on which the accounts are authorised for issue. This is the 
+date on which the Comptroller and Auditor General signs the audit certificate on page 72 to 75.
+The uncertainty caused by the COVID-19 pandemic has raised a number of challenges for HS2 Ltd and 
+across our supply chain more widely. Construction site activity has been impacted since March 2020 and 
+HS2 Ltd continues to work with its supply chain to review works on all of its sites, in line with Public Health 
+England (PHE) and Construction Leadership Council (CLC) advice. However, across Phase One we are now 
+underway with Main Works Civils Construction and are continuing to deliver the new railway, with our sites 
+operating safely.
+22. Ultimate controlling party
+The ultimate controlling party is considered to be the Secretary of State for Transport.
+Notes to the financial statements continued
+104
+--- Page 109 ---
+Financial Statements
+HS2 Ltd Annual Report and Accounts 2019 – 2020
+105
+--- Page 110 ---
+HS2 Ltd Annual Report and Accounts 2019 – 2020
+106
+--- Page 112 ---
+CS1334
+CCS: CCS0320315278 
+ISBN: 978-1-5286-2017-8
+www.hs2.org.uk
+High Speed Two (HS2) Limited 
+Two Snowhill
+Snow Hill Queensway 
+Birmingham B4 6GA 
+Freephone: 08081 434 434 
+Email: HS2enquiries@hs2.org.uk

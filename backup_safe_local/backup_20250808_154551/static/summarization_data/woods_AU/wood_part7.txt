@@ -1,0 +1,3649 @@
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Produced Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 61 
+ 
+ 
+--- Page 653 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Produced Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 62 
+ 
+ 
+--- Page 654 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Produced Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 63 
+ 
+ 
+--- Page 655 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Produced Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 64 
+ 
+--- Page 656 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Produced Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 65 
+4 
+CONCLUSIONS 
+The main findings of the study are as follows: 
+Near-Field Modelling 
+• 
+The results show that due to the momentum of the discharge a turbulent mixing zone is created in the 
+immediate vicinity of the discharge point, which is 0 m, 10 m and 30 m below the water surface (Cases 
+P1, P2 and P3, respectively). The surface discharges are shown to increase the extent of the turbulent 
+mixing zone. Following this initial mixing, the near neutrally-buoyant plumes are predicted to travel 
+laterally in the water column. 
+• 
+For Case P1, the plume is predicted to plunge up to 4.4 m below the sea surface. For Cases P2 and 
+P3, the plumes are predicted to remain at approximately the discharge depth: up to 11 m below the 
+surface for Case P2 and up to 31 m below the surface for Case P3. 
+• 
+Increased ambient current strengths are shown to increase the horizontal distance travelled by the 
+plume from the discharge point. 
+• 
+For a discharge at a 95 m3/d flow rate, the maximum horizontal distance travelled by the plume under 
+annualised average current speeds is predicted for a discharge at 0 m depth as 255 m. The dilution 
+level for this case is predicted as 1:1,519. 
+• 
+The maximum diameter of the plume at the end of the near-field zone was predicted as 3.7 m for Case 
+P1, 1.8 m for Case P2 and 1.7 m for Case P3. Increases in current speed serve to restrict the diameter 
+of the plume. 
+• 
+For each discharge depth, the primary factor influencing dilution of the plume is the strength of the 
+ambient current. Weak currents allow the plume to plunge further and reach the trapping depth (at which 
+the predictions of dispersion are halted due to the plume reaching equilibrium with the ambient receiving 
+water) closer to the discharge point, which slows the rate of dilution. 
+• 
+The average dilution levels of the plume upon reaching the trapping depth under average current speeds 
+are predicted to be 1:1,519 for Case P1, 1:88 for Case P2 and 1:43 for Case P3. Additionally, the 
+minimum dilution levels of the plume (i.e. dilution of the plume centreline) upon encountering the trapping 
+depth under average current speeds are predicted to be 1:390 for Case P1, 1:22 for Case P2 and 1:11 
+for Case P3. 
+• 
+The predictions of dilution rely on the persistence of current speed and direction over time and do not 
+account for any build-up of plume concentrations due to slack currents or current reversals. 
+• 
+The results for the Case P1, P2 and P3 discharges indicate that the TPH constituent of the PW 
+discharge is not expected to reach the required levels of dilution in the near field mixing zone. 
+Far-Field Modelling 
+• 
+For Case P1, dilution to reach threshold concentration is achieved for TPH within an area of influence 
+extending up to 543 m at the 99th percentile. For Case P3, the maximum spatial extents of the relevant 
+dilution contour are up to 810 m at the 99th percentile. 
+--- Page 657 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Produced Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 66 
+• 
+For Case P1, the area of exposure defined by the relevant dilution contour is predicted to reach a 
+maximum of 0.48 km2 at the 99th percentile. For Case P3, the corresponding maximum area of 
+exposure is up to 0.70 km2 at the 99th percentile. 
+• 
+Maximum depths reached by the discharges are predicted as 5 m and 33 m for Cases P1 and P3, 
+respectively. 
+Key Observations 
+• 
+Due to the similarity in typical magnitude of the hindcast currents throughout the depth range of 
+discharges under consideration, predicted outcomes are broadly similar. 
+• 
+The greater variability in surface-layer currents will promote the highest levels of mixing and dilution. 
+• 
+Because the discharge will be initially negatively buoyant, it will sink in the water column and even a 
+surface discharge is unlikely to resurface in the vicinity of the discharge point prior to acclimation with 
+ambient receiving water conditions. 
+ 
+--- Page 658 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Produced Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 67 
+5 
+REFERENCES 
+to RPS by Advisian, West Perth, WA, Australia. 
+Andersen, OB 1995, ‘Global ocean tides from ERS 1 and TOPEX/POSEIDON altimetry’, Journal of 
+Geophysical Research: Oceans, vol. 100, no. C12, pp. 25249-25259. 
+Australian Maritime Safety Authority (AMSA) 2002, National marine oil spill contingency plan, Australian 
+Maritime Safety Authority, Canberra, ACT, Australia. 
+Baumgartner, D, Frick, WE & Roberts, P 1994, Dilution Models for Effluent Discharges, 3rd Edition, 
+EPA/600/R-94/086, U.S. Environment Protection Agency, Pacific Ecosystems Branch, Newport, 
+OR, USA. 
+Burns, K, Codi, S, Furnas, M, Heggie, D, Holdway, D, King, B & McAllister, F 1999, ‘Dispersion and fate of 
+produced formation water constituents in an Australian Northwest Shelf shallow water 
+ecosystem’, Marine Pollution Bulletin, vol. 38, pp. 593-603. 
+Carvalho, JLB, Roberts, PJW & Roldão, J 2002, ‘Field observations of Ipanema Beach outfall’, Journal of 
+Hydraulic Engineering, vol. 128, no. 2, pp. 151-160. 
+Davies, AM 1977a, ‘The numerical solutions of the three-dimensional hydrodynamic equations using a B-
+spline representation of the vertical current profile’, in Bottom Turbulence: Proceedings of the 8th 
+Liege Colloquium on Ocean Hydrodynamics, ed. Nihoul, JCJ, Elsevier. 
+Davies, AM 1977b, ‘Three-dimensional model with depth-varying eddy viscosity’, in Bottom Turbulence: 
+Proceedings of the 8th Liege Colloquium on Ocean Hydrodynamics, ed. Nihoul, JCJ, Elsevier. 
+Flater, D 1998, XTide: harmonic tide clock and tide predictor (www.flaterco.com/xtide/). 
+Frick, WE, Roberts, PJW, Davis, LR, Keyes, J, Baumgartner, DJ & George, KP 2003, Dilution Models for 
+Effluent Discharges (Visual Plumes), 4th Edition, Ecosystems Research Division, NERL, ORD, 
+US Environment Protection Agency, Pacific Ecosystems Branch, Newport, OR, USA. 
+Gordon, R 1982, Wind driven circulation in Narragansett Bay, PhD thesis, University of Rhode Island, 
+Kingston, RI, USA. 
+Isaji, T & Spaulding, ML 1984, ‘A model of the tidally induced residual circulation in the Gulf of Maine and 
+Georges Bank’, Journal of Physical Oceanography, vol. 14, no. 6, pp. 1119-1126. 
+Isaji, T & Spaulding, ML 1986, ‘A numerical model of the M2 and K1 tide in the northwestern Gulf of Alaska’, 
+Journal of Physical Oceanography, vol. 17, no. 5, pp. 698-704. 
+Isaji, T, Howlett, E, Dalton, C & Anderson, E 2001, ‘Stepwise-continuous-variable-rectangular grid’, in 
+Proceedings of the 24th Arctic and Marine Oil Spill Program Technical Seminar, Edmonton, 
+Alberta, Canada, pp. 597-610. 
+Khondaker, AN 2000, ‘Modeling the fate of drilling waste in marine environment – an overview’, Journal of 
+Computers and Geosciences, vol. 26, pp. 531-540. 
+King, B & McAllister, FA 1997, ‘The application of MUDMAP to investigate the dilution and mixing of the 
+above water discharge at the Harriet A petroleum platform on the Northwest Shelf’, in Modelling 
+the Dispersion of Produced Water Discharge in Australia, Australian Institute of Marine Science, 
+Canberra, ACT, Australia. 
+--- Page 659 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Produced Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 68 
+King, B & McAllister, FA 1998, ‘Modelling the dispersion of produced water discharges’, APPEA Journal, 
+pp. 681-691. 
+Koh, RCY & Chang, YC 1973, Mathematical model for barged ocean disposal of waste, Environmental 
+Protection Technology Series, EPA 660/2-73-029, U.S. Army Engineer Waterways Experiment 
+Station, Vicksburg, MS, USA. 
+Kostianoy, AG, Ginzburg, AI, Lebedev, SA, Frankignoulle, M & Delille, B 2003, ‘Fronts and mesoscale 
+variability in the southern Indian Ocean as inferred from the TOPEX/POSEIDON and ERS-2 
+Altimetry data’, Oceanology, vol. 43, no. 5, pp. 632-642. 
+Levitus, S, Antonov, JI, Baranova, OK, Boyer, TP, Coleman, CL, Garcia, HE, Grodsky, AI, Johnson, DR, 
+Locarnini, RA, Mishonov, AV, Reagan, JR, Sazama, CL, Seidov, D, Smolyar, I, Yarosh, ES & 
+Zweng, MM 2013, ‘The world ocean database’, Data Science Journal, vol. 12, pp. WDS229-
+WDS234. 
+Ludicone, D, Santoleri, R, Marullo, S & Gerosa, P 1998, ‘Sea level variability and surface eddy statistics in 
+the Mediterranean Sea from TOPEX/POSEIDON data’, Journal of Geophysical Research I, vol. 
+103, no. C2, pp. 2995-3011. 
+Matsumoto, K, Takanezawa, T & Ooe, M 2000, ‘Ocean tide models developed by assimilating 
+TOPEX/POSEIDON altimeter data into hydrodynamical model: A global model and a regional 
+model around Japan’, Journal of Oceanography, vol. 56, no. 5, pp. 567-581. 
+Oke, PR, Brassington, GB, Griffin, DA & Schiller, A 2008, ‘The Bluelink ocean data assimilation system 
+(BODAS)’, Ocean Modeling, vol. 21, no. 1-2, pp. 46-70. 
+Oke, PR, Brassington, GB, Griffin, DA & Schiller, A 2009, ‘Data assimilation in the Australian Bluelink 
+system’, Mercator Ocean Quarterly Newsletter, no. 34, pp. 35-44. 
+Owen, A 1980, ‘A three-dimensional model of the Bristol Channel’, Journal of Physical Oceanography, vol. 
+10, no. 8, pp. 1290-1302. 
+Qiu, B & Chen, S 2010, ‘Eddy-mean flow interaction in the decadally modulating Kuroshio Extension 
+system’, Deep-Sea Research II, vol. 57, no. 13, pp. 1098-1110. 
+Roberts, PJW & Tian, X 2004, ‘New experimental techniques for validation of marine discharge models’, 
+Environmental Modelling and Software, vol. 19, no. 7-8, pp. 691-699. 
+Schiller, A, Oke, PR, Brassington, GB, Entel, M, Fiedler, R, Griffin, DA & Mansbridge, JV 2008, ‘Eddy-
+resolving ocean circulation in the Asian-Australian region inferred from an ocean reanalysis 
+effort’, Progress in Oceanography, vol. 76, no. 3, pp. 334-365. 
+Yaremchuk, M & Tangdong, Q 2004, ‘Seasonal variability of the large-scale currents near the coast of the 
+Philippines’, Journal of Physical Oceanography, vol. 34, no. 4, pp. 844-855. 
+Zigic, S, Zapata, M, Isaji, T, King, B & Lemckert, C 2003, ‘Modelling of Moreton Bay using an ocean/coastal 
+circulation model’, in Proceedings of the Coasts & Ports 2003 Australasian Conference, 
+Auckland, New Zealand, paper no. 170. 
+ 
+--- Page 660 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by 
+any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+Appendix H  
+Scarborough Gas Development Hydrotest Discharge Modelling Study  
+--- Page 661 ---
+ 
+ 
+www.rpsgroup.com/mst 
+ 
+ 
+WOODSIDE SCARBOROUGH PROJECT – 
+HYDROTEST DISCHARGE MODELLING 
+Report 
+MAW0764J
+Woodside Scarborough 
+Project – Hydrotest 
+Discharge Modelling
+Rev 2
+17 April 2019
+--- Page 662 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page ii 
+Document status 
+Version Purpose of document 
+Authored by 
+Reviewed by 
+Approved by 
+Review 
+date 
+Rev A 
+Internal review 
+B. Gómez 
+J. Wynen-Gaugg 
+M. Watt 
+D. Wright 
+D. Wright 
+08/03/2019 
+Rev 0 
+Client review 
+B. Gómez 
+J. Wynen-Gaugg 
+M. Watt 
+D. Wright 
+D. Wright 
+11/03/2019 
+Rev 1 
+Client review 
+B. Gómez 
+J. Wynen-Gaugg 
+M. Watt 
+D. Wright 
+D. Wright 
+22/03/2019 
+Rev 2 
+Client review 
+M. Watt 
+D. Wright 
+D. Wright 
+17/04/2019 
+ 
+Approval for issue 
+David Wright 
+ 
+17 April 2019 
+ 
+This report was prepared by RPS within the terms of RPS’ engagement with its client and in direct response to a scope of services. 
+This report is supplied for the sole and specific purpose for use by RPS’ client. The report does not account for any changes relating 
+the subject matter of the report, or any legislative or regulatory changes that have occurred since the report was produced and that 
+may affect the report. RPS does not accept any responsibility or liability for loss whatsoever to any third party caused by, related to 
+or arising out of any use or reliance on the report. 
+ 
+Prepared by: 
+Prepared for: 
+RPS 
+David Wright 
+Manager - Perth 
+Paul Nichols 
+Marine Sciences Manager (APAC) 
+Level 2, 27-31 Troode Street 
+West Perth WA 6005 
+600 Murray Street 
+West Perth WA 6005 
+ 
+ 
+ 
+ 
+--- Page 663 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page iii 
+Contents 
+EXECUTIVE SUMMARY .............................................................................................................................. X 
+Near-Field Modelling ..................................................................................................................................... x 
+Far-Field Modelling ....................................................................................................................................... xi 
+Key Observations ......................................................................................................................................... xi 
+1 
+INTRODUCTION ........................................................................................................................... 1 
+1.1 
+Background ................................................................................................................................... 1 
+1.2 
+Modelling Scope ............................................................................................................................ 4 
+2 
+MODELLING METHODS .............................................................................................................. 5 
+2.1 
+Near-Field Modelling ..................................................................................................................... 5 
+2.1.1 
+Overview ....................................................................................................................................... 5 
+2.1.2 
+Description of Near-Field Model: Updated Merge......................................................................... 5 
+2.1.3 
+Setup of Near-Field Model ............................................................................................................ 6 
+2.2 
+Far-Field Modelling .....................................................................................................................10 
+2.2.1 
+Overview .....................................................................................................................................10 
+2.2.2 
+Description of Far-Field Model: MUDMAP ..................................................................................10 
+2.2.3 
+Stochastic Modelling ...................................................................................................................10 
+2.2.4 
+Setup of Far-Field Model .............................................................................................................10 
+2.2.5 
+Regional Ocean Currents ............................................................................................................12 
+3 
+MODELLING RESULTS .............................................................................................................20 
+3.1 
+Near-Field Modelling ...................................................................................................................20 
+3.1.1 
+Overview .....................................................................................................................................20 
+3.1.2 
+Results – Tables and Figures .....................................................................................................21 
+3.2 
+Far-Field Modelling .....................................................................................................................39 
+3.2.1 
+Overview .....................................................................................................................................39 
+3.2.2 
+Interpretation of Percentile Dilution Contours .............................................................................39 
+3.2.3 
+General Observations .................................................................................................................40 
+3.2.4 
+Seasonal Analysis .......................................................................................................................42 
+3.2.5 
+Annualised Analysis ....................................................................................................................59 
+4 
+CONCLUSIONS ..........................................................................................................................66 
+Near-Field Modelling ...................................................................................................................................66 
+Far-Field Modelling ......................................................................................................................................66 
+Key Observations ........................................................................................................................................67 
+5 
+REFERENCES ............................................................................................................................68 
+ 
+ 
+--- Page 664 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page iv 
+Location of the proposed FPU used as the release site for the hydrotest dispersion 
+modelling assessment. .................................................................................................................................. 2 
+Summary of hydrotest discharge characteristics. ...................................................................... 7 
+Constituent of interest within the hydrotest discharges and criteria for analysis of 
+exposure. 7 
+Average temperature and salinity levels adjacent to the proposed FPU location. ..................... 8 
+Adopted ambient current conditions adjacent to the proposed FPU location. ........................... 9 
+Summary of far-field hydrotest discharge modelling assumptions. ..........................................11 
+Predicted plume characteristics at the end of the near-field mixing zone for the trunkline 
+hydrotest discharge for each season and current speed. ...........................................................................21 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the summer season. Note from Table 3.1 that 
+dilutions at the 5th, 50th and 95th percentile current speeds were 97, 90 and 81, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+21 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the transitional season. Note from Table 3.1 
+that dilutions at the 5th, 50th and 95th percentile current speeds were 97, 90 and 78, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+22 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the winter season. Note from Table 3.1 that 
+dilutions at the 5th, 50th and 95th percentile current speeds were 97, 90 and 80, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+22 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the annual period. Note from Table 3.1 that 
+dilutions at the 5th, 50th and 95th percentile current speeds were 97, 90 and 80, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+22 
+Predicted plume characteristics at the end of the near-field mixing zone for the SURF 
+hydrotest discharge for each season and current speed. ...........................................................................27 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the summer season. Note from Table 3.6 that 
+dilutions at the 5th, 50th and 95th percentile current speeds were 173, 426 and 581, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+27 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the transitional season. Note from Table 3.6 
+--- Page 665 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page v 
+that dilutions at the 5th, 50th and 95th percentile current speeds were 188, 465 and 629, 
+respectively. Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. .....................................................................................................................................28 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the winter season. Note from Table 3.6 that 
+dilutions at the 5th, 50th and 95th percentile current speeds were 178, 443 and 613, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+28 
+concentration threshold and number of dilutions for the annual period. Note from Table 3.6 that 
+dilutions at the 5th, 50th and 95th percentile current speeds were 182, 448 and 615, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+28 
+hydrotest discharge for each season and current speed. ...........................................................................33 
+concentration threshold and number of dilutions for the summer season. Note from Table 3.11 that 
+dilutions at the 5th, 50th and 95th percentile current speeds were 118, 229 and 395, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+33 
+concentration threshold and number of dilutions for the transitional season. Note from Table 3.11 
+that dilutions at the 5th, 50th and 95th percentile current speeds were 211, 496 and 629, 
+respectively. Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. .....................................................................................................................................34 
+concentration threshold and number of dilutions for the winter season. Note from Table 3.11 that 
+dilutions at the 5th, 50th and 95th percentile current speeds were 207, 482 and 641, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+34 
+concentration threshold and number of dilutions for the annual period. Note from Table 3.11 that 
+dilutions at the 5th, 50th and 95th percentile current speeds were 201, 480 and 629, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+34 
+levels. 
+40 
+location in each season for Case 1 (930 m depth discharge at 795 m3/hr flow rate). .................................43 
+location in each season for Case 3 (10 m depth discharge at 220 m3/hr flow rate). ...................................43 
+--- Page 666 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page vi 
+each season for Case 1 (930 m depth discharge at 795 m3/hr flow rate). ..................................................44 
+each season for Case 3 (10 m depth discharge at 220 m3/hr flow rate). ....................................................44 
+discharge at 795 m3/hr flow rate). ................................................................................................................45 
+discharge at 220 m3/hr flow rate). ................................................................................................................45 
+each season for Case 1 (930 m depth discharge at 795 m3/hr flow rate). ..................................................46 
+each season for Case 3 (10 m depth discharge at 220 m3/hr flow rate). ....................................................46 
+discharge location for Case 1 (930 m depth discharge at 795 m3/hr flow rate). .........................................60 
+discharge location for Case 3 (10 m depth discharge at 220 m3/hr flow rate). ...........................................60 
+dilution for Case 1 (930 m depth discharge at 795 m3/hr flow rate). ...........................................................61 
+dilution for Case 3 (10 m depth discharge at 220 m3/hr flow rate). .............................................................61 
+discharge at 795 m3/hr flow rate). ................................................................................................................61 
+at 220 m3/hr flow rate). ................................................................................................................................61 
+ 
+ 
+--- Page 667 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page vii 
+Australia. 3 
+near to the proposed FPU location. The colour key shows the current magnitude, the compass 
+direction provides the direction towards which the current is flowing, and the size of the wedge 
+gives the percentage of the record. .............................................................................................................13 
+locations available for tidal comparisons (red labelled dots). The top panel shows the full domain in 
+context with the continental land mass, while the bottom panel shows a zoomed subset near the 
+discharge locations. Higher-resolution areas are indicated by the denser mesh zones. ............................16 
+variations at ten locations in the tidal model domain for January 2005. .....................................................17 
+phases (bottom) at all stations in the HYDROMAP model domain. The red line indicates a 1:1 
+correlation between the modelled and observed data. ...............................................................................18 
+database near to the proposed FPU location. The colour key shows the current magnitude, the 
+compass direction provides the direction towards which the current is flowing, and the size of the 
+wedge gives the percentage of the record. .................................................................................................19 
+strong summer currents (930 m depth discharge at 795 m3/hr flow rate). ..................................................23 
+strong transitional currents (930 m depth discharge at 795 m3/hr flow rate). ..............................................24 
+strong winter currents (930 m depth discharge at 795 m3/hr flow rate). .....................................................25 
+strong annualised currents (930 m depth discharge at 795 m3/hr flow rate). ..............................................26 
+strong summer currents (930 m depth discharge at 220 m3/hr flow rate). ..................................................29 
+strong transitional currents (930 m depth discharge at 220 m3/hr flow rate). ..............................................30 
+strong winter currents (930 m depth discharge at 220 m3/hr flow rate). .....................................................31 
+strong annualised currents (930 m depth discharge at 220 m3/hr flow rate). ..............................................32 
+strong summer currents (10 m depth discharge at 220 m3/hr flow rate). ....................................................35 
+--- Page 668 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page viii 
+strong transitional currents (10 m depth discharge at 220 m3/hr flow rate). ................................................36 
+strong winter currents (10 m depth discharge at 220 m3/hr flow rate). .......................................................37 
+strong annualised currents (10 m depth discharge at 220 m3/hr flow rate). ................................................38 
+February 2010, for Case 1 (930 m depth discharge at 795 m3/hr flow rate). ..............................................41 
+1 (930 m depth discharge at 795 m3/hr flow rate). ......................................................................................47 
+1 (930 m depth discharge at 795 m3/hr flow rate). ......................................................................................48 
+Case 1 (930 m depth discharge at 795 m3/hr flow rate). .............................................................................49 
+Case 1 (930 m depth discharge at 795 m3/hr flow rate). .............................................................................50 
+(930 m depth discharge at 795 m3/hr flow rate). .........................................................................................51 
+(930 m depth discharge at 795 m3/hr flow rate). .........................................................................................52 
+3 (10 m depth discharge at 220 m3/hr flow rate). ........................................................................................53 
+3 (10 m depth discharge at 220 m3/hr flow rate). ........................................................................................54 
+Case 3 (10 m depth discharge at 220 m3/hr flow rate). ...............................................................................55 
+Case 3 (10 m depth discharge at 220 m3/hr flow rate). ...............................................................................56 
+(10 m depth discharge at 220 m3/hr flow rate). ...........................................................................................57 
+(10 m depth discharge at 220 m3/hr flow rate). ...........................................................................................58 
+depth discharge at 795 m3/hr flow rate).......................................................................................................62 
+depth discharge at 795 m3/hr flow rate).......................................................................................................63 
+discharge at 220 m3/hr flow rate). ................................................................................................................64 
+--- Page 669 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page ix 
+discharge at 220 m3/hr flow rate). ................................................................................................................65 
+--- Page 670 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page x 
+EXECUTIVE SUMMARY 
+RPS was commissioned by Advisian Pty Ltd (Advisian), on behalf of Woodside Energy Ltd (Woodside), to 
+undertake a marine dispersion modelling study of proposed hydrotest discharges from subsea 
+infrastructure associated with the Scarborough Project’s Floating Production Unit (FPU). 
+The Scarborough gas resource, located in Commonwealth waters approximately 375 km off the Burrup 
+Peninsula, forms part of the Greater Scarborough gas fields, comprising the Scarborough, North 
+Scarborough, Thebe and Jupiter gas fields. 
+As Operator of the Greater Scarborough gas fields, Woodside is proposing to develop the gas resource 
+through new offshore facilities. These will be connected to the mainland through an approximately 430 km 
+trunkline. 
+Once installation and hook-up of subsea infrastructure is complete, the infrastructure, including the SURF 
+(subsea, umbilical, riser, flowline) and the trunkline, will be subject to pre-commissioning integrity tests. 
+These may be conducted using hydrotest fluids, whereby the pipeline pressure will be monitored to detect 
+leaks. Fluids will then be left in place to provide corrosion protection prior to the introduction of reservoir 
+fluids, at which time they will be discharged at the offshore location (subject to regulatory requirements). 
+The principal aim of the study was to quantify the likely extents of the near-field and far-field mixing zones 
+based on the required dilution levels for biocide in the hydrotest discharge. This will indicate whether 
+concentrations of this contaminant are still likely to be above stated threshold levels at the limits of the 
+mixing zones (i.e. are not predicted to be diluted below the relevant threshold). 
+To accurately determine the dilution of the hydrotest discharge and the total potential area of influence, the 
+effect of near-field mixing needs to be considered first, followed by an investigation of the far-field mixing 
+performance. Different modelling approaches are required for calculating near-field and far-field dilutions 
+due to the differing hydrodynamic scales. 
+To assess the rate of mixing of the biocide in the hydrotest stream from the trunkline and SURF, dispersion 
+modelling was carried out for flow rates of 795 m3/hr and 220 m3/hr at discharge depths of 930 m and 10 m 
+below the water surface. 
+The potential area that may be influenced by the hydrotest discharge stream was assessed for three distinct 
+seasons: (i) summer (December to February); (ii) the transitional periods (March and September to 
+November); and (iii) winter (April to August). An annualised aggregation of outcomes was also assembled. 
+The main findings of the study are as follows: 
+Near-Field Modelling 
+• 
+The results show that due to the momentum of the discharge a turbulent mixing zone is created in the 
+immediate vicinity of the discharge point, which is 930 m (Cases 1 and 2) and 10 m (Case 3) below the 
+water surface. The surface discharges are shown to increase the extent of the turbulent mixing zone. 
+Following this initial mixing, the near neutrally-buoyant plumes are predicted to travel laterally in the water 
+column. 
+• 
+For Cases 1 and 2, the plumes are predicted to remain close to the seabed. For Case 3, the plume is 
+predicted to plunge up to 19 m below the sea surface. For Cases 2 and 3, increased ambient current 
+strengths are shown to increase the horizontal distance travelled by the plumes from the discharge point. 
+--- Page 671 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xi 
+• 
+The plume will reach a maximum horizontal distance of up to 152 m before reaching the trapping depth 
+(at which the predictions of dispersion are halted due to the plume reaching equilibrium with the ambient 
+receiving water). 
+• 
+The maximum diameter of the plume at the end of the near-field zone was predicted as 23 m. Increases 
+in current speed serve to restrict the diameter of the plume. 
+• 
+For each discharge depth, the primary factor influencing dilution of the plume is the strength of the 
+ambient current. Weak currents allow the plume to plunge further and reach the trapping depth closer to 
+the discharge point, which slows the rate of dilution. 
+• 
+For each combination of discharge flow rate and depth, the primary factor influencing dilution of the 
+plume is the strength of the ambient current. Weak currents allow the plume to plunge further and reach 
+the trapping depth closer to the discharge point, which slows the rate of dilution. 
+• 
+The average dilution levels of the plume upon reaching the trapping depth under average current speeds 
+are predicted to be 1:90 for Case 1, 1:465 for Case 2 and 1:482 for Case 3. 
+• 
+The predictions of dilution rely on the persistence of current speed and direction over time and do not 
+account for any build-up of plume concentrations due to slack currents or current reversals 
+• 
+The results for the Case 1, 2 and 3 discharges indicate that the biocide constituent of the hydrotest 
+discharge is not expected to reach the required levels of dilution in the near field mixing zone. 
+Far-Field Modelling 
+• 
+For Case 1, dilution to reach threshold concentration is achieved for biocide within an area of influence 
+extending up to 1,388 m at the 99th percentile. For Case 3, the maximum spatial extents of the relevant 
+dilution contour are up to 124 m at the 99th percentile. 
+• 
+For Case 1, the area of exposure defined by the relevant dilution contour is predicted to reach a 
+maximum of 2.95 km2 at the 99th percentile. For Case 3, the corresponding maximum area of exposure 
+is up to 0.04 km2 at the 99th percentile. 
+• 
+Maximum depths reached by the discharges are predicted as 930 m (seabed) and 12 m for Cases 1 
+and 3, respectively. 
+Key Observations 
+• 
+Due to the significant variations in magnitude of the hindcast currents between the surface and seabed, 
+where potential discharges will occur, predicted outcomes are markedly different. 
+• 
+The greater strength and variability in surface-layer currents will promote the highest levels of mixing 
+and dilution, while transport patterns at the seabed will be dictated almost solely by tidal movements. 
+• 
+Because the discharge will be initially neutrally-buoyant, it will travel laterally in the water column and 
+even a surface discharge is unlikely to resurface in the vicinity of the discharge point prior to 
+acclimation with ambient receiving water conditions. 
+• 
+Outcomes show that below-threshold biocide concentrations are achieved closer to the discharge point 
+for the surface discharge (220 m3/hr over 20 hours) than for the seabed discharge (795 m3/hr over 44 
+hours). This is partly attributable to the stronger currents at the surface, but primarily to the lower flow 
+rate and much lower discharge duration in the surface-discharge case. 
+--- Page 672 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 1 
+1 
+INTRODUCTION 
+1.1 
+Background 
+RPS was commissioned by Advisian Pty Ltd (Advisian), on behalf of Woodside Energy Ltd (Woodside), to 
+undertake a marine dispersion modelling study of proposed hydrotest discharges from subsea 
+infrastructure associated with the Scarborough Project’s Floating Production Unit (FPU). 
+The Scarborough gas resource, located in Commonwealth waters approximately 375 km off the Burrup 
+Peninsula, forms part of the Greater Scarborough gas fields, comprising the Scarborough, North 
+Scarborough, Thebe and Jupiter gas fields. 
+As Operator of the Greater Scarborough gas fields, Woodside is proposing to develop the gas resource 
+through new offshore facilities. These will be connected to the mainland through an approximately 430 km 
+trunkline. 
+Once installation and hook-up of subsea infrastructure is complete, the infrastructure, including the SURF 
+(subsea, umbilical, riser, flowline) and the trunkline, will be subject to pre-commissioning integrity tests. 
+These may be conducted using hydrotest fluids, whereby the pipeline pressure will be monitored to detect 
+leaks. Fluids will then be left in place to provide corrosion protection prior to the introduction of reservoir 
+fluids, at which time they will be discharged at the offshore location (subject to regulatory requirements). 
+The principal aim of the study was to quantify the likely extents of the near-field and far-field mixing zones 
+based on the required dilution levels for biocide in the hydrotest discharge. This will indicate whether 
+concentrations of this contaminant are still likely to be above stated threshold levels at the limits of the 
+mixing zones (i.e. are not predicted to be diluted below the relevant threshold). 
+To accurately determine the dilution of the hydrotest discharge and the total potential area of influence, the 
+effect of near-field mixing needs to be considered first, followed by an investigation of the far-field mixing 
+performance. Different modelling approaches are required for calculating near-field and far-field dilutions 
+due to the differing hydrodynamic scales. 
+To assess the rate of mixing of the biocide in the hydrotest stream from the trunkline and SURF (location 
+shown in Table 1.1), dispersion modelling was carried out for flow rates of 795 m3/hr and 220 m3/hr at 
+discharge depths of 930 m and 10 m below the water surface. 
+The potential area that may be influenced by the hydrotest discharge stream was assessed for three distinct 
+seasons: (i) summer (December to February); (ii) the transitional periods (March and September to 
+November); and (iii) winter (April to August). An annualised aggregation of outcomes was also assembled. 
+All hydrotest discharge characteristics used as input to the modelling are specified in the Model Input Form 
+for this study (Advisian, 2018). 
+ 
+ 
+--- Page 673 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 2 
+Location of the proposed FPU used as the release site for the hydrotest dispersion 
+modelling assessment. 
+Release Site 
+Latitude (°S) 
+Longitude (°E) 
+Water Depth (m) 
+FPU 
+19° 53' 54.715" 
+113° 14' 19.561" 
+930 
+ 
+--- Page 674 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 3 
+ 
+Location of the proposed Scarborough pipeline and FPU on the North West Shelf of Australia.
+--- Page 675 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 4 
+1.2 
+Modelling Scope 
+The physical mixing of the hydrotest plume was first investigated for the near-field mixing zone. The limits 
+of the near-field mixing zone are defined by the area where the levels of mixing and dilution are controlled 
+by the plume’s initial jet momentum and the buoyancy flux, resulting from density differences between the 
+plume and the receiving water. When the plume encounters a boundary such as the water surface, near-
+field mixing is complete. At this point, the plume is considered to enter the far-field mixing zone. 
+The scope of the modelling included the following components: 
+• 
+Collation of a suitable three-dimensional, spatially-varying current data set surrounding the FPU 
+location for a ten-year (2006-2015) hindcast period. The current data set included the combined 
+influence of drift and tidal currents and was suitably long as to be indicative of interannual variability in 
+ocean currents. The current data set was validated against metocean data collected in the 
+Scarborough Project area. 
+• 
+Derivation of statistical distributions for the current speed and directions for use in the near-field 
+modelling. Analyses included percentile distributions and development of current roses. This analysis 
+was important to ensure that current data samples applied in the dispersion model were statistically 
+representative. 
+• 
+Collation of seasonally-varying vertical water density profiles at the FPU location for use as input to 
+the dispersion models. 
+• 
+Near-field modelling conducted for each unique discharge to assess the initial mixing of the discharge 
+due to turbulence and subsequent entrainment of ambient water. This modelling was conducted at 
+high spatial and temporal resolution (scales of metres and seconds, respectively). 
+• 
+Outcomes from the near-field modelling included estimates of the width, shape and orientation of the 
+plumes, and resulting contaminant concentrations and dilutions, for each discharge at a range of 
+incident current speeds. 
+• 
+Establishment of a far-field dispersion model to repeatedly assess discharge scenarios under different 
+sample conditions, with each sample represented by a unique time-sequence of current flow, chosen 
+at random from the time series of current data. 
+• 
+Analysis of the results of all simulations to quantify, by return frequency, the potential extent and shape 
+of the mixing zone. 
+--- Page 676 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 5 
+2 
+MODELLING METHODS 
+2.1 
+Near-Field Modelling 
+2.1.1 Overview 
+Numerical modelling was applied to quantify the area of influence of hydrotest water discharges, in terms 
+of the distribution of the maximum contaminant concentrations that might occur with distance from the 
+source given defined discharge configurations, source concentrations, and the distribution of the metocean 
+conditions affecting the discharge location. 
+The dispersion of the hydrotest discharge will depend, initially, on the geometry and hydrodynamics of the 
+discharges themselves, where the induced momentum and buoyancy effects dominate over background 
+processes. This region is generally referred to as the near-field zone and is characterised by variations over 
+short time and space scales. As the discharges mix with the ambient waters, the momentum and buoyancy 
+signatures are eroded, and the background – or ambient – processes become dominant. 
+The shape and orientation of the discharged water plumes, and hence the distribution and dilution rate of 
+the plume, will vary significantly with natural variation in prevailing water currents. Therefore, to best 
+calculate the likely outcomes of the discharges, it is necessary to simulate discharge under a statistically 
+representative range of current speeds representative of the FPU location. 
+2.1.2 Description of Near-Field Model: Updated Merge 
+The near-field mixing and dispersion of the water discharge was simulated using the Updated Merge (UM3) 
+flow model. The UM3 model is a three-dimensional Lagrangian steady-state plume trajectory model 
+designed for simulating single and multiple-port submerged discharges in a range of configurations, 
+available within the Visual Plumes modelling package provided by the United States Environmental 
+Protection Agency (Frick et al., 2003). The UM3 model was selected because it has been extensively tested 
+for various discharges and found to predict observed dilutions more accurately (Roberts & Tian, 2004) than 
+other near-field models (i.e. RSB and CORMIX). 
+In the UM3 model, the equations for conservation of mass, momentum, and energy are solved at each time 
+step, giving the dilution along the plume trajectory. To determine the change of each term, UM3 follows the 
+shear (or Taylor) entrainment hypothesis and the projected-area-entrainment (PAE) hypothesis, which 
+quantifies forced entrainment in the presence of a background ocean current. The flows begin as round 
+buoyant jets and can merge to a plane buoyant jet (Carvalho et al., 2002). Model output consists of plume 
+characteristics including centreline dilution, rise-rate, width, centreline height and plume diameter. Dilution 
+is reported as the “effective dilution”, the ratio of the initial concentration to the concentration of the plume 
+at a given point, following Baumgartner et al. (1994). 
+The near-field zone ends where the discharged plume reaches a physical boundary or assumes the same 
+density as the ambient water. 
+the idealised representation of the discharge phases. 
+ 
+ 
+--- Page 677 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 6 
+ 
+Conceptual diagram showing the general behaviour of negatively buoyant discharge. 
+ 
+2.1.3 Setup of Near-Field Model 
+2.1.3.1 Discharge Characteristics 
+The hydrotest discharge characteristics for cases 1 to 3 are summarised in Table 2.1. 
+Cases 1 and 2 were assumed to occur at a depth of 930 m below mean sea level (BMSL). The flow was 
+assumed to occur through a single outlet of 0.1 m diameter at rates of 795 m3/d and 220 m3/d, respectively, 
+and have a salinity of 35 parts per thousand (ppt) and temperature equivalent to ambient seabed conditions. 
+Case 3 was assumed to occur at a depth of 10 m below mean sea level (BMSL). The flow was assumed to 
+occur through a single outlet of 0.1 m diameter at a rate of 220 m3/d, and have a salinity of 35 parts per 
+thousand (ppt) and temperature equivalent to ambient near-surface conditions. 
+The volume of hydrotest water for Case 1 was assumed as 232,800 m3 while the volume for Cases 2 and 
+3 was assumed as 6,360 m3, representing the full volumes of the trunkline and SURF equipment, 
+respectively. Based on the engineering definitions available at the time of commissioning the dispersion 
+modelling study, it is anticipated that the dewatering of the pipeline will take approximately 244 hours (Case 
+1) and 20 hours (Cases 2 and 3), based on average flow rates of 795 m3/hr and 220 m3/hr. 
+Concentrations of the constituent of interest (biocide) within the discharges are described in Table 2.2, 
+along with the required dilution factor to reach the defined threshold concentration (Advisian, 2018). 
+ 
+ 
+--- Page 678 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 7 
+Summary of hydrotest discharge characteristics. 
+Parameter 
+Trunkline Hydrotest 
+Discharge 
+SURF Hydrotest 
+Discharge 1 
+SURF Hydrotest 
+Discharge 2 
+Flow rate (m3/d) 
+795 
+220 
+Discharge volume (m3) 
+232,800 
+6,360 
+Discharge duration (hours) 
+244 
+20 
+Outlet pipe internal 
+diameter (m) [in] 
+0.1 [4] 
+Outlet pipe orientation 
+Horizontal 
+Vertical (upwards) 
+Vertical (downwards) 
+Depth of pipe below sea 
+surface (m) 
+930 
+10 
+Discharge salinity (ppt) 
+35 
+Discharge temperature (°C) 
+Ambient (seabed) 
+Ambient (near-surface) 
+ 
+Constituent of interest within the hydrotest discharges and criteria for analysis of 
+exposure. 
+Constituent 
+Source Concentration 
+(ppm) 
+Threshold Concentration 
+(ppm) 
+Required Dilution Factor 
+Biocide 
+550 
+1 
+550 
+ 
+2.1.3.2 Ambient Environmental Conditions 
+Inputs of ambient environmental conditions to the UM3 model included a vertical profile of temperature and 
+salinity, along with constant current speeds and general direction. The temperature and salinity profiles are 
+required to accurately account for the buoyancy of the diluting plume, while the current speeds control the 
+intensity of initial mixing and the deflection of the hydrotest plume. These inputs are described in the 
+following sections. 
+2.1.3.2.1 Ambient Temperature and Salinity 
+Temperature and salinity data applied to the near-field modelling was sourced from the World Ocean Atlas 
+2013 (WOA13) database produced by the National Oceanographic Data Centre (National Oceanic and 
+Atmospheric Administration, NOAA) and its co-located World Data Center for Oceanography (Levitus et 
+al., 2013). 
+930 m. This data can be considered representative of seasonal conditions at the FPU location. 
+--- Page 679 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 8 
+The seasonal temperature profiles exhibit a reasonably consistent reduction in temperature with increasing 
+depth. Salinity levels are generally more consistent and exhibit a vertically well-mixed water body (34.6-
+35.5 practical salinity unit, PSU), irrespective of season or depth. 
+ 
+Average temperature and salinity levels adjacent to the proposed FPU location. 
+Season 
+Depth (m) 
+Temperature (°C) 
+Salinity (PSU) 
+Summer 
+0 
+27.8 
+34.7 
+20 
+27.3 
+34.8 
+50 
+26.2 
+34.8 
+200 
+18.4 
+35.4 
+500 
+8.7 
+34.7 
+1,000 
+5.1 
+34.6 
+Transitional 
+0 
+26.0 
+34.7 
+20 
+25.7 
+34.7 
+50 
+25.1 
+34.7 
+200 
+18.6 
+35.5 
+500 
+8.6 
+34.6 
+1,000 
+5.1 
+34.6 
+Winter 
+0 
+26.4 
+34.7 
+20 
+26.3 
+34.7 
+50 
+26.2 
+34.7 
+200 
+19.0 
+35.4 
+500 
+8.9 
+34.6 
+1,000 
+5.1 
+34.6 
+Annualised 
+0 
+26.6 
+34.7 
+20 
+26.3 
+34.7 
+50 
+25.8 
+34.7 
+200 
+18.7 
+35.4 
+500 
+8.7 
+34.6 
+1,000 
+5.1 
+34.6 
+ 
+2.1.3.2.2 Ambient Current 
+Ocean current data was sourced from a 10-year hindcast data set of combined large-scale ocean (BRAN) 
+and tidal currents. The data was statistically analysed to determine the 5th, 50th and 95th percentile current 
+speeds. These statistical current speeds can be considered representative of seasonal conditions at the 
+FPU location. 
+near-field model as forcing for each discharge case: 
+--- Page 680 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 9 
+• 
+5th percentile current speed: weak currents, low dilution and slow advection. 
+• 
+50th percentile (median) current speed: average currents, moderate dilution and advection. 
+• 
+95th percentile current speed: strong currents, high dilution and rapid advection to nearby areas. 
+The 5th, 50th and 95th percentile values are referenced as weak, medium and strong current speeds, 
+respectively. 
+ 
+Adopted ambient current conditions adjacent to the proposed FPU location. 
+Season 
+Depth (m) 
+5th Percentile 
+(Weak) Current 
+Speed (m/s) 
+50th Percentile 
+(Medium) Current 
+Speed (m/s) 
+95th Percentile 
+(Strong) Current 
+Speed (m/s) 
+Summer 
+2.5 
+0.041 
+0.158 
+0.326 
+22.7 
+0.049 
+0.154 
+0.312 
+56.7 
+0.044 
+0.138 
+0.267 
+205.2 
+0.035 
+0.120 
+0.237 
+545.5 
+0.032 
+0.105 
+0.221 
+995.5 
+0.013 
+0.050 
+0.106 
+Transitional 
+2.5 
+0.045 
+0.177 
+0.375 
+22.7 
+0.045 
+0.173 
+0.369 
+56.7 
+0.043 
+0.157 
+0.322 
+205.2 
+0.043 
+0.140 
+0.287 
+545.5 
+0.032 
+0.118 
+0.282 
+995.5 
+0.016 
+0.056 
+0.116 
+Winter 
+2.5 
+0.044 
+0.172 
+0.395 
+22.7 
+0.043 
+0.166 
+0.375 
+56.7 
+0.039 
+0.156 
+0.341 
+205.2 
+0.036 
+0.142 
+0.307 
+545.5 
+0.035 
+0.116 
+0.278 
+995.5 
+0.013 
+0.052 
+0.105 
+Annualised 
+2.5 
+0.043 
+0.170 
+0.374 
+22.7 
+0.045 
+0.164 
+0.361 
+56.7 
+0.042 
+0.151 
+0.320 
+205.2 
+0.038 
+0.135 
+0.285 
+545.5 
+0.033 
+0.114 
+0.267 
+995.5 
+0.014 
+0.053 
+0.109 
+ 
+ 
+--- Page 681 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 10 
+2.2 
+Far-Field Modelling 
+2.2.1 Overview 
+The far-field modelling expands on the near-field work by allowing the time-varying nature of currents to be 
+included, and the potential for recirculation of the plume back to the discharge location to be assessed. In 
+this case, concentrations near the discharge point can be increased due to the discharge plume mixing with 
+the remnant plume from an earlier time. This may be a potential source of episodic increases in pollutant 
+concentrations in the receiving waters. 
+2.2.2 Description of Far-Field Model: MUDMAP 
+The mixing and dispersion of the discharges was predicted using the three-dimensional discharge and 
+plume behaviour model, MUDMAP (Koh & Chang, 1973; Khondaker, 2000). 
+The far-field calculation (passive dispersion stage) employs a particle-based, random walk procedure. Any 
+chemicals/constituents within the discharge stream are represented by a sample of Lagrangian particles. 
+These particles are moved in three dimensions over each subsequent time step according to the prevailing 
+local current data as well as horizontal and vertical mixing coefficients. 
+MUDMAP treats the Lagrangian particles as conservative tracers (i.e. they are not removed over time to 
+account for chemical interactions, decay or precipitation). Predicted concentrations will therefore be 
+conservative overestimates where these processes actually do occur. Each particle represents a proportion 
+of the discharge, by mass, and particles are released at a given rate to represent the rate of the discharge 
+(mass per unit time). Concentrations of constituents are predicted over time by counting the number of 
+particles that occur within a given depth level and grid square and converting this value to mass per unit 
+volume. 
+The system has been extensively validated and applied for discharge operations in Australian waters (e.g. 
+Burns et al., 1999; King & McAllister, 1997, 1998). 
+2.2.3 Stochastic Modelling 
+A stochastic modelling procedure was applied in the far-field modelling to sample a representative set of 
+conditions that could affect the distribution of constituents. This approach involves multiple (25) simulations 
+of a given discharge scenario and season, with each simulation being carried out under a randomly-
+selected period of currents. This methodology ensures that the calculated movement and fate of each 
+discharge is representative of the range of prevailing currents at the discharge location. Once the stochastic 
+modelling is complete, all simulations are statistically analysed to develop the distribution of outcomes 
+based on time and event. 
+2.2.4 Setup of Far-Field Model 
+2.2.4.1 Discharge Characteristics 
+The MUDMAP model simulated the discharge into a time-varying current field with the initial dilution set by 
+the near-field results described in Section 2.1. 
+Two hydrotest discharge scenarios were modelled as a continuous discharge using 25 simulations for each 
+season. Once the simulations were complete, they were reported on a seasonal basis: (i) summer 
+--- Page 682 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 11 
+(December to February); (ii) transitional (March and September to November) and (iii) winter (April to 
+August). The hydrotest discharge characteristics for the selected cases (Trunkline and SURF 2) are 
+summarised in Table 2.5. These cases were chosen to cover the full range of proposed discharge flow 
+rates and depths. 
+ 
+Summary of far-field hydrotest discharge modelling assumptions. 
+Parameter 
+Trunkline Hydrotest Discharge 
+SURF Hydrotest Discharge 2 
+Hindcast modelling period 
+2006-2015 
+Seasons 
+Summer (December to February) 
+Transitional (March and September to November) 
+Winter (April to August) 
+Annual 
+Flow rate (m3/d) 
+795 
+220 
+Discharge volume (m3) 
+232,800 
+6,360 
+Discharge duration (hours) 
+244 
+20 
+Discharge depth (m) 
+930 
+10 
+Discharge salinity (ppt) 
+35 
+Discharge temperature (°C) 
+Ambient (seabed) 
+Ambient (near-surface) 
+Number of simulations 
+75 (25 per season) 
+Simulated discharge type 
+One-off 
+Simulated discharge period (days) 
+Discharge duration 
+ 
+2.2.4.2 Mixing Parameters 
+The horizontal and vertical dispersion coefficients represent the mixing and diffusion caused by turbulence, 
+both of which are sub-grid-scale processes. Both coefficients are expressed in units of rate of area change 
+per second (m2/s). Increasing the horizontal dispersion coefficient will increase the horizontal spread of the 
+discharge plume and decrease the centreline concentrations faster. Increasing the vertical dispersion 
+coefficient spreads the discharge across the vertical layers (or depths) faster. 
+Spatially constant, conservative dispersion coefficients of 0.15 m2/s and 0.00005 m2/s were used to control 
+the spreading of the hydrotest plume in the horizontal and vertical directions, respectively. Each of the 
+mixing parameters was selected following extensive sensitivity testing to recreate the plume characteristics 
+predicted by the near-field modelling. It would be expected that the in-situ mixing dynamics would be greater 
+under average and high energy conditions by a factor of 10 (King & McAllister, 1997, 1998) and thus the 
+far-field model results are designed to produce a worst-case result for concentration extents. 
+--- Page 683 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 12 
+MUDMAP uses a three-dimensional grid to represent the geographic region under study (water depth and 
+bathymetric profiles). Due to the rapid mixing and small-scale effect of the effluent discharge, it was 
+necessary to use a fine grid with a resolution of 5 m x 5 m to track the movement and fate of the discharge 
+plume. The extent of the grid region measured approximately 5 km (longitude or x-axis) by 5 km (latitude 
+or y-axis), which was subdivided horizontally into 1,000 x 1,000 cells. The vertical resolution was set to 1 m. 
+2.2.5 Regional Ocean Currents 
+2.2.5.1 Background 
+The area of interest for this study is typified by strong tidal flows over the shallower regions, particularly 
+along the inshore region of the North West Shelf and among the island groups stretching from the Dampier 
+Archipelago to the North West Cape. However, the offshore regions with water depths exceeding 100-
+200 m experience significant large-scale drift currents. These drift currents can be relatively strong (1-2 
+knots) and complex, manifesting as a series of eddies, meandering currents and connecting flows. These 
+offshore drift currents also tend to persist longer (days to weeks) than tidal current flows (hours between 
+reversals) and thus will have greater influence upon the net trajectory of slicks over time scales exceeding 
+a few hours. 
+Wind shear on the water surface also generates local-scale currents that can persist for extended periods 
+(hours to days) and result in long trajectories. Hence, the current-induced transport of pollutants can be 
+variably affected by combinations of tidal, wind-induced and density-induced drift currents. Depending on 
+their local influence, it is critical to consider all these potential advective mechanisms to rigorously 
+understand patterns of potential transport from a given discharge location. 
+To appropriately allow for temporal and spatial variation in the current field, dispersion modelling requires 
+the current speed and direction over a spatial grid covering the potential migration of pollutants. As 
+measured current data is not available for simultaneous periods over a network of locations covering the 
+wide area of this study, the analysis relied upon hindcasts of the circulation generated by numerical 
+modelling. Estimates of the net currents were derived by combining predictions of the drift currents, 
+available from mesoscale ocean models, with estimates of the tidal currents generated by an RPS model 
+set up for the study area. 
+2.2.5.2 Mesoscale Circulation Model 
+Representation of the drift currents that affect the area were available from the output of the BRAN (Bluelink 
+ReANalysis; Oke et al., 2008, 2009; Schiller et al., 2008) ocean model, which is sponsored by the Australian 
+Government through the Commonwealth Bureau of Meteorology (BoM), Royal Australian Navy, and 
+Commonwealth Scientific and Industrial Research Organisation (CSIRO). BRAN is a data-assimilative, 
+three-dimensional ocean model that has been run as a hindcast for many periods and is now used for 
+ocean forecasting (Schiller et al., 2008). 
+The BRAN predictions for drift currents are produced at a horizontal spatial resolution of approximately 0.1° 
+over the region, at a frequency of once per day, averaged over the 24-hour period. Hence, the BRAN model 
+data provides estimates of mesoscale circulation with horizontal resolution suitable to resolve eddies of a 
+few tens of kilometres’ diameter, as well as connecting stream currents of similar spatial scale. Drift currents 
+that are represented over the inner shelf waters in the BRAN data are principally attributable to wind induced 
+drift. 
+--- Page 684 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 13 
+There are several versions of the BRAN database available. The latest BRAN simulation spans the period 
+of January 1994 to August 2016. From this database, time series of current speed and direction were 
+extracted for all points in the model domain for the years 2006-2015 (inclusive). The data was assumed to 
+be a suitably representative sample of the current conditions over the study area for future years. 
+to the FPU location. Note that the convention for defining current direction is the direction towards which 
+the current flows. 
+The data shows that current speeds and directions vary between seasons. In general, during transitional 
+months (March and September to November) currents have the strongest average speed (0.22 m/s with a 
+maximum of 0.56 m/s) and tend to flow south-east. During winter (April to August), current flow conditions 
+are more variable, with lower average speed (0.21 m/s with a maximum of 0.53 m/s). During summer 
+(December to February), the current flow occurs in a predominantly south/south-westerly direction with the 
+lowest average speed (0.20 m/s with a maximum of 0.46 m/s). 
+ 
+ 
+Seasonal current distribution (2006-2015, inclusive) derived from the BRAN database 
+near to the proposed FPU location. The colour key shows the current magnitude, the 
+compass direction provides the direction towards which the current is flowing, and the 
+size of the wedge gives the percentage of the record. 
+ 
+2.2.5.3 Tidal Circulation Model 
+As the BRAN model does not include tidal forcing, and because the data is only available at a daily 
+frequency, a tidal model was developed for the study region using RPS’ three-dimensional hydrodynamic 
+model, HYDROMAP. 
+The model formulations and output (current speed, direction and sea level) of this model have been 
+validated through field measurements around the world for more than 25 years (Isaji & Spaulding, 1984, 
+1986; Isaji et al., 2001; Zigic et al., 2003). HYDROMAP current data has also been widely used as input to 
+--- Page 685 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 14 
+forecasts and hindcasts of oil spill migrations in Australian waters. This modelling system forms part of the 
+National Marine Oil Spill Contingency Plan for the Australian Maritime Safety Authority (AMSA, 2002). 
+HYDROMAP simulates the flow of ocean currents within a model region due to forcing by astronomical 
+tides, wind stress and bottom friction. The model employs a sophisticated dynamically nested-gridding 
+strategy, supporting up to six levels of spatial resolution within a single domain. This allows for higher 
+resolution of currents within areas of greater bathymetric and coastline complexity, or of particular interest 
+to a study. 
+The numerical solution methodology of HYDROMAP follows that of Davies (1977a, 1977b) with further 
+developments for model efficiency by Owen (1980) and Gordon (1982). A more detailed presentation of 
+the model can be found in Isaji & Spaulding (1984). 
+A HYDROMAP model was established over a domain that extended approximately 3,300 km east-west by 
+3,100 km north-south over the eastern Indian Ocean. The grid extends beyond Eucla in the south and 
+beyond Bathurst Island in the north (Figure 2.3). 
+Four layers of sub-gridding were applied to provide variable resolution throughout the domain. The 
+resolution at the primary level was 15 km. The finer levels were defined by subdividing these cells into 4, 
+16 and 64 cells, resulting in resolutions of 7.5 km, 3.75 km and 1.88 km. The finer grids were allocated in 
+a step-wise fashion to areas where higher resolution of circulation patterns was required to resolve flows 
+through channels, around shorelines or over more complex bathymetry. Approximately 98,600 cells were 
+used to define the region. 
+Bathymetric data used to define the three-dimensional shape of the study domain was extracted from the 
+CMAP electronic chart database and supplemented where necessary with manual digitisation of chart data 
+supplied by the Australian Hydrographic Office. Depths in the domain ranged from shallow intertidal areas 
+through to approximately 7,200 m. 
+Ocean boundary data for the HYDROMAP model was obtained from the TOPEX/Poseidon global tidal 
+database (TPXO7.2) of satellite-measured altimetry data, which provided estimates of tidal amplitudes and 
+phases for the eight dominant tidal constituents (designated as K2, S2, M2, N2, K1, P1, O1 and Q1) at a 
+horizontal scale of approximately 0.25°. Using the tidal data, sea surface heights are firstly calculated along 
+the open boundaries at each time step in the model. 
+The TOPEX/Poseidon satellite data is produced, and quality controlled by the US National Atmospheric 
+and Space Agency (NASA). The satellites, equipped with two highly accurate altimeters capable of taking 
+sea level measurements accurate to less than ±5 cm, measured oceanic surface elevations (and the 
+resultant tides) for over 13 years (1992-2005). In total, these satellites carried out more than 62,000 orbits 
+of the planet. The TOPEX/Poseidon tidal data has been widely used amongst the oceanographic 
+community, being the subject of more than 2,100 research publications (e.g. Andersen, 1995; Ludicone et 
+al., 1998; Matsumoto et al., 2000; Kostianoy et al., 2003; Yaremchuk & Tangdong, 2004; Qiu & Chen, 
+2010). As such, the TOPEX/Poseidon tidal data is considered suitably accurate for this study. 
+For the purpose of verification of the tidal predictions, the model output was compared against independent 
+predictions of tides using the XTide database (Flater, 1998). The XTide database contains harmonic tidal 
+constituents derived from measured water level data at locations around the world. Of more than 40 tidal 
+stations within the HYDROMAP model domain, ten were used for comparison. 
+Water level time series for these locations are shown in Figure 2.4 for a one-month period (January 2005). 
+All comparisons show that the model produces a very good match to the known tidal behaviour for a wide 
+--- Page 686 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 15 
+range of tidal amplitudes and clearly represents the varying diurnal and semi-diurnal nature of the tidal 
+signal. 
+The model skill was further evaluated through a comparison of the predicted and observed tidal 
+constituents, derived from an analysis of model-predicted time-series at each location. A scatter plot of the 
+observed and modelled amplitude (top) and phase (bottom) of the five dominant tidal constituents (S2, M2, 
+N2, K1 and O1) is presented in Figure 2.5. The red line on each plot shows the 1:1 line, which would indicate 
+a perfect match between the modelled and observed data. Note that the data is generally closely aligned 
+to the 1:1 line demonstrating the high quality of the model performance. 
+closest to the FPU location. Note that the convention for defining current direction is the direction towards 
+which the current flows. 
+The current data indicates cyclical tidal flow directions along a northeast-southwest axis, with maximum 
+speeds of around 0.09 m/s. 
+ 
+ 
+--- Page 687 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 16 
+ 
+Hydrodynamic model grid (grey wire mesh) used to generate the tidal currents, 
+showing locations available for tidal comparisons (red labelled dots). The top panel 
+shows the full domain in context with the continental land mass, while the bottom panel 
+shows a zoomed subset near the discharge locations. Higher-resolution areas are 
+indicated by the denser mesh zones. 
+ 
+ 
+--- Page 688 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 17 
+ 
+Comparisons between the predicted (blue line) and observed (red line) surface 
+elevation variations at ten locations in the tidal model domain for January 2005. 
+ 
+--- Page 689 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 18 
+ 
+Comparisons between modelled and observed tidal constituent amplitudes (top) and 
+phases (bottom) at all stations in the HYDROMAP model domain. The red line indicates 
+a 1:1 correlation between the modelled and observed data. 
+ 
+ 
+--- Page 690 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 19 
+ 
+Seasonal current distribution (2006-2015, inclusive) derived from the HYDROMAP 
+database near to the proposed FPU location. The colour key shows the current 
+magnitude, the compass direction provides the direction towards which the current is 
+flowing, and the size of the wedge gives the percentage of the record. 
+ 
+--- Page 691 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 20 
+3 
+MODELLING RESULTS 
+3.1 
+Near-Field Modelling 
+3.1.1 Overview 
+In the following sections, information for each of the modelled discharge cases is presented first in a table 
+summarising the predicted plume characteristics in the near-field mixing zone under varying current speeds, 
+and then in further tables summarising the concentrations of biocide at the end of the near-field mixing zone, 
+the concentration threshold, and the amount of dilution for each season and for the annual period. Any dilution 
+rates indicated in red show that suitable dilution is not achieved during the near-field stage for at least one 
+current-speed case. 
+dilution and temperature of the plume under varying discharge rates (795 m3/hr and 220 m3/hr), depths (930 m 
+and 10 m), seasonal conditions (summer, transitional, winter and annual) and current speeds (weak, medium 
+and strong). The figures show the predicted horizontal distances travelled by the plume before the trapping 
+depth is reached (i.e. before the plume becomes neutrally buoyant). 
+The results show that due to the momentum of the discharge a turbulent mixing zone is created in the 
+immediate vicinity of the discharge point, which is 930 m (Cases 1 and 2) and 10 m (Case 3) below the water 
+surface. The surface discharges are shown to increase the extent of the turbulent mixing zone. Following this 
+initial mixing, the near neutrally-buoyant plumes are predicted to travel laterally in the water column. For Cases 
+1 and 2, the plumes are predicted to remain close to the seabed. For Case 3, the plume is predicted to plunge 
+up to 19 m below the sea surface depending on season. For Cases 2 and 3, increased ambient current 
+strengths are shown to increase the horizontal distance travelled by the plumes from the discharge point. 
+rates, depths, seasonal conditions and current speeds. The plume will reach a maximum horizontal distance 
+of between 7 m and 152 m before reaching the trapping depth. 
+The diameter of the plume at the end of the near-field zone ranged from 10 m to 23 m. Increases in current 
+speed serve to restrict the diameter of the plume. 
+For most combinations of season, flow rate and discharge depth, the primary factor influencing dilution of the 
+plume is the strength of the ambient current. Weak currents allow the plume to plunge further and reach the 
+trapping depth closer to the discharge point, which slows the rate of dilution (Table 3.1, Table 3.6 and Table 
+3.11). The average dilution levels of the plume upon reaching the trapping depth under medium and strong 
+currents are predicted to be 1:90 and 1:81 for Case 1, 1:465 and 1:629 for Case 2, and 1:482 and 1:641 for 
+Case 3, respectively. Note that predictions of dilution rely on the persistence of current speed and direction 
+over time and do not account for any build-up of plume concentrations due to slack currents or current 
+reversals. 
+The results for the Case 1 (Section 3.1.2.1; Table 3.2 to Table 3.5), Case 2 (Section 3.1.2.2; Table 3.7 to 
+constituent of the hydrotest discharge is not expected to reach the required levels of dilution in the near-field 
+mixing zone. 
+--- Page 692 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 21 
+3.1.2 Results – Tables and Figures 
+3.1.2.1 Discharge Case 1: Trunkline Hydrotest Discharge at 930 m Depth 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the 
+trunkline hydrotest discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+10.0 [925.0] 
+5.74 
+0.00 
+52 
+97 
+23.8 
+Medium (0.16) 
+10.0 [925.0] 
+5.74 
+0.00 
+52 
+90 
+21.1 
+Strong (0.33) 
+10.0 [925.0] 
+5.74 
+0.00 
+55 
+81 
+18.1 
+Transitional 
+Weak (0.05) 
+10.0 [925.0] 
+5.71 
+0.00 
+52 
+97 
+23.7 
+Medium (0.18) 
+10.0 [925.0] 
+5.71 
+0.00 
+53 
+90 
+21.0 
+Strong (0.38) 
+10.0 [925.0] 
+5.71 
+0.00 
+54 
+78 
+17.2 
+Winter 
+Weak (0.04) 
+10.0 [925.0] 
+5.76 
+0.00 
+52 
+97 
+23.8 
+Medium (0.17) 
+10.0 [925.0] 
+5.76 
+0.00 
+53 
+90 
+21.1 
+Strong (0.40) 
+10.0 [925.0] 
+5.76 
+0.00 
+54 
+80 
+17.6 
+Annual 
+Weak (0.04) 
+10.0 [925.0] 
+5.73 
+0.00 
+52 
+97 
+23.8 
+Medium (0.17) 
+10.0 [925.0] 
+5.73 
+0.00 
+53 
+90 
+21.0 
+Strong (0.37) 
+10.0 [925.0] 
+5.73 
+0.00 
+55 
+80 
+17.6 
+ 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the summer season. Note from 
+and 81, respectively. Dilution rates highlighted in red indicate that suitable dilution is 
+not achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+97x Dilution 
+90x Dilution 
+81x Dilution 
+Biocide 
+550 
+5.7 
+6.1 
+6.8 
+1 
+550 
+ 
+ 
+--- Page 693 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 22 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the transitional season. Note from 
+and 78, respectively. Dilution rates highlighted in red indicate that suitable dilution is 
+not achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+97x Dilution 
+90x Dilution 
+78x Dilution 
+Biocide 
+550 
+5.7 
+6.1 
+7.1 
+1 
+550 
+ 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the winter season. Note from Table 
+3.1 that dilutions at the 5th, 50th and 95th percentile current speeds were 97, 90 and 80, 
+respectively. Dilution rates highlighted in red indicate that suitable dilution is not 
+achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+97x Dilution 
+90x Dilution 
+80x Dilution 
+Biocide 
+550 
+5.7 
+6.1 
+6.9 
+1 
+550 
+ 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the annual period. Note from Table 
+3.1 that dilutions at the 5th, 50th and 95th percentile current speeds were 97, 90 and 80, 
+respectively. Dilution rates highlighted in red indicate that suitable dilution is not 
+achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+97x Dilution 
+90x Dilution 
+80x Dilution 
+Biocide 
+550 
+5.7 
+6.1 
+6.9 
+1 
+550 
+ 
+--- Page 694 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 23 
+ 
+ 
+Near-field average dilution and temperature results for constant weak, medium and strong summer currents (930 m depth discharge at 795 m3/hr flow rate). 
+ 
+--- Page 695 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 24 
+ 
+ 
+Near-field average dilution and temperature results for constant weak, medium and strong transitional currents (930 m depth discharge at 795 m3/hr flow rate). 
+ 
+--- Page 696 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 25 
+ 
+ 
+Near-field average dilution and temperature results for constant weak, medium and strong winter currents (930 m depth discharge at 795 m3/hr flow rate). 
+ 
+--- Page 697 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 26 
+ 
+ 
+Near-field average dilution and temperature results for constant weak, medium and strong annualised currents (930 m depth discharge at 795 m3/hr flow rate). 
+ 
+--- Page 698 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 27 
+3.1.2.2 Discharge Case 2: SURF Hydrotest Discharge at 930 m Depth 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the SURF 
+hydrotest discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+16.4 [910.9] 
+6.11 
+0.00 
+85 
+173 
+9.6 
+Medium (0.16) 
+22.9 [914.2] 
+6.10 
+0.00 
+119 
+426 
+35.8 
+Strong (0.33) 
+18.9 [914.2] 
+6.01 
+0.00 
+151 
+581 
+74.7 
+Transitional 
+Weak (0.05) 
+17.6 [910.3] 
+6.07 
+0.00 
+89 
+188 
+11.6 
+Medium (0.18) 
+22.8 [910.8] 
+6.04 
+0.00 
+127 
+465 
+41.9 
+Strong (0.38) 
+18.4 [914.7] 
+5.95 
+0.00 
+163 
+629 
+89.4 
+Winter 
+Weak (0.04) 
+16.8 [910.5] 
+6.11 
+0.00 
+87 
+178 
+10.2 
+Medium (0.17) 
+22.8 [910.4] 
+6.10 
+0.00 
+122 
+443 
+38.7 
+Strong (0.40) 
+18.8 [914.5] 
+6.01 
+0.00 
+159 
+613 
+83.0 
+Annual 
+Weak (0.04) 
+17.1 [910.9] 
+6.09 
+0.00 
+88 
+182 
+10.6 
+Medium (0.17) 
+22.9 [910.6] 
+6.07 
+0.00 
+123 
+448 
+39.2 
+Strong (0.37) 
+18.7 [914.6] 
+5.98 
+0.00 
+159 
+615 
+83.7 
+ 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the summer season. Note from 
+and 581, respectively. Dilution rates highlighted in red indicate that suitable dilution is 
+not achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+173x Dilution 
+426x Dilution 
+581x Dilution 
+Biocide 
+550 
+3.2 
+1.3 
+0.9 
+1 
+550 
+ 
+ 
+--- Page 699 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 28 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the transitional season. Note from 
+and 629, respectively. Dilution rates highlighted in red indicate that suitable dilution is 
+not achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+188x Dilution 
+465x Dilution 
+629x Dilution 
+Biocide 
+550 
+2.9 
+1.2 
+0.9 
+1 
+550 
+ 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the winter season. Note from Table 
+3.6 that dilutions at the 5th, 50th and 95th percentile current speeds were 178, 443 and 
+613, respectively. Dilution rates highlighted in red indicate that suitable dilution is not 
+achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+178x Dilution 
+443x Dilution 
+613x Dilution 
+Biocide 
+550 
+3.1 
+1.2 
+0.9 
+1 
+550 
+ 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the annual period. Note from Table 
+3.6 that dilutions at the 5th, 50th and 95th percentile current speeds were 182, 448 and 
+615, respectively. Dilution rates highlighted in red indicate that suitable dilution is not 
+achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+182x Dilution 
+448x Dilution 
+615x Dilution 
+Biocide 
+550 
+3.0 
+1.2 
+0.9 
+1 
+550 
+ 
+--- Page 700 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 29 
+ 
+ 
+Near-field average dilution and temperature results for constant weak, medium and strong summer currents (930 m depth discharge at 220 m3/hr flow rate). 
+ 
+--- Page 701 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 30 
+ 
+ 
+Near-field average dilution and temperature results for constant weak, medium and strong transitional currents (930 m depth discharge at 220 m3/hr flow rate). 
+ 
+--- Page 702 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 31 
+ 
+ 
+Near-field average dilution and temperature results for constant weak, medium and strong winter currents (930 m depth discharge at 220 m3/hr flow rate). 
+ 
+--- Page 703 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 32 
+ 
+ 
+Near-field average dilution and temperature results for constant weak, medium and strong annualised currents (930 m depth discharge at 220 m3/hr flow rate). 
+ 
+--- Page 704 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 33 
+3.1.2.3 Discharge Case 3: SURF Hydrotest Discharge at 10 m Depth 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the SURF 
+hydrotest discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+15.1 [28.9] 
+27.40 
+0.00 
+42 
+118 
+7.5 
+Medium (0.16) 
+12.2 [21.4] 
+27.40 
+0.00 
+77 
+229 
+29.7 
+Strong (0.33) 
+9.8 [18.2] 
+27.50 
+0.00 
+101 
+395 
+63.0 
+Transitional 
+Weak (0.05) 
+16.8 [21.8] 
+25.60 
+0.00 
+77 
+211 
+17.3 
+Medium (0.18) 
+14.8 [17.9] 
+25.70 
+0.00 
+128 
+496 
+69.3 
+Strong (0.38) 
+11.5 [15.6] 
+25.70 
+0.00 
+162 
+629 
+144.4 
+Winter 
+Weak (0.04) 
+16.7 [21.9] 
+26.00 
+0.00 
+77 
+207 
+16.8 
+Medium (0.17) 
+14.8 [18.2] 
+26.00 
+0.00 
+125 
+482 
+65.8 
+Strong (0.40) 
+11.3 [15.5] 
+26.10 
+0.00 
+165 
+641 
+151.7 
+Annual 
+Weak (0.04) 
+16.4 [22.1] 
+26.20 
+0.00 
+76 
+201 
+16.2 
+Medium (0.17) 
+14.9 [18.3] 
+26.20 
+0.00 
+124 
+480 
+64.9 
+Strong (0.37) 
+11.5 [15.6] 
+26.30 
+0.00 
+162 
+629 
+143.2 
+ 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the summer season. Note from 
+and 395, respectively. Dilution rates highlighted in red indicate that suitable dilution is 
+not achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+118x Dilution 
+229x Dilution 
+395x Dilution 
+Biocide 
+550 
+4.7 
+2.4 
+1.4 
+1 
+550 
+ 
+ 
+--- Page 705 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 34 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the transitional season. Note from 
+and 629, respectively. Dilution rates highlighted in red indicate that suitable dilution is 
+not achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+211x Dilution 
+496x Dilution 
+629x Dilution 
+Biocide 
+550 
+2.6 
+1.1 
+0.9 
+1 
+550 
+ 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the winter season. Note from Table 
+3.11 that dilutions at the 5th, 50th and 95th percentile current speeds were 207, 482 and 
+641, respectively. Dilution rates highlighted in red indicate that suitable dilution is not 
+achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+207x Dilution 
+482x Dilution 
+641x Dilution 
+Biocide 
+550 
+2.7 
+1.1 
+0.9 
+1 
+550 
+ 
+Concentration of biocide at the end of the near-field stage, and the required 
+concentration threshold and number of dilutions for the annual period. Note from Table 
+3.11 that dilutions at the 5th, 50th and 95th percentile current speeds were 201, 480 and 
+629, respectively. Dilution rates highlighted in red indicate that suitable dilution is not 
+achieved during the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+(ppm) 
+End of Near-Field Concentration (ppm) 
+Threshold 
+Concentration 
+(ppm) 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+201x Dilution 
+480x Dilution 
+629x Dilution 
+Biocide 
+550 
+2.7 
+1.1 
+0.9 
+1 
+550 
+ 
+--- Page 706 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 35 
+ 
+ 
+Near-field average dilution and temperature results for constant weak, medium and strong summer currents (10 m depth discharge at 220 m3/hr flow rate). 
+ 
+--- Page 707 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 36 
+ 
+ 
+ 
+--- Page 708 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 37 
+ 
+ 
+ 
+--- Page 709 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 38 
+ 
+ 
+ 
+--- Page 710 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 39 
+3.2 
+Far-Field Modelling 
+3.2.1 Overview 
+It is important to note that near-field and far-field modelling are used to describe different processes and 
+scales of effect, and therefore the far-field modelling results will not necessarily correspond to the outcomes 
+at the end of the near-field mixing zone for any given discharge scenario. The far-field results included 
+episodes of pooling of the discharge plume under weak currents, which caused lower dilutions (higher 
+concentrations) further from the discharge location when the pooled plume was advected away. Episodes 
+of recirculation – where the plume moved back under the discharge at some later time due to the oscillatory 
+nature of the tide – were also observed, compounding the pooling effect and further lowering the dilution 
+values. 
+3.2.2 Interpretation of Percentile Dilution Contours 
+For each of the modelled discharge cases, the results for all simulations were combined and a statistical 
+analysis performed to produce percentile contours of dilution. In the following sections, outcomes based on 
+95th and 99th percentile dilution contours are presented. 
+Calculation of 95th and 99th percentile statistics is a common approach to assessing the impact of dispersing 
+plumes and captures the variability in outcomes, for all but the most ephemeral of forcing conditions, in the 
+data set under consideration. Impact assessment criteria for water quality are often defined using similar 
+statistical indicators. 
+Note that the percentile figures do not represent the location of a plume at any point in time; they are a 
+statistical and spatial summary of the percentage of time that particular dilution values occur across all 
+replicate simulations and time steps. For example, if the 95th percentile minimum dilution at a particular 
+location in the model domain is predicted as a value of 100, this means that for 95% of the time the dilution 
+level will be higher than 100 and for only 5% of the time the dilution level will be lower than 100. A 
+comparison of the plume extents shown in Figure 3.13 with those shown in Sections 3.2.4 and 3.2.5 
+demonstrates the significant difference between an instantaneous snapshot and a cumulative estimate of 
+coverage over several days and many individual simulations. 
+Dilution contours are calculated from the ratios of dispersing contaminant concentrations in the receiving 
+waters to the initial concentration of the contaminant in the discharge. Note that this assumes the 
+background concentration of the constituent in the receiving waters is zero and there is no significant 
+biodegradation of the discharged constituent over the short duration of the dispersion process. 
+concentrations required to yield particular dilution levels (1:100, 1:200 and 1:400). These concentrations 
+may be useful to consider when interpreting the contour plots of percentile dilutions. 
+ 
+ 
+--- Page 711 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 40 
+Initial concentrations of biocide and equivalent concentrations at example dilution 
+levels. 
+Biocide Parameter 
+Biocide Concentration (mg/L) 
+Initial concentration in discharge 
+550.0 
+Initial concentration in receiving waters 
+0.0 
+Concentration at 1:100 dilution 
+5.5 
+Concentration at 1:200 dilution 
+2.75 
+Concentration at 1:400 dilution 
+1.375 
+ 
+3.2.3 General Observations 
+hour intervals from 04:00 to 19:00 on 4th February 2010. This simulation – selected merely to be 
+representative of typical conditions – considers the Case 1 flow rate of 795 m3/d at 930 m BMSL. The 
+spatially-varying orientation of the plume with the currents and the rapidly-varying nature of the 
+concentrations around the source can be observed. The snapshots also show the combined effect of the 
+tide and the drift currents, with a clear tidal oscillation. 
+These snapshots illustrate that the dilutions (and in turn concentrations) become more variable over time 
+because of changes in current speed and direction. Higher dilutions (lower concentrations) are predicted 
+during periods of increased current speed, whereas patches of lower dilutions (higher concentrations) tend 
+to accumulate during the turning of the tide or during periods of weak drift currents. During prolonged 
+periods of lowered current speed, the plume has a more continuous appearance, with higher-concentration 
+patches moving as a unified group. These findings agree with the research of King & McAllister (1997, 
+1998) who noted that concentrations within effluent plumes generated by an offshore platform were patchy 
+and likely to peak around the reversal of the tides. 
+ 
+ 
+--- Page 712 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 41 
+ 
+February 2010, for Case 1 (930 m depth discharge at 795 m3/hr flow rate). 
+--- Page 713 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 42 
+3.2.4 Seasonal Analysis 
+The model outputs over the ten-year hindcast period (2006-2015) were combined and analysed on a 
+seasonal basis (summer, transitional and winter). This approach assists with identifying the potential 
+exposure to surrounding sensitive receptors whilst considering inter-annual variability in ocean current 
+conditions. 
+specific radial distances from the discharge location for each season and percentile. 
+from the discharge location to achieve 1:550 dilution for each season and percentile. The results indicate 
+that the release of effluent under all seasonal conditions results in rapid dispersion within the ambient 
+environment. For Case 1, dilution to reach threshold concentration is achieved for biocide within an area of 
+influence ranging from 1,173 m to 1,196 m at the 95th percentile across all seasons (Table 3.19). For Case 
+3, the maximum spatial extent of the relevant dilution contour is 18 m at the 95th percentile across all 
+seasons (Table 3.20). The greatest spatial extents are observed in the transitional months. 
+for the 1:550 dilution contour for each season and percentile. For Case 1, the area of exposure defined by 
+the relevant dilution contour is predicted to reach maximums of 2.21 km2 to 2.30 km2 at the 95th percentile 
+(Table 3.21). For Case 3, the corresponding maximum area of exposure is <0.01 km2 at the 95th percentile 
+(Table 3.22). 
+from the discharge location to achieve 1:550 dilution for each season and percentile. Maximum depths are 
+predicted as 930 m (seabed; all seasons) and 12 m (all seasons) for Case 1 and Case 3, respectively. 
+For Cases 1 and 3, Figure 3.14 to Figure 3.25 show the aggregated spatial extents of the minimum dilutions 
+for each season and percentile. Note that the contours represent the lowest predicted dilution (highest 
+concentration) at any given time-step through the water column and do not consider frequency or duration. 
+The results presented assume that no processes other than dilution would reduce the source 
+concentrations over time. 
+ 
+--- Page 714 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 43 
+Minimum dilution achieved at specific radial distances from the hydrotest discharge location in each season for Case 1 (930 m depth discharge at 795 m3/hr flow rate). 
+Percentile 
+Season 
+Minimum dilution (1:x) achieved at specific radial distances from discharge location 
+0.02 km 
+0.05 km 
+0.10 km 
+0.20 km 
+0.30 km 
+0.40 km 
+0.50 km 
+0.60 km 
+0.70 km 
+0.80 km 
+0.90 km 
+1.00 km 
+1.10 km 
+1.20 km 
+1.30 km 
+1.40 km 
+1.50 km 
+95th 
+Summer 
+1:21.7 
+1:31.0 
+1:36.8 
+1:52.0 
+1:63.9 
+1:74.5 
+1:81.9 
+1:90.5 
+1:104.3 
+1:117.2 
+1:153.8 
+1:208.9 
+1:314.0 
+1:453.5 
+1:666.7 
+1:952.8 
+1:1,444.3 
+Transitional 
+1:20.7 
+1:30.1 
+1:35.1 
+1:49.6 
+1:62.9 
+1:73.9 
+1:84.0 
+1:93.4 
+1:105.0 
+1:114.0 
+1:138.9 
+1:181.4 
+1:273.4 
+1:400.2 
+1:603.2 
+1:869.8 
+1:1,386.1 
+Winter 
+1:21.8 
+1:31.8 
+1:37.3 
+1:53.3 
+1:65.3 
+1:76.5 
+1:84.8 
+1:93.1 
+1:104.3 
+1:112.3 
+1:133.6 
+1:173.2 
+1:261.2 
+1:394.9 
+1:595.8 
+1:875.4 
+1:1,324.8 
+99th 
+Summer 
+1:18.5 
+1:24.6 
+1:30.5 
+1:41.4 
+1:51.0 
+1:59.1 
+1:65.9 
+1:73.4 
+1:83.1 
+1:90.6 
+1:103.9 
+1:120.1 
+1:168.1 
+1:243.5 
+1:382.9 
+1:557.4 
+1:825.5 
+Transitional 
+1:17.6 
+1:24.2 
+1:28.1 
+1:39.9 
+1:50.6 
+1:59.7 
+1:68.4 
+1:75.6 
+1:83.3 
+1:90.0 
+1:99.4 
+1:106.8 
+1:126.3 
+1:174.2 
+1:275.8 
+1:428.9 
+1:632.9 
+Winter 
+1:18.6 
+1:25.4 
+1:30.3 
+1:42.4 
+1:52.7 
+1:60.8 
+1:68.0 
+1:75.4 
+1:82.8 
+1:89.0 
+1:98.1 
+1:106.8 
+1:130.2 
+1:180.9 
+1:281.6 
+1:438.6 
+1:682.9 
+ 
+Minimum dilution achieved at specific radial distances from the hydrotest discharge location in each season for Case 3 (10 m depth discharge at 220 m3/hr flow rate). 
+Percentile 
+Season 
+Minimum dilution (1:x) achieved at specific radial distances from discharge location 
+0.02 km 
+0.05 km 
+0.10 km 
+0.20 km 
+0.30 km 
+0.40 km 
+0.50 km 
+0.60 km 
+0.70 km 
+0.80 km 
+0.90 km 
+1.00 km 
+1.10 km 
+1.20 km 
+1.30 km 
+1.40 km 
+1.50 km 
+95th 
+Summer 
+1:501.3 
+1:930.5 
+1:1,243.6 
+>1:10,000 
+>1:10,000 
+>1:10,000 
+>1:10,000 
+>1:10,000 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Transitional 
+1:489.5 
+1:1,450.3 
+1:1,594.5 
+>1:10,000 
+>1:10,000 
+>1:10,000 
+>1:10,000 
+>1:10,000 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Winter 
+1:387.1 
+1:1,002.1 
+1:1,149.9 
+>1:10,000 
+>1:10,000 
+>1:10,000 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+99th 
+Summer 
+1:309.1 
+1:367.1 
+1:435.1 
+1:775.8 
+1:1,050.9 
+1:1,370.6 
+1:1,758.5 
+1:2,007.1 
+1:2,315.7 
+1:2,609.9 
+1:2,699.5 
+1:3,124.9 
+1:3,346.2 
+1:3,724.6 
+1:4,147.3 
+1:4,531.2 
+1:4,793.6 
+Transitional 
+1:335.7 
+1:330.3 
+1:431.6 
+1:697.9 
+1:966.3 
+1:1,316.0 
+1:1,569.5 
+1:1,828.7 
+1:2,124.7 
+1:2,297.0 
+1:2,604.5 
+1:2,838.4 
+1:3,174.4 
+1:3,525.3 
+1:3,450.6 
+1:3,980.1 
+1:4,042.6 
+Winter 
+1:160.9 
+1:279.8 
+1:320.5 
+1:600.5 
+1:779.8 
+1:1,129.1 
+1:1,364.3 
+1:1,609.3 
+1:1,881.9 
+1:2,202.9 
+1:2,595.3 
+1:2,937.8 
+1:3,472.2 
+1:3,580.6 
+1:3,938.0 
+1:4,743.0 
+1:5,882.2 
+ 
+--- Page 715 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 44 
+Maximum distance from the hydrotest discharge location to achieve 1:550 dilution in 
+each season for Case 1 (930 m depth discharge at 795 m3/hr flow rate). 
+Percentile 
+Season 
+Maximum distance (m) from discharge location to achieve given dilution 
+95th 
+Summer 
+1,173 
+Transitional 
+1,196 
+Winter 
+1,196 
+99th 
+Summer 
+1,317 
+Transitional 
+1,388 
+Winter 
+1,373 
+100th 
+Summer 
+1,532 
+Transitional 
+1,564 
+Winter 
+1,551 
+ 
+Maximum distance from the hydrotest discharge location to achieve 1:550 dilution in 
+each season for Case 3 (10 m depth discharge at 220 m3/hr flow rate). 
+Percentile 
+Season 
+Maximum distance (m) from discharge location to achieve given dilution 
+95th 
+Summer 
+18 
+Transitional 
+18 
+Winter 
+18 
+99th 
+Summer 
+82 
+Transitional 
+91 
+Winter 
+124 
+100th 
+Summer 
+630 
+Transitional 
+292 
+Winter 
+1,147 
+ 
+ 
+--- Page 716 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 45 
+Total area of coverage for 1:550 dilution in each season for Case 1 (930 m depth 
+discharge at 795 m3/hr flow rate). 
+Percentile 
+Season 
+Total area (km2) of coverage for given dilution 
+95th 
+Summer 
+2.213 
+Transitional 
+2.266 
+Winter 
+2.298 
+99th 
+Summer 
+2.751 
+Transitional 
+2.902 
+Winter 
+2.900 
+100th 
+Summer 
+3.531 
+Transitional 
+3.699 
+Winter 
+3.596 
+ 
+Total area of coverage for 1:550 dilution in each season for Case 3 (10 m depth 
+discharge at 220 m3/hr flow rate). 
+Percentile 
+Season 
+Total area (km2) of coverage for given dilution 
+95th 
+Summer 
+0.002 
+Transitional 
+0.002 
+Winter 
+0.002 
+99th 
+Summer 
+0.011 
+Transitional 
+0.010 
+Winter 
+0.029 
+100th 
+Summer 
+0.144 
+Transitional 
+0.108 
+Winter 
+0.495 
+ 
+ 
+--- Page 717 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 46 
+Maximum depth from the hydrotest discharge location to achieve 1:550 dilution in each 
+season for Case 1 (930 m depth discharge at 795 m3/hr flow rate). 
+Season 
+Maximum depth (m) from discharge location to achieve given dilution 
+Summer 
+930 (seabed) 
+Transitional 
+930 (seabed) 
+Winter 
+930 (seabed) 
+ 
+Maximum depth from the hydrotest discharge location to achieve 1:550 dilution in each 
+season for Case 3 (10 m depth discharge at 220 m3/hr flow rate). 
+Season 
+Maximum depth (m) from discharge location to achieve given dilution 
+Summer 
+12 
+Transitional 
+12 
+Winter 
+12 
+ 
+--- Page 718 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 47 
+ 
+--- Page 719 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 48 
+ 
+--- Page 720 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 49 
+ 
+--- Page 721 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 50 
+ 
+--- Page 722 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 51 
+ 
+--- Page 723 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 52 
+ 
+--- Page 724 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 53 
+ 
+--- Page 725 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 54 
+ 
+--- Page 726 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 55 
+ 
+--- Page 727 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 56 
+ 
+--- Page 728 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 57 
+ 
+--- Page 729 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 58 
+ 
+--- Page 730 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 59 
+3.2.5 Annualised Analysis 
+The model outputs for each season (summer, transitional and winter) over the ten-year hindcast period 
+(2006-2015) were combined and analysed on an annualised basis. 
+specific radial distances from the discharge location for each percentile over the annual period. 
+distances from the discharge location to achieve 1:550 dilution for each percentile. The results indicate that 
+the release of effluent under all seasonal conditions results in rapid dispersion within the ambient 
+environment. Dilution to reach threshold concentration is achieved for biocide within a maximum area of 
+influence of 1,388 m (Case 1) and 124 m (Case 3) at the 99th percentile, this being the maximum spatial 
+extent of the relevant dilution contour from the discharge location in any season. 
+for the 1:550 dilution contour for each percentile. The area of exposure defined by the relevant dilution 
+contour is predicted to reach maximum values of 2.95 km2 (Case 1) and 0.04 km2 (Case 3) at the 99th 
+percentile in any season. 
+For Cases 1 and 3, Figure 3.26 to Figure 3.29 show the aggregated spatial extents of the minimum dilutions 
+for each percentile. Note that the contours represent the lowest predicted dilution (highest concentration) 
+at any given time-step through the water column and do not consider frequency or duration. 
+The results presented assume that no processes other than dilution would reduce the source 
+concentrations over time. 
+ 
+--- Page 731 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 60 
+Annualised minimum dilution achieved at specific radial distances from the hydrotest discharge location for Case 1 (930 m depth discharge at 795 m3/hr flow rate). 
+Percentile 
+Season 
+Minimum dilution (1:x) achieved at specific radial distances from discharge location 
+0.02 km 
+0.05 km 
+0.10 km 
+0.20 km 
+0.30 km 
+0.40 km 
+0.50 km 
+0.60 km 
+0.70 km 
+0.80 km 
+0.90 km 
+1.00 km 
+1.10 km 
+1.20 km 
+1.30 km 
+1.40 km 
+1.50 km 
+95th 
+Annual 
+1:20.7 
+1:30.1 
+1:35.1 
+1:49.6 
+1:62.9 
+1:73.9 
+1:81.9 
+1:90.5 
+1:104.3 
+1:112.3 
+1:133.6 
+1:173.2 
+1:261.2 
+1:394.9 
+1:595.8 
+1:869.8 
+1:1,324.8 
+99th 
+1:17.6 
+1:24.2 
+1:28.1 
+1:39.9 
+1:50.6 
+1:59.1 
+1:68.0 
+1:73.4 
+1:82.8 
+1:89.0 
+1:98.1 
+1:106.8 
+1:126.3 
+1:174.2 
+1:275.8 
+1:428.9 
+1:632.9 
+ 
+Annualised minimum dilution achieved at specific radial distances from the hydrotest discharge location for Case 3 (10 m depth discharge at 220 m3/hr flow rate). 
+Percentile 
+Season 
+Minimum dilution (1:x) achieved at specific radial distances from discharge location 
+0.02 km 
+0.05 km 
+0.10 km 
+0.20 km 
+0.30 km 
+0.40 km 
+0.50 km 
+0.60 km 
+0.70 km 
+0.80 km 
+0.90 km 
+1.00 km 
+1.10 km 
+1.20 km 
+1.30 km 
+1.40 km 
+1.50 km 
+95th 
+Annual 
+1:387.1 
+1:930.5 
+1:1,149.9 
+>1:10,000 
+>1:10,000 
+>1:10,000 
+>1:10,000 
+>1:10,000 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+99th 
+1:160.9 
+1:279.8 
+1:320.5 
+1:600.5 
+1:779.8 
+1:1,129.1 
+1:1,364.3 
+1:1,609.3 
+1:1,881.9 
+1:2,202.9 
+1:2,595.3 
+1:2,838.4 
+1:3,174.4 
+1:3,525.3 
+1:3,450.6 
+1:3,980.1 
+1:4,042.6 
+ 
+--- Page 732 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 61 
+Annualised maximum distance from the hydrotest discharge location to achieve 1:550 
+dilution for Case 1 (930 m depth discharge at 795 m3/hr flow rate). 
+Percentile 
+Season 
+Maximum distance (m) from discharge location to achieve given dilution 
+95th 
+Annual 
+1,196 
+99th 
+1,388 
+100th 
+1,564 
+ 
+Annualised maximum distance from the hydrotest discharge location to achieve 1:550 
+dilution for Case 3 (10 m depth discharge at 220 m3/hr flow rate). 
+Percentile 
+Season 
+Maximum distance (m) from discharge location to achieve given dilution 
+95th 
+Annual 
+18 
+99th 
+124 
+100th 
+1,147 
+ 
+Annualised total area of coverage for 1:550 dilution for Case 1 (930 m depth discharge 
+at 795 m3/hr flow rate). 
+Percentile 
+Season 
+Total area (km2) of coverage for given dilution 
+95th 
+Annual 
+2.325 
+99th 
+2.945 
+100th 
+3.730 
+ 
+Annualised total area of coverage for 1:550 dilution for Case 3 (10 m depth discharge 
+at 220 m3/hr flow rate). 
+Percentile 
+Season 
+Total area (km2) of coverage for given dilution 
+95th 
+Annual 
+0.002 
+99th 
+0.035 
+100th 
+0.522 
+ 
+--- Page 733 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 62 
+ 
+ 
+--- Page 734 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 63 
+ 
+ 
+--- Page 735 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 64 
+ 
+ 
+--- Page 736 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 65 
+ 
+--- Page 737 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 66 
+4 
+CONCLUSIONS 
+The main findings of the study are as follows: 
+Near-Field Modelling 
+• 
+The results show that due to the momentum of the discharge a turbulent mixing zone is created in the 
+immediate vicinity of the discharge point, which is 930 m (Cases 1 and 2) and 10 m (Case 3) below the 
+water surface. The surface discharges are shown to increase the extent of the turbulent mixing zone. 
+Following this initial mixing, the near neutrally-buoyant plumes are predicted to travel laterally in the water 
+column. 
+• 
+For Cases 1 and 2, the plumes are predicted to remain close to the seabed. For Case 3, the plume is 
+predicted to plunge up to 19 m below the sea surface. For Cases 2 and 3, increased ambient current 
+strengths are shown to increase the horizontal distance travelled by the plumes from the discharge point. 
+• 
+The plume will reach a maximum horizontal distance of up to 152 m before reaching the trapping depth 
+(at which the predictions of dispersion are halted due to the plume reaching equilibrium with the ambient 
+receiving water). 
+• 
+The maximum diameter of the plume at the end of the near-field zone was predicted as 23 m. Increases 
+in current speed serve to restrict the diameter of the plume. 
+• 
+For each discharge depth, the primary factor influencing dilution of the plume is the strength of the 
+ambient current. Weak currents allow the plume to plunge further and reach the trapping depth closer to 
+the discharge point, which slows the rate of dilution. 
+• 
+For each combination of discharge flow rate and depth, the primary factor influencing dilution of the plume 
+is the strength of the ambient current. Weak currents allow the plume to plunge further and reach the 
+trapping depth closer to the discharge point, which slows the rate of dilution. 
+• 
+The average dilution levels of the plume upon reaching the trapping depth under average current speeds 
+are predicted to be 1:90 for Case 1, 1:465 for Case 2 and 1:482 for Case 3. 
+• 
+The predictions of dilution rely on the persistence of current speed and direction over time and do not 
+account for any build-up of plume concentrations due to slack currents or current reversals 
+• 
+The results for the Case 1, 2 and 3 discharges indicate that the biocide constituent of the hydrotest 
+discharge is not expected to reach the required levels of dilution in the near field mixing zone. 
+Far-Field Modelling 
+• 
+For Case 1, dilution to reach threshold concentration is achieved for biocide within an area of influence 
+extending up to 1,388 m at the 99th percentile. For Case 3, the maximum spatial extents of the relevant 
+dilution contour are up to 124 m at the 99th percentile. 
+• 
+For Case 1, the area of exposure defined by the relevant dilution contour is predicted to reach a 
+maximum of 2.95 km2 at the 99th percentile. For Case 3, the corresponding maximum area of exposure 
+is up to 0.04 km2 at the 99th percentile. 
+• 
+Maximum depths reached by the discharges are predicted as 930 m (seabed) and 12 m for Cases 1 
+and 3, respectively. 
+--- Page 738 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 67 
+Key Observations 
+• 
+Due to the significant variations in magnitude of the hindcast currents between the surface and seabed, 
+where potential discharges will occur, predicted outcomes are markedly different. 
+• 
+The greater strength and variability in surface-layer currents will promote the highest levels of mixing 
+and dilution, while transport patterns at the seabed will be dictated almost solely by tidal movements. 
+• 
+Because the discharge will be initially neutrally-buoyant, it will travel laterally in the water column and 
+even a surface discharge is unlikely to resurface in the vicinity of the discharge point prior to 
+acclimation with ambient receiving water conditions. 
+• 
+Outcomes show that below-threshold biocide concentrations are achieved closer to the discharge point 
+for the surface discharge (220 m3/hr over 20 hours) than for the seabed discharge (795 m3/hr over 44 
+hours). This is partly attributable to the stronger currents at the surface, but primarily to the lower flow 
+rate and much lower discharge duration in the surface-discharge case. 
+ 
+--- Page 739 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 68 
+5 
+REFERENCES 
+Perth, WA, Australia. 
+Andersen, OB 1995, ‘Global ocean tides from ERS 1 and TOPEX/POSEIDON altimetry’, Journal of 
+Geophysical Research: Oceans, vol. 100, no. C12, pp. 25249-25259. 
+Australian Maritime Safety Authority (AMSA) 2002, National marine oil spill contingency plan, Australian 
+Maritime Safety Authority, Canberra, ACT, Australia. 
+Baumgartner, D, Frick, WE & Roberts, P 1994, Dilution Models for Effluent Discharges, 3rd Edition, 
+EPA/600/R-94/086, U.S. Environment Protection Agency, Pacific Ecosystems Branch, Newport, 
+OR, USA. 
+Burns, K, Codi, S, Furnas, M, Heggie, D, Holdway, D, King, B & McAllister, F 1999, ‘Dispersion and fate of 
+produced formation water constituents in an Australian Northwest Shelf shallow water 
+ecosystem’, Marine Pollution Bulletin, vol. 38, pp. 593-603. 
+Carvalho, JLB, Roberts, PJW & Roldão, J 2002, ‘Field observations of Ipanema Beach outfall’, Journal of 
+Hydraulic Engineering, vol. 128, no. 2, pp. 151-160. 
+Davies, AM 1977a, ‘The numerical solutions of the three-dimensional hydrodynamic equations using a B-
+spline representation of the vertical current profile’, in Bottom Turbulence: Proceedings of the 8th 
+Liege Colloquium on Ocean Hydrodynamics, ed. Nihoul, JCJ, Elsevier. 
+Davies, AM 1977b, ‘Three-dimensional model with depth-varying eddy viscosity’, in Bottom Turbulence: 
+Proceedings of the 8th Liege Colloquium on Ocean Hydrodynamics, ed. Nihoul, JCJ, Elsevier. 
+Flater, D 1998, XTide: harmonic tide clock and tide predictor (www.flaterco.com/xtide/). 
+Frick, WE, Roberts, PJW, Davis, LR, Keyes, J, Baumgartner, DJ & George, KP 2003, Dilution Models for 
+Effluent Discharges (Visual Plumes), 4th Edition, Ecosystems Research Division, NERL, ORD, 
+US Environment Protection Agency, Pacific Ecosystems Branch, Newport, OR, USA. 
+Gordon, R 1982, Wind driven circulation in Narragansett Bay, PhD thesis, University of Rhode Island, 
+Kingston, RI, USA. 
+Isaji, T & Spaulding, ML 1984, ‘A model of the tidally induced residual circulation in the Gulf of Maine and 
+Georges Bank’, Journal of Physical Oceanography, vol. 14, no. 6, pp. 1119-1126. 
+Isaji, T & Spaulding, ML 1986, ‘A numerical model of the M2 and K1 tide in the northwestern Gulf of Alaska’, 
+Journal of Physical Oceanography, vol. 17, no. 5, pp. 698-704. 
+Isaji, T, Howlett, E, Dalton, C & Anderson, E 2001, ‘Stepwise-continuous-variable-rectangular grid’, in 
+Proceedings of the 24th Arctic and Marine Oil Spill Program Technical Seminar, Edmonton, 
+Alberta, Canada, pp. 597-610. 
+Khondaker, AN 2000, ‘Modeling the fate of drilling waste in marine environment – an overview’, Journal of 
+Computers and Geosciences, vol. 26, pp. 531-540. 
+King, B & McAllister, FA 1997, ‘The application of MUDMAP to investigate the dilution and mixing of the 
+above water discharge at the Harriet A petroleum platform on the Northwest Shelf’, in Modelling 
+the Dispersion of Produced Water Discharge in Australia, Australian Institute of Marine Science, 
+Canberra, ACT, Australia. 
+--- Page 740 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Hydrotest Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 69 
+King, B & McAllister, FA 1998, ‘Modelling the dispersion of produced water discharges’, APPEA Journal, 
+pp. 681-691. 
+Koh, RCY & Chang, YC 1973, Mathematical model for barged ocean disposal of waste, Environmental 
+Protection Technology Series, EPA 660/2-73-029, U.S. Army Engineer Waterways Experiment 
+Station, Vicksburg, MS, USA. 
+Kostianoy, AG, Ginzburg, AI, Lebedev, SA, Frankignoulle, M & Delille, B 2003, ‘Fronts and mesoscale 
+variability in the southern Indian Ocean as inferred from the TOPEX/POSEIDON and ERS-2 
+Altimetry data’, Oceanology, vol. 43, no. 5, pp. 632-642. 
+Levitus, S, Antonov, JI, Baranova, OK, Boyer, TP, Coleman, CL, Garcia, HE, Grodsky, AI, Johnson, DR, 
+Locarnini, RA, Mishonov, AV, Reagan, JR, Sazama, CL, Seidov, D, Smolyar, I, Yarosh, ES & 
+Zweng, MM 2013, ‘The world ocean database’, Data Science Journal, vol. 12, pp. WDS229-
+WDS234. 
+Ludicone, D, Santoleri, R, Marullo, S & Gerosa, P 1998, ‘Sea level variability and surface eddy statistics in 
+the Mediterranean Sea from TOPEX/POSEIDON data’, Journal of Geophysical Research I, vol. 
+103, no. C2, pp. 2995-3011. 
+Matsumoto, K, Takanezawa, T & Ooe, M 2000, ‘Ocean tide models developed by assimilating 
+TOPEX/POSEIDON altimeter data into hydrodynamical model: A global model and a regional 
+model around Japan’, Journal of Oceanography, vol. 56, no. 5, pp. 567-581. 
+Oke, PR, Brassington, GB, Griffin, DA & Schiller, A 2008, ‘The Bluelink ocean data assimilation system 
+(BODAS)’, Ocean Modeling, vol. 21, no. 1-2, pp. 46-70. 
+Oke, PR, Brassington, GB, Griffin, DA & Schiller, A 2009, ‘Data assimilation in the Australian Bluelink 
+system’, Mercator Ocean Quarterly Newsletter, no. 34, pp. 35-44. 
+Owen, A 1980, ‘A three-dimensional model of the Bristol Channel’, Journal of Physical Oceanography, vol. 
+10, no. 8, pp. 1290-1302. 
+Qiu, B & Chen, S 2010, ‘Eddy-mean flow interaction in the decadally modulating Kuroshio Extension 
+system’, Deep-Sea Research II, vol. 57, no. 13, pp. 1098-1110. 
+Roberts, PJW & Tian, X 2004, ‘New experimental techniques for validation of marine discharge models’, 
+Environmental Modelling and Software, vol. 19, no. 7-8, pp. 691-699. 
+Schiller, A, Oke, PR, Brassington, GB, Entel, M, Fiedler, R, Griffin, DA & Mansbridge, JV 2008, ‘Eddy-
+resolving ocean circulation in the Asian-Australian region inferred from an ocean reanalysis 
+effort’, Progress in Oceanography, vol. 76, no. 3, pp. 334-365. 
+Yaremchuk, M & Tangdong, Q 2004, ‘Seasonal variability of the large-scale currents near the coast of the 
+Philippines’, Journal of Physical Oceanography, vol. 34, no. 4, pp. 844-855. 
+Zigic, S, Zapata, M, Isaji, T, King, B & Lemckert, C 2003, ‘Modelling of Moreton Bay using an ocean/coastal 
+circulation model’, in Proceedings of the Coasts & Ports 2003 Australasian Conference, 
+Auckland, New Zealand, paper no. 170. 
+ 
+--- Page 741 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by 
+any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+Appendix I  
+Scarborough Gas Development Quantitative Spill Risk Assessment Modelling Study  
+ 
+ 
+--- Page 742 ---
+ 
+ 
+www.rpsgroup.com/mst 
+ 
+ 
+ 
+ 
+WOODSIDE SCARBOROUGH PROJECT – 
+QUANTITATIVE SPILL RISK ASSESSMENT 
+Report 
+MAW0764J
+Woodside Scarborough 
+Project – Quantitative Spill 
+Risk Assessment 
+Rev 1
+17 April 2019
+--- Page 743 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page ii 
+Document status 
+Version 
+Purpose of document 
+Authored by 
+Reviewed by 
+Approved by 
+Review date 
+Rev A 
+Internal review 
+M. Watt 
+D. Wright 
+D. Wright 
+28/02/2019 
+Rev 0 
+Client review 
+M. Watt 
+D. Wright 
+D. Wright 
+22/03/2019 
+Rev 1 
+Client review 
+M. Watt 
+D. Wright 
+D. Wright 
+17/04/2019 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Approval for issue 
+David Wright 
+ 
+17 April 2019 
+ 
+This report was prepared by RPS within the terms of RPS’ engagement with its client and in direct response to a scope of services. This 
+report is supplied for the sole and specific purpose for use by RPS’ client. The report does not account for any changes relating the 
+subject matter of the report, or any legislative or regulatory changes that have occurred since the report was produced and that may 
+affect the report. RPS does not accept any responsibility or liability for loss whatsoever to any third party caused by, related to or arising 
+out of any use or reliance on the report. 
+ 
+Prepared by: 
+Prepared for: 
+RPS 
+David Wright 
+Manager - Perth 
+Paul Nichols 
+Marine Sciences Manager (APAC) 
+Level 2, 27-31 Troode Street 
+West Perth WA 6005 
+600 Murray Street 
+West Perth WA 6005 
+ 
+ 
+ 
+ 
+--- Page 744 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page iii 
+Contents 
+EXECUTIVE SUMMARY ............................................................................................................................ 13 
+Metocean Influences ................................................................................................................................... 13 
+Oil Characteristics and Weathering Behaviour ........................................................................................... 13 
+Summary of Stochastic Assessment Results ............................................................................................. 14 
+Scenario 1: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel Collision 
+outside Mermaid Sound .............................................................................................................................. 14 
+Scenario 2: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel Collision 
+within Montebello Marine Park ................................................................................................................... 14 
+Scenario 3: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel Collision at 
+the FPU Location ........................................................................................................................................ 15 
+1 
+INTRODUCTION .......................................................................................................................... 1 
+1.1 
+Background .................................................................................................................................. 1 
+1.2 
+Stochastic Modelling of Spill Scenarios ....................................................................................... 3 
+1.3 
+Deterministic Analysis of Spill Scenarios ..................................................................................... 4 
+1.4 
+Report Structure ........................................................................................................................... 4 
+2 
+MODELLING METHODOLOGY .................................................................................................. 5 
+2.1 
+Description of the SIMAP Model .................................................................................................. 5 
+2.2 
+Calculation of Exposure Risks ..................................................................................................... 6 
+2.3 
+Inputs to the Risk Assessment ..................................................................................................... 7 
+2.3.1 
+Current Data ................................................................................................................................. 7 
+2.3.2 
+Wind Data ................................................................................................................................... 20 
+2.3.3 
+Water Temperature and Salinity Data ........................................................................................ 24 
+2.3.4 
+Dispersion .................................................................................................................................. 24 
+2.3.5 
+Replication .................................................................................................................................. 24 
+2.3.6 
+Contact Thresholds .................................................................................................................... 26 
+2.3.7 
+Oil Characteristics ...................................................................................................................... 28 
+2.3.8 
+Weathering Characteristics ........................................................................................................ 29 
+3 
+STOCHASTIC ASSESSMENT RESULTS ................................................................................ 32 
+3.1 
+Overview .................................................................................................................................... 32 
+3.2 
+Scenario 1: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel 
+Collision outside Mermaid Sound ............................................................................................... 35 
+3.2.1 
+Discussion of Results ................................................................................................................. 35 
+3.2.2 
+Results Tables and Figures ....................................................................................................... 37 
+3.3 
+Scenario 2: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel 
+Collision within Montebello Marine Park .................................................................................... 63 
+3.3.1 
+Discussion of Results ................................................................................................................. 63 
+3.3.2 
+Results Tables and Figures ....................................................................................................... 65 
+3.4 
+Scenario 3: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel 
+Collision at the FPU Location ..................................................................................................... 90 
+3.4.1 
+Discussion of Results ................................................................................................................. 90 
+3.4.2 
+Results Tables and Figures ....................................................................................................... 92 
+4 
+DETERMINISTIC ASSESSMENT RESULTS.......................................................................... 117 
+4.1 
+Overview .................................................................................................................................. 117 
+4.2 
+Scenario 1: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel 
+Collision outside Mermaid Sound ............................................................................................. 118 
+4.2.1 
+Simulation with Maximal South-Westerly Extent of Entrained Oil at the 500 ppb Threshold .. 118 
+4.2.2 
+Simulation with Maximal Overall Swept Area of Entrained Oil at the 500 ppb Threshold ....... 119 
+--- Page 745 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page iv 
+4.3 
+Scenario 2: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel 
+Collision within Montebello Marine Park .................................................................................. 120 
+4.3.1 
+Simulation with Maximal South-Westerly Extent of Entrained Oil at the 500 ppb Threshold .. 120 
+4.3.2 
+Simulation with Maximal Overall Swept Area of Entrained Oil at the 500 ppb Threshold ....... 121 
+4.4 
+Scenario 3: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel 
+Collision at the FPU Location ................................................................................................... 122 
+4.4.1 
+Simulation with Maximal South-Westerly Extent of Entrained Oil at the 500 ppb Threshold .. 122 
+4.4.2 
+Simulation with Maximal Overall Swept Area of Entrained Oil at the 500 ppb Threshold ....... 123 
+5 
+CONCLUSIONS ....................................................................................................................... 124 
+Metocean Influences ................................................................................................................................. 124 
+Oil Characteristics and Weathering Behaviour ......................................................................................... 124 
+Summary of Stochastic Assessment Results ........................................................................................... 124 
+Scenario 1: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel Collision 
+outside Mermaid Sound ............................................................................................................................ 124 
+Scenario 2: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel Collision 
+within Montebello Marine Park ................................................................................................................. 125 
+Scenario 3: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel Collision at 
+the FPU Location ...................................................................................................................................... 125 
+6 
+REFERENCES ......................................................................................................................... 127 
+ 
+ 
+--- Page 746 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page v 
+from an instantaneous surface release of marine diesel after a vessel collision outside Mermaid 
+Sound. 
+37 
+instantaneous surface release of marine diesel after a vessel collision outside Mermaid Sound. ............ 51 
+resulting from an instantaneous surface release of marine diesel after a vessel collision outside 
+Mermaid Sound. ......................................................................................................................................... 57 
+from an instantaneous surface release of marine diesel after a vessel collision within Montebello 
+Marine Park. ............................................................................................................................................... 65 
+instantaneous surface release of marine diesel after a vessel collision within Montebello Marine Park. .. 78 
+resulting from an instantaneous surface release of marine diesel after a vessel collision within 
+Montebello Marine Park. ............................................................................................................................. 84 
+from an instantaneous surface release of marine diesel after a vessel collision at the FPU location........ 92 
+instantaneous surface release of marine diesel after a vessel collision at the FPU location. .................. 105 
+resulting from an instantaneous surface release of marine diesel after a vessel collision at the FPU 
+location. 
+111 
+ 
+ 
+--- Page 747 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page vi 
+the Scenario 1 spill location. The colour key shows the current magnitude, the compass direction 
+provides the direction towards which the current is flowing, and the size of the wedge gives the 
+percentage of the record............................................................................................................................... 9 
+the Scenario 2 spill location. The colour key shows the current magnitude, the compass direction 
+provides the direction towards which the current is flowing, and the size of the wedge gives the 
+percentage of the record............................................................................................................................. 10 
+the Scenario 3 spill location. The colour key shows the current magnitude, the compass direction 
+provides the direction towards which the current is flowing, and the size of the wedge gives the 
+percentage of the record............................................................................................................................. 11 
+locations available for tidal comparisons (red labelled dots). The top panel shows the full domain in 
+context with the continental land mass, while the bottom panel shows a zoomed subset near the spill 
+locations. Higher-resolution areas are indicated by the denser mesh zones. ............................................ 14 
+variations at ten locations in the tidal model domain for January 2005. ..................................................... 15 
+(bottom) at all stations in the HYDROMAP model domain. The red line indicates a 1:1 correlation 
+between the modelled and observed data.................................................................................................. 16 
+near to the Scenario 1 spill location. The colour key shows the current magnitude, the compass 
+direction provides the direction towards which the current is flowing, and the size of the wedge gives 
+the percentage of the record. ..................................................................................................................... 17 
+near to the Scenario 2 spill location. The colour key shows the current magnitude, the compass 
+direction provides the direction towards which the current is flowing, and the size of the wedge gives 
+the percentage of the record. ..................................................................................................................... 18 
+near to the Scenario 3 spill location. The colour key shows the current magnitude, the compass 
+direction provides the direction towards which the current is flowing, and the size of the wedge gives 
+the percentage of the record. ..................................................................................................................... 19 
+to the Scenario 1 spill location. The colour key shows the wind magnitude, the compass direction 
+provides the direction from which the wind is blowing, and the size of the wedge gives the percentage 
+of the record. 21 
+to the Scenario 2 spill location. The colour key shows the wind magnitude, the compass direction 
+provides the direction from which the wind is blowing, and the size of the wedge gives the percentage 
+of the record. 22 
+--- Page 748 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page vii 
+to the Scenario 3 spill location. The colour key shows the wind magnitude, the compass direction 
+provides the direction from which the wind is blowing, and the size of the wedge gives the percentage 
+of the record. 23 
+database near the Scarborough Project (19° 53' 54.60" S, 113° 14' 19.68" E). Depth of 0 m is the 
+water surface. ............................................................................................................................................. 25 
+panel), the weathering of marine diesel spilled onto the water surface as a one-off release (50 m3 over 
+1 hour) and subject to a constant 5 kn (2.6 m/s) wind at 27 °C water temperature and 25 °C air 
+temperature. 30 
+panel), the weathering of marine diesel spilled onto the water surface as a one-off release (50 m3 over 
+1 hour) and subject to variable wind at 27 °C water temperature and 25 °C air temperature. .................. 31 
+along which the distributions of maximum entrained oil and dissolved aromatic hydrocarbon 
+concentrations were extracted for each spill scenario in this study. .......................................................... 34 
+from an instantaneous surface release of marine diesel after a vessel collision outside Mermaid 
+Sound. 
+38 
+from an instantaneous surface release of marine diesel after a vessel collision outside Mermaid 
+Sound. 
+39 
+from an instantaneous surface release of marine diesel after a vessel collision outside Mermaid 
+Sound. 
+40 
+10 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+outside Mermaid Sound. ............................................................................................................................. 41 
+50 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+outside Mermaid Sound. ............................................................................................................................. 42 
+100 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+outside Mermaid Sound. ............................................................................................................................. 43 
+10 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+outside Mermaid Sound. ............................................................................................................................. 44 
+50 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+outside Mermaid Sound. ............................................................................................................................. 45 
+--- Page 749 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page viii 
+100 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+outside Mermaid Sound. ............................................................................................................................. 46 
+above 10 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+outside Mermaid Sound. ............................................................................................................................. 47 
+above 50 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+outside Mermaid Sound. ............................................................................................................................. 48 
+above 100 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel 
+collision outside Mermaid Sound. ............................................................................................................... 49 
+resulting from an instantaneous surface release of marine diesel after a vessel collision outside 
+Mermaid Sound. ......................................................................................................................................... 50 
+resulting from an instantaneous surface release of marine diesel after a vessel collision outside 
+Mermaid Sound. ......................................................................................................................................... 52 
+above 500 ppb resulting from an instantaneous surface release of marine diesel after a vessel 
+collision outside Mermaid Sound. ............................................................................................................... 53 
+500 ppb resulting from an instantaneous surface release of marine diesel after a vessel collision 
+outside Mermaid Sound. ............................................................................................................................. 54 
+or above 500 ppb resulting from an instantaneous surface release of marine diesel after a vessel 
+collision outside Mermaid Sound. ............................................................................................................... 55 
+for an instantaneous surface release of marine diesel after a vessel collision outside Mermaid Sound. 
+Transect locations are shown in Figure 3.1. ............................................................................................... 56 
+above 500 ppb resulting from an instantaneous surface release of marine diesel after a vessel 
+collision outside Mermaid Sound. ............................................................................................................... 58 
+concentrations at or above 500 ppb resulting from an instantaneous surface release of marine diesel 
+after a vessel collision outside Mermaid Sound. ........................................................................................ 59 
+concentrations at or above 500 ppb resulting from an instantaneous surface release of marine diesel 
+after a vessel collision outside Mermaid Sound. ........................................................................................ 60 
+hydrocarbon concentrations at or above 500 ppb resulting from an instantaneous surface release of 
+marine diesel after a vessel collision outside Mermaid Sound. .................................................................. 61 
+--- Page 750 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page ix 
+hydrocarbon concentrations for an instantaneous surface release of marine diesel after a vessel 
+collision outside Mermaid Sound. Transect locations are shown in Figure 3.1. ......................................... 62 
+resulting from an instantaneous surface release of marine diesel after a vessel collision within 
+Montebello Marine Park. ............................................................................................................................. 66 
+resulting from an instantaneous surface release of marine diesel after a vessel collision within 
+Montebello Marine Park. ............................................................................................................................. 67 
+resulting from an instantaneous surface release of marine diesel after a vessel collision within 
+Montebello Marine Park. ............................................................................................................................. 68 
+10 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision within 
+Montebello Marine Park. ............................................................................................................................. 69 
+50 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision within 
+Montebello Marine Park. ............................................................................................................................. 70 
+100 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+within Montebello Marine Park. .................................................................................................................. 71 
+10 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision within 
+Montebello Marine Park. ............................................................................................................................. 72 
+50 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision within 
+Montebello Marine Park. ............................................................................................................................. 73 
+100 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+within Montebello Marine Park. .................................................................................................................. 74 
+above 10 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+within Montebello Marine Park. .................................................................................................................. 75 
+above 50 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+within Montebello Marine Park. .................................................................................................................. 76 
+above 100 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel 
+collision within Montebello Marine Park. ..................................................................................................... 77 
+resulting from an instantaneous surface release of marine diesel after a vessel collision within 
+Montebello Marine Park. ............................................................................................................................. 79 
+--- Page 751 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page x 
+above 500 ppb resulting from an instantaneous surface release of marine diesel after a vessel 
+collision within Montebello Marine Park. ..................................................................................................... 80 
+500 ppb resulting from an instantaneous surface release of marine diesel after a vessel collision within 
+Montebello Marine Park. ............................................................................................................................. 81 
+or above 500 ppb resulting from an instantaneous surface release of marine diesel after a vessel 
+collision within Montebello Marine Park. ..................................................................................................... 82 
+for an instantaneous surface release of marine diesel after a vessel collision within Montebello Marine 
+Park. Transect locations are shown in Figure 3.1. ..................................................................................... 83 
+above 500 ppb resulting from an instantaneous surface release of marine diesel after a vessel 
+collision within Montebello Marine Park. ..................................................................................................... 85 
+concentrations at or above 500 ppb resulting from an instantaneous surface release of marine diesel 
+after a vessel collision within Montebello Marine Park. .............................................................................. 86 
+concentrations at or above 500 ppb resulting from an instantaneous surface release of marine diesel 
+after a vessel collision within Montebello Marine Park. .............................................................................. 87 
+hydrocarbon concentrations at or above 500 ppb resulting from an instantaneous surface release of 
+marine diesel after a vessel collision within Montebello Marine Park. ....................................................... 88 
+hydrocarbon concentrations for an instantaneous surface release of marine diesel after a vessel 
+collision within Montebello Marine Park. Transect locations are shown in Figure 3.1. .............................. 89 
+resulting from an instantaneous surface release of marine diesel after a vessel collision at the FPU 
+location. 93 
+resulting from an instantaneous surface release of marine diesel after a vessel collision at the FPU 
+location. 94 
+resulting from an instantaneous surface release of marine diesel after a vessel collision at the FPU 
+location. 95 
+10 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision at the 
+FPU location. 96 
+50 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision at the 
+FPU location. 97 
+--- Page 752 ---

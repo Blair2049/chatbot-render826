@@ -1,0 +1,44 @@
+{
+  "Energy_Project_Management": {
+    "working_dir": "static/processed_docs/Energy_Project_Management",
+    "file_path": "static/uploads/Energy_Project_Management.txt",
+    "processed_at": "2025-07-23T14:59:46.271896",
+    "status": "processed"
+  },
+  "Test_Project_Management": {
+    "working_dir": "static/processed_docs/Test_Project_Management",
+    "file_path": "static/uploads/Test_Project_Management.txt",
+    "processed_at": "2025-07-24T01:14:32.526547",
+    "status": "processed"
+  },
+  "test2": {
+    "working_dir": "static/processed_docs/test2",
+    "file_path": "static/uploads/test2.txt",
+    "processed_at": "2025-07-24T01:25:41.083344",
+    "status": "processed"
+  },
+  "wood_part3": {
+    "working_dir": "static/processed_docs/wood_part3",
+    "file_path": "static/uploads/wood_part3.txt",
+    "processed_at": "2025-07-30T16:28:53.188163",
+    "status": "processed"
+  },
+  "wood_part4": {
+    "working_dir": "static/processed_docs/wood_part4",
+    "file_path": "static/uploads/wood_part4.txt",
+    "processed_at": "2025-07-31T08:27:59.624724",
+    "status": "processed"
+  },
+  "wood_part9": {
+    "working_dir": "static/processed_docs/wood_part9",
+    "file_path": "static/uploads/wood_part9.txt",
+    "processed_at": "2025-07-31T08:30:29.230817",
+    "status": "processed"
+  },
+  "wood_part7": {
+    "working_dir": "static/processed_docs/wood_part7",
+    "file_path": "static/uploads/wood_part7.txt",
+    "processed_at": "2025-07-31T12:52:47.698118",
+    "status": "processed"
+  }
+}

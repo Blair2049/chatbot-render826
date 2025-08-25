@@ -1,0 +1,4463 @@
+93	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 6: Program Risk
+cost impact of scope changes is extremely 
+proactive communication between the relevant 
+stakeholders. Communication of potential 
+change issues need to begin as soon as they 
+are identified. The Authority has made solid 
+progress in this area. Coordination between the 
+design build contractors, the contract program 
+managers and the Authority has improved 
+through continuous engagement of the relevant 
+parties to resolve issues.
+Cost estimate increases totaled $477 million. 
+These estimate increases resulted from changes 
+in project execution, such as the procurement 
+approach for the Northern Extension, 
+underestimating costs to complete work scope 
+and delay costs. Accurately estimating the costs 
+to complete for required work scope is one of 
+the key competencies required to develop a 
+sound program budget. The establishment of 
+the 2018 Program Baseline and the improved 
+project reporting and governance structure 
+has allowed the development of more accurate 
+estimated costs at completion. The program can 
+now track performance against these estimates 
+more efficiently and, importantly, take corrective 
+actions as required.
+The cost update includes a recommended 
+additional $990 million in contingency over the 
+2018 Business Plan amount—this is the result of 
+a comprehensive risk-analysis exercise, directed 
+by the CEO, including a detailed Monte Carlo 
+risk analysis completed for the Central Valley 
+Segment. This is the result of the Authority staff 
+recommending a 70 percent confidence level 
+budget. Increasing the confidence level of a 
+project budget increases the contingency and 
+the total program budget. However, it is one of 
+the most effective management tools used on 
+programs.
+The Authority has now detailed the potential 
+remaining risk exposure and estimated the costs 
+of addressing these issues. Staff are currently 
+negotiating with each construction contractor 
+to resolve these risks and has made significant 
+progress over the last year in defining and 
+evaluating the contractor claims. Negotiations 
+with the contractors are expected to be 
+completed by summer 2019.
+Schedule
+The existing design-build contractors’ production has 
+been impacted for numerous years due to delays in 
+completing pre-construction activities. These setbacks 
+are primarily from emerging third-party requirements 
+and associated scope increases, lack of environmental 
+clearances for changed conditions and associated 
+right of way delays. These issues were detailed in 
+Chapter 4 of our 2018 Business Plan and confirmed by 
+the State Auditor in her November 2019 Audit Report.
+Mitigation
+To manage delay risk on the high-speed rail 
+project, the team implemented a robust risk 
+management process and controls to properly 
+assess, control and monitor risks once identified. 
+Specific to delay risk, critical paths for activities 
+have been clearly identified and included in 
+performance reporting. Progress along these 
+critical paths receive the highest priority in 
+meetings as it is clear to all that meeting critical 
+path milestones is how successful execution is 
+managed and judged.
+The Authority is implementing a coordinated 
+and deliberate effort with the design-build 
+contractors. Each contract alignment is divided 
+into a mile-per-mile of guideway and individual 
+structures and specific site issues have been 
+--- Page 104 ---
+94
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 6: Program Risk
+identified and action plans are being actively 
+managed for resolution. Associated resolutions 
+accounted within the contractor provided 
+project schedule are enabling a coordinated 
+state and contractor “ball-in-court” action 
+response. 
+The focus of this conscious and collaborative 
+effort is for the contractor to complete all 
+remaining design. In doing so, all latent third-
+party requirements and issues can be addressed, 
+and design reviews and other collaboration can 
+be completed. This allows for either adherence to 
+existing master agreements or the identification 
+of additional construction scope. The completion 
+of designs also ensures final determination of 
+required project footprints and then resolution 
+of necessary right-of-way transactions and 
+environmental clearances. With designs 
+complete, the third-party requirements fulfilled, 
+right-of-way procured and environmental 
+approvals fully satisfied, contractor construction 
+can fully engage, as shown in Exhibit 6.1.
+The Authority has strategically modified its 
+overall approach to emphasize a holistic program 
+approach focused on a location rather than on 
+individual program areas. Accordingly, program 
+teams work collaboratively to address all issues 
+facing a particular area. Contract management, 
+rigorous governance oversight, and vigorous 
+risk management enhance the delivery of this 
+work. This has allowed project priorities and 
+issues to be aggregated at the program level 
+and communicated to Third-Parties ensuring 
+continuity and final resolution. 
+The Authority has put a renewed emphasis on 
+contract management to better align contractor 
+and consultant efforts to State objectives and 
+eliminate redundant efforts. The updated 
+Authority governance process and procedures 
+have ensured a commitment to organizational 
+oversight and delivery. In doing so structured 
+configuration and change management 
+processes have reinforced plan execution. 
+ADVANCE
+CONSTRUCTION
+CONTRACTOR
+COMPLETES
+DESIGN
+GOVERNANCE
+PROGRAM APPROACH
+CONTRACT MANAGEMENT
+RISK MANAGEMENT
+EXHIBIT 6.1: HOLISTIC PROGRAM APPROACH 
+--- Page 105 ---
+95
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 6: Program Risk
+Finally, a holistic risk management approach is 
+also being applied as a result of the updated 
+Monte Carlo risk-analysis work conducted since 
+the 2018 Business Plan. This has led to a greater 
+understanding and more complete identification 
+of outstanding risks, and the development of 
+action plans for mitigation as further discussed 
+below.
+Other Construction 
+Risks
+To manage risk on the high-speed rail project, the 
+team put in place a robust risk-management process 
+and mechanisms to properly assess, control and 
+monitor risks once identified. This section will focus 
+on several key themes, the risks that remain and 
+mitigation efforts to manage these following areas of 
+concern: 
+
+
+Right-of-way acquisition;
+
+
+Third-party agreements;
+
+
+Stakeholder requirements;
+
+
+Scope changes;
+
+
+Regulatory compliance; and
+
+
+Specialized technical design.
+Right-of-Way Acquisition
+In 2018, the Authority received a significant legislative 
+approval through SB 1172 that provided high-speed 
+rail with expanded right-of-way acquisition approvals. 
+This simplifies the right-of-way acquisition process 
+for the Authority and will improve the acquisition 
+schedule for the remaining parcels necessary for 
+completion of the Central Valley construction. 
+As shown in Table 6.0, the Authority has acquired 
+approximately 82 percent of the parcels required to 
+complete construction in the Central Valley.
+TABLE 6.0: RIGHT-OF-WAY ACQUISITION STATUS  
+(AS OF 3/31/19) 
+Section
+Number of 
+Parcels
+Parcels 
+Acquired
+Remaining 
+Parcels
+CP 1
+877
+816
+61
+CP 2-3
+749
+521
+228
+CP 4 
+190
+164
+26
+Total
+1,816
+1,501
+315
+--- Page 106 ---
+96
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 6: Program Risk
+The extension of construction north to Madera in the CP 
+1 alignment has increased the amount of right-of-way 
+acquisition. Risks in CP 2-3 and CP 4 relate to obtaining 
+critical parcels, as promised. These are primarily related 
+to structures that require advance geotechnical 
+investigations to complete the designs for CP 2-3 and to 
+complete mainline grading for CP 4.
+Mitigation
+In addition to leveraging the procedural benefits 
+of SB 1172, Authority staff continue to work with 
+the contractors to progress design, re-sequence 
+work activities and prioritize parcel acquisitions. 
+In addition, staff also are working with property 
+owners to obtain early access to conduct critical 
+geotechnical evaluations.
+Monthly reports continue to show right-of-way 
+acquisition progress and the remaining challenges 
+that need to be addressed in a timely manner to 
+lessen this risk’s effect on overall project delivery. 
+Progress issues raised by these reports receive high 
+priority by management and are addressed with an 
+integrated project team response.
+Third-Party Agreements
+Execution of third-party agreements continue to be 
+an area of risk in construction. Many of the master 
+agreements are now in place with BNSF, Union Pacific 
+Railroad, AT&T, PG&E and various irrigation districts. 
+However, many require multiple agreements related 
+to right-of-way purchases, ultimate construction and 
+ongoing maintenance. All require ongoing management 
+and coordination with the design-build contractors 
+to complete design review approvals and schedule 
+coordination for utility relocation outages or high-speed 
+rail construction. 
+PHOTO: THE ROAD 27 OVERCROSSING WILL BE OVER 700 FEET LONG WITH THE LONGEST SPAN STRETCHING 198 FEET.
+--- Page 107 ---
+97
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 6: Program Risk
+Mitigation
+The Authority has hired specialized expertise 
+to assist with complicated utility agreements 
+and relocation coordination. The Authority also 
+instituted “get-to-work” schedule reviews. These 
+reviews ensure that agreements are in place and 
+that the various stages of review, approval and, 
+ultimately, construction are complete without 
+any significant effect to construction activities. 
+Regular coordination, engagement and a single 
+point of contact with the third parties has been 
+implemented resulting in better outcomes and 
+ensuring program wide consistency. Executive 
+level meetings are being held to build more 
+effective working relationships, and to ensure 
+that issues are captured, highlighted, addressed 
+and concluded at the earliest opportunity.
+Stakeholder Requirements
+The Authority also works with other government 
+agencies to address specific local standards and 
+issues. This risk has primary been related to local and 
+state roadway standards for grade separations and 
+realignments. Some standards have changed since 
+the release of the Construction Packages. In addition, 
+added reviews and coordination have affected 
+construction schedules.
+Mitigation
+The Authority is working with local cities and 
+Caltrans to better understand standard changes 
+and review the specific impacts to city- or state-
+owned roadways. Staff are working to identify 
+critical areas of concern and general approaches 
+to incorporate updated standards. In addition, 
+staff are proposing variances on a case-by-case 
+basis. Executive and technical level meetings 
+are being held to build more effective working 
+relationships.
+Scope Changes
+A number of activities led to scope changes to the 
+existing contracts. These included decisions such 
+as extending construction north to Madera, in 
+November 2015, for better connectivity with existing 
+rail services, changes in design requirements to 
+expedite construction, and resolution of litigation 
+resulting in settlements with local communities, such 
+as Wasco. These, and other changes, altered the scope 
+of the original design-build contracts. 
+These additions require significant work to define 
+the scope, provide sufficient engineering to define 
+the project footprint to allow completion of 
+environmental examinations, to develop and submit 
+permitting amendments as necessary, to identify the 
+right of way required and to continue coordination 
+with local stakeholders, utilities and railroads. 
+Although the changes may benefit the Authority and 
+stakeholders in the long term, if not managed, the 
+changes could result in time and cost increases.
+Mitigation
+The Authority is working collaboratively with 
+stakeholders—including communities, utilities, 
+railroads, permitting agencies—and the contract 
+teams to fully define these scope changes 
+and the requirements to complete them. 
+These changes will result in increased costs to 
+complete the Central Valley construction. Some 
+elements, such as design, have already been 
+included in existing contracts, but others related 
+to construction are still yet to be determined. 
+Coordination with stakeholders is critical where 
+design reviews affect construction of the high-
+speed rail line. The get-to-work reviews are 
+monitoring the possible effects on construction. 
+In addition, the Authority is evaluating alternative 
+construction strategies to ensure timely and 
+cost-effective delivery.
+--- Page 108 ---
+98
+SB1029 PROJECT UPDATE REPORT - MAY 2019	
+AVENUE 12 IS ONE OF THE MANY 
+GRADE SEPARATIONS THAT WILL 
+IMPROVE TRAFFIC SAFETY.
+--- Page 109 ---
+99
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 6: Program Risk
+Regulatory Compliance
+As the permits have been acquired for construction, 
+additional mitigation requirements have been 
+identified. Amendments are taking longer because 
+the designs have not been finalized or the quantity 
+of mitigation is larger than what has already been 
+purchased or is difficult to find. The development 
+of mitigation measures and the implementation for 
+construction have resulted in delays and, in some 
+cases, increased costs beyond what had been 
+originally anticipated. 
+Mitigation
+The Authority and Project Construction 
+Managers continue to work with the design-
+build contractors to ensure that environmental 
+permitting requirements are clear and 
+implementable. In addition, they coordinate with 
+regulators to ensure that mitigation is reasonable 
+and ensure the contractors track any deliverables 
+to demonstrate compliance.
+Continued Organizational 
+Development
+As the organization evolves and strives to deliver 
+the Merced-Fresno-Bakersfield line, additional 
+organizational capacity and capability will need to be 
+added. This will include: 
+
+
+Further contract/commercial skills building 
+on work already done in response to the 
+State Audit but looking specifically to 
+manage multiple procurements and delivery 
+of the new construction packages, track, 
+systems and rolling stock procurements;
+
+
+Enhanced right-of-way and third-party 
+teams to prepare to advance the activities 
+for the above procurements so the Authority 
+does not repeat the problems of the past in 
+getting ready for construction;
+
+
+Further roll-out of the Program Management 
+Plan to lower levels of organization 
+to provide greater clarity of roles and 
+responsibilities;
+
+
+Utilizing the maturing Program Controls 
+reporting documents to provide common 
+data for transparency/accountability of 
+progress to the Board, the Legislature and to 
+the public; and 
+
+
+Continued review of state and contractor 
+resources to ensure the appropriate mix and 
+use of capabilities.
+Mitigation
+The Authority is outlining what will be required 
+and how the organization will evolve to move 
+the extensions to Bakersfield and Merced 
+forward. Future revisions to the Program 
+Management Plan will describe how this new 
+staffing will integrate with the rest of the 
+organization and define applicable roles and 
+responsibilities. This will occur over the next 
+several months as the Authority awaits FRA 
+re-engagement and the ability to complete the 
+environmental clearances.
+--- Page 110 ---
+100
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 6: Program Risk
+Specialized Technical Design and 
+Design Changes
+As construction has progressed, several technical 
+design issues have been identified. Some were 
+the result of contractor changes and/or proposed 
+designs; others were due to stakeholder or regulatory 
+requirements. Some examples include retaining-wall 
+redesign for embankments and the implementation 
+of intrusion-protection barriers required for passenger/
+freight collision safety.
+Design Changes
+These design changes required additional work by the 
+Authority and contractors to refine designs to address 
+technical implementation issues. Changes, if not 
+resolved through a formalized change management 
+process, can become the major source of contract 
+disputes, which presents a severe risk contributing to 
+additional project costs.
+Mitigation 
+The Authority has worked with the Project 
+Construction Managers to clearly define specific 
+design requirements. In addition, this has 
+involved further coordination with stakeholders, 
+such as the railroads and other regulatory 
+agencies, to ensure the new designs also address 
+their requirements. Changes are being logged, 
+analyzed, estimated and processed in a timely 
+manner to minimize impacts to the schedule. 
+Managing Future Tunneling 
+Challenges
+Although the tunneling aspects of the program are 
+among the most challenging elements of the system, 
+they are buildable. There are still many unknowns 
+associated with the engineering and environmental 
+challenges with tunnels through specific mountainous 
+terrains. 
+Mitigation 
+To address these unique seismic and other 
+underground conditions, we intend to take early 
+and ongoing actions to ensure that they are 
+delivered successfully. We are creating a blue-
+ribbon Tunnel Delivery Advisory Panel (TDAP) to 
+help us identify the areas of greatest risk. 
+This panel will advise on a range of issues and 
+questions, with specific early focus on the 
+Pacheco Pass tunnels and outreach to industry 
+tunneling experts. Our target audience will 
+include tunneling contractors, tunnel-boring-
+machine manufacturers, tunneling engineering 
+firms, geotechnical engineering firms and firms 
+specializing in tunnel construction and risk 
+management.
+In seeking this feedback, we will focus on three 
+primary areas:
+
+
+Technical specifications and cost;
+
+
+Delivery models, contract packaging and risk 
+transfer; and
+
+
+Procurement and funding strategies.
+--- Page 111 ---
+101
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 6: Program Risk
+Litigation 
+A program of this nature will experience many 
+different legal risks. These include potential litigation 
+and adjudicatory administrative processes related 
+to project funding, environmental clearances, 
+property acquisition and contract disputes. Previous 
+litigation already affected the Central Valley Segment 
+construction costs and schedules. 
+CEQA Legal Challenges
+County Of Kings v. California High-Speed Rail Authority - 
+Sacramento Superior Court, Filed June 5, 2014.
+On May 7, 2014, the Board certified that the Final EIR/
+EIS for the Fresno to Bakersfield project section had 
+been completed in compliance with CEQA. Afterward, 
+five parties filed lawsuits under CEQA alleging that, 
+among other claims, that the Authority certified a 
+legally inadequate EIR, failed to recirculate the revised 
+draft EIR properly, and made inadequate CEQA 
+findings. A few of the lawsuits also included minor, 
+non-CEQA claims.
+Mitigation
+Since the 2017 Project Update Report, four 
+of the five parties settled; only Kings County 
+remains. In addition, the Authority did not 
+receive any new challenges on the recently 
+published Supplemental Fresno to Bakersfield 
+Environmental Impact Report.
+Proposition 1A Legal Challenges
+John Tos, Town Of Atherton, County Of Kings, et al. v. 
+California High-Speed Rail Authority - Sacramento 
+Superior Court, Filed December, 13, 2016
+The lawsuit is related to two Proposition 1A bond 
+funding plan actions approved by the Board 
+of Directors for the San Francisco to San José 
+Corridor electrification project and the Central 
+Valley construction segment. These funding plans 
+would allow Proposition 1A bonds to be sold after 
+Department of Finance review and approval. The 
+lawsuit alleged that the Legislature violated the 
+California Constitution when it passed AB 1889 (2016) 
+because AB 1889 materially modified Proposition 1A 
+without voter approval.
+AB 1889 legislation states that a corridor or usable 
+segment is “suitable and ready for high-speed trains 
+to operate immediately of after additional planned 
+investments are made on the usable segment and 
+passenger train service providers will benefit from the 
+project in the near-term.” Plaintiffs asked the court 
+to declare AB 1889 unconstitutional and, therefore, 
+the two funding plans adopted by the Board of 
+Directors in December 2016, which relied upon AB 
+1889. Plaintiffs also alleged that the two funding 
+plans approved by the Authority, and the associated 
+independent consultant reports, failed to meet a 
+number of the requirements of Proposition 1A.
+Mitigation
+Recently, the Superior Court ruled in the 
+Authority’s favor, finding that AB 1889 was 
+constitutional. All parties stipulated to enter a 
+final judgment in the Authority’s favor. The case 
+may be appealed by Tos, et al.
+--- Page 112 ---
+102
+SB1029 PROJECT UPDATE REPORT - MAY 2019	
+THE SAN JOAQUIN RIVER VIADUCT 
+PARALLELS THE SAN JOAQUIN 
+RIVER AND REQUIRES SPECIALIZED 
+CONSTRUCTION EQUIPMENT.
+--- Page 113 ---
+103
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 6: Program Risk
+Future Litigation
+It is likely that similar litigation on other project 
+sections or new litigation may arise in the future. As 
+the program advances, the Authority will work closely 
+with affected stakeholders to address issues before 
+they become formal lawsuits. In addition, the agency 
+will continue its practice of using alternative dispute 
+resolution processes, such as mediation or arbitration, 
+where possible.
+Stakeholder Support
+The high-speed rail program could experience 
+adverse effects if public support declined at either 
+the local or statewide level. Local or regional 
+stakeholders or community interest groups could 
+attempt to prevent or delay advancement of the 
+system by hampering the environmental process, 
+local authorization and permitting processes, or 
+inhibiting local collaboration. At the state level, a 
+decline in public support could translate into reduced 
+political support for the program or and/or funding 
+support and oversight functions. Maintaining strong 
+public support at all levels through education and 
+outreach, while clearly vital, also poses its own risks to 
+the system if expectations are not prudently managed 
+and mitigated.
+If the Authority does not clearly articulate both the 
+program’s impacts, costs and benefits, support could 
+weaken. As well, if the Authority agrees to mitigations 
+without first determining their cost implications for 
+the overall program, there is a risk that public support 
+will erode and/or the program’s overall costs could 
+exceed current estimates.
+Mitigation
+Mitigation of this risk is managed at all levels 
+within the organization, both statewide and at 
+the regional level. At the state level, ongoing 
+communication with legislators and state 
+agencies ensures that current and factual 
+information is shared at multiple levels. Similarly, 
+at the federal level, Authority staff maintain an 
+ongoing line of communication with members 
+of Congress and their staff and with federal 
+agencies.
+At the regional/project section level, outreach 
+activities include open house community 
+meetings, community and technical working 
+groups, as well as community and stakeholder 
+outreach specific to each project section’s 
+needs. The Regional Directors and local section 
+outreach teams act as a point of contact for local 
+and regional stakeholders to address community 
+needs and concerns related to potential project 
+effects in their regions. Regular stakeholder 
+and/or public meetings are held to facilitate 
+communication opportunities and relationships 
+between the high-speed rail program and its 
+myriad publics.
+--- Page 114 ---
+104
+SB1029 PROJECT UPDATE REPORT - MAY 2019	
+CLINTON AVENUE OVERPASS AT 
+HIGHWAY 99 IN CENTRAL FRESNO 
+REOPENED NOVEMBER 2017.
+--- Page 115 ---
+105
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries
+CHAPTER 7: 
+PROGRAM AND 
+REGIONAL SUMMARIES
+Legislative Requirement: This section covers 
+statutory requirement (f) A summary of milestones 
+achieved during the prior two–year period and 
+milestones expected to be reached in the coming 
+two–year period. 
+While the Authority plans for future operations, staff 
+continue to make progress every day on the delivery 
+of the federal grant scope of work. Staff remains 
+focused on meeting this first milestone. This chapter 
+summarizes the program milestones achieved and 
+those that are planned for the next two years. In 
+addition, separate sections provide an overview for 
+Northern, Central Valley and Southern California 
+regions. 
+CLINTON AVENUE OVERPASS
+--- Page 116 ---
+106
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+UNIQUE GUIDEWAY DETAILING 
+IDENTIFIES STRUCTURES AS 
+CALIFORNIA HIGH-SPEED RAIL.
+--- Page 117 ---
+107
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries
+Program 
+Milestones Achieved
+The following summarizes several significant 
+milestones that have been achieved at the program 
+level. Evidence of this progress includes, but is not 
+limited to, the following high-level achievements:
+
+
+The three Construction Packages (CP 1, CP 
+2-3 and CP 4) advanced on final design, 
+construction continues in the Central Valley 
+over a 119-mile stretch at more than 24 
+active sites.
+
+
+The direct impact of the Authority’s 
+investment between July 2017 and June 
+2018 is equivalent to about 18 percent of the 
+14,000 jobs that the Central Valley economy 
+added over the same period.
+
+
+Three major structures were completed in 
+the Central Valley—the Cottonwood Creek 
+Bridge, the Fresno River Bridge and the 
+Tuolumne Street Bridge, which opened to 
+traffic in August 2017.
+
+
+In May 2018, the Authority achieved a major 
+milestone—the creation of more than 2,000 
+construction jobs since the start of the high-
+speed rail project. As of January 2019, 2,573 
+construction jobs have been created in the 
+Central Valley.
+
+
+The Authority reached fundamental 
+agreements with Union Pacific Railroad 
+(UPRR) and BNSF Railway Company (BNSF) 
+that are necessary for construction. The 
+Authority continues to work with the railroad 
+companies to address issues including 
+operational planning, safety and security 
+assessments, and other coordination needed 
+for high-speed rail implementation.
+
+
+In partnership with Caltrans, the Authority 
+achieved the realignment of State Route 99 
+(SR 99) in Fresno, completed February 2019.
+
+
+The Authority has produced a monthly 
+Program Delivery and Status Report (PDSR), 
+a detailed report measuring status of 
+statewide environmental clearance and 
+Central Valley design and construction. 
+This document is used to actively measure 
+progress and trend for the program so that 
+risks can be managed.
+
+
+The Authority met the September 2017 
+deadline for expending the federal American 
+Recovery and Reinvestment Act (ARRA) grant 
+funding awarded in 2010. In so doing, the 
+Authority worked closely with the Federal 
+Railroad Administration (FRA) to ensure that 
+grant obligations were being met and that 
+ARRA funds were successfully managed to 
+meet the deadline.
+
+
+As of December 2018, the high-speed rail 
+project hit a significant milestone with 
+500 small businesses now working on the 
+project.
+--- Page 118 ---
+108
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+EXHIBIT 7.0: CP1-4 AREAS OF CONSTRUCTION COMPLETED
+--- Page 119 ---
+109
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries
+EXHIBIT 7.1: CP1-4 AREAS OF CONSTRUCTION UNDERWAY
+--- Page 120 ---
+110
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+Areas of Construction Completed
+The Authority has made significant progress on the 
+ground, as illustrated in Exhibit 7.0 on page 108, with 
+all three construction packages showing marked 
+improvements. 
+CP 1 work substantially completed:
+
+
+Muscat Ave overhead crossing;
+
+
+Tuolumne St overhead crossing;
+
+
+Cottonwood Creek Bridge;
+
+
+Fresno River viaduct;
+
+
+90 percent of the design work is complete; 
+and
+
+
+93 percent of the right-of-way parcels 
+delivered (816 parcels).
+CP 2-3 work substantially completed:
+
+
+12 miles of grading/guideway embankment 
+work substantially complete between 
+American and Canejo avenues;
+
+
+Precast facility complete and operational;
+
+
+90 percent of the design work is complete; 
+and
+
+
+69 percent of the right-of-way parcels 
+delivered (521 parcels).
+CP 4 work substantially completed:
+
+
+90 percent of the design work completed; 
+and
+
+
+86 percent of the right-of-way parcels 
+delivered (164 parcels).
+Areas of Construction Underway
+Each construction package also demonstrates 
+noteworthy increases in work in progress, as illustrated 
+in Exhibit 7.1 on page 109. The examples below 
+represent only a sample of the magnitude of work 
+currently underway in each construction area.
+CP 1 work in progress:
+
+
+Avenue 15—west side abutment wall and 
+center pier construction is ongoing;
+
+
+Avenue 12—concrete deck completed and 
+are now setting concrete forms for barrier 
+walls along the sides of the Avenue 12;
+
+
+Avenue 11—mostly complete, but final 
+paving for the approaches waits for better 
+weather;
+
+
+Golden State Blvd.—realignment of Herndon 
+Canal to Herndon;
+
+
+Fresno Trench—finishing the retaining walls 
+and excavation works ongoing; and
+
+
+Cedar Viaduct—continuing extending the 
+structure across State Route 99 south of 
+Fresno. Pier construction on both side of 
+SR99 is ongoing.
+CP 2-3 work in progress:
+
+
+21 miles of grading and embankment work 
+is in progress between Nevada Avenue and 
+Avenue 156, and Houstan Avenue to Kansas 
+Avenue;
+
+
+AT&T utility relocation works are ongoing at 
+various locations in segment 1;
+--- Page 121 ---
+111
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries
+
+
+Geotechnical investigation works are 
+ongoing at various locations in segments 1 
+and 3;
+
+
+Kansas Avenue—abutments for the bridge 
+structure have already been completed and 
+excavation works are ongoing;
+
+
+Kent Avenue—abutments and pier 
+construction nearly completed and bridge 
+girder erection in progress;
+
+
+Fargo Ave—embankment construction is 
+ongoing; and
+
+
+Flint—embankment works are ongoing.
+CP 4 work in progress:
+
+
+11 miles of grading and embankment work is 
+in progress;
+
+
+Wasco Viaduct—installation of the cast-in-
+drilled-hole (CIDH) piling;
+
+
+Pond Road—abutment 2 construction; and
+
+
+Garces Highway—installation of the CIDH 
+piling.
+Jobs Created
+Designing, planning and building the nation’s first 
+high-speed rail system has stimulated job growth 
+across the state. From July 2006 through June 2018, 
+the Authority invested more than $4.8 billion in 
+planning and constructing the high-speed rail system. 
+This investment created jobs and generated economic 
+activity in numerous ways. High-speed rail contractors 
+hire workers throughout the state and pay other 
+businesses for goods and services. Workers spend 
+their earnings throughout the economy. Together, 
+these direct and indirect effects induced statewide 
+economic activity by pumping money back into 
+regional and local economies.
+The Authority and its contractors have adopted and 
+implemented programs designed to promote and 
+advance construction employment and training 
+opportunities for all individuals, especially those 
+residing in extremely economically disadvantaged 
+areas and for veterans returning from military service.
+Number of jobs, per construction package, as of 
+March 31, 2019:
+
+
+CP 1: 1,878;
+
+
+CP 2-3: 762; and
+
+
+CP 4: 300.
+--- Page 122 ---
+112
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+Overall, the Authority’s investment supported 37,600 
+to 42,600 job-years of employment and generated 
+$6.8 to $7.6 billion in total economic activity, as 
+shown in Exhibit 7.2. The investment also created $2.6 
+to $3 billion in labor income, which is all forms of 
+employment income associated with the activity, 
+including employee compensation (wages and 
+benefits) and business owner income.
+ $6.8B - $7.6B
+ECONOMIC  
+OUTPUT 
+ $2.6B - $3B
+LABOR  
+INCOME 
+ 
+ 37,600 - 42,600
+JOB-YEARS OF  
+EMPLOYMENT
+
+EXHIBIT 7.2: STATEWIDE ECONOMIC BENEFITS FROM 
+INVESTMENTS THROUGH JUNE 2018
+In time, permanent jobs will be created for train 
+operators, maintenance yard workers, station 
+managers and others to operate and maintain the 
+system. However, there will be additional benefits 
+beyond just building the system and operating trains.
+Increased Small Business 
+Participation
+The Authority is fully committed to small businesses 
+playing a major role in building high-speed rail. 
+The small business participation goal for the high-
+speed rail project is a combined goal of 30 percent 
+for all small businesses, including Small Businesses 
+(SB), Disadvantaged Business Enterprises (DBE) and 
+Disabled Veteran Business Enterprises (DVBE).
+In its 2017 Project Update Report, the Authority 
+reported that professional services contractors 
+collectively met the 30 percent small business goal for 
+the high-speed rail project, although the design-build 
+contractors were working to meet their targets. It’s 
+important to note that construction activities in 2017 
+had not significantly ramped up. 
+In this 2019 Project Update Report, the Authority 
+is pleased to announce that professional services 
+contractors and design-build contractors collectively 
+met the 30-percent small business participation goal 
+for the high-speed rail project. 
+In its 2017 Project Update Report, the Authority 
+reported that 334 small businesses were working on 
+the project statewide, which included 102 DBE and 39 
+DVBE. Those numbers have increased. The Authority 
+hit a milestone at the end of 2018, with 500 small 
+businesses working on the high-speed rail project 
+statewide, including 164 DBE and 53 DVBE. 
+Small business revenue, by construction package, as 
+of March 28, 2019:
+
+
+CP 1: $210.8 million;
+
+
+CP 2-3: $26.2 million; and
+
+
+CP 4: $13.8 million.
+500
+Small Businesses 
+S T A T E W I D E *
+*THROUGH DECEMBER 2018
+--- Page 123 ---
+113
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries
+Organizational Readiness
+In our 2018 Business Plan, we clearly identified areas 
+where our organizational capabilities were not fully 
+developed, and we put plans in motion to address 
+these areas. Later in 2018, the California State Auditor’s 
+report highlighted additional areas that deserved our 
+focus. When we started construction, we struggled 
+with making the transition from strategic planning 
+to project delivery. We were transparent about these 
+challenges in the 2018 Business Plan and presented 
+our strategies to create a mature organization; one 
+with sufficient delivery capacity and capabilities.
+We have added construction management expertise 
+and expanded project controls expertise in the field 
+and at the program level. We expanded our reporting 
+tools to provide project managers with real-time 
+performance information. These actions have allowed 
+us to gather more precise details, which then inform 
+more exact reporting on scope, schedule and cost 
+risks. 
+We have also hired specialized expertise to assist 
+with complicated utility agreements and relocation 
+coordination. We instituted “get-to-work” schedule 
+reviews to ensure agreements are completed and 
+that we achieve the various stages of review and 
+approval. We hired a risk manager with experience 
+in public-sector and international projects to add 
+specialized knowledge on qualitative and quantitative 
+risk analysis, commercial risk-register development, 
+advanced Monte Carlo-based cost and schedule 
+analytics, and project auditing. 
+We want to “move the dial” on construction in the 
+Central Valley. Our Chief Operating Officer (COO) 
+set out a construction expenditure plan required to 
+meet the December 31, 2022, federal grant deadline. 
+In addition, the COO created cross-functional “Strike 
+Teams” to clear project work sites and resolve 
+commercial contractor charges and claims to increase 
+construction productivity. 
+Program Delivery Status Report
+We also began producing a monthly Program Delivery 
+Status Report (PDSR) in the fall of 2018. The PDSR 
+includes comprehensive status information within the 
+Authority’s three main areas of project delivery: 
+
+
+Right-of-way procurement, third party 
+agreements and environmental clearance; 
+
+
+Engineering/design and construction; and 
+
+
+Rail infrastructure. 
+The PDSR provides detailed information on the 
+progress of the three Central Valley construction 
+projects, including cost variance and a schedule 
+performance index (SPI).
+Confidence Meetings
+The Confidence Meetings provide a venue for the 
+project teams to present the status of their projects 
+to Authority senior management, the COO and all 
+functional leads. The main intent of these meetings 
+is to provide the senior management the confidence 
+that the projects are being managed to meet the 
+required objectives and to highlight any issues 
+that may need senior management intervention. 
+The presentations by the project teams involve the 
+status of safety, quality, cost, schedules, critical issues 
+impacting the project and what the project team 
+is doing to resolve them. These meetings facilitate 
+transparency across the organization and awareness 
+of the issues that are affecting the project teams so 
+those issues can be resolved to make progress.
+--- Page 124 ---
+114
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+Supporting Project Delivery
+We are ensuring that headquarters and field resources 
+are closely aligned by clarifying roles, responsibilities 
+and accountability across the program. We identified 
+internal subject-matter experts—including 
+engineering, legal, administration, real estate and 
+environmental—to directly support project delivery 
+in the field. We established a Quality Management 
+team to focus on driving standardization across the 
+organization, setting a foundation for eventual ISO 
+certification.
+The goal is to finish the first order of work, especially 
+utility relocations, at relevant worksites in the 
+construction packages.
+Improved Program Controls
+The Authority developed a standardized set of 
+program controls processes, procedures and systems 
+that have been implemented across the program 
+and projects to eliminate duplication and making 
+it easier to function as an integrated team. We have 
+developed an agile and lean organization that adapts 
+to evolving requirements and is responsive to new 
+challenges. The matrix organization developed 
+within program controls aligns a variety of critical 
+program requirements that are commonplace on 
+mega-projects worldwide. The services now provided 
+include: aligned resource balancing and streamlined 
+reporting through more organized data structures 
+(work breakdown structures), creating a structured, 
+repeatable monthly work cycle. This work includes the 
+following improvements.
+Established partnership with finance and all 
+functional and delivery groups: To develop a 
+bottoms-up estimate and risk profile, partnerships 
+are required between all departments on mega 
+infrastructure programs. To obtain transparent, 
+repeatable inputs based on an established criterion 
+and methodology, the partnerships facilitate 
+simplified data management processes to maximize 
+repeatability and ensure higher quality reporting 
+standards.
+Restructured project controls processes and 
+procedures consistent with industry best 
+practices: We conducted a gap analysis of all 
+processes and procedures associated with existing 
+Program Controls Service Center. We identified areas 
+of inconsistency and redundancy between scope 
+and cost estimation, scheduling and risk analytics and 
+developed actionable plans for increased integration 
+and aligned with Project Management Body of 
+Knowledge Guide & Standards.
+Developed program baseline refinement cycle: 
+We established an integration of scope, cost, schedule 
+and risk. The Program Controls team takes a proactive 
+role in monitoring the cost and schedule performance 
+against the program baseline and takes responsibility 
+for addressing cost/schedule-related issues as they 
+arise.
+Robust platform of program control tools and 
+systems: Developed and implemented a single, 
+integrated platform comprised of estimate, schedule 
+and current cost management system data. This 
+enabled the rapid development of baseline scope, 
+cost and time forecast scenarios and produced an 
+integrated baseline file for implementation into 
+all program controls applications. Additionally, the 
+implementation of best in class business intelligence 
+and data visualization tools greatly facilitated 
+the speed and accuracy of scenario analysis and 
+refinement.
+--- Page 125 ---
+115
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries
+Cost management: Improved cost and budget 
+management procedures for efficient management 
+of the approved baseline. The improved procedures 
+allowed to efficiently monitor and control the 
+program cost to be managed within the approved 
+baseline. Improved forecasting procedures to 
+obtain more accurate spend projections at contract 
+levels and at the end of the fiscal year. Developed 
+cost management system for data management, 
+monitoring, controlling and reporting. 
+Schedule management: Prepared Standard 
+Operation Procedure as part of the manual for 
+Schedule Oversight and Analysis. Developed a 
+revised Schedule Management Plan to identify 
+roles, responsibilities and reporting relative to the 
+Work Breakdown Structure (WBS). Put together a 
+training program and defined a process for Schedule 
+Oversight for implementation by the Project Controls 
+Coordinators (PCC). This will be used by the Project 
+Construction Management (PCM) teams in the field.
+Change management: The Authority developed 
+a standardized program change control process to 
+ensure consistent and robust analysis on proposed 
+changes. Any change to the program baseline will 
+go through a robust process subject to a structured 
+evaluation, review and approval process prior to 
+implementation
+Risk management: Developed a robust bottom-
+up, risk-informed baseline that considers not only 
+the cost for identified scope but also risks associated 
+with delivering the program. The risk management 
+team developed quantitative risk models cost and 
+schedule (Monte Carlo simulation) at project levels 
+and roll-up of the models to determine risk exposure 
+at the program level which highlights the probability 
+of success and hotspots that can be controlled to 
+improve program’s success. With the establishment 
+of the risk-informed baseline, the risk management 
+team has now transitioned focus from early phase 
+Identification, Assessment and Analysis to Mitigation 
+of risks to control the risk profile and reduce the 
+amount of contingency needed. The team is regularly 
+facilitating regular risk workshops at project and 
+regional levels to emphasize importance of risk 
+management on the program and help manage risks 
+at the project/regional/program level. 
+Streamlined reporting: Improved the current 
+reporting process for program, delivery and functional 
+reports and dashboards as part of the Program 
+Delivery Status Report that are produced and 
+published monthly:
+
+
+Developed templates for easy, consistent, 
+and timely reporting on the overall program;
+
+
+Increased visibility and gave full insight into 
+the program and project; and
+
+
+Increase transparency and confidence in 
+figures to make informed decision both at 
+program and project levels. 
+Mitigating Construction Impacts
+Our goal is to create the greenest infrastructure 
+project in the nation, both in its operations and its 
+construction, and we are already putting sustainability 
+into action. 
+We use innovative methods to achieve net-zero 
+emissions from construction. One way we achieve this 
+is through requiring our contractors to use equipment 
+that avoids or significantly eliminates air pollution 
+during construction. Our construction sites are 50- to 
+60 percent cleaner than typical California construction 
+sites.
+--- Page 126 ---
+116
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+We have already offset both air pollution and direct 
+greenhouse gas emissions from construction through 
+local programs, including tree planting and replacing 
+tractors, with special focus on priority communities. 
+Our progress has been marked by several 
+achievements, including:
+
+
+For the second year in a row, named as the 
+top sustainable infrastructure project in 
+North America by the GRESB Infrastructure 
+Assessment, which benchmarks our 
+environmental, social and governance 
+policies, practices and performance;
+
+
+Preserving and restoring more than 2,500 
+acres of natural habitat;
+
+
+Obtaining approval of 1,200 acres of 
+agricultural land for conservation;
+
+
+Working with the California Farmland 
+Conservancy Program to secure 273 deeded 
+acres of agricultural land for conservation;
+
+
+Partnering with Tree Fresno to plant 2,400 
+trees in schools and parks in the Fresno area;
+
+
+Avoiding more than 50,000 pounds of 
+criteria air pollutants;
+
+
+Putting 2,600 people to work across 17 
+construction sites and generating economic 
+opportunity for hundreds of businesses 
+including small and disadvantaged 
+businesses; and
+
+
+Launching a process to update our 
+Sustainability Implementation Plan.
+Going forward, we intend to take a holistic approach 
+to our sustainability commitments. This includes 
+greater integration of sustainability into all aspects 
+of how we conduct business and developing a 
+sustainability dashboard to provide ongoing and 
+timely monitoring of our performance to our Board of 
+Directors and our stakeholders.
+Program Milestones
+to Follow
+Over the next two years, the Authority will continue 
+to advance construction in the Central Valley to lay 
+the foundation for the Merced-Fresno-Bakersfield 
+line, move important environmental documents 
+through the approval process and release critical 
+procurements.
+Construction
+The Authority is working with a variety of third parties, 
+such as the Fresno Metropolitan Flood Control District 
+and the Madera Irrigation District, on upcoming 
+construction activities tied to Construction Package 
+1 (CP 1). Upcoming construction activities include 
+various avenue overpasses, several utility relocations 
+as well as hazmat abatement and demolition of 
+structures.
+For Construction Package 2 and 3 (CP 2-3), the 
+Authority is working with third parties, including 
+the California Department of Fish and Wildlife and 
+Fresno County, on upcoming construction activities. 
+Upcoming construction activities include various 
+avenue overpasses and the Kings River Structure.
+The Authority is also working third parties, such 
+as Southern California Gas Company and the City 
+of Wasco, on upcoming construction activities 
+tied to Construction Package 4 (CP 4). Upcoming 
+--- Page 127 ---
+117
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries
+construction activities include clearing the northern 
+and southern sections of the CP 4 alignment as 
+well as the Wasco Viaduct. For more information on 
+construction underway see the Central Valley regional 
+summary.
+Environmental Documents
+The Authority intends to continue using a two-step 
+environmental clearance process pending resolving 
+issues with the FRA on federal NEPA assignment for 
+environmental approvals. In April, the Authority plans 
+to release for public review the Central Valley Wye 
+Draft Supplemental Environmental Impact Report/
+Environmental Impact Statement (Draft Supplemental 
+EIR/EIS), which is a supplement to the Merced to 
+Fresno Section Final Environmental Impact Report/
+Environmental Impact Statement. 
+Procurements
+As funding decisions are made and further discussions 
+take place, the Authority will consider the timing of 
+procurements for long lead items, such as track and 
+systems and trains, to prepare for test operations. 
+Regional Milestones
+Work on the high-speed rail system is well underway 
+in Northern California, the Central Valley and Southern 
+California. This includes the Caltrain electrification 
+project, the 25th Avenue Grade Separation Project 
+and completion of the Salesforce Transit Center 
+in Northern California; the construction that is 
+happening in the Central Valley; and the completion 
+of the Anaheim Regional Transit Intermodal Center in 
+Southern California. 
+In addition, significant project-development work is 
+underway to set the stage for moving forward on 
+future construction:
+
+
+Northern California: planning for the Diridon 
+Integrated Station Concept; 
+
+
+Central Valley: environmental clearances for 
+extensions to Bakersfield and Merced; and in 
+
+
+Southern California: the Rosecrans/
+Marquardt Grade Separation Project and 
+advancing environmental documentation for 
+the Link US project.
+The focus in Northern and Southern California is 
+on advancing planning for the system, obtaining 
+environmental approvals and making key investments 
+in crucial bookend and connectivity projects as part 
+of California’s Statewide Rail Modernization Plan. A 
+well-developed community outreach and stakeholder 
+engagement program support these activities.
+A fundamental objective of the high-speed rail 
+program is to make strategic investments throughout 
+California that will deliver early benefits to local and 
+regional future and existing rail systems, which will, 
+in turn, lay the foundation for high-speed rail service. 
+The Authority is currently working with state, regional 
+and local partners to advance significant concurrent 
+investments to existing regional rail systems that will 
+serve as the building blocks for high-speed rail.
+This chapter discusses the progress made in each 
+region since the 2017 Project Update Report.
+--- Page 128 ---
+118
+SB1029 PROJECT UPDATE REPORT - MAY 2019	
+PHOTO: CONSTRUCTION CONTINUES IN THE CENTRAL VALLEY, LAYING THE FOUNDATION FOR THE SYSTEM.
+--- Page 129 ---
+119
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries
+Expenditures To-Date by Region 
+(Summary)
+summarized by Pre-Construction Phase 1 (completion 
+of environmental documents); Construction; Pre-
+Construction Phase 2 (planning) and Program-Wide 
+(agency and program-management costs in the pre-
+construction and construction phases).
+The Authority prepares comprehensive updates 
+on all pre-construction contracts and presents the 
+information to the Board of Directors’ Finance and 
+Audit Committee for review on a monthly basis. Table 
+7.0 summarizes information from the Finance and 
+Audit Committee Contracts and Expenditures and 
+Capital Outlay and Expenditure reports. These reports 
+can be found on the Authority’s website at: www.hsr.
+ca.gov/Board/monthly_fa_committee_meeting.
+html
+TABLE 7.0: REGIONAL EXPENDITURES AS OF 1/31/19 (DOLLARS IN MILLIONS)
+Region
+Expenditures 
+Pre-Construction Phase 1 (by region)
+Northern
+$91
+Central
+$263
+Southern California
+$286
+Pre-Construction Phase 1 Total:
+$640
+Construction (Central Valley)
+Central Valley
+$1,905
+Pre-Construction Phase 2 (by region)
+Northern
+$27
+Southern
+$16
+Pre-Construction Phase 2 Total:
+$43
+Program-wide
+Agency Costs and other1
+$191
+Program Management
+$256
+Rail Delivery Partner2
+$368
+Program-wide Total
+$815
+Grand Total
+$3,403
+1 - Current Contract Value includes pre-construction costs for various Resource agencies and Legal current commitments and future works as outlined in December 31, 2018, 
+Capital Outlay Summary Report.
+2 - Includes pre-construction and construction costs as outlined in the December 31, 2018, Capital Outlay Summary Report.
+--- Page 130 ---
+120
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+The State Rail Plan 
+expects passenger rail 
+trips to increase to more 
+than 1.3 million rail trips 
+each day by 2040. 
+EXHIBIT 7.3: STATEWIDE RAIL MODERNIZATION MAP
+NEVADA
+BAKERSFIELD
+KINGS/TULARE
+FRESNO
+MADERA
+MERCED
+MODESTO
+MILLBRAE-SFO
+SAN JOSÉ
+GILROY
+STOCKTON
+SACRAMENTO
+PALMDALE
+BURBANK
+LOS ANGELES UNION STATION
+NORWALK/SANTA FE SPRINGS
+FULLERTON
+ANAHEIM
+SAN
+BERNARDINO
+RIVERSIDE
+MURRIETA
+ESCONDIDO
+SAN DIEGO
+N
+Miles
+0
+5.7
+5
+1
+0
+3
+LEGEND
+ACE Extension
+Caltrain
+Capitol Corridor
+San Joaquins
+Pacific Surfliner
+Metrolink
+Proposed HSR Stations
+Phase 2
+ACE
+Phase 1
+SAN
+FRANCISCO
+--- Page 131 ---
+121
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries
+CalSTA Statewide Rail 
+Modernization Program
+The California State Transportation Agency’s (CalSTA) 
+2018 State Rail Plan lays out the blueprint for the cost-
+effective expansion of transit service across the state and 
+describes the role high-speed rail plays in the vision to 
+provide better service to customers and, thus, to attract 
+riders to these systems.
+This integrated, phased approach brings incremental 
+benefits over time and is made possible through new 
+funding sources and stronger partnerships. Significant 
+operational analysis supports this effort, which brought 
+together multi-jurisdictional and multi-agency working 
+groups to identify and analyze operational issues and 
+conflicts. This ensured that the most cost-effective 
+improvements were identified that met the needs of 
+various service providers – including requirements from 
+passenger as well as freight service providers.
+The State Rail Plan addresses some of the most heavily 
+congested urban rail corridors in Northern and Southern 
+California, as shown in Exhibit 7.3. The Authority remains 
+committed to advancing the high-speed rail program in 
+these regions with specific investments in high-demand 
+travel corridors, such as San Francisco to San José and 
+Gilroy, and Burbank to Anaheim. For example, Caltrain 
+is developing a service vision and business plan to help 
+shape the future growth of the system. This effort has 
+expanded the planning horizon for investment in the 
+corridor beyond the introduction of high-speed rail and 
+toward a high-performance modern rail system. 
+Each region will see significant near-term benefits from 
+these investments to increase capacity and frequency, 
+air-quality improvements, enhanced safety, increased 
+mobility and other community benefits. 
+The Authority coordinates extensively with CalSTA and 
+other regional partners on planning and implementing 
+the overall Statewide Rail Modernization Program. 
+The goal is to incorporate high-speed rail into a single, 
+integrated state rail improvement strategy. 
+The high-speed rail system provides much greater 
+benefit to the state when planned and implemented 
+in a manner that complements connecting transit and 
+rail services. Ridership and revenue for all services are 
+enhanced if connecting services are integrated with 
+high-speed rail services through timed connections and 
+an integrated ticketing system, as discussed in the 2018 
+State Rail Plan. 
+The Authority’s regional investments will provide a solid 
+foundation for future high-speed rail service, and work 
+is ongoing with regional, state, and federal partners to 
+get the system shovel-ready in Northern and Southern 
+California while we pursue additional funds that will help 
+pay for the system’s construction. 
+--- Page 132 ---
+122
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+EXHIBIT 7.4: HIGH-SPEED RAIL PROJECT SECTION MAP - NORTHERN CALIFORNIA
+Highlight:
+We are working with local 
+governments to fund 
+high-speed rail ready 
+infrastructure such as the 
+Caltrain Electrification 
+Project and the 25th 
+Avenue Separation Project.
+185 
+Northern California 
+Certified Small 
+Businesses
+--- Page 133 ---
+123
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Northern California
+Northern 
+California
+Working with 
+partners to 
+accelerate 
+regionally 
+significant 
+connectivity 
+projects 
+The last year marked substantial progress in 
+bringing high-speed rail to Northern California. 
+With the completion and opening of the Salesforce 
+Transit Center and the continued progress on the 
+electrification of the Caltrain Corridor, elements of 
+what will become the high-speed rail system can 
+already be seen today. 
+The Authority has also made significant progress 
+toward completing the environmental analysis of 
+the two Northern California project sections (San 
+Francisco to San José and San José to Merced). 
+SAN JOSÉ
+--- Page 134 ---
+124
+SB1029 PROJECT UPDATE REPORT - MAY 2019	
+THE PACHECO PASS WILL LINK 
+THE SILICON VALLEY AND SAN 
+FRANCISCO TO THE CENTRAL 
+VALLEY.
+ARTIST CONCEPT
+--- Page 135 ---
+125
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Northern California
+Each of these pieces are important components of 
+the state rail network that will make it easier to travel 
+within Northern California and between the Bay Area 
+and the rest of the state. The introduction of high-
+speed rail service will be just one part of this effort, 
+but, taken together, these investments will propel and 
+sustain the California and Bay Area economies while 
+contributing to the reductions in greenhouse gas 
+emissions that will be necessary to meet California’s 
+aggressive climate goals.
+Northern California 
+Regional Overview
+Northern California is home to the high-speed rail 
+system’s northern terminus in San Francisco.
+Project Sections
+This corridor contains two project sections 
+summarized below.
+San Francisco to San José
+High-speed rail will operate on this 51-mile route 
+between San Francisco and San José, using the 
+upgraded Caltrain corridor. Working together, Caltrain 
+and the Authority are in the process of electrifying 
+the corridor, which will allow for both operators to 
+share tracks in a blended system. Passenger service 
+will ultimately run to the Salesforce Transit Center 
+once a connection is made to the existing rail corridor, 
+replacing Caltrain’s 4th and King Station as the 
+ultimate northern terminus for high-speed rail trains.
+San José to Merced
+This 84-mile route will travel from Diridon Station in 
+downtown San José, through the Pacheco Pass, to the 
+western limits of the Central Valley Wye, approximately 
+nine miles northeast of Los Banos in Merced County.
+Stations
+The Northern California region includes four high-
+speed rail stations.
+Salesforce Transit Center
+The Salesforce Transit Center will ultimately serve as 
+the Northern California hub for future high-speed rail 
+service from Los Angeles to San Francisco. Including 
+high-speed rail, the transit center will serve 11 
+transportation systems:
+
+
+BART;
+
+
+SamTrans;
+
+
+Muni;
+
+
+AC Transit;
+
+
+Greyhound;
+
+
+Caltrain;
+
+
+WestCAT Lynx;
+
+
+Amtrak (bus connection);
+
+
+Golden Gate Transit; and
+
+
+Paratransit.
+Millbrae Intermodal Station
+Located in the San Francisco to San José project 
+segment, the Millbrae Intermodal Station will provide 
+key connections north and east via BART, to the north 
+and south via Caltrain, and globally with connections 
+at San Francisco International Airport (SFO).
+Opportunities around the station include: 
+
+
+Maximizing economic development 
+potential at and near the station; 
+--- Page 136 ---
+126
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Northern California
+
+
+Encouraging transit-oriented development 
+and higher density development in the area 
+immediately surrounding the station; and 
+
+
+Recognizing the regional scale and function 
+of the station as the nation’s first, world-class 
+integrated airport/high-speed rail station 
+serving as an engine to elevate the status 
+and economic drive of the Bay Area. 
+In addition to the economic and housing 
+opportunities available at and around the station, the 
+linkage with SFO provides an important connection 
+for the statewide high-speed rail system. SFO 
+currently serves approximately 58 million passengers 
+annually which will grow in the future. SFO is also a 
+major regional employer with approximately 44,000 
+employees, and some of these employees travel to 
+the airport from as far away as the Central Valley.
+The linkage between the Millbrae Intermodal 
+Station and SFO will allow travelers to access the 
+airport from all over the state using the high-speed 
+rail system while reducing some of the intra-state 
+short-haul flights that limit the airport’s capacity. It 
+will also provide an opportunity to create a regional 
+multimodal hub with statewide, national and 
+international connections.
+Diridon Station
+The Authority, VTA, Caltrain and the City of San José 
+entered into a cooperative agreement to develop 
+and implement a shared vision/strategy for the 
+design, environmental clearance, construction and 
+operation of a future Diridon Station. The goal is 
+to move a shared approach forward at the station, 
+acknowledging Google’s role as a Master Developer 
+around the station. 
+The Diridon Station Integrated Concept Plan (DISC) 
+creates an integrated plan for the station and the 
+area surrounding the station. The agency partners 
+engaged the consulting firm of Arcadis and Benthem 
+Crouwel Architects (ABC) to develop a concept plan 
+for the Diridon Station.
+Gilroy
+Positioned in a key location to become a 
+central transportation hub, the City of Gilroy lies 
+approximately 32 miles south of the City of San José. 
+At the southern tip of Santa Clara County, Gilroy is not 
+only the first Bay Area stop on the Silicon Valley to 
+Central Valley Line, it is also a gateway north to Silicon 
+Valley and the greater San Francisco Bay Area and 
+provides access to future rail service south into the 
+Central Coast.
+High-speed rail development in Gilroy is expected 
+to spur increases in transit, additional rail service, and 
+local and regional development. With continued 
+growth in the Silicon Valley, including the new Google 
+facility in downtown San José, Gilroy is ideally situated 
+to take advantage of the potential for economic 
+growth. High-speed rail will provide all-day service 
+between Gilroy and the rest of the Bay Area, with trip 
+times as low as 25 minutes from Gilroy to San José. 
+The blended service to Gilroy is also expected to 
+provide opportunities for the expansion of Caltrain 
+service in this corridor. 
+Several proposed regional rail expansion projects are 
+under discussion or in planning south of Gilroy and 
+would expand future service to Santa Cruz, Hollister, 
+Salinas and Monterey. These projects include:
+
+
+Electrified blended service to Gilroy (high-
+speed rail/Caltrain);
+--- Page 137 ---
+127
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Northern California
+
+
+Salinas Rail (TAMC), Salinas Rail Kick Start 
+Project;
+
+
+Monterey Branch light rail line, Monterey to 
+Castroville; and
+
+
+Santa Cruz passenger rail to Pajaro.
+Major Accomplishments
+Legislative Requirements: This section covers 
+statutory requirement (d) Expenditures to date, by 
+segment or contract, for all project phase costs.
+Over the last year, the Authority and its partners have 
+had numerous accomplishments that will be essential 
+toward creating a world-class rail system in Northern 
+California and the rest of the state. 
+These accomplishments include:
+
+
+Execution of the Project Management and 
+Funding Agreement (PMFA) with Caltrain 
+for the Electrification Project—The PMFA 
+governs the Authority’s $600 million 
+contribution of Proposition 1A funds toward 
+the Caltrain Electrification Project, while 
+ensuring the Authority’s ability to use the 
+corridor for blended service in the future.
+
+
+Establishing a Range of Alternatives—With 
+the introduction of the concept of blended 
+electrified service between San José 
+and Gilroy in the 2018 Business Plan, the 
+Authority expanded the range of alternatives 
+under study for introducing high-speed rail 
+to Northern California. Four alternatives are 
+now under study for the San José to Merced 
+section and two alternatives for the San 
+Francisco to San José section. 
+
+
+Achieving Project Definition—As part of the 
+environmental analysis for the high-speed 
+rail system between San Francisco and 
+Merced, the Authority finalized the project 
+definition for both sections; an essential step 
+in advancing the project into CEQA and 
+NEPA evaluation. The Authority completed 
+the initial environmental evaluation for both 
+Northern California project sections and 
+started the environmental evaluation for the 
+new at-grade, blended alternative for the 
+San José to Merced section.
+
+
+Wildlife Corridor Assessment—In 
+collaboration with a team of varied partners, 
+the Authority conducted assessments of 
+sensitive wildlife-movement corridors in 
+both the Coyote Valley and Pacheco Pass 
+in the San José to Merced project section. 
+The assessment results led to design 
+changes that will minimize the rail corridor’s 
+impediment to animal movement. 
+
+
+Cooperative Agreement with Caltrain, VTA 
+and the City of San José—The Authority 
+is working collaboratively with Diridon 
+Station stakeholders on the DISC Plan. This 
+agreement marks the first time that the 
+four parties joined together to develop a 
+vision for the intermodal station and set the 
+organizational structure to deliver this vision.
+--- Page 138 ---
+128
+SB1029 PROJECT UPDATE REPORT - MAY 2019	
+HIGH-SPEED RAIL IS WORKING 
+WITH COMMUNITIES TO DEVELOP 
+STATIONS THAT FIT THEIR 
+ENVIRONMENT.
+ARTIST CONCEPT
+--- Page 139 ---
+129
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Northern California
+Northern California. Two contracts related to earlier 
+environmental work are complete and closed out. 
+The remaining contract with HNTB is for both project 
+sections within the Northern region and will conclude 
+with the completion of the environmental Record of 
+Decision for each segment.
+TABLE 7.1: PRE-CONSTRUCTION PHASE BUDGETS BY CONTRACT AS OF 01/31/19 (DOLLARS IN MILLIONS)
+Section
+Contract Start 
+Date
+Board 
+Authorization 
+for Amendment 
+Current 
+Contract 
+Completion
+Current 
+Contract 
+Value
+Projected 
+Cost at 
+Complete
+Expenditures 
+San Francisco – San José
+(HNTB)
+February 
+2007
+N/A
+Completed
+--
+$45
+$45
+San Francisco – San José; 
+and San José – Merced
+(HNTB)
+November 
+2015
+May 2018
+September 
+2021
+$76
+$76
+$47
+San José – Merced 
+(Parsons
+Transportation Group)
+December 
+2008
+N/A
+Completed
+--
+$45
+$45
+--- Page 140 ---
+130
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Northern California
+Milestones Achieved
+Legislative Requirement: This section covers 
+statutory requirement (f) A summary of milestones 
+achieved during the prior two–year period and 
+milestones expected to be reached in the coming 
+two–year period.
+We continue to work with regional rail providers to 
+build projects that will provide early benefits while 
+laying the foundation for future high-speed rail 
+operations. This approach is integral to the strategy 
+for delivering the Phase 1 System. Over the last several 
+years, the Authority, working with partner agencies, 
+allocated and received authorization from the 
+Department of Finance to invest nearly $700 million 
+in Proposition 1A bond funds for improvements in the 
+blended sections. Additional bookend investments 
+that are still being finalized will bring this total to $1.2 
+billion in the next few years.
+Bookends and Other Investments
+Bookend projects will lay the foundation for future 
+high-speed rail operations. In Northern California, 
+these investments occur along the San Francisco to 
+San José corridor.
+Caltrain
+The Authority committed $713 million to the Caltrain 
+Electrification Project, which is scheduled to be 
+completed in 2022. The project will electrify and 
+upgrade Caltrain’s commuter rail service, which will 
+result in improved performance, operating efficiency, 
+capacity, safety and reliability of the service between 
+the Caltrain Station at 4th and King in San Francisco 
+and Tamien Station in San José. The project will also 
+allow high-speed rail to use the corridor in the future 
+as part of blended operations with Caltrain. Over the 
+last year, this project continued to advance; poles 
+for the overhead catenary system were erected and 
+Refinement of San Francisco 
+to San José and San José to 
+Merced Alternatives
+Environmental Analysis for San 
+Francisco to San José and San José 
+to Merced project sections
+Program 
+EIR/EIS Adopted
+Caltrain 
+Electrification 
+Project begins
+Salesforce Transit 
+Center opens
+2005
+2018
+2016
+2017
+--- Page 141 ---
+131
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Northern California
+crews began stringing the wires that will ultimately 
+power the trains.
+Salesforce Transit Center/Downtown 
+Extension
+The Authority, along with its many partners, 
+celebrated the grand opening of the Salesforce Transit 
+Center in San Francisco on August 10, 2018. The 
+Salesforce Transit Center will serve as the northern 
+terminus for high-speed rail service. The Center 
+has been closed since September 2018 due to the 
+discovery of cracked steel beams and remains closed 
+for repairs expecting to last through June 2019. 
+The Salesforce Transit Center received $400 million 
+from the American Recovery and Reinvestment Act 
+(ARRA), which paid for the trainbox that will house the 
+platforms and tracks for high-speed rail and Caltrain 
+located in the basement of the Transit Center. 
+25th Avenue Grade Separation Project
+The Authority, in partnership with the City of San 
+Mateo is helping to grade separate E. 25th Avenue 
+in San Mateo from the rail corridor. In addition, the 
+project will provide an opportunity to complete 
+east-west street connections at 28th and 31st 
+avenues. The Authority is contributing $84 million in 
+funding to this important project that is constructing 
+grade separations today, with the potential for also 
+accommodating a future overtake track for trains to 
+pass as the blended system expands service in the 
+future.
+Preferred alternatives and  
+San José to Merced Draft EIR/EIS
+2019
+San Francisco to San José Final 
+EIR/EIS and Record of Decision
+Caltrain electrified service San 
+Francisco to San José starts
+San Francisco to San José Draft 
+EIR/EIS; San José to Merced Final 
+EIR/EIS and Record of Decision
+2021
+2022
+2020
+--- Page 142 ---
+132
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Northern California
+TABLE 7.2: NORTHERN CALIFORNIA BOOKEND PROJECTS’ FUNDING STATUS AS OF 1/31/19 (DOLLARS IN MILLIONS)
+Project Name
+Owner and Location
+Status
+Total Project 
+Amount
+Expenditures
+Caltrain Electrification
+Caltrain;
+San Francisco to San José
+Under construction
+$713
+$105
+25th Avenue Grade Separation
+Caltrain; 
+City of San Mateo; 25th, 28th 
+and 31st Avenues
+Under construction
+$84
+$26
+PHOTO: CALTRAIN ELECTRIFICATION GROUNDBREAKING - JULY 2017
+--- Page 143 ---
+133
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Northern California
+Milestones to Follow
+The next two years will be critical in the planning and 
+development of high-speed rail in Northern California. 
+By the end of 2019, the Authority will identify the 
+preferred alternatives for both project sections and 
+complete the environmental documents by spring 
+2021. This work will define more precise construction 
+and implementation plans; advance service planning 
+between San Francisco, San José, Gilroy and the 
+Central Valley; and progress station development with 
+partners at each station location.
+Schedule for Environmental 
+Documents
+The Authority continues to make progress in the 
+environmental clearance of the Northern California 
+project sections. Over the last year, the Authority 
+identified the range of alternatives under study, 
+established project definitions for environmental 
+analysis and began the technical evaluation of the 
+range of alternatives. These efforts are the necessary 
+prerequisites for achieving key milestones over the 
+next two years, as detailed in Table 7.3 on page 135.
+In the summer of 2017, Google announced its 
+intent to purchase property and develop a major 
+campus near the Diridon Station in Downtown 
+San José. At that time, the City of San José 
+estimated that the addition of Google as an 
+employer in downtown San José could add as 
+many as 20,000 jobs in the area. Following this 
+announcement, the city and Google began 
+discussions regarding the acquisition of land 
+formerly held by the City’s Redevelopment 
+Agency. In December 2018, the City of San José 
+approved the sale of the former redevelopment 
+lands around the Diridon Station for more than 
+$100 million.
+Google is currently planning on developing 50 
+acres of land west of Highway 87 into offices, retail 
+and housing, but this could expand if additional 
+parcels are purchased from the City and other 
+land holders.
+Benefits of Google locating in the station area 
+include:
+
+  Jobs closer to the Diridon Station
+
+  Support of higher ridership
+
+  Potential for significant private partnership for 
+development around station area 
+--- Page 144 ---
+134
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Northern California
+PHOTO: PUBLIC OUTREACH MEETING IN NORTHERN CALIFORNIA
+--- Page 145 ---
+135
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Northern California
+TABLE 7.3: ENVIRONMENTAL MILESTONES
+Project Section
+Preferred Alternative 
+Selected
+Draft EIR/EIS
+Final EIR/EIS and Receive 
+Record of Decision
+San Francisco to San José
+September 2019
+March 2020
+March 2021
+San José to Merced
+September 2019
+December 2019
+November 2020
+EXHIBIT 7.5: ESTIMATED RECORD OF DECISION (ROD) COMPLETION TIMELINE
+2012
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2012
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+San Francisco
+to San José
+San José to
+Merced
+2012  Business Plan
+2015 Project Update Report
+2017 Project Update Report
+2019 Project Update Report
+Exhibit 7.5 shows the changes in the estimates for 
+completing Records of Decision for the relevant 
+project sections. Each estimate was discussed in the 
+corresponding report identified in the legend. 
+The selection of a preferred alternative in September 
+2019 for each project section will mark a substantial 
+milestone for the high-speed rail program, as this 
+will complete the selection of the state’s preferred 
+route for the entire Phase 1 system. The Authority has 
+been conducting technical analyses and engaging 
+the public to complete a thorough assessment 
+of the various routes under study. Ahead of the 
+Board’s action on selecting preferred alternatives, 
+the Authority will release a staff recommendation to 
+gather additional feedback from stakeholders and the 
+public to provide important feedback to the Board 
+before it makes its decision. 
+The preferred alternatives are not final route selections 
+but are meant to inform the public of the alternative 
+that best balances the benefits and impacts of high-
+speed rail construction and operation. All alternatives 
+will be studied equally in the Draft and Final EIR/EIS. 
+Stations
+The Authority continues to work with local station 
+communities on planning for the stations along the 
+Phase 1 high-speed rail route. Station area planning 
+efforts engaged local jurisdictions/joint powers, local 
+governments, regional and local transit providers, 
+--- Page 146 ---
+136
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+and other interested parties that have responsibility for 
+providing transportation and mobility in the region. 
+Planning efforts have focused on station functionality; 
+intermodal planning; station place-making; streetscapes 
+that promote walking, biking and transit use; finance 
+plans; zoning for residential and commercial activities; 
+and parking strategies. Through collaborative planning, 
+every station will reflect the unique character of each 
+city or region, aligning community and high-speed 
+operational needs to the relevant goals for each station.
+The Authority executed agreements with governmental 
+jurisdictions and transit providers to facilitate 
+coordinated planning and project development to 
+achieve successful city-regeneration opportunities and 
+enable more sustainable station area development and 
+access to and from the station.
+existing agreements, and notes key partners involved in 
+providing the necessary input.
+PHOTO: SAN JOSÉ PUBLIC OUTREACH IS AN IMPORTANT PART OF THE DESIGN AND CONSTRUCTION PROCESS.
+--- Page 147 ---
+137
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries
+TABLE 7.4: STATION AREA PLANNING DELIVERABLES – NORTHERN CALIFORNIA REGION
+Station Area Jurisdiction
+Description
+Partners
+Completion 
+Date
+City of Millbrae
+Station access plan
+City of Millbrae, Caltrain, BART, SFO
+2020
+City of San José (Diridon Integrated 
+Station Concept)
+Station plan
+Santa Clara Valley Transportation Author­
+ity, City of San José, Caltrain
+2020
+City of Gilroy
+Station area plan
+City of Gilroy, Santa Clara Valley Transpor­
+tation Authority
+2019
+PHOTO: SAN JOSÉ COMMUNITY MEETINGS INFORM THE PUBLIC AND SEEK INPUT.
+--- Page 148 ---
+138
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+Connectivity Projects
+ARTIST CONCEPT
+VISUAL: CALIFORNIA HIGH-SPEED RAIL STATIONS ARE PLANNED FOR NET-ZERO ENERGY CONSUMPTION.
+--- Page 149 ---
+139
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries
+Sponsor
+Name
+Funding
+Project 
+Completion Date
+San Joaquin Corridor
+Positive Train Control
+$9.8 
+Completed
+Capitol Corridor and Altamont 
+Corridor Express
+Travel Time Reduction
+$10.2 
+June 2019
+San Joaquin Corridor
+Merced to Le Grand Double Track
+$40.8 
+October 2020
+Capitol Corridor
+Sacramento to Roseville 3rd Main Track 
+Project
+$5.7 
+September 2022
+Sacramento Regional Transit
+Intermodal Facility Improvements
+$1.2 
+June 2022
+Peninsula Corridor Joint Pow­
+ers Board (PCJPB)
+Caltrain Advanced Signal System/Positive 
+Train Control
+$105.5 
+October 2020
+San Francisco Municipal 
+Transportation Agency
+Central Subway
+$61.4 
+December 2020
+San Francisco Bay Area Rapid 
+Transit (BART)
+Millbrae Station Track Improvement and 
+Car Purchase
+$140.0 
+May 2026
+San Joaquin Regional Rail 
+Commission (SJRRC)
+Stockton Passenger Track Extension
+$5.7 
+June 2022
+San Francisco Bay Area Rapid 
+Transit (BART)
+Maintenance Shop and Yard Improvements
+$78.6 
+January 2024
+--- Page 150 ---
+140
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+EXHIBIT 7.6: HIGH-SPEED RAIL PROJECT SECTION MAP - CENTRAL VALLEY
+Highlight:
+Progress is visible on 
+high-speed rail with the 
+completion of the SR 99 
+realignment project and 
+the San Joaquin River 
+Crossing through Fresno. 
+144 
+Central Valley 
+Certified Small 
+Businesses
+--- Page 151 ---
+141
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Central Valley
+Central 
+Valley
+$3.4 billion 
+invested on 
+construction 
+related 
+activities in the 
+Central Valley 
+KINGS COUNTY
+--- Page 152 ---
+142
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Central Valley
+THE HWY 99 REALIGNMENT PROJECT 
+IS THE LARGEST CONSTRUCTION 
+PROJECT IN CALTRANS DISTRICT 6 
+HISTORY.
+--- Page 153 ---
+143
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Central Valley
+Central Valley Regional 
+Overview
+Project Sections
+Merced to Fresno
+Fresno to Bakersfield
+Stations
+The Central Valley includes four high-speed rail stations 
+for the interim service.
+Merced
+The Merced station is located adjacent to State Route 
+99 and the Union Pacific Railroad line on Martin Luther 
+King Jr. Way/Highway 59 and the State Route 99 
+interchange. The station serves downtown Merced, 
+UC Merced, Merced County and the upper Central 
+Valley. 
+Fresno
+The City of Fresno completed the Station District 
+Master Plan. The Master Plan is for the 200-acre area 
+within an approximately five-minute walk from the 
+future high-speed rail station. The city’s goal for the 
+Master Plan is to provide an implementable vision for 
+downtown revitalization that capitalizes on the high-
+speed rail system investment. 
+Kings/Tulare
+The Tulare County Association of Governments’ 
+(TCAG) Board of Directors approved the Cross Valley 
+Corridor Plan in June 2018 that will serve as a vision 
+plan to improve transportation connections and guide 
+future development of the Central San Joaquin Valley. 
+The plan focuses on an existing rail corridor between 
+the cities of Huron and Porterville, with direct and 
+convenient access to the Kings/Tulare high-speed rail 
+station.
+Bakersfield
+The Bakersfield City Council approved in May 2018 the 
+“Making Downtown Bakersfield” Station Area Vision 
+Plan and Environmental Impact Report that will serve 
+as a plan to continue revitalization efforts and guide 
+future development of downtown Bakersfield. 
+--- Page 154 ---
+144
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Central Valley
+Major Accomplishments
+Work intensified in the Central Valley after the 2017 
+Project Update Report was published. The three 
+Construction Packages (CP 1, CP 2-3 and CP 4) 
+advanced on final design, and the Authority made an 
+overall investment of $3.4 billion through January 31, 
+2019, on construction related activities in the Central 
+Valley. 
+Bridges, viaducts and grade separations are now 
+visible at multiple locations, with three major 
+structures completed—the Cottonwood Creek Bridge, 
+the Fresno River Bridge and the Tuolumne Street 
+Bridge, which opened to traffic in August 2017. 
+The Authority also worked with local governments 
+to prepare for future high-speed rail stations. Several 
+cities in the Central Valley finished Station Area Plans 
+that support local and regional planning efforts 
+required by the state’s Sustainable Communities and 
+Climate Protection Act (SB 375). 
+Construction is advancing on over 119 miles in the 
+Central Valley, from Madera to north of Bakersfield, 
+with more than a dozen active construction sites in 
+the construction packages: 
+
+
+Under Caltrans’ oversight, the realignment 
+of State Route 99 (SR 99) in Fresno to make 
+room for high-speed rail was completed 
+February 2019; 
+Merced to Fresno 
+ROD Achieved
+Contract awarded for  
+CP 2-3 design-builder 
+Program 
+EIR/EIS Adopted
+Contract awarded for  
+CP 1 design-builder
+Fresno to Bakersfield 
+ROD Achieved
+2005
+2014
+2015
+2012
+2013
+--- Page 155 ---
+145
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Central Valley
+
+
+In May 2018, the Authority achieved a major 
+milestone – the creation of more than 2,000 
+construction jobs since the start of the 
+high-speed rail project. Fast forward to the 
+beginning of 2019, and 2,573 construction 
+jobs have been created in the Central Valley; 
+and 
+
+
+The first significant construction activity in 
+CP 4 started at the Garces Highway Viaduct 
+in early 2018.
+Tuolumne Street Bridge Opens
+2,000th construction job 
+created in the Central Valley
+Realignment of  
+State Route 99 completed
+Contract awarded for 
+CP 4 design-builder
+2017
+2018
+2019
+2016
+PHOTO: GARCES HIGHWAY VIADUCT (KERN COUNTY) CON-
+STRUCTION UNDERWAY
+--- Page 156 ---
+146
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Central Valley
+TABLE 7.6: PRE-CONSTRUCTION PHASE BUDGETS CONTRACT AS OF 1/31/2019 (DOLLARS IN MILLIONS)
+Project Section
+Contract Start 
+Date
+Board 
+Authorization 
+for Amendment 
+Current 
+Contract 
+Completion
+Current 
+Contract 
+Value
+Projected Cost 
+at Completion
+Expenditures
+Merced – Fresno Central 
+Valley Wye (Parsons 
+Transportation Group)
+December 
+2008
+May 2018
+June 2019
+ $80 
+ $80 
+ $78 
+Merced – Fresno (AE­
+COM)
+February 
+2007
+May 2013
+Completed
+$50 
+$50 
+$50 
+Fresno Bakersfield (URS-
+HMM-Arup/JV)
+February 
+2007
+April 2013
+Completed
+$118 
+$118 
+$118 
+Fresno – Bakersfield Lo­
+cally Generated Alterna­
+tive (T.Y.Lin)
+February 
+2014
+May 2018
+January 
+2021
+$19 
+$19 
+$17 
+Milestones Achieved
+Legislative Requirements: This section covers 
+statutory requirement (d) Expenditures to date, by 
+segment or contract, for all project phase costs.
+Over the last year, construction on CP 1 continued to 
+increase as design progressed for major structures, 
+and right-of-way, utility and other agreements were 
+completed. Over the next year, CP 2-3 and CP 4 will 
+also expand construction activities and break ground 
+on several overcrossings and viaducts between Fresno 
+and Kern counties.
+the Central Valley. Two contracts related to earlier 
+environmental work are complete and closed out. 
+The remaining contracts relate to project sections 
+within the Central Valley and will conclude with the 
+completion of the environmental record of decision 
+for each segment.
+Bakersfield Supplemental 
+Environmental Document
+The Authority’s Board of Directors certified the CEQA 
+Final Supplemental Environmental Impact Report 
+(Final Supplemental EIR) for the Fresno to Bakersfield 
+Project Section in October 2018 and approved a high-
+speed rail alignment between Poplar Avenue in Kern 
+County and the F Street station location in downtown 
+Bakersfield. This allows the Authority to take additional 
+steps toward advancing major work on the project. 
+The Final Supplemental EIR evaluates what is 
+known as the Locally Generated Alternative, which 
+extends from Shafter east toward State Route 99, 
+then southward into Bakersfield, ending at a station 
+location on F Street in downtown Bakersfield. 
+The document compares the Locally Generated 
+Alternative to the alignment in the area previously 
+studied in 2014.
+--- Page 157 ---
+147
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Central Valley
+TABLE 7.7: CENTRAL VALLEY CONSTRUCTION COST BREAKDOWN AS OF 1/31/20193 (DOLLARS IN MILLIONS)
+Contract
+Original 
+Contract 
+Value
+Original 
+Contract 
+Value + 
+Provisional 
+Sums
+Approved 
+Change 
+Orders
+Current 
+Contract 
+Value
+Board of 
+Directors 
+Approved 
+Contingency
+Current 
+Contingency 
+Balance
+Expenditures
+DB Services for CP 1
+(Tutor Perini/ Zachry/ 
+Parsons)
+Executed 8/16/2013
+$970
+$1,023
+$526 1
+$1,549
+$160
+$36
+$912
+Construction Services 
+for SR99 (Caltrans)
+Executed 2/19/2013
+$226
+$226
+$64
+$290 2
+$9
+$1
+$259
+DB Services for CP 2-3
+(Dragados/Flatiron)
+Executed 6/10/2015
+$1,205
+$1,365
+$80
+$1,445
+$261
+$172
+$637
+DB Services for CP 4
+(California Rail Builders)
+Executed 2/29/2016
+$337
+$444
+$4
+$448
+$62
+$55
+$119
+1 - The executed change order amount of $526 million includes $153 million for the Madera Extension, $159 million for excluded third 
+party budget ($112 million for future costs and $47 million for executed change orders), and $214 million for various change orders from 
+contingency.
+2 - March 2018 Board action increased SR99 contract by $29.2 million. The total amount for the inter-agency agreement with the Califor­
+nia Department of Transportation (Caltrans) HSR12-06 is in the amount of $290,100,000"
+3 - Source of data: March 2019 Monthly Status Reports: www.hsr.ca.gov/Board/monthly_fa_committee_meeting.html
+Expenditures to date are based on approved invoices.
+the four Central Valley construction contracts that 
+have been executed to date; the three design-build 
+construction packages and the State Route 99 (SR 
+99) Realignment Project inter-agency agreement 
+executed with the California Department of 
+Transportation (Caltrans). The information provided 
+shows the original contract execution date and values 
+and the status of each contract as of January 31, 2019.
+Construction Package 
+Milestones 
+The next two pages present a graphical look at 
+some of the work that is being done in the three 
+Construction Packages. The Authority’s efforts to date 
+have focused on Construction Package 1, but work in 
+Construction Package 2-3 will ramp up in 2019. 
+--- Page 158 ---
+148
+SB1029 PROJECT UPDATE REPORT - MAY 2019	
+CP 1 AVENUE 12
+CP 1 SAN JOAQUIN RIVER VIADUCT
+CP 1 AVENUE 12
+CP 1 ROAD 27
+CP 1 CEDAR VIADUCT
+FRESNO 
+STATION
+KINGS/TULARE  
+REGIONAL  
+STATION
+CONSTRUCTION PACKAGE 1
+32 MILES
+EAST AMERICAN AVE
+AVE 19
+--- Page 159 ---
+149
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+BAKERSFIELD 
+STATION
+CONSTRUCTION PACKAGE 2-3
+65 MILES
+CONSTRUCTION PACKAGE 4
+22 MILES
+ONE MILE NORTH  
+OF COUNTY LINE
+POPLAR AVE
+CP 2-3 ROAD RESURFACING
+CP 4 GARCES VIADUCT
+CP 4 POND ROAD
+CP 2-3 KANSAS AVENUE
+CP 4 PRECONSTRUCTION GEOTECH
+CP 2-3 KENT AVENUE
+--- Page 160 ---
+150
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Central Valley
+EXHIBIT 7.7: CP 1 MAP OF ACTIVE CONSTRUCTION SITES
+--- Page 161 ---
+151
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Central Valley
+Construction Package 1
+The CP 1 construction area extends approximately 32 
+miles between Avenue 19 in Madera County to East 
+American Avenue in Fresno County. CP 1 includes 12 
+grade separations, four viaducts, a trench that will take 
+trains under State Route 180, a major river crossing 
+over the San Joaquin River and a pergola structure 
+spanning the Union Pacific Railroad in north Fresno.
+Exhibit 7.7 illustrates the current work in CP 1, 
+highlighting some key activities. 
+Active Construction Sites
+
+
+Avenue 19 Overpass
+
+
+Road 27 Overpass
+
+
+Avenues 7,8,11,12, and 15 Overpasses
+
+
+San Joaquin River Viaduct/Pergola
+
+
+Golden State Boulevard Realignment
+
+
+Fresno Trench
+
+
+Tulare Street Underpass
+
+
+Cedar Viaduct
+
+
+American Avenue Overpass
+San Joaquin River Viaduct
+Construction of this massive viaduct began in 
+the summer of 2016, as joint venture design-
+builder Tutor Perini Zachry Parsons began 
+work on what will be the largest structure 
+on CP 1. Rising up alongside State Route 99 
+in northern Fresno County, the San Joaquin 
+River Viaduct currently has an estimated 
+completion date of May 2019. 
+A total of 198 girders, each 121 feet long and 
+weighing approximately 156,000 lbs. were 
+placed to create the pergola section of the 
+viaduct, that will bridge an existing Union 
+Pacific Railroad freight track, crossing high-
+speed trains from one side of the tracks to 
+the other, and then back to grade. 
+When complete, the San Joaquin River 
+Viaduct will be approximately 4,800 feet in 
+length, crossing more than 100 feet above 
+the river, and act as the high-speed rail 
+project’s arched gateway into the City of 
+Fresno.
+133
+Small Business
+Participants
+1,878
+Jobs Supported
+816
+Parcels Acquired
+--- Page 162 ---
+152
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Central Valley
+EXHIBIT 7.8: CP 2-3 MAP OF KEY WORK
+--- Page 163 ---
+153
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Central Valley
+Construction Package 2-3
+The CP 2-3 construction area extends approximately 
+65 miles from the terminus of CP 1 at East American 
+Avenue in Fresno to one-mile north of the Tulare-
+Kern County line. CP 2-3 will include approximately 
+36 grade separations in the counties of Fresno, Tulare, 
+and Kings, including viaducts underpasses and 
+overpasses.
+Exhibit 7.8 illustrates the current work in CP 2-3, 
+highlighting some key activities. 
+Active Construction Sites
+
+
+Iona Avenue Embankment Construction
+
+
+Kent Avenue Overpass
+
+
+Kansas Avenue Overpass
+
+
+Orange to Oregon Embankment 
+Construction
+
+
+Avenue 120 Road Overlay
+
+
+Avenue 88 Embankment Construction
+Pre-Cast Manufacturing
+In August, the Authority and design-builder 
+Dragados-Flatiron Joint Venture (DFJV) 
+opened a new pre-cast girder manufacturing 
+facility near Grangeville Avenue and State 
+Route 43 in Kings County. The facility will 
+produce as many as 1,350 girders needed for 
+36 bridges in CP 2-3.
+DFJV is launching in-house girder production 
+to meet the project’s schedule and to have 
+direct control of the quality and production 
+schedule of girders and their shipment to 
+various construction sites along CP 2-3. 
+Casting is 600 feet long and will produce 
+up to eight girders per day. Two types of 
+girders are being manufactured: California 
+Wide Flange and High-Speed Rail Tub 
+Girders. While in operation, 30-50 workers 
+from local union halls will be employed 
+full time. The precast plant is made so that 
+it can be dismantled once this phase of 
+work is completed so DFJV can reuse the 
+components for other purposes.
+134
+Small Business
+Participants
+762
+Jobs Supported
+521
+Parcels Acquired
+--- Page 164 ---
+154
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Central Valley
+EXHIBIT 7.9: CP 4 MAP OF KEY WORK
+--- Page 165 ---
+155
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Central Valley
+Construction Package 4
+CP 4 comprises a 22-mile stretch between one-mile 
+north of the Tulare-Kern County Line at the terminus 
+of CP 2-3 and Poplar Avenue just north of Shafter. CP 
+4 includes construction of at-grade, retained fill and 
+aerial sections of the alignment and the relocation of 
+four miles of existing Burlington Northern Santa Fe 
+track. 
+Exhibit 7.9 shows the current work sites in CP 4, 
+highlighting some key activities.
+Active Construction Sites
+
+
+Garces Highway Structure
+
+
+Pond Road Viaduct
+Garces Avenue Construction
+In March, the first structure for Construction 
+Package 4 broke ground in Kern County. 
+Design-builder California Rail Builders began 
+foundation work for a bridge that will carry 
+high-speed trains over Garces Highway. 
+Drill rigs and heavy machinery were 
+mobilized to the site at Garces Highway near 
+Scofield Avenue where workers drilled shafts 
+80-feet into the ground. Rebar cages were 
+also lowered into the shafts and covered with 
+concrete. 
+When complete, the Garces Bridge will be 
+approximately 102-feet in length, 52-feet 
+wide, with abutments at each end of the 
+structure, and vertical clearance of just over 
+15 feet. Garces Highway will remain at-
+grade, and Scofield Avenue will be realigned 
+to become parallel to the high-speed rail 
+alignment.
+50
+Small Business
+Participants
+300
+Jobs Supported
+164
+Parcels Acquired
+--- Page 166 ---
+156
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Central Valley
+Stations
+Station area planning involves local jurisdictions/
+joint powers, local governments, regional and local 
+transit providers, and other interested parties that 
+establish, relocate and provide transportation in 
+their region. Planning elements include parking 
+strategies, streetscapes that promote walking, biking 
+and transit use, finance plans, zoning for residential 
+and commercial activities, and station place-making. 
+Every station will be unique for each region; therefore, 
+aligning community and high-speed operational 
+needs to the goals for each station is a major 
+collaborative effort.
+The Authority worked with local governments over 
+the last two years to prepare for future high-speed 
+rail stations. In partnership with the Federal Railroad 
+Administration, we dedicated funding to support 
+station cities in completing Station Area Plans (SAP) 
+that are consistent with and support local and 
+regional planning efforts required by SB 375 and our 
+Station Area Development Policies.
+These SAP agreements support working with 
+station jurisdictions and other service providers to 
+promote station access improvements, economic 
+development opportunities and sustainable, district-
+scale development. These efforts include working 
+with regional and local transit providers to enhance 
+multi-modal connectivity to high-speed rail stations 
+and surrounding transportation improvements.
+existing agreements, and notes key partners involved 
+in providing the necessary input.
+TABLE 7.8: STATION AREA PLANNING DELIVERABLES - CENTRAL VALLEY REGION
+Station Area Jurisdiction
+Description
+Partners 
+Completion Date
+City of Bakersfield
+Station Area Vision Plan
+Kern Council of Govern­
+ments
+Complete
+City of Merced
+Station area vision plan
+Merced County, MCAG
+TBD 
+City of Fresno
+Station area master plan
+Fresno COG
+Complete
+Hanford, Visalia, Porterville 
+and others 
+Transportation connectivity 
+and implementation plan
+Tulare Council of Govern­
+ments (Kings/Tulare Station)
+Complete
+--- Page 167 ---
+157
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Central Valley
+City of Fresno
+The City of Fresno’s plans, polices and environmental 
+documents that inform station area planning 
+work include the 2035 General Plan and Master 
+Environmental Impact Report, the Downtown 
+Development Code (DDC), the Downtown 
+Neighborhood Community Plan (DNCP), the Fulton 
+Corridor Specific Plan (FCSP) and an Environmental 
+Impact Report. 
+The City of Fresno’s revitalization goals in the 
+approved plans include:
+
+
+Re-establishing downtown as the heart of 
+Fresno by attracting investment, businesses 
+and entrepreneurship, creating and retaining 
+jobs, and revitalizing neighborhoods;
+
+
+Increasing provision of housing and related 
+amenities in downtown; and
+
+
+Creating a safe, bikeable, walkable and 
+pedestrian-friendly downtown.
+City of Merced
+Station area planning work has been on hold 
+pending state rail plan coordination. Future station 
+coordination and collaboration will focus on the 
+integration of high-speed rail with other rail providers 
+in Merced in keeping with the state rail plan 
+objectives. This work is expected to resume in 2019. 
+City of Bakersfield
+The Station Area Vision Plan was created to “illustrate 
+the Community’s vision for revitalization of Downtown 
+Bakersfield and provide a blueprint for future 
+decisions.” The Vision Plan’s research shows that 
+community building, accessibility and sustainability 
+planning can lead to economic development, while 
+making Bakersfield high-speed rail ready. The Vision 
+Plan includes a list of 11 implementation goals to be 
+advanced in the future and illustrates that Bakersfield 
+has accomplished a critical first step toward achieving 
+station area planning goals.
+Tulare County Association of 
+Governments
+The TCAG completed plans related to station 
+access in 2018. The corridor planning work and 
+coordination with the high-speed rail station resulted 
+in the completion of the Cross-Valley Corridor Plan. 
+Implementation of the plan is anticipated to occur in 
+three phases and be coordinated with the Authority’s 
+station plans as the program advances. 
+The Authority will continue to coordinate with 
+the agencies involved in the planning work, and 
+implementation of the Cross-Valley Corridor rail plan is 
+anticipated to occur in three phases. 
+--- Page 168 ---
+158
+SB1029 PROJECT UPDATE REPORT - MAY 2019	
+THE 4,700-FOOT SAN JOAQUIN 
+RIVER VIADUCT WILL SPAN THE SAN 
+JOAQUIN RIVER IN NORTH FRESNO.
+--- Page 169 ---
+159
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Central Valley
+Milestones to Follow
+Over the next two years, the Authority will 
+oversee significant expansion of construction in all 
+construction packages and will continue planning 
+coordination to relocate utilities and complete right of 
+way acquisition. 
+Construction Packages
+1, 2-3 and 4
+From 2016-2018, 48 percent of the right of way 
+needed through the Central Valley was acquired. 
+By the end of 2019, the Authority will complete 
+acquisition of all parcels identified by the contractors 
+as needed for construction packages 1 through 4. To 
+date, a total of 1,501 parcels have been acquired by 
+the Authority, with 315 parcels remaining. 
+In addition, several third-party agreements are in 
+place to relocate third party utility owners’ facilities 
+including water and sewer systems, gas and electric 
+lines, irrigation casings and communication lines 
+throughout the Central Valley. The Authority and its 
+contractors are coordinating with numerous third 
+parties to complete relocations. 
+Environmental Schedule
+The Authority will publish in April the CEQA Central 
+Valley Wye Draft Supplemental Environmental Impact 
+Report/Environmental Impact Statement (Draft 
+Supplemental EIR/EIS), which is a supplement to the 
+Merced to Fresno Section Final Environmental Impact 
+Report/Environmental Impact Statement. 
+The Draft Supplemental EIR/EIS evaluates the impacts 
+and benefits of implementing a Central Valley Wye 
+connection between the cities of Merced and Madera 
+and is based on additional project planning and 
+engineering that has occurred over the last several 
+years. The four alternatives shown in Exhibit 7.10 were 
+developed through extensive local and agency 
+involvement, stakeholder meetings, and public and 
+agency comments, and were subjected to a thorough 
+screening process that considered the alternatives’ 
+impacts on the social, natural and built environment. 
+EXHIBIT 7.10: CENTRAL VALLEY WYE
+--- Page 170 ---
+160
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Central Valley
+The four alternatives studied and evaluated in the 
+Draft Supplemental EIR/EIS are:
+
+
+State Route 152 (North) to Road 13 Wye 
+Alternative;
+
+
+State Route 152 (North) to Road 19 Wye 
+Alternative;
+
+
+Avenue 21 to Road 13 Wye Alternative; and
+
+
+State Route 152 (North) to Road 11 Wye 
+Alternative.
+These Central Valley Wye alternatives would create 
+the high-speed rail connection between the San José 
+to Merced Section to the west and the north-south 
+Merced to Fresno Section to the east. The alternatives 
+were developed through extensive local and agency 
+involvement, stakeholder meetings, and public and 
+agency comments, and were subjected to a thorough 
+screening process which considered the alternatives’ 
+impacts on the social, natural, and built environment. 
+The Draft Supplemental EIR/EIS will be made available 
+to the public for a 45-day review and comment period 
+in accordance with the California Environmental 
+Quality Act and the National Environmental Policy Act.
+Exhibit 7.11 shows the changes in the estimates for 
+completing Records of Decision for the relevant 
+project sections. Each estimate was discussed in the 
+corresponding report identified in the legend.
+EXHIBIT 7.11: ESTIMATED RECORD OF DECISION (ROD) COMPLETION TIMELINE
+June
+2012
+September
+2012
+2012
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+2012
+2013
+2014
+2012
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+Locally
+Generated
+Alternative
+Fresno to
+Bakersfield
+Merced
+to Fresno
+Central
+Valley Wye
+2012  Business Plan
+2017 Project Update Report
+2019 Project Update Report
+ROD
+COMPLETE
+ROD
+COMPLETE
+The environmental approvals for both documents will 
+require federal approval. This would involve issuing 
+these documents under the National Environmental 
+Policy Act (NEPA) and ultimate project approval and 
+issuing a Record of Decision under NEPA. This is 
+pending NEPA assignment or federal re-engagement 
+action. 
+Stations
+The Authority has worked with local governments 
+over the last several years to prepare for future high-
+speed rail stations. The Authority, in partnership with 
+the FRA, dedicated funding to support station cities 
+in completing station area plans that are consistent 
+with and support local and regional planning efforts 
+required by SB 375 and the Authority’s Station Area 
+Development Policies.
+--- Page 171 ---
+161
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Central Valley
+City of Bakersfield
+In the next fiscal year, the Authority will continue 
+to coordinate and collaborate with Bakersfield to 
+advance the city’s top-priority implementation 
+strategies.
+Tulare County Association of Governments
+Planning work will continue around the Kings/Tulare 
+Station in the future. The planning work includes 
+regional/corridor planning and a community 
+engagement to understand how the project would 
+potentially link to public transit in the nearby cities, as 
+shown in Figure 7.12 below.
+Remaining deliverables from the TCAG include:
+
+
+A revised work plan describing outstanding 
+implementation planning work;
+
+
+Technical Advisory Committee meetings, 
+including materials, agendas, exhibits and 
+presentations, on the Implementation Plan;
+
+
+A Draft Implementation Plan and detailed 
+project list (toolkit matrix);
+
+
+A funding analysis update;
+
+
+Responses to comments regarding site 
+selection for Farmersville and Lindsay; and
+
+
+A Final Draft Implementation Plan 
+(information gathering chapter/report, 
+and technical chapters, conceptual design, 
+implementation and funding plan)
+Lindsay
+Porterville
+Exeter
+Visalia
+Goshen
+Traver
+Kingsburg
+Laton
+Riverdale
+Five
+Points
+Ivanhoe
+Tulare
+Tipton
+Lemoore Naval
+Air Station
+West Dorris Ave.
+Woodlake
+Lemon
+Cove
+Farmersville
+Kings/Tulare
+HSR Station
+Hanford
+Lemoore
+NAS
+Lemoore
+Huron
+41
+41
+43
+43
+137
+201
+190
+63
+99
+EXHIBIT 7.12: CROSS VALLEY CORRIDOR PLAN STUDY AREA
+--- Page 172 ---
+162
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries
+EXHIBIT 7.13: HIGH-SPEED RAIL PROJECT SECTION MAP - SOUTHERN CALIFORNIA
+Highlight:
+A joint funding agreement 
+was signed with LA 
+Metro for the Rosecrans/
+Marquardt Grade 
+Separation Project to 
+improve safety at one of 
+the most hazardous rail 
+crossings in the state. 
+156 
+Southern California 
+Certified Small 
+Businesses
+--- Page 173 ---
+163
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Southern California
+Southern 
+California
+Planning 
+for network 
+integration and 
+sustainable 
+development 
+at stations
+The Authority worked with partner agencies, corridor 
+cities, stakeholders and community members, and 
+local and state leaders to advance environmental 
+clearance of the four Phase 1 project sections in 
+Southern California. The Authority made significant 
+progress, and, in late 2018, the Authority’s Board of 
+Directors approved preferred alternatives for all the 
+project sections. 
+The Authority also made important progress on 
+bookend and connectivity projects. In early 2018, the 
+joint funding agreement for the Rosecrans/Marquardt 
+Grade Separation Project was approved. The Authority 
+also made significant contributions to regional 
+connectivity projects that will improve regional 
+mobility.
+LOS ANGELES
+--- Page 174 ---
+164
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Southern California
+Southern California 
+Regional Overview
+Southern California is home to the high-speed rail 
+system’s southern terminus in Los Angeles/Anaheim.
+Project Sections
+The Southern California region contains four project 
+sections.
+Bakersfield to Palmdale
+The Bakersfield to Palmdale Project Section 
+connects the Central Valley to the Antelope Valley, 
+closing the existing passenger rail gap over the 
+Tehachapi Mountains. The approximately 80-mile 
+corridor travels through or near the cities of Edison, 
+Tehachapi, Rosamond, Lancaster and Palmdale with 
+proposed stations in Bakersfield and at the Palmdale 
+Transportation Center.
+Palmdale to Burbank
+The Palmdale to Burbank Project Section connects 
+the Antelope Valley to the San Fernando Valley and 
+will bring high-speed rail service to the urban Los 
+Angeles area. This project section will connect two 
+key population centers in Los Angeles County with 
+multimodal transportation hubs at the Palmdale 
+Transportation Center and at the Hollywood Burbank 
+Airport
+Burbank to Los Angeles
+The Burbank to Los Angeles Project Section connects 
+two key multimodal transportation hubs, the 
+Hollywood Burbank Airport and Los Angeles Union 
+Station (LAUS), providing an additional link between 
+Downtown Los Angeles, the San Fernando Valley 
+and the rest of the state. The approximately 14-mile 
+project section proposes to utilize the existing railroad 
+right-of-way to the greatest extent possible, as it 
+travels through the cities of Burbank, Glendale and Los 
+Angeles.
+Los Angeles to Anaheim
+The Los Angeles to Anaheim Project Section connects 
+Los Angeles and Orange counties by traveling from 
+Los Angeles Union Station (LAUS) to the Anaheim 
+Regional Transportation Intermodal Center (ARTIC) 
+using the existing Los Angeles-San Diego-San Luis 
+Obispo (LOSSAN) rail corridor. The approximately 
+30-mile corridor travels through the cities of Los 
+Angeles, Vernon, Commerce, Bell, Montebello, Pico 
+Rivera, Norwalk, Santa Fe Springs, La Mirada, Buena 
+Park, Fullerton and Anaheim as well as portions of 
+unincorporated Los Angeles County. It also supports 
+the national and regional economy by facilitating 
+cargo movements in and out of the two busiest Ports 
+in the country—Los Angeles and Long Beach. 
+Stations
+The Southern California region includes five high-
+speed rail stations.
+Palmdale Multimodal Station
+The Palmdale Transportation Center (PTC) is a 
+multimodal transportation center featuring a 
+Metrolink rail station, a local bus hub and commuter 
+buses. The Palmdale location is predicted to be the 
+hub of future north-south and east-west travel with 
+planned connections to Northern and Southern 
+California and possible future connection to Las 
+Vegas via the High Desert Corridor. Virgin Trains USA is 
+--- Page 175 ---
+165
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Southern California
+currently pursuing construction and future operations 
+between Victorville and Las Vegas. Future high-speed 
+services between Victorville and Palmdale would 
+be made possible by the construction of the High 
+Desert Corridor Joint Powers Authority’s proposed rail 
+corridor.
+Burbank Multimodal Station
+The Burbank Multimodal station will be located 
+adjacent to the Hollywood Burbank Airport and 
+between two Metrolink stations; the Metrolink 
+Hollywood Way Station to the north and the Burbank 
+Airport Station to the south, which also serves as 
+a LOSSAN/Surfliner station. The Burbank location 
+is predicted to be a key transportation hub for the 
+San Fernando Valley with national reach through 
+connections with the Hollywood Burbank Airport and 
+major inland and coastal north-south connections 
+across the state.
+Norwalk/Santa Fe Springs and Fullerton 
+Multimodal Stations
+Norwalk/Santa Fe Springs and Fullerton Metrolink 
+and/or Metrolink Amtrak stations provide key 
+connectivity points for Southern California. The 
+stations will be preserved and enhanced as part of the 
+high-speed rail project to include the ability for high-
+speed rail stops, as identified in the State Rail Plan.
+Los Angeles Union Station
+LAUS serves as a major regional transit hub for 
+Southern California, supporting Amtrak, LOSSAN, 
+Metrolink, subway, light rail, multiple bus services and 
+a regional bike hub. High-speed rail will integrate 
+services into this station, and it is predicted that LAUS 
+will become one of the most frequently used high-
+speed rail stations in the Phase 1 system.
+Anaheim Multimodal Station
+The Anaheim Regional Transportation Intermodal 
+Center (ARTIC) was opened in 2014 and designed 
+to accommodate high-speed rail services. ARTIC 
+is a multimodal transportation center featuring a 
+Metrolink/LOSSAN rail station, a local bus hub and 
+commuter buses. It is the first contemporary and 
+fully operational station in the state to serve such a 
+purpose. High-speed rail will integrate services into 
+this station, and it will become the southern terminus 
+of the Phase 1 system.
+Major Accomplishments
+Legislative Requirements: This section covers 
+statutory requirement (d) Expenditures to date, by 
+segment or contract, for all project phase costs.
+The Authority continues to work with regional rail 
+providers to identify, plan and construct projects that 
+will provide early benefits while laying the foundation 
+for future high-speed rail operations. Over the past 
+two years, these efforts resulted in:
+
+
+Completion of the SB 1029 bookend project 
+agreement (May 2018) for the Rosecrans 
+Marquardt Grade Separation Project;
+
+
+Investment of 80 percent of the connectivity 
+dollars in regionally significant connectivity, 
+mobility, and safety projects; and
+
+
+Identification of a state’s preferred alternative 
+for each of the four Phase 1 project sections.
+
+
+Commitment of $423 million in bookend 
+funds to the Link US project.
+--- Page 176 ---
+166
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Southern California
+PHOTO: STATION AREA PLANNING PUBLIC OUTREACH MEETING IN SOUTHERN CALIFORNIA.
+--- Page 177 ---
+167
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Southern California
+To date, our efforts in supporting Statewide Rail 
+Modernization have also resulted in increased service, 
+and a more robust timetable in the short-term while 
+preserving future high-speed rail service with fewer 
+throw-away costs and right-of-way impacts. Other 
+activities underway include continuing work with 
+the cities of Palmdale, Burbank, Los Angeles, Santa Fe 
+Springs/Norwalk, Fullerton and Anaheim to plan for 
+network integration and sustainable development at 
+stations and throughout surrounding areas.
+Southern California. Three contracts related to earlier 
+environmental work are complete and closed out. The 
+remaining contracts relate to project sections within 
+the Southern California region and will conclude with 
+the completion of the environmental clearance for 
+each section.
+TABLE 7.9: PRE-CONSTRUCTION PHASE BUDGETS BY CONTRACT AS OF 01/31/19 (DOLLARS IN MILLIONS)
+Section
+Contract 
+Start
+Board 
+Authorization 
+for Amendment 
+Current Contract 
+Completion
+Current 
+Contract 
+Value 
+Projected 
+Cost at 
+Complete 
+Expenditures
+Bakersfield – Palmdale (URS-
+HMM-Arup/JV)
+February 
+2007
+N/A
+Completed
+ $26 
+ $26 
+ $26 
+Bakersfield – Palmdale 
+(T.Y. Lin)
+February 
+2014
+May 2018
+January 2021
+$54 
+$54 
+$42 
+Palmdale – 
+Los Angeles 
+(HMM-URS-Arup/JV)
+December 
+2006
+June 2014
+Completed
+$74 
+$74 
+$74 
+Palmdale – Burbank (Sener)
+April 2015
+May 2018
+December 2021
+$65 
+$65 
+$51 
+Burbank – 
+Los Angeles (STV)
+February 
+2015
+May 2018
+January 2020
+$29 
+$29 
+$19 
+Los Angeles – Anaheim (STV)
+December 
+2006
+N/A
+Completed
+$50 
+$50 
+$50 
+Los Angeles – Anaheim (STV)
+February 
+2015
+May 2018
+January 2020
+$34 
+$34 
+$26 
+--- Page 178 ---
+168
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Southern California
+Milestones Achieved
+Legislative Requirement: This section covers 
+statutory requirement (f) A summary of milestones 
+achieved during the prior two–year period and 
+milestones expected to be reached in the coming 
+two–year period.
+Southern California made significant strides in moving 
+forward with environmental documents throughout 
+the region. All four project sections have identified 
+preferred alternatives which are now undergoing 
+final review and community collaboration in the 
+production of draft documents. 
+Preferred Alternatives Identified
+In 2018, the Authority Board of Directors concurred 
+with the Staff Recommended State’s Preferred 
+Alternative for each project section. These are the 
+first Phase 1 project sections outside the Central 
+Valley to reach this important milestone. Although 
+identification of a preferred alternative does not 
+represent final approval of alignments and/or station 
+locations, the approval allows the Authority to prepare 
+the administrative draft environmental documents 
+and, thus, move closer to completion of this important 
+milestone.
+Project Section  
+Alternatives Analysis
+Project Section Public 
+Scoping Begins
+Amended Scoping
+Supplemental Alternative Analysis
+ARTIC Station Opens
+First Tier  
+Program  
+EIR/EIS
+2005
+2009
+2010
+Southern California MOU Group 
+Established (Regional)
+2012
+2014
+--- Page 179 ---
+169
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Southern California
+Bakersfield to Palmdale
+In October 2018, the Board of Directors concurred 
+with the Staff Recommended State Preferred 
+Alternative. The Draft Environmental Document for 
+this project section is anticipated to be released in 
+summer 2019 and will include a public hearing as well 
+as agency and public comment opportunities.
+Palmdale to Burbank
+In November 2018, the Board of Directors concurred 
+with the Staff Recommended State Preferred 
+Alternative. The Draft Environmental Document for 
+this project section is anticipated to be released in 
+winter 2019/2020 and will include a public hearing as 
+well as agency and public comment opportunities.
+Burbank to Los Angeles
+In November 2018, the Board of Directors concurred 
+with the Staff Recommended State Preferred 
+Alternative, known as the Project Alternative (or Build 
+Alternative). The Draft Environmental Document for 
+this project section is anticipated to be released in 
+fall 2019 and will include a public hearing as well as 
+agency and public comment opportunities.
+Los Angeles to Anaheim
+In November 2018, the Board of Directors concurred 
+with the Staff Recommended State Preferred 
+Alternative. The schedule for release of the Draft 
+Environmental Document for this project section is 
+being revised now to incorporate recent operations 
+modeling results and with the support of local 
+stakeholders.
+Environmental Review Alternatives 
+Identified Geotechnical Drilling Program 
+Conducted Bakersfield to Palmdale and 
+Palmdale to Burbank
+Los Angeles Union Station  
+Draft EIR/EIS Released
+Completion of ARRA-funded  
+Phase 1 Environmental Documents
+Rosecrans Marquardt Grade-Separation  
+Project Management and Funding Agreement Signed
+2016
+2019
+Committed $423M
+in bookend funds 
+to Link US Project
+2022
+2018
+--- Page 180 ---
+170
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Southern California
+Bookend Projects Advanced
+SB 1029 provides $500 million for regional rail 
+projects that improve local networks and facilitate 
+high-speed rail travel to Southern California. Status 
+of these two projects is provided in Table 7.10 on the 
+following page. In May 2018, the Authority finalized a 
+funding agreement for Southern California bookend 
+funds with the Los Angeles County Metropolitan 
+Transportation Authority (Metro) for the Rosecrans 
+Marquardt Grade Separation Project Management and 
+Funding Agreement. 
+Additional projects were identified at the time the 
+Memorandum of Understanding (MOU) was signed 
+in 2012. These projects have also moved forward 
+initiating over $1 billion in investment to support 
+advancement of the projects identified in the original 
+discussions in 2012. 
+Rosecrans/Marquardt Grade Separation Project
+The Authority and Metro announced in May 2018 the 
+approval of a joint funding agreement that allocates 
+$76.7 million in Proposition 1A bond funds toward 
+the Rosecrans Avenue/Marquardt Avenue Grade 
+Separation Project in the City of Santa Fe Springs. This 
+contribution will be matched by other local funding 
+sources to complete the $155.3 million project.
+This project will separate vehicle traffic from rail 
+traffic by constructing an elevated overpass structure 
+which will greatly improve safety, eliminate delays and 
+improve air quality. The crossing, traversed by about 
+110 freight and passenger trains and more than 52,000 
+vehicles per 24-hour period, has been rated by the 
+California Public Utilities Commission as one of the 
+most hazardous grade crossings in California. 
+Los Angeles Union Station
+The Authority approved up to $18 million to help 
+fund engineering and technical studies and to 
+environmentally clear improvements to Los Angeles 
+Union Station that accommodate expanded regional 
+and inter-city rail service and high-speed rail trains. 
+In January 2019, the Administrative Draft EIR was 
+released, and a public hearing was held. The EIR 
+approval process is expected to conclude in summer 
+2019.
+The Authority will use the remaining bookend funds 
+for Southern California—$423 million—to fund 
+construction of the first phase of improvements at 
+LAUS that are described in the document mentioned 
+above. These efforts will result in the development 
+of a transportation facility that cost effectively meets 
+the service needs of all operators, including Metro, 
+Metrolink, LOSSAN, Amtrak, the Authority and other 
+partners.
+--- Page 181 ---
+171
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Southern California
+TABLE 7.10: SOUTHERN CALIFORNIA BOOKEND PROJECTS’ FUNDING STATUS AS OF 1/31/19 (DOLLARS IN MILLIONS)
+Project Name
+Owner/Location
+Status
+Total 
+Allocation 
+Expenditures 
+Rosecrans 
+Marquardt Grade 
+Separation
+LA Metro
+City of Santa Fe 
+Springs/
+Los Angeles
+All agreements in place
+Right-of-way acquisition underway
+Construction anticipated 2021-2023
+$77
+$0
+Link US 
+(Phase A Run 
+Through Tracks)
+LA Metro/
+Los Angeles
+Project definition completed
+Preliminary Agreement Discussions Underway
+Right-of-way acquisition anticipated 2020
+Construction anticipated 2021-2023
+$423
+$0
+VISUAL: LINK US PROJECT EXPANDS CAPACITY AND TRANSFORMS LAUS INTO A “RUN-THROUGH” STATION.
+ARTIST CONCEPT
+--- Page 182 ---
+172
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Southern California
+Milestones to Follow
+Completing the environmental approvals for the 
+Phase 1 system is important because it maximizes 
+the state’s ability to prepare accurate cost estimates 
+for future work, identify phasing and funding plans 
+for future work, and swiftly and efficiently advance 
+any segment of the system when resources become 
+available. 
+Environmental Approvals
+The next milestone for Southern California project 
+sections is the release of the Draft Environmental 
+Documents for each of these four project sections 
+as shown in Table 7.11 on the following page. It is 
+currently anticipated that these documents will be 
+released prior to the Authority submitting the final 
+2020 Business Plan to the Legislature. It is anticipated 
+that the environmental documents will be completed 
+before the Authority submits the 2021 Project Update 
+Report to the Legislature.
+The Authority will also continue to coordinate with 
+infrastructure owners and operators to further 
+develop the concept of blended service with other 
+passenger and freight rail services. 
+The discussions will include:
+
+
+Analyzing ridership and revenue forecasts to 
+ensure that operations will meet statutory 
+requirements;
+
+
+Continually assessing the potential for public-
+private partnerships so private investment 
+can be brought in at the right time to 
+support the schedule and maximize the 
+amount of the investment;
+
+
+Working with partners, above and beyond 
+the MOU commitment mentioned above, to 
+grow available funding by bringing together 
+the widest variety of funding sources to 
+complete projects that deliver operational 
+benefits for passenger and freight services 
+sooner;
+
+
+Extending concurrent construction south 
+to the Burbank to Anaheim corridor, where 
+investments in network elements such 
+as junctions, storage and maintenance, 
+signaling, and integrated services and 
+ticketing create immediate benefits for 
+freight and passenger service;
+
+
+Increasing engagement with agencies across 
+the state to understand and articulate the 
+benefits of investments and better describe 
+how regional priorities contribute to 
+improved air quality, service, safety, capacity, 
+frequency and reliability, and help increase 
+ridership; and 
+
+
+Completing the station area plans for 
+Palmdale and Burbank.
+--- Page 183 ---
+173
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Southern California
+TABLE 7.11: ENVIRONMENTAL MILESTONES
+Project Section
+Preferred Alternative 
+Selected
+Draft EIR/EIS
+Final EIR/EIS and Receive 
+Record of Decision
+Bakersfield to Palmdale
+October 2018
+July 2019
+June 2020
+Palmdale to Burbank
+November 2018
+December 2019
+January 2021
+Burbank to Los Angeles
+November 2018
+September 2019
+June 2021
+Los Angeles to Anaheim
+November 2018
+Late 2019/Early 2020
+March 2021
+EXHIBIT 7.14: ESTIMATED RECORD OF DECISION (ROD) COMPLETION TIMELINE
+2012
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2012
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2012
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2021
+2020
+2012
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+Bakersfield
+to Palmdale
+Palmdale to
+Burbank
+Burbank to
+Los Angeles
+Los Angeles
+to Anaheim
+2012  Business Plan
+2015 Project Update Report
+2017 Project Update Report
+2019 Project Update Report
+Exhibit 7.14 shows the changes in the estimates for completing Records of Decision for the relevant project sections. 
+Each estimate was discussed in the corresponding report identified in the legend.
+--- Page 184 ---
+174
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Southern California
+Bookend Projects
+Construction on the Rosecrans/Marquardt project is 
+anticipated to start as early as 2021, and the project is 
+targeted for completion in 2023.
+The Authority will complete and execute the Subpart 
+(d) Funding Plan and Project Management and 
+Funding Agreement for the Link US or Los Angeles 
+Union Station Run Through Track project. The 
+Authority anticipates that these agreements will be 
+signed prior to the submittal of the 2020 Business Plan 
+to the Legislature. 
+Construction on these projects will begin before the 
+Authority submits the 2021 Project Update Report to 
+the Legislature.
+Stations
+The Authority continues to work with station 
+communities along the Phase 1 high-speed rail 
+route to complete station area plans. Station area 
+planning involves local jurisdictions/joint powers, local 
+governments, regional and local transit providers, and 
+other interested parties that establish, relocate and 
+provide transportation in their region. 
+Planning elements include parking strategies, 
+streetscapes that promote walking, biking and 
+transit use, finance plans, zoning for residential and 
+commercial activities, and station place-making. 
+Every station will be unique for each region; aligning 
+community and high-speed operational needs to the 
+goals for each station is a major collaborative effort.
+TABLE 7.12: STATION AREA PLANNING DELIVERABLES - SOUTHERN CALIFORNIA REGION
+Station Area Jurisdiction
+Description
+Partners 
+Completion Date
+City of Palmdale
+Station area plan
+LA County, Metrolink, XpressWest
+2022
+City of Burbank
+Station area plan
+LA County, Metrolink, Airport
+2022
+The Authority has entered into agreements with 
+governmental jurisdictions and transit providers to 
+facilitate coordinated efforts to achieve successful 
+city-regeneration opportunities and enable more 
+sustainable, district-scale development and area 
+circulation. 
+completing existing agreements, and notes key 
+partners involved in providing the necessary input.
+Palmdale Multimodal Station
+The Authority has collaborated with Palmdale to 
+establish a Regional Coordinating Body and to 
+support advancing research and analysis into network 
+integration, zoning, development potential/real 
+estate assessments and other elements of sustainable 
+planning efforts. 
+Next steps include finalizing a station access, parking, 
+and circulation study, financing and fiscal impact 
+plans, and the Draft Station Access Plan and related 
+EIR/EIS documents.
+--- Page 185 ---
+175
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Southern California
+Burbank Multimodal Station
+The Authority has collaborated with Burbank to 
+establish a Regional Coordinating Body and to 
+support advancing research and analysis into network 
+integration, zoning, development potential/real 
+estate assessments and other elements of sustainable 
+planning efforts. 
+Next steps include finalizing a station access, parking, 
+and circulation study, financing and fiscal impact 
+plans, and the Draft Station Access Plan and related 
+EIR/EIS documents.
+Norwalk/Santa Fe Springs and Fullerton 
+Multimodal Stations
+The Authority is collaborating with Norwalk/Santa Fe 
+Springs and Fullerton, along with Metrolink, LOSSAN 
+and Amtrak, to protect these existing stations during 
+the construction and operations of the high-speed rail 
+system. The Authority is also focused on planning the 
+infrastructure so that high-speed rail trains could also 
+stop at these locations for additional connectivity to 
+Los Angeles International Airport via Norwalk/Santa Fe 
+Springs and to the Inland Empire via Fullerton. 
+The Authority plans to continue work with regional 
+partners to advance the Southern California 
+Association of Government’s efforts on the Green Line 
+Extension study, which was started recently.
+Los Angeles Union Station
+The Authority is working as a partner with Metro on 
+the Link US project. Making use of the ARRA grant 
+and its recognition of the importance of this facility 
+to the future high-speed rail service, the Authority 
+directed more than $18 million to the planning and 
+environmental clearance activities underway today.
+The Authority is part of the Regional Coordinating 
+Body that Metro established for work on this 
+important project. The Authority actively supports 
+research and analysis into network integration and 
+future operations, while participating in discussions 
+on zoning, development potential/real estate 
+assessments and other elements of sustainable 
+planning.
+Next steps include completion of the EIR/EIS 
+documents for the Link US project and high-speed 
+rail project sections and completion of the funding 
+agreement to direct the remaining SB 1029 bookend 
+funds to begin construction on run-through tracks. 
+Anaheim Regional Transportation
+Intermodal Center (ARTIC)
+Throughout planning, design and construction, the 
+Authority collaborated with the City of Anaheim to 
+support advancement of research and analysis into 
+network integration, zoning, development potential/
+real estate assessments and other elements of 
+sustainable planning. 
+Next steps include finalizing high-speed rail’s plan to 
+integrate service into the station and incorporation 
+of associated station access, parking, circulation and 
+related plans in the Draft EIR/EIS documents, which 
+are planned for release in 2019/2020.
+--- Page 186 ---
+176
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Southern California
+PHOTO: ANAHEIM REGIONAL TRANSPORTATION INTERMODAL CENTER (ARTIC)
+--- Page 187 ---
+177
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+Chapter 7: Program and Regional Summaries - Southern California
+Connectivity Projects
+We continue to work with our state and regional 
+partners to fulfill our commitment, as embodied 
+in a 2012 MOU, to collaborate on and accelerate 
+regionally significant concurrent investments in 
+Southern California. These connectivity projects can 
+be completed incrementally and provide significant 
+near-term improvements that will benefit passenger, 
+freight and auto traffic. They will also serve as building 
+blocks for high-speed rail service in California. 
+Through this MOU, the Authority is working with 
+its partners to leverage resources, secure new 
+funding, identify and fund projects ready to move 
+into construction (or advance others through 
+environmental clearance) and advance improvements 
+as quickly as possible.
+The Authority worked to achieve early approval and 
+release of Proposition 1A connectivity dollars for 
+construction of many regionally significant projects 
+most notably in the heavily congested urban rail 
+corridors in Southern California and is working to 
+finalize the agreements required to achieve approval. 
+Progress on the investment of the connectivity funds 
+is reported quarterly to the California Transportation 
+Commission. Table 7.13 summarizes the connectivity 
+dollars appropriated by SB 1029 directed to significant 
+safety, network integration, and key mobility building-
+block projects. 
+TABLE 7.13: SOUTHERN CALIFORNIA CONNECTIVITY PROJECTS’ STATUS (DOLLARS IN MILLIONS)
+Sponsor
+Name
+Funding
+Project 
+Completion Date
+Southern California Regional Rail Authority
+Positive Train Control
+$47 
+Completed
+North County Transit District (San Onofre to 
+San Diego)
+Positive Train Control
+$24 
+December 2018
+Caltrans
+Los Angeles to Fullerton Triple Track
+$3 
+Completed
+Southern California Regional Rail Authority 
+(SCRRA)
+Metrolink Positive Train Control
+$35
+December 2018
+Los Angeles County Metropolitan 
+Transportation Authority
+Regional Connector Transit Corridor
+$115
+October 2021
+Southern California Regional Rail Authority 
+(SCRRA)
+Metrolink High-Speed Rail 
+Readiness Program
+$89 
+December 2019
+San Diego Association of Governments
+Blue Line Light Rail Improvements
+$58 
+Completed
+North County Transit District
+Positive Train Control
+$18 
+December 2018
+--- Page 188 ---
+178
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+Chapter 7: Program and Regional Summaries - Southern California
+--- Page 189 ---
+179
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+APPENDICES
+APPENDICES
+MADERA
+--- Page 190 ---
+180
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+APPENDICES
+Statutory Requirements
+Project Update Report	
+On or before March 1, 2017 and every two years thereafter, the Authority shall provide a project update report, 
+approved by the Secretary of Transportation and consistent with the criteria in this section, to the budget 
+committees and the appropriate policy committees of both houses of the Legislature, on the development and 
+implementation of intercity high-speed train service pursuant to Section 185030. The report, at a minimum, shall 
+include a program wide summary, as well as details by project section, with all information necessary to clearly 
+describe the status of the project, including, but not limited to, all of the following:
+(a) A summary describing the overall progress of 
+the project.
+(b) The baseline budget for all project phase costs, 
+by segment or contract, beginning with the 
+California High-Speed Rail Program Revised 
+2012 Business Plan.
+(c) The current and projected budget, by segment 
+or contract, for all project phase costs.
+(d) Expenditures to date, by segment or contract, 
+for all project phase costs.
+(e) A comparison of the current and projected 
+work schedule and the baseline schedule 
+contained in the California High-Speed Rail 
+Program Revised 2012 Business Plan.
+(f) A summary of milestones achieved during 
+the prior two–year period and milestones 
+expected to be reached in the coming two–
+year period.
+(g) Any issues identified during the prior two–year 
+period and actions taken to address those 
+issues.
+(h) A thorough discussion of risks to the project 
+and steps taken to mitigate those risks.
+Project update reports are required to be prepared 
+biennially in odd-numbered years. The Authority 
+is also required to prepare and submit business 
+plans to the Legislature, also on a biennial basis, 
+in even-numbered years. Together these fulfill the 
+requirements of Government Code 16724.4 which 
+relates to annual reporting requirements associated 
+with voter approved bond measures.
+--- Page 191 ---
+181
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+APPENDICES
+Statutory Requirements
+Location in 2019 Project Update Report
+Checkmark
+A summary describing the overall progress of the project.
+Chapter 7: Program and Regional 
+Summaries
+The baseline budget for all project phase costs, by segment 
+or contract, beginning with the California High-Speed Rail 
+Program Revised 2012 Business Plan.
+Chapter 2: Capital Cost Review; Chapter 
+7: Program and Regional Summaries
+The current and projected budget, by segment or contract, for 
+all project phase costs
+Chapter 2: Capital Cost Review; Chapter 
+7: Program and Regional Summaries
+Expenditures to date, by segment or contract, for all project 
+phase costs.
+Chapter 3: Funding and Affordability
+A comparison of the current and projected work schedule and 
+the baseline schedule contained in the California High-Speed 
+Rail Program Revised 2012 Business Plan.
+Chapter 2: Capital Cost Review
+A summary of milestones achieved during the prior year and 
+milestones expected to be reached in the coming year.
+Chapter 7: Program and Regional 
+Summaries
+Any issues identified during the prior two-year period and 
+actions taken to address those issues
+Chapter 5: Program Issues
+A thorough discussion of risks to the project and steps taken 
+to mitigate those risks.
+Chapter 6: Program Risk
+--- Page 192 ---
+182
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+APPENDICES
+Correspondence 
+1.	
+Letter from the Secretary of California State 
+Transportation Agency, April 22, 2019 
+2.	 Letter to the Administrator, Federal Railroad 
+Administration,  March 4, 2019
+3.	 Letter to the Director of the Office of Program 
+Delivery, Federal Railroad Administration, 
+March 4, 2019
+--- Page 193 ---
+183
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+APPENDICES
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Gavin Newsom 
+Governor 
+ 
+Brian C. Annis  
+Secretary 
+ 
+ 
+915 Capitol Mall, Suite 350B 
+Sacramento, CA 95814 
+916-323-5400 
+www.calsta.ca.gov 
+ 
+April 22, 2019
+Mr. Brian P. Kelly
+Chief Executive Officer
+California High-Speed Rail Authority (CHSRA)
+770 L Street, Suite 620
+Sacramento, CA 95814
+Re: Early Interim Service on California High-Speed Rail Authority’s Merced to Bakersfield Segment and 
+Statewide Rail Modernization
+Dear Mr. Kelly:
+This letter regards the California High-Speed Rail Authority’s (CHSRA) proposed Early Interim Service on the 
+Merced to Bakersfield Section as described in the 2019 Project Update Report (PUR), and the consistency of that 
+proposed service with the 2018 California State Rail Plan and investments the California State Transportation 
+Agency (CalSTA) is making in intercity and commuter rail. CalSTA has reviewed the service plan developed 
+by the Early Train Operator and finds that plan would be fully consistent with the State Rail Plan and would 
+significantly increase frequencies, speeds, and ridership for rail in the Central Valley, and ultimately the state.
+Since 2013, CalSTA has been in active conversations on the topic of early service with CHSRA and other rail 
+stakeholders, including the Federal Railroad Administration (FRA). Both the 2018 High-Speed Rail Business 
+Plan and the 2018 California State Rail Plan pointed to the opportunity to improve statewide mobility through 
+integrated statewide services that made initial use of completed infrastructure in the Central Valley. With the 
+analysis completed by the Early Train Operator and reflected in the most recent PUR, the benefits of such action 
+are clear.
+This Agency, and our transportation partners have made a multi-billion-dollar commitment to continued rail 
+modernization in the state. This effort includes more than $1.3 billion in capital investments for the Altamont 
+--- Page 194 ---
+184
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+APPENDICES
+Corridor Express (ACE) and San Joaquin services, primarily through the Valley Rail program, and more than 
+$1 billion in investment by 2025 to extend ACE services to both Sacramento and Merced, as well as adding new 
+Amtrak San Joaquin services to the Merced/Sacramento and Merced/Oakland corridors – funding for this effort 
+comes primarily through the Transit and Intercity Rail Capital Program (TIRCP) administered by CalSTA. In 
+addition, the state is making additional investments through the 2018 State Transportation Improvement Program 
+(STIP) in better stations and platforms in the corridor (over $50 million) and, through FRA and Prop 1B funds, 
+in 8 Tier IV Siemens Charger locomotives and 49 Siemens rail cars that will operate in the Amtrak San Joaquin 
+corridor (an investment exceeding $250 million). These improvements will be implemented to take advantage of 
+the opportunity to run services that will integrate with each other in Merced, leading to significant ridership and 
+revenue gains within the Central Valley and between the Central Valley and the Bay Area.
+We are also in the midst of implementing additional improvements in Southern California that will provide an 
+integrated Metrolink, Coaster and Amtrak Pacific Surfliner network, with significantly greater frequencies 
+and the opportunity to provide much shorter bus connections between the Bakersfield area and the Northern 
+San Fernando Valley, where connections to trains would occur instead of requiring travelers to ride buses 
+through Southern California highway congestion all the way into Los Angeles Union Station. We are increasing 
+frequencies to Orange County, San Diego, and up the Central Coast to Santa Barbara and beyond, and also 
+supporting the growth in Metrolink and Coaster services that provide access to many additional stations.
+The result of these funded improvements, along with CHSRA’s proposed Early Interim Service, will be a 
+statewide rail network with better overall performance, generating higher ridership and revenue for the money the 
+state invests.
+I look forward to seeing the continued progress of the high-speed rail project, as we collectively work to meet the 
+mobility and greenhouse reduction needs of the state.
+Sincerely,
+BRIAN C. ANNIS
+Secretary
+--- Page 195 ---
+185
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+APPENDICES
+
+
+
+--- Page 196 ---
+186
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+APPENDICES
+
+
+•	
+Advanced construction on the 119-mile segment selected for funding by the FRA in 2010 and 2011 so that:
+•	
+More than 2,600 workers in the Central Valley have gone to work constructing high-speed rail;
+•	
+488 small businesses have worked on the project;
+--- Page 197 ---
+187
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+APPENDICES
+
+
+•	
+More than 20 construction sites are underway and 4 structures completed;
+•	
+State Route 99 realignment near Fresno has been built with over 1,750 craft laborers and 56 small businesses; 
+and
+•	
+Nearly $6 billion in economic output has been achieved.
+•	
+Met the federal statutory deadline for the expenditure of more than $2.5 billion in federal funds appropriated 
+by Congress and directed to this project;
+•	
+Progressed the environmental documents for the entire Phase 1 project from San Francisco-Los Angeles/
+Anaheim so that we are on schedule to complete this work consistent with our federal grant agreement; and
+•	
+Improved our project controls (working with the FRA) to identify project risks that require active mitigation 
+and management to limit impacts on cost, scope and schedule.
+
+--- Page 198 ---
+188
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+APPENDICES
+
+
+
+
+--- Page 199 ---
+189
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+APPENDICES
+March 4, 2019
+Ms. Jamie Rennert 
+Director, Office of Program Delivery 
+Federal Railroad Administration 
+1200 New Jersey Avenue, SE 
+Washington, DC 20590
+Subject: Notice of Intent to Terminate Cooperative Agreement No. FR-HSR-0118-12-01-01
+Dear Ms. Rennert:
+I am responding on behalf of the California High-Speed Rail Authority (“CHSRA”) to 
+Ronald Batory’s February 19, 2019 notification that the Federal Railroad Administration 
+(“FRA”) intends to terminate Cooperative Agreement No. FR-HSR-0118-12-01-01 (“FY10 
+Agreement” or “Agreement”) and de-obligate the $928,620,000 obligated under the 
+Agreement effective March 5, 2019.
+I urge the FRA to reconsider the precipitous and unjustified action it is contemplating. 
+Termination of the FY10 Agreement would be unwarranted, unprecedented, and legally 
+indefensible, and it would gravely harm a historic project on which the FRA and the 
+CHSRA have collaborated productively for nearly a decade.
+As detailed below, the CHSRA is meeting its commitments under the FY10 Agreement 
+and Cooperative Agreement No. FR-HSR-0009-10-01-06 (the “ARRA Agreement”). The 
+CHSRA is making reasonable progress on the Project1. And, far from abandoning the 
+ultimate vision of a California high-speed rail system running from northern to southern 
+California, Governor Newsom is proposing billions of dollars in additional state funding 
+to expand the initial construction project in the Central Valley required by the ARRA 
+Agreement. This expanded system will connect three of the largest cities in the 
+1 Unless otherwise indicated by context, “Project” refers to Tasks 1 through 10 listed in the FY10 Agreement and the 
+ARRA Agreement. 
+--- Page 200 ---
+190
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+APPENDICES
+Ms. Jamie Rennart
+March 4, 2019
+Page 2
+Central Valley (Merced, Fresno, and Bakersfield), providing service to millions of individuals and transforming 
+the economy of one of the nation’s most economically distressed regions, as well as providing important transit 
+connectivity to Los Angeles, the Bay Area, and Sacramento. The threatened termination of funding, by contrast, 
+would cause massive disruption, dislocation, and waste, damaging the region and endangering the future of high-
+speed rail in California and elsewhere in the nation.
+Accordingly, the FRA should reconsider the rash and unlawful action it is contemplating and instead engage 
+in reasoned and structured discussion with the CHSRA of its concerns. The FRA’s threat to terminate funding 
+under the FY10 Agreement on two weeks’ notice is a sharp departure from the productive, collaborative 
+relationship previously enjoyed by the FRA and the CHSRA. In light of that relationship, and the disruption and 
+waste that abrupt termination of the
+Agreement would cause, we owe it to the residents of the Central Valley, state and federal taxpayers, and the 
+nation as a whole to continue cooperating on our historic and transformative high-speed rail project.
+EXECUTIVE SUMMARY
+The February 19, 2019 notification letter from Mr. Batory (the “Notice”) asserts that the CHSRA has materially 
+breached the FY10 Agreement based on four factors. But none of the conduct identified by the Notice constitutes 
+a material breach of the Agreement, and the Notice’s assertions of additional unidentified breaches are 
+contradicted by the FRA’s previous acknowledgements that the CHSRA has been complying with the essentially 
+identical terms of the ARRA Agreement.
+For example, although the Notice asserts that the CHSRA has failed to make required expenditures, the only 
+shortfall that it identifies is the failure to meet projected design and construction expenditures in December 2018. 
+Deviations from projected expenditures are, however, routine in any large construction project, and nothing in the 
+FY10 Agreement makes such a deviation a breach, much less a material one.
+Moreover, far from asserting any prior material breaches, the FRA repeatedly has acknowledged that the CHSRA 
+was complying with its obligations. Under the ARRA Agreement, the FRA was permitted to release funds only 
+if the CHSRA was complying with the Agreement. Nevertheless, the FRA released all the ARRA funds, making 
+over 450 separate payments to the CHSRA from March 2011 to September 2017, when the account closed, 
+thereby acknowledging the CHSRA’s compliance with its spending (and other) obligations.
+The Notice’s other assertions of non-compliance are similarly unsupported. While the Notice concludes that the 
+CHSRA will not complete the Project by the end of 2022, the only documents cited in support of this conclusion 
+expressly state that the Project will be completed by then. Even more fundamentally, the Notice does not point to 
+any “time is of the essence” clause or other provision in the Agreement making completion by 2022 material. 
+--- Page 201 ---
+191
+ 	
+SB1029 PROJECT UPDATE REPORT - MAY 2019
+APPENDICES
+Ms. Jamie Rennart
+March 4, 2019
+Page 3
+The Notice similarly fails to identify any specific deliverables that the CHSRA has failed to satisfy, much less 
+to explain why such failures would be material and cannot be cured. Finally, contrary to the Notice’s assertion, 
+the CHSRA has not failed to take any corrective action required by the FRA: indeed, the FRA has notified the 
+CHSRA of only one corrective action, which the CHSRA completed.
+The Notice also asserts that the CHSRA has failed to make reasonable progress on the Project. Here again, the 
+Notice’s assertion is belied by the FRA’s prior conduct. In addition to prohibiting the release of funds absent 
+compliance, the ARRA Agreement prohibited the release of funds unless the CHSRA was making adequate and 
+timely progress. As a consequence, when FRA released funds under that Agreement from March 2011 through 
+September 2017, it necessarily acknowledged that the CHSRA was making reasonable progress. Moreover, 
+nothing in the Notice suggests that the CHSRA has stopped doing so. To the contrary, in the last year the CHSRA 
+has made important progress in completing the Project. Indeed, there are now 24 active or completed construction 
+sites in the Central Valley, employing more than 2,600 workers, who are realigning roads and utilities, building 
+bridges, viaducts, and crossings, as well as grading roads and constructing embankments.
+California has not changed the overall purpose of its High-Speed Rail Plan, nor has it frustrated the purpose of 
+the Agreement. To the contrary, Governor Newsom has reiterated his support for the vision of his predecessors. 
+He is, however, focused on completing the current project in the Central Valley and maximizing the benefits 
+of that project. Far from frustrating the purpose of the Agreement, he is proposing to expand the construction 
+contemplated by the Agreement so that the first building block of the high-speed rail program will bring the 
+benefits of high-speed rail to three of the largest cities in the Central Valley and three of the fastest growing 
+counties in California.
+The threatened termination of the FY10 Agreement on two weeks’ notice is a sharp and wasteful departure 
+from the FRA’s fruitful collaboration with the CHSRA, which is necessary to complete any large infrastructure 
+project. If this abrupt termination occurs, the FRA will not only endanger the historic project on which 
+it has collaborated for nearly a decade; it also will set a troubling precedent that may undermine future 
+infrastructure projects funded through state-federal partnerships. Accordingly, the CHSRA urges the FRA to 
+reconsider its contemplated action or, at a minimum, to engage in structured discussions to share facts, clarify 
+misunderstandings, and resolve disagreements.
+--- Page 202 ---
+192
+SB1029 PROJECT UPDATE REPORT - MAY 2019		
+APPENDICES
+Ms. Jamie Rennart
+March 4, 2019
+Page 4
+DISCUSSION
+I. THE CSHRA HAS NOT MATERIALLY BREACHED THE FY10 AGREEMENT
+The Notice asserts that the CHSRA has materially breached the terms of the FY10 Agreement based on four 
+specified factors2. The Notice, however, fails to identify any material breaches and thus fails to provide any 
+legitimate ground for terminating the Agreement for non-compliance.
+A. The CHSRA has Committed and Spent More Than Sufficient State Funds for the Project
+The first factor specified in the Notice is the failure to make required State expenditures. The Notice, however, 
+identifies only one specific shortfall: the CHSRA’s expenditure of $47.9 million rather than the $141.8 projected 
+on final design and construction in December 2018. It is true that the last quarterly Funding Contribution Plan 
+projected design and construction expenditures of $141.8 million in December 2018, and that only $47.9 million 
+was actually spent. But nothing in the FY10 Agreement required a $141.8 million expenditure in December 
+2018 or that the CHSRA meet its expenditure projections each month.
+Projections are just estimates for a given period. A deviation from such estimates is not a material breach. In 
+any civil infrastructure project, the exact pace of the final design and construction activities varies over the 
+duration of the project. If the projected progress in one month does not match the actual progress, the pace 
+of the progress in subsequent months can be accelerated. This is especially true with delays early in a project 
+when critical path items are being constructed because such delays may delay the commencement of others. 
+But later noncritical path items can be accelerated to make up for the lost time and bring the project back on 
+schedule.
+The Notice’s assertion that the current pace of state expenditures breaches the FY10 Agreement is also puzzling 
+because CHSRA is not yet making expenditures under the FY10 Agreement. The FY10 Agreement funds the 
+final set of tasks needed to complete the Project. The rest of the funding for the Project is being provided by 
+the State and by the ARRA Agreement. Although the federal money granted under the ARRA Agreement was 
+exhausted in September 2017, when the ARRA appropriation account closed, the CHSRA is still in the process 
+of spending $2.5 billion in matching state funds under the ARRA Agreement.
+Far from finding that the State materially breached the terms of the ARRA Agreement, the FRA repeatedly 
+has recognized the CHSRA’s compliance with that agreement. Under Section 7(b) of the General Provisions in 
+Attachment 2 of the ARRA Agreement, the FRA may authorize release of funds only if it receives adequate 
+documentation of a cost and the CHSRA is “complying with its obligations” under the ARRA Agreement. 
+2 The Notice states that that the FRA’s assertion of material breach is based on “many” factors, but only identifies four areas of noncompliance. The 
+CHSRA cannot respond to allegations concerning factors that have not been identified, and it would be fundamentally unfair for the FRA to terminate 
+the Agreement based on factors that it has not given the CHSRA a chance either to contest or to cure.
+--- Page 203 ---

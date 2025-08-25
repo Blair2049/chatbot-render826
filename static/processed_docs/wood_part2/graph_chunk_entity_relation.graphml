@@ -1,0 +1,319 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d5" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d4" for="edge" attr.name="description" attr.type="string" />
+  <key id="d3" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d2" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="&quot;LANDFILL TAX&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"A tax on waste disposal which was under review in relation to the construction contractor's operations."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;PHASE 2B WEST&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Another segment of the HS2 railway project that has been canceled, resulting in asset impairment."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;JACKIE ROE&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Interim civils delivery director with a role in the HS2 Ltd Executive Committee, engaged under a contract between Jacobs and HS2 Ltd."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;RESOURCE EXPENDITURE ON PHASE TWO&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Costs incurred on Phase Two after the cancellation announcement, including remediation, reinstatement, and safe cessation activities."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;CAPITALISATION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"The process by which a project reaches the point where its costs are recognized as an asset rather than an expense, which Phase 2b East had not reached."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;ENVIRONMENTAL WORKS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Works associated with minimizing environmental impact, included in the costs of Phase 2b East."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;HM REVENUE &amp; CUSTOMS (HMRC)&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"The UK government department responsible for the collection of taxes, including decisions on landfill tax applicability."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;PHASE 2B EAST&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"A construction phase that was announced for cancellation by the government in October 2023, with incurred costs related to design, preparation, and environmental works."&lt;SEP&gt;"A segment of the HS2 railway project that was planned but had not reached the capitalisation point before the cancellation."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60&lt;SEP&gt;chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;SPOIL EXTRACTION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"The process of removing excess materials from tunnelling that could be subject to landfill tax considerations."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;ULTIMATE CONTROLLING PARTY&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Refers to the Secretary of State for Transport (SoST) as the ultimate controlling authority over HS2."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;HS2 LTD&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"The company responsible for developing the High-Speed 2 (HS2) railway project in the UK."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;DAVID SPEIGHT&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Interim delivery director with a role in the HS2 Ltd Executive Committee, engaged under a contract between Jacobs and HS2 Ltd."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;GOVERNMENT&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"The authority responsible for making decisions impacting the HS2 project, including the cancellation of Phases 2a and 2b."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;FINANCIAL STATEMENTS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"The records of the financial performance of the organization that must be disclosed in accordance with accounting standards."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;DESIGN AND PREPARATION OF THE HYBRID BILL&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Costs incurred for designing and preparing legislative documents for the project."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;EUSTON STATION&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"A key infrastructure project in the HS2 railway development, undergoing design changes as a result of government decisions."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;RESOURCE EXPENDITURE ON CANCELED PHASES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Costs incurred by the HS2 project prior to the government's cancellation of Phases 2a and 2b West and East that are declared as losses."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;HOUSES OF PARLIAMENT&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"The legislative body of the UK where financial statements are laid before for approval."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;TUNNELLING PROCESS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"The process of creating tunnels which is relevant for the associated construction activities mentioned."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;RAIL SAFETY AND STANDARDS BOARD (RSSB)&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Industry body for rail safety, requiring industry representatives for non-executive appointments."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;JACOBS&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"A company providing various services and involved in contracts with HS2 Ltd for project delivery."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;INDEPENDENT EXPERTISE AND VALIDATION ON RAIL SAFETY CHALLENGES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"RSSB provides professional services to ensure rail safety expertise is implemented in projects, including those involving HS2 Ltd."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;CANCELLATION OF PHASE TWO&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Government decision to cancel Phase Two of the HS2 project, leading to significant financial losses for the project."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;HIGH SPEED TWO (HS2) LIMITED&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"The company set up to deliver the High Speed Two rail project in the UK."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;PHASE 2A&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"A segment of the HS2 railway project that has been canceled, leading to financial impairments."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;RESOURCE EXPENDITURE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Total costs incurred related to project phases, particularly in the context of cancellations or changes."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;COMPTROLLER AND AUDITOR GENERAL&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"An officer responsible for auditing government accounts and approving financial statements."</data>
+      <data key="d2">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </node>
+    <node id="&quot;EUSTON STATION DESIGN RESCOPED&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"The government announced the rescoping of Euston station from a 10-platform to a 6-platform design, impacting project economics and asset values."</data>
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </node>
+    <node id="&quot;EMMA HEAD&quot;">
+      <data key="d2">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+      <data key="d1">"Emma Head serves as a non-executive director for RSSB, integrating industry expertise into rail safety."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <edge source="&quot;LANDFILL TAX&quot;" target="&quot;SPOIL EXTRACTION&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Spoil removed during the tunnelling may be subject to landfill tax according to HMRC's judgment.";&lt;|"tax regulation, construction compliance"</data>
+      <data key="d5">8</data>
+      <data key="d6">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </edge>
+    <edge source="&quot;PHASE 2B WEST&quot;" target="&quot;CANCELLATION OF PHASE TWO&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"The cancellation of Phase 2b West affects financial resources allocated and leads to asset impairment."</data>
+      <data key="d5">"project cancellation, asset impairment"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;PHASE 2B WEST&quot;" target="&quot;RESOURCE EXPENDITURE ON CANCELED PHASES&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Resource expenditure related to preparatory work for Phase 2b West is now confirmed as a loss due to cancellation."</data>
+      <data key="d5">"resource expenditure, financial losses"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;JACKIE ROE&quot;" target="&quot;JACOBS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Jackie Roe is engaged as interim civils delivery director, remaining an employee of Jacobs while contracted with HS2 Ltd."</data>
+      <data key="d5">"contractual engagement, leadership role, project management"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;JACKIE ROE&quot;" target="&quot;HS2 LTD&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Jackie Roe's position as interim civils delivery director involves oversight at HS2 Ltd, linked to Jacobs."</data>
+      <data key="d5">"project oversight, executive involvement"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;RESOURCE EXPENDITURE ON PHASE TWO&quot;" target="&quot;PHASE 2B EAST&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Costs were incurred on Phase 2b East, detailing resource expenditures post-cancellation announcement.";&lt;|"cost management, project cancellation"</data>
+      <data key="d5">8</data>
+      <data key="d6">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </edge>
+    <edge source="&quot;RESOURCE EXPENDITURE ON PHASE TWO&quot;" target="&quot;HM REVENUE &amp; CUSTOMS (HMRC)&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"HMRC's ruling on landfill tax impacts costs associated with the ongoing resource expenditure on the project.";&lt;|"tax regulation, financial impact"</data>
+      <data key="d5">7</data>
+      <data key="d6">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </edge>
+    <edge source="&quot;RESOURCE EXPENDITURE ON PHASE TWO&quot;" target="&quot;COMPTROLLER AND AUDITOR GENERAL&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"The audit certification process involves the Comptroller and Auditor General verifying financial statements related to the resource expenditures.";&lt;|"financial oversight, auditing"</data>
+      <data key="d5">8</data>
+      <data key="d6">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </edge>
+    <edge source="&quot;CAPITALISATION&quot;" target="&quot;RESOURCE EXPENDITURE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"The concept of capitalisation affects how resource expenditures are treated in financial reporting.";&lt;|"accounting treatment, financial policy"</data>
+      <data key="d5">8</data>
+      <data key="d6">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </edge>
+    <edge source="&quot;ENVIRONMENTAL WORKS&quot;" target="&quot;RESOURCE EXPENDITURE&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Environmental works incurred as part of the resource expenditures post-announcement of project cancellation.";&lt;|"environmental costs, project expenditure"</data>
+      <data key="d5">7</data>
+      <data key="d6">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </edge>
+    <edge source="&quot;PHASE 2B EAST&quot;" target="&quot;RESOURCE EXPENDITURE ON CANCELED PHASES&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Expenditures incurred prior to cancellation of Phase 2b East count as losses and are reported in financial statements."</data>
+      <data key="d5">"resource costs, cancellation impact"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;PHASE 2B EAST&quot;" target="&quot;CANCELLATION OF PHASE TWO&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"The cancellation impacts all preparatory work and costs related to Phase 2b East before capitalisation."</data>
+      <data key="d5">"project cancellation, resource costs"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;SPOIL EXTRACTION&quot;" target="&quot;TUNNELLING PROCESS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"The tunnelling process involves extraction of spoil as part of the construction activities.";&lt;|"construction activity, excavation"</data>
+      <data key="d5">8</data>
+      <data key="d6">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </edge>
+    <edge source="&quot;ULTIMATE CONTROLLING PARTY&quot;" target="&quot;HIGH SPEED TWO (HS2) LIMITED&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"The Secretary of State for Transport oversees the operations and direction of HS2 Limited.";&lt;|"project control, government oversight"</data>
+      <data key="d5">9</data>
+      <data key="d6">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </edge>
+    <edge source="&quot;HS2 LTD&quot;" target="&quot;JACOBS&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Jacobs is providing contracted services for the execution of HS2 Ltd projects."</data>
+      <data key="d5">"contractual relationship, project delivery"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;HS2 LTD&quot;" target="&quot;DAVID SPEIGHT&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"David Speight's role involves leadership within HS2 Ltd as interim delivery director, connected to Jacobs."</data>
+      <data key="d5">"project oversight, executive involvement"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;DAVID SPEIGHT&quot;" target="&quot;JACOBS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"David Speight was engaged as interim delivery director, remaining an employee of Jacobs while contracted with HS2 Ltd."</data>
+      <data key="d5">"contractual engagement, leadership role, project management"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;GOVERNMENT&quot;" target="&quot;CANCELLATION OF PHASE TWO&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"The government’s decision to cancel Phase Two has led to significant financial repercussions for HS2 Ltd."</data>
+      <data key="d5">"decision-making, financial impact"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;FINANCIAL STATEMENTS&quot;" target="&quot;HOUSES OF PARLIAMENT&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Financial statements must be laid before the Houses of Parliament for review and approval.";&lt;|"government oversight, accountability"</data>
+      <data key="d5">9</data>
+      <data key="d6">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </edge>
+    <edge source="&quot;DESIGN AND PREPARATION OF THE HYBRID BILL&quot;" target="&quot;RESOURCE EXPENDITURE&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Costs involved in preparing the Hybrid Bill are included in the resource expenditures reported.";&lt;|"cost allocation, project planning"</data>
+      <data key="d5">7</data>
+      <data key="d6">chunk-ec75d5bb69b6e2d32a089d31fbe2cd60</data>
+    </edge>
+    <edge source="&quot;EUSTON STATION&quot;" target="&quot;EUSTON STATION DESIGN RESCOPED&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"The government has decided to change the design of Euston station, affecting its financial outlook and operational plans."</data>
+      <data key="d5">"design change, financial impact"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;RESOURCE EXPENDITURE ON CANCELED PHASES&quot;" target="&quot;PHASE 2A&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Costs incurred related to Phase 2a before cancellation that are now reported as losses."</data>
+      <data key="d5">"resource expenditure, financial reporting"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;RAIL SAFETY AND STANDARDS BOARD (RSSB)&quot;" target="&quot;EMMA HEAD&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Emma Head serves as a non-executive director for RSSB, integrating industry expertise into rail safety."</data>
+      <data key="d5">"authority participation, industry representation"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;RAIL SAFETY AND STANDARDS BOARD (RSSB)&quot;" target="&quot;INDEPENDENT EXPERTISE AND VALIDATION ON RAIL SAFETY CHALLENGES&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"RSSB provides invaluable validation and expertise for rail safety-related challenges relevant to projects like HS2."</data>
+      <data key="d5">"safety validation, expert consultation"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;JACOBS&quot;" target="&quot;EUSTON STATION DESIGN RESCOPED&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Changes to the HS2 Euston station design impact Jacobs' financial assessments and ongoing operations."</data>
+      <data key="d5">"project impact, financial implications"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;JACOBS&quot;" target="&quot;CANCELLATION OF PHASE TWO&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"The cancellation of Phase Two will financially affect Jacobs involved in contracts and expenditures for this phase."</data>
+      <data key="d5">"financial loss, project cancellation"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+    <edge source="&quot;CANCELLATION OF PHASE TWO&quot;" target="&quot;PHASE 2A&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"The cancellation of Phase 2a by the government has led to a loss and impairment of associated assets."</data>
+      <data key="d5">"project cancellation, financial impairment"</data>
+      <data key="d6">chunk-23b4c1d9c75a59dbfff17c2ec0c4fea1</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,4 @@
+备份时间: Mon Aug 11 16:57:53 AEST 2025
+备份路径: backup_safe_local/backup_20250811_165753
+核心文件: chatbot_web.py intelligent_reference_system.py document_processor.py lightrag templates static
+端口: 8081

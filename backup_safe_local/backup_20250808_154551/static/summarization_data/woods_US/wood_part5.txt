@@ -1,0 +1,1093 @@
+103
+2024 Sustainability Report  •  California High-Speed Rail Authority
+Appendices
+Air Pollutant Emissions
+Air pollutant emissions from construction vehicles are calculated using the methodology and EMFAC2021 
+emissions rates from the California Air Resources Board.
+Criteria pollutants are the most significant air pollutants related to human health and environmental 
+impacts. Other categories of air emissions, such as persistent organic pollutants, volatile organic 
+compounds and hazardous air pollutants, are not quantified.
+Water
+Office water consumption is estimated from the number of Authority employees and consultants, along 
+with the average water intensity and occupant density of LEED®- certified buildings. Construction water 
+consumption is tracked and reported.
+Waste
+Waste and recycling information is collected from contractors and tracked using an online data tool. Waste 
+generation and disposal weights are recorded from records received from recycling and waste treatment 
+facilities. Diversion rates are calculated by dividing the weight of materials diverted (through recycling, 
+reuse and stockpiling) by the total materials weight.
+Job Creation
+Hours worked data come from certified payroll submissions while the number of workers is based 
+on monthly submittals from prime contractors in compliance with the National Targeted Hiring 
+Initiative (NTHI). 
+ 
+Population Served
+Exhibit 1.0 reflects the number of people in Merced, Madera, Fresno, Kings and Tulare counties where 
+future population are expected to be within 30 minutes of a Central Valley high speed rail station. This 
+was calculated by mapping areas within the travel distance of each station using best possible travel 
+times and then adding together the proportions of each census tract population data within that area, 
+using population data from the 2021 American Community Survey. Overlapping access areas from close-
+together stations were merged to avoid double-counting.
+--- Page 104 ---
+104
+California High-Speed Rail Authority  •  2024 Sustainability Report
+Appendices
+Performance
+Economic Development and Governance
+Funding and Investment (Cumulative, in billions)
+1. FY 21-22 was revised to reflect California spending vs national expenditures.  
+2. Amount of total authorized federal funds increased by $25 million due to RAISE grant, year-over-year relative to FY21-22.
+Dispatched Workers by Construction Package (Cumulative)
+Dispatched 
+Workers
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+CP 1
+214
+1,089
+1,239
+1,716
+1,872
+2,238
+2,466
+2,834
+4,535
+CP 2-3
+-
+257
+318
+750
+1,060
+1,951
+2,311
+3,493
+4,796
+CP 4
+-
+106
+142
+293
+648
+1,205
+1,595
+2,019
+3,074
+Construction Hours by Construction Package (Cumulative)
+Fiscal Year
+Total Invested
+Investment in California 
+Firms/ Workers
+Percent of Authorized Federal 
+Funds Expended
+FY15-16
+$2.306 B
+94%
+48%
+FY16-17
+$3.586 B
+97%
+73%
+FY17-18
+$4.766 B
+97%
+73%
+FY18-19
+$5.719 B
+98%
+73%
+FY19-20
+$7.237 B
+98%
+73%
+FY20-21
+$8.227 B
+99%
+73%
+FY21-22
+$9.782 B
+99%1
+73%
+FY22-23
+$11.177 B
+99%
+72%2
+Construction Year
+CP 1
+CP 2-3
+CP 4
+2015
+83,154
+-
+-
+2016
+666,033
+59,638
+8,219
+2017
+539,547
+60,032
+8,627
+2018
+1,538,063
+297,334
+47,037
+2019
+1,884,039
+487,560
+158,151
+2020
+2,484,311
+1,213,608
+496,902
+2021
+2,774,330
+1,937,847
+973,801
+2022
+3,259,589
+3,288,148
+1,330,331
+2023
+3,720,707
+4,564,911
+1,630,349
+--- Page 105 ---
+105
+2024 Sustainability Report  •  California High-Speed Rail Authority
+Appendices
+Creating Opportunities for Disadvantaged Workers and Fostering Diversity (Cumulative)
+Workers
+2015
+2016
+2017
+2018
+2019
+2020
+20211
+2022
+2023
+Construction Workers 
+Dispatched
+214
+1,525
+1,699
+2,759
+3,580
+6,243
+6,372
+8,346
+12,405
+Disadvantaged Workers 
+Dispatched
+-
+174
+149
+402
+426
+440
+440
+481
+4661
+ 1. The Authority updated the methodology for tracking Disadvantaged Workers in 2023. While the total is cumulative through December 31, 
+2023, the count appears lower in 2023 compared to 2022 because some entries were removed given the updated methodology (e.g., a PO Box 
+as an address does not qualify)
+Small and Disadvantaged Business Summary (Annual)
+Small and Disadvantaged 
+Businesses
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+20231
+Small Business Participants 
+– Total
+318
+417
+427
+474
+530
+626
+655
+761
+840
+Disadvantaged Business 
+Enterprises (DBE)
+100
+130
+139
+157
+172
+201
+214
+259
+291
+Disabled Veteran Business 
+Enterprises (DVBE)
+36
+49
+51
+52
+56
+70
+75
+92
+103
+Small Business Located in 
+Disadvantaged Communities
+-
+96
+115
+129
+156
+129
+ 159
+215
+-
+Local Procurement (U.S.-
+based businesses)
+Nearly 
+100%
+Nearly 
+100%
+Nearly 
+100%
+Nearly 
+100%
+Nearly 
+100%
+Nearly 
+100%
+Nearly 
+100%
+Nearly 
+100%
+Nearly 
+100%
+Expenditures in 
+Disadvantaged Communities
+-
+52%
+Nearly 
+60%
+54%
+50%
+55%
+ 56%
+62%
+66%
+1. Through January 31, 2024
+--- Page 106 ---
+106
+California High-Speed Rail Authority  •  2024 Sustainability Report
+Appendices
+ Station Communities
+Community Outreach (Annual)
+Event 
+Information
+2015
+2016
+2017
+2018
+2019
+2020
+20212
+2022
+2023
+Outreach1
+85
+85
+40
+377
+200
+340
+426
+68
+346
+Attendees
+6,000
+6,000
+953
+15,000+
+55,800+
+18,800
+7,100+
+10,100+
+33,700
+Events with EJ 
+Outreach
+130
+130
+15
+238
+87
+12
+32
+59
+-
+1. Includes tabling, presentation, open houses, community events, workshops and other stakeholder engagement. 
+2.Many events took place virtually in 2020 and 2021 due to COVID-19.
+Energy and Emissions
+Energy Consumption
+Year
+Office Electricity 
+Consumption 
+(Megawatt hours)
+Off-Road Diesel 
+Consumption
+(Gallons)
+On-Road Diesel 
+Consumption
+(Gallons)
+On-Road Gasoline 
+Consumption
+(Gallons)
+Total Energy 
+Content of Fuel 
+Consumed
+(Gigajoules)
+2015
+1,036
+26,816
+5,859
+116,947
+37,000
+2016
+1,287
+172,684
+26,665
+203,304
+55,800
+2017
+1,431
+276,556
+54,524
+383,994
+98,846
+2018
+1,908
+292,662
+115,495
+333,317
+103,385
+2019
+1,908
+443,935
+241,737
+598,208
+178,725
+2020
+1,954
+694,029
+342,392
+556,952
+224,352
+2021
+2,387
+720,582
+291,945
+198,321
+173,979
+2022
+1,823
+671,504
+458,780
+172,577
+187,457
+2023
+1,420
+724,954
+541,170
+334,700
+228,486
+--- Page 107 ---
+107
+2024 Sustainability Report  •  California High-Speed Rail Authority
+Appendices
+Projected Average Annual GHG Emissions Avoided for Phase 1 Well-to-Wheels (Annual, in million MTCO2e)1
+Year
+Medium
+High
+Full Capacity Scenario
+2030
+0.09
+0.10
+0.42
+2040
+0.61
+0.66
+3.02
+2050
+0.61
+0.66
+2.98
+2079
+0.63
+0.68
+2.98
+1. The greenhouse gas emissions (GHG) reduction scenarios reflect the ridership range expressed in the 2024 Business Plan. The GHG emissions 
+medium scenario was developed based on ridership estimates from the Business Plan and a high scenario developed to align with high estimates 
+in the same Plan. The Authority calculates emissions reductions for the initial 50-year span of operation for well-to-wheels for Phase 1 (2029-
+2079, per the 2020 Business Plan). These reductions are reported at intervals corresponding to state reduction milestones (2030, 2050), program 
+milestones (2040), and at year 50 (2079).
+Projected Cumulative GHG Emissions Avoided Tailpipe (Cumulative, in million MTCO2e)1
+Year
+Medium
+High
+2030
+0.07
+0.08
+2040
+4.10
+4.40
+2050
+8.80
+9.50
+2079
+22.60
+24.40
+1. The greenhouse gas emissions (GHG) reduction scenarios reflect the ridership range expressed in the 2024 Business Plan. The GHG emissions 
+medium scenario was developed based on ridership estimates from the Business Plan and a high scenario developed to align with high estimates 
+in the same Plan. The Authority calculates emissions reductions for the initial 50-year span of operation for well-to-wheels for Phase 1 (2029-
+2079, per the 2020 Business Plan). These reductions are reported at intervals corresponding to state reduction milestones (2030, 2050), program 
+milestones (2040), and at year 50 (2079).
+2. Capacity scenario was not evaluated for tailpipe emissions, only well-to-wheels emissions.
+Projected Cumulative GHG Emissions Avoided Well-to-Wheels (Cumulative, in million MTCO2e)1
+Year
+Medium
+High
+Full Capacity Scenario
+2030
+0.09
+0.10
+0.42
+2040
+5.30
+5.70
+26.4
+2050
+11.40
+12.30
+56.3
+2079
+29.40
+31.80
+142.6
+1. The greenhouse gas emissions (GHG) reduction scenarios reflect the ridership range expressed in the 2024 Business Plan. The GHG emissions 
+medium scenario was developed based on ridership estimates from the Business Plan and a high scenario developed to align with high estimates 
+in the same Plan. The Authority calculates emissions reductions for the initial 50-year span of operation for well-to-wheels for Phase 1 (2029- 
+2079, per the 2020 Business Plan). These reductions are reported at intervals corresponding to state reduction milestones (2030, 2050), program 
+milestones (2040), and at year 50 (2079).
+--- Page 108 ---
+108
+California High-Speed Rail Authority  •  2024 Sustainability Report
+Appendices
+Greenhouse Gas Emissions Emitted (Annual, (Annual, in MTCO2e) 
+ 
+Emissions 
+Source
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+Scope 1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Scope 2
+307
+381
+344
+459
+432
+404
+556
+440
+321
+Scope 3
+1,400
+4,282
+6,795
+8,063
+9,197
+17,458
+13,690
+14,371
+16,085
+Greenhouse Gas Emissions Avoided (in MTCO2e)
+Avoided 
+Emissions 
+Source
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+Recycling1 
+23,165
+21,125
+36,009
+17,579
+13,028
+2,450
+3,292
+6,711
+4,809
+Bookend and 
+Connectivity2
+142,519
+142,519
+142,519
+142,519
+142,519
+142,519
+142,519
+142,519
+142,519
+Agricultural 
+Easements1
+-
+-
+-
+-
+36,600
+115,030
+120,366
+76,711
+0
+1.Annual 
+2.Cumulative 
+Emitted and Avoided Criteria Air Pollutant Emissions of Construction Fleet (Annual, in pounds)
+Reporting Year
+NOx
+ROG
+PM
+BC
+Emissions 
+Emitted 
+Emissions 
+Avoided
+ Emissions 
+Emitted 
+Emissions 
+Avoided
+ Emissions 
+Emitted 
+Emissions 
+Avoided
+Emissions 
+Emitted 
+Emissions 
+Avoided
+2015
+4,006
+49%
+549
+41%
+341
+41%
+262
+42%
+2016
+23,024
+51%
+1,715
+58%
+1,082
+60%
+833
+60%
+2017
+20,944
+70%
+2,441
+59%
+1,467
+61%
+1,130
+61%
+2018
+27,190
+54%
+2,318
+58%
+1,964
+43%
+1,513
+43%
+2019 
+42,507
+49%
+2,802
+65%
+2,374
+50%
+1,869
+51%
+2020
+50,043
+67%
+3,982
+71%
+3,775
+55%
+2,638
+58%
+2021
+39,801
+64%
+2,669
+74%
+1,886
+65%
+1,428
+66%
+2022
+34,671
+65%
+2,276
+76%
+1,724
+67%
+1,283
+69%
+2023 
+36,964
+71%
+2,219
+84%
+1,973
+70%
+1,495
+70%
+--- Page 109 ---
+109
+2024 Sustainability Report  •  California High-Speed Rail Authority
+Appendices
+Voluntary Emissions Reduction Agreements (VERA) (Cumulative)
+VERA Details
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+Tons of VERA offsets
+26
+1,006
+1,369
+1,358
+1,358
+1,358
+1,358
+1,358
+1,358
+$ million VERA investment
+9
+13
+13
+13
+13
+13
+13
+13
+Number of tractors
+20
+46
+82
+84
+84
+84
+85
+85
+85
+Number of trucks
+104
+161
+162
+162
+162
+161
+161
+161
+Number of school buses
+1
+1
+1
+1
+1
+1
+1
+Natural Resources
+Water Consumption (Annual, in Gallons) 
+Water Usage
+Office
+Construction
+2015
+1,060,560
+2,517,153
+2016
+1,317,600
+14,500,000
+2017
+1,464,480
+31,207,986
+2018
+1,952,640
+13,150,724 (potable)
+58,927,468 (nonpotable)
+2019
+1,952,640
+10,003,936 (potable)
+105,632,701 (nonpotable)
+2020
+2,000,160
+88,075,850 (potable)
+211,509,340 (nonpotable) 
+2021
+2,442,960
+29,526,266 (potable)
+218,137,740 (non-potable) 
+2022
+1,866,240
+19,440,150 (potable)
+192,434,990 (non-potable)
+2023
+1,509,373
+22,848,062 (potable)
+211,092,480 (non-potable)
+--- Page 110 ---
+110
+California High-Speed Rail Authority  •  2024 Sustainability Report
+Appendices
+Habitat and Agricultural Land Preservation (Cumulative, in acres) 
+ 
+ 
+ 
+ 
+ 
+Land
+Type of                  
+Preservation
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+Habitat
+Preserved and 
+Restored
+400
+2,000
+2,510
+2,680
+2,349
+2,320
+2,972
+4,492
+4,492
+Agricultural
+Conserved
+-
+1,200
+1,200
+1,200
+1,200
+3,096
+3,190
+3,190
+3,190
+--- Page 111 ---
+111
+2024 Sustainability Report  •  California High-Speed Rail Authority
+Appendices
+Sustainable Infrastructure
+Recycling and Reuse (Annual, in Tons)
+Material
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+Recycled/Reused 
+Concrete
+37,506
+68,183
+25,088
+11,001
+805
+1,506
+2,280
+3,881
+1,087
+Recycled/Reused 
+Asphalt
+-
+-
+47
+1,041
+93
+15
+934
+70
+0
+Recycled Mixed 
+Metals
+2,701
+1,294
+2,500
+839
+1,750
+55
+275
+133
+936
+Recycled Wood
+-
+39
+242
+615
+34
+9
+278
+1,191
+145
+Recycled Organics
+-
+-
+5,845
+9,549
+5,922
+2,086
+572
+80
+24
+Mixed Recycling
+3,661
+4,649
+7,714
+ 4,459
+1,314
+1,270
+468
+3,476
+2,704
+Materials Landfilled
+360
+444
+1,300
+3,449
+1,417
+2,698
+5,797
+1,348
+974
+Recycling Rate (Annual, in percentage)
+Recycling Details
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+Recycled Concrete 
+and Metal
+100%
+99.9%
+100%
+100%
+100%
+100%
+99.7%
+100%
+100%
+Recycled Other 
+Materials
+94.6%
+93.1%
+92.6%
+87.2%
+92.6%
+78.8%
+34.4%
+100%
+49%
+Overall Recycling 
+Rate
+-
+99.2%
+99.4%
+97.0%
+84.1%
+64.7%
+45.3%
+95%
+72%
+ 
+ 
+--- Page 112 ---
+112
+California High-Speed Rail Authority  •  2024 Sustainability Report
+Appendices
+Worker Health and Safety, Injury Rate
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+State  
+Benchmark
+Injury Rate
+Construction 
+Package 1
+3.56
+1.12
+1.76
+1.59
+1.78
+1.60
+1.00
+0.28
+2.2
+Construction 
+Package 2-3
+0
+0
+0
+0.29
+1.00
+2.18
+1.66
+2.66
+1.65
+Construction 
+Package 4
+N/A
+N/A
+0
+0
+1.47
+1.09
+0.71
+0.71
+0.71
+Overall 
+Weighted 
+Average
+2.09
+0.54
+1.1
+0.97
+1.38
+1.77
+1.30
+1.53
+1.64
+1.8
+Lost Days Rate
+Construction 
+Package 1
+0
+0.37
+0.7
+0.4
+0.3
+0.80
+0.50
+0.28
+0.5
+Construction 
+Package 2-3
+0
+0
+0
+0
+0
+0.00
+0.00
+0.33
+7.2
+Construction 
+Package 4
+N/A
+N/A
+0
+0
+0
+0.00
+0.00
+0.36
+0.2
+Overall 
+Weighted 
+Average
+0
+0.18
+0.44
+0.22
+0.11
+0.24
+0.14
+0.32
+4.65
+1.4
+Fatalities
+Total Fatalities
+0
+0
+0
+0
+0
+0
+0
+0
+0
+--- Page 113 ---
+California High-Speed Rail Authority
+770 L Street, Suite 620,
+Sacramento, CA 95814
+(916) 324-1541
+www.hsr.ca.gov  I  info@hsr.ca.gov  I  www.buildhsr.com      

@@ -1,0 +1,2037 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d5" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d4" for="edge" attr.name="description" attr.type="string" />
+  <key id="d3" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d2" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="&quot;风能&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"利用风力转换为电能的可再生能源，属于新能源项目的一个重要组成部分。"</data>
+      <data key="d2">chunk-055a5b33d58c515b4434a603e9e7e5f6</data>
+    </node>
+    <node id="&quot;基础设施建设&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指为项目提供必要的基础设施，如道路、桥梁等设施。"</data>
+      <data key="d2">chunk-10a16a651fbff9a1bdd62de8de5694e4</data>
+    </node>
+    <node id="&quot;2024年11月15日&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目正式投产的具体时间。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;目标实现&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目风险管理的最终目标是保证项目在预定的目标、时间和预算内完成。"</data>
+      <data key="d2">chunk-bc059f1e33419b40e839ade8e8aeaa20</data>
+    </node>
+    <node id="&quot;2024年3月10日&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"环境影响评估的日期，项目所需的环保措施审批时间。"</data>
+      <data key="d2">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </node>
+    <node id="&quot;中国建设银行&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"中国建设银行，参与项目融资的金融机构。"&lt;SEP&gt;"提供项目融资服务的金融机构。"</data>
+      <data key="d2">chunk-6115ba410fb3e973bc11ead646191f57&lt;SEP&gt;chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;土地使用审批&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"针对土地使用的相关审批程序与标准。"</data>
+      <data key="d2">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </node>
+    <node id="&quot;社区反对&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"当地社区因社会风险而产生反对声音，通过村委会进行协调沟通。"</data>
+      <data key="d2">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </node>
+    <node id="&quot;研究机构&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"专注于技术研究与创新的组织，为技术发展提供基础支持。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;太阳能&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一种可再生能源，利用太阳辐射进行电力生成，是新能源项目中的一个重要领域。"</data>
+      <data key="d2">chunk-055a5b33d58c515b4434a603e9e7e5f6</data>
+    </node>
+    <node id="&quot;核心设备&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"项目必需的主要设备，通常由设备供应商提供。"</data>
+      <data key="d2">chunk-10a16a651fbff9a1bdd62de8de5694e4</data>
+    </node>
+    <node id="&quot;国家电网&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"国家电网公司，参与电网接入工程。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </node>
+    <node id="&quot;潜在风险&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"项目在实施过程中可能会遇到的问题和障碍。"</data>
+      <data key="d2">chunk-bc059f1e33419b40e839ade8e8aeaa20</data>
+    </node>
+    <node id="&quot;国家开发银行&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"主要融资方，提供长期贷款。"&lt;SEP&gt;"国家开发银行，提供项目融资的金融机构。"&lt;SEP&gt;"提供融资保障的金融机构。"</data>
+      <data key="d2">chunk-6115ba410fb3e973bc11ead646191f57&lt;SEP&gt;chunk-30cdb0aa16d8e655635121c1428a1dc0&lt;SEP&gt;chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </node>
+    <node id="&quot;水资源使用监管&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"对水资源使用合规性的监测与监管活动。"</data>
+      <data key="d2">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </node>
+    <node id="&quot;设备安装调试&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"完成核心设备安装和调试。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </node>
+    <node id="&quot;高校&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"提供高等教育并培养相关技术人才的学术机构。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;新能源项目管理系统&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"一套完整的新能源项目管理系统，涵盖太阳能、风能、氢能等多个领域，为能源转型提供技术支持。"</data>
+      <data key="d2">chunk-055a5b33d58c515b4434a603e9e7e5f6</data>
+    </node>
+    <node id="&quot;项目管理&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"涵盖了对整个工程建设过程的协调、监控和管理。"</data>
+      <data key="d2">chunk-10a16a651fbff9a1bdd62de8de5694e4</data>
+    </node>
+    <node id="&quot;整体活动&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"项目在执行期间的所有相关步骤和行动。"</data>
+      <data key="d2">chunk-bc059f1e33419b40e839ade8e8aeaa20</data>
+    </node>
+    <node id="&quot;基础设施支持&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"市级政府提供必要的基础设施支持，确保项目的有效运营和发展。"</data>
+      <data key="d2">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </node>
+    <node id="&quot;安全生产监管&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"对企业安全生产活动的监管与标准的落实。"</data>
+      <data key="d2">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </node>
+    <node id="&quot;风险&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"对项目的潜在因素，可能会影响项目的成败。"</data>
+      <data key="d2">chunk-bc059f1e33419b40e839ade8e8aeaa20</data>
+    </node>
+    <node id="&quot;行业发展&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"新能源技术及其应用在市场和经济中逐渐产生影响力和增长。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;性能不达标&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"性能不达标的风险通过技术评估来处理。"</data>
+      <data key="d2">chunk-e1175778db198a13ecf83c332a57b963</data>
+    </node>
+    <node id="&quot;工程进度&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"涉及工程建设的进度和相关时间节点的管理。"</data>
+      <data key="d2">chunk-10a16a651fbff9a1bdd62de8de5694e4</data>
+    </node>
+    <node id="&quot;资源协调&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"管理项目所需资源的分配和使用，以确保项目顺利进行。"</data>
+      <data key="d2">chunk-bc059f1e33419b40e839ade8e8aeaa20</data>
+    </node>
+    <node id="&quot;土地支持&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"市级政府为项目提供土地以便进行后续开发和建设。"</data>
+      <data key="d2">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </node>
+    <node id="&quot;减少碳排放&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"每年减少300万吨的碳排放，改善环境和气候变化。"</data>
+      <data key="d2">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </node>
+    <node id="&quot;社会风险&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与社区和环境相关的风险，导致抗议和争议。"</data>
+      <data key="d2">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </node>
+    <node id="&quot;融资协议签署&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"融资协议于2024年4月5日签署，标志着项目融资的完成与投资结构的确定。"</data>
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;系统集成&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"系统集成的风险在技术支持中被考虑。"</data>
+      <data key="d2">chunk-e1175778db198a13ecf83c332a57b963</data>
+    </node>
+    <node id="&quot;监管方&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"项目的监管机构，负责安全与合规。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;项目成功&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目成功是通过有效的风险管理实现的结果。"</data>
+      <data key="d2">chunk-bc059f1e33419b40e839ade8e8aeaa20</data>
+    </node>
+    <node id="&quot;项目支持政策&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"省级发改委为项目提供的支持政策，以促进地方资源的有效利用。"</data>
+      <data key="d2">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </node>
+    <node id="&quot;创造就业&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"创造500个直接就业岗位，提升社会经济活力。"</data>
+      <data key="d2">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </node>
+    <node id="&quot;土地征用谈判&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"土地征用谈判于2024年4月20日进行，完成了土地的征用及补偿方案的确定。"</data>
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;设备故障&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"设备故障的风险在技术保障中被考虑。"</data>
+      <data key="d2">chunk-e1175778db198a13ecf83c332a57b963</data>
+    </node>
+    <node id="&quot;媒体&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"涉及项目的媒体，负责传播信息。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;所有主要利益相关者&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"参与项目建设开工仪式的所有相关单位和个人。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </node>
+    <node id="&quot;新能源项目管理体系&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"整合政府、企业、科研院所、金融机构等多方资源，构建的完整项目管理体系。"</data>
+      <data key="d2">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </node>
+    <node id="&quot;地方政府资源&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"省级发改委与市级政府之间协调地方资源，以支持项目的实施。"</data>
+      <data key="d2">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </node>
+    <node id="&quot;带动相关产业&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"相关产业产值达到100亿元，促进经济发展。"</data>
+      <data key="d2">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </node>
+    <node id="&quot;设备采购招标&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"设备采购招标于2024年5月15日进行，确定了设备供应商和采购合同。"</data>
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;技术风险评估与管理&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"涉及设备故障、系统集成和性能评估的技术风险管理过程。"</data>
+      <data key="d2">chunk-e1175778db198a13ecf83c332a57b963</data>
+    </node>
+    <node id="&quot;试运行启动&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目开始试运行，验证系统性能的关键活动。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;设备安装&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"设备的安装过程，为确保项目运作的基础。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </node>
+    <node id="&quot;政府&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"政府作为重要利益相关者，负责项目的立项和规划。"</data>
+      <data key="d2">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </node>
+    <node id="&quot;政策风险&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"涉及政策变化、审批延迟和监管要求的风险事件。"</data>
+      <data key="d2">chunk-0e0ca6080e23b0f3757e9f4aed0762c1</data>
+    </node>
+    <node id="&quot;国家能源局审查&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"国家能源局负责对项目进行审查以确保其合规性和可行性。"</data>
+      <data key="d2">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </node>
+    <node id="&quot;改善当地基础设施&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"改善当地基础设施，提高居民生活质量。"</data>
+      <data key="d2">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </node>
+    <node id="&quot;项目风险管理&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目风险管理是对项目潜在风险进行识别、分析和评估的过程，以确保项目目标的实现。"</data>
+      <data key="d2">chunk-bc059f1e33419b40e839ade8e8aeaa20</data>
+    </node>
+    <node id="&quot;融资协议&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"融资协议是为项目融资签署的协议，涉及多个金融机构。"</data>
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;中科院&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"中国科学院，是国家在科学技术领域的最高研究机构。"&lt;SEP&gt;"中国科学院，进行技术评估的科研机构。"</data>
+      <data key="d2">chunk-b2df71dc6ebcfb568461086f521b77a8&lt;SEP&gt;chunk-e1175778db198a13ecf83c332a57b963</data>
+    </node>
+    <node id="&quot;正式投产仪式&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目官方启动，标志着正式进入运营阶段的仪式。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;电网接入工程&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"完成电网接入，具备并网条件。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </node>
+    <node id="&quot;企业&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"从事新能源技术开发、生产或销售的经济实体。"&lt;SEP&gt;"参与新能源项目的企业，作为执行和实施的主体。"</data>
+      <data key="d2">chunk-73ea157c618683c4dffe4a41dfdaffd9&lt;SEP&gt;chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;生态环境部&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"国家主管生态环境保护的政府部门，负责环境影响评估的审批。"&lt;SEP&gt;"负责环保监管和审批的政府部门。"&lt;SEP&gt;"负责生态环境治理和监管的国家机构。"</data>
+      <data key="d2">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4&lt;SEP&gt;chunk-b2df71dc6ebcfb568461086f521b77a8&lt;SEP&gt;chunk-0e0ca6080e23b0f3757e9f4aed0762c1</data>
+    </node>
+    <node id="&quot;项目审批和政策支持&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"国家能源局、省级发改委和市级政府之间针对项目审批和支持政策进行的交互。"</data>
+      <data key="d2">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </node>
+    <node id="&quot;碳排放&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指由于某种活动或项目减少的二氧化碳排放量，涉及环境保护和气候变化。"</data>
+      <data key="d2">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </node>
+    <node id="&quot;正面宣传&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"媒体机构对项目和活动的正面报道，旨在改善公众形象。"</data>
+      <data key="d2">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </node>
+    <node id="&quot;土地征用&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"土地征用是指为了项目需要，进行的土地获取过程。"</data>
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;清华大学&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"中国著名高等学府，参与技术研发和评审。"&lt;SEP&gt;"清华大学，提供系统集成技术支持的教育机构。"</data>
+      <data key="d2">chunk-b2df71dc6ebcfb568461086f521b77a8&lt;SEP&gt;chunk-e1175778db198a13ecf83c332a57b963</data>
+    </node>
+    <node id="&quot;运营效果评估&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"完成项目首年运营的效果评估报告。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;试运行&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目开始的第一阶段，旨在验证系统性能。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;科研院所&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"参与技术支持和科学研究的机构。"</data>
+      <data key="d2">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </node>
+    <node id="&quot;市级政府&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"提供土地和基础设施支持的市级政府。"&lt;SEP&gt;"负责当地治理和管理的市政府。"</data>
+      <data key="d2">chunk-6a12df30eddba3b1259e73befbea4e60&lt;SEP&gt;chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;就业岗位&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"创造的工作职位，直接影响社会经济和民生。"</data>
+      <data key="d2">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </node>
+    <node id="&quot;设备采购&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"设备采购招标是为项目执行所需设备进行的招标过程。"</data>
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;比亚迪&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"中国知名的汽车制造商，专注于新能源技术的开发。"&lt;SEP&gt;"比亚迪公司，提供技术保障的企业。"&lt;SEP&gt;"比亚迪股份有限公司，参与设备安装调试。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51&lt;SEP&gt;chunk-b2df71dc6ebcfb568461086f521b77a8&lt;SEP&gt;chunk-e1175778db198a13ecf83c332a57b963</data>
+    </node>
+    <node id="&quot;项目运营阶段&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"描述项目各个关键运营活动和里程碑的阶段。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;评估&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"对风险的严重性或影响进行判断，以确定其优先级。"</data>
+      <data key="d2">chunk-bc059f1e33419b40e839ade8e8aeaa20</data>
+    </node>
+    <node id="&quot;金融机构&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"为项目提供资金支持的金融组织。"</data>
+      <data key="d2">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </node>
+    <node id="&quot;关键事件&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"一系列重要事件，涉及多个利益相关者的互动和决策过程。"</data>
+      <data key="d2">chunk-35ce62bc86c024f90fb798449bdcef11</data>
+    </node>
+    <node id="&quot;相关产业&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与主项目相关联的产业，其经济活动和产值受到主项目影响。"</data>
+      <data key="d2">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </node>
+    <node id="&quot;项目总体规划&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"项目总体规划阶段涉及融资、土地征用和设备采购等重要活动。"</data>
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;华为&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"全球领先的信息与通信技术解决方案供应商，参与技术方案评审。"&lt;SEP&gt;"华为公司，提供技术保障的企业。"&lt;SEP&gt;"华为技术有限公司，参与设备安装调试。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51&lt;SEP&gt;chunk-b2df71dc6ebcfb568461086f521b77a8&lt;SEP&gt;chunk-e1175778db198a13ecf83c332a57b963</data>
+    </node>
+    <node id="&quot;道路建设&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"涉及的活动包括道路和基础设施的建设，确保项目的交通可达性。"</data>
+      <data key="d2">chunk-10a16a651fbff9a1bdd62de8de5694e4</data>
+    </node>
+    <node id="&quot;开工仪式&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目正式开工建设。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </node>
+    <node id="&quot;利益相关者&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"项目中涉及的多方利益相关者，包括政府、企业、科研院所、金融机构等。"</data>
+      <data key="d2">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </node>
+    <node id="&quot;省级发改委&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"协调地方资源和支持政策的省级机构。"&lt;SEP&gt;"省级发展和改革委员会，负责地方经济和社会的协调发展。"&lt;SEP&gt;"负责省级审批流程的决策机构。"</data>
+      <data key="d2">chunk-6a12df30eddba3b1259e73befbea4e60&lt;SEP&gt;chunk-b2df71dc6ebcfb568461086f521b77a8&lt;SEP&gt;chunk-0e0ca6080e23b0f3757e9f4aed0762c1</data>
+    </node>
+    <node id="&quot;项目成果预期&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"描述了项目成果预期的要求和目标。"</data>
+      <data key="d2">chunk-fb6d53a468f4bb970d05a8638ceb38a0</data>
+    </node>
+    <node id="&quot;产值&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"由相关产业创造的经济价值，反映经济增长和发展。"</data>
+      <data key="d2">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </node>
+    <node id="&quot;运营方&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责设备安装和调试的运营单位。"&lt;SEP&gt;"运营该项目的相关单位。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </node>
+    <node id="&quot;华能集团融资参与&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"华能集团在融资协议中参与的相关活动。"</data>
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;储能设备&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"用于存储电能以提高能源利用效率的设备。"</data>
+      <data key="d2">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </node>
+    <node id="&quot;施工方&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责实施建设项目的单位，具体任务包括土木工程和基础设施的施工。"</data>
+      <data key="d2">chunk-10a16a651fbff9a1bdd62de8de5694e4</data>
+    </node>
+    <node id="&quot;运营评估报告&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"总结项目首年运营效果的评估报告，对项目表现进行系统分析。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;风险与挑战&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目面临的各种风险和挑战，这些是项目管理需要有效应对的。"</data>
+      <data key="d2">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </node>
+    <node id="&quot;国家能源局&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"国家能源局是负责全国能源政策和项目管理的政府机构。"&lt;SEP&gt;"负责协调政策支持的国家机构。"&lt;SEP&gt;"负责项目审批和政策制定的国家级机构。"</data>
+      <data key="d2">chunk-6a12df30eddba3b1259e73befbea4e60&lt;SEP&gt;chunk-b2df71dc6ebcfb568461086f521b77a8&lt;SEP&gt;chunk-0e0ca6080e23b0f3757e9f4aed0762c1</data>
+    </node>
+    <node id="&quot;发电运营&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"大唐集团负责的发电运营活动。"</data>
+      <data key="d2">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </node>
+    <node id="&quot;基础设施&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"包括公共设施、交通和服务的改善，以提高居民的生活质量。"</data>
+      <data key="d2">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </node>
+    <node id="&quot;中国能建设备供应&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"中国能建在设备采购招标中竞标成为设备供应商的活动。"</data>
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;2024年2月20日&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"技术方案评审的日期，涉及多方技术讨论和方案审核。"</data>
+      <data key="d2">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </node>
+    <node id="&quot;中科院电工研究所&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责核心技术攻关的研究机构。"</data>
+      <data key="d2">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </node>
+    <node id="&quot;2024年12月30日&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"运营效果评估报告的完成时间。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;沟通协调机制&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"为了保证各利益相关者之间的顺畅合作，建立的有效沟通协调机制。"</data>
+      <data key="d2">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </node>
+    <node id="&quot;新能源汽车项目管理系统&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"一个用于管理和监控新能源汽车相关项目的系统。"</data>
+      <data key="d2">chunk-f272b8a6d3e0fa96b781ea5f5be8f16a</data>
+    </node>
+    <node id="&quot;项目运营管理&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"华润电力负责的项目运营管理活动。"</data>
+      <data key="d2">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </node>
+    <node id="&quot;当地村委会&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"代表当地社区的村级组织。"&lt;SEP&gt;"代表村民利益的组织，负责维护村民的权益和利益。"&lt;SEP&gt;"负责协调社区与外部的沟通与互动。"</data>
+      <data key="d2">chunk-2b0403e4c073ad16b564fd589acceebe&lt;SEP&gt;chunk-30cdb0aa16d8e655635121c1428a1dc0&lt;SEP&gt;chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </node>
+    <node id="&quot;华为设备供应&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"华为在设备采购招标中竞标成为设备供应商的活动。"</data>
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;智能控制系统&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"一种技术方案为项目提供智能化控制能力。"</data>
+      <data key="d2">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </node>
+    <node id="&quot;中交集团&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"道路和基础设施建设，专注于项目的道路和基础设施部分的施工。"</data>
+      <data key="d2">chunk-10a16a651fbff9a1bdd62de8de5694e4</data>
+    </node>
+    <node id="&quot;正式投产&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目开始正式运营的仪式，标志着从建设到运营的转变。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;新能源技术发展&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"推动新能源技术的研发与应用，提高技术水平和市场竞争力。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;投资回报&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"投资的回报包括一个8年的回收期和12%的内部收益率。"</data>
+      <data key="d2">chunk-fcdd488623b1e3c3ef8c4d31646c8eaa</data>
+    </node>
+    <node id="&quot;电网运营&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"南方电网公司负责的电网运营活动。"</data>
+      <data key="d2">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </node>
+    <node id="&quot;环保组织&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"专注于监督环保措施，确保环境保护和可持续发展。"&lt;SEP&gt;"监督和评估社会环境影响，确保生态保护。"&lt;SEP&gt;"致力于环境保护的非政府组织，参与环境影响评估。"</data>
+      <data key="d2">chunk-2b0403e4c073ad16b564fd589acceebe&lt;SEP&gt;chunk-b2df71dc6ebcfb568461086f521b77a8&lt;SEP&gt;chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </node>
+    <node id="&quot;比亚迪设备供应&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"比亚迪在设备采购招标中竞标成为设备供应商的活动。"</data>
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;技术合作伙伴&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"指多家主要企业和研究机构之间的合作关系，致力于技术研发和设备提供。"</data>
+      <data key="d2">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </node>
+    <node id="&quot;中铁建工集团&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"土建施工方，负责建设项目的土木工程部分。"</data>
+      <data key="d2">chunk-10a16a651fbff9a1bdd62de8de5694e4</data>
+    </node>
+    <node id="&quot;识别&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"对项目中潜在风险的发现和确认的过程。"</data>
+      <data key="d2">chunk-bc059f1e33419b40e839ade8e8aeaa20</data>
+    </node>
+    <node id="&quot;技术标准和规范&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"建立和完善新能源技术的相关标准和规范，以确保技术的有效性和安全性。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;经济效益分析&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"分析项目的经济效益，包括发电量、年收入、投资回收期和内部收益率。"</data>
+      <data key="d2">chunk-fcdd488623b1e3c3ef8c4d31646c8eaa</data>
+    </node>
+    <node id="&quot;电力调度&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"国家电网公司负责的电力调度活动。"</data>
+      <data key="d2">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </node>
+    <node id="&quot;媒体机构&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责进行宣传报道，塑造舆论及公众认知。"&lt;SEP&gt;"负责项目宣传和舆论监督，传播相关信息并形成公众意见。"</data>
+      <data key="d2">chunk-2b0403e4c073ad16b564fd589acceebe&lt;SEP&gt;chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </node>
+    <node id="&quot;分析&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"对识别出的风险进行深入探讨，以了解其影响的过程。"</data>
+      <data key="d2">chunk-bc059f1e33419b40e839ade8e8aeaa20</data>
+    </node>
+    <node id="&quot;项目发起方&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"发起此次项目的组织或个人，负责项目的整体规划和推动。"</data>
+      <data key="d2">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </node>
+    <node id="&quot;比亚迪股份有限公司&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"提供储能设备的制造公司。"</data>
+      <data key="d2">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </node>
+    <node id="&quot;中国能建集团&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"设备供应商，提供核心设备，支持项目的机械和技术需求。"</data>
+      <data key="d2">chunk-10a16a651fbff9a1bdd62de8de5694e4</data>
+    </node>
+    <node id="&quot;2024年10月1日&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目试运行的具体时间。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;专业技术人才培养&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"专注于培养实用性强的技术人才，以支持新能源行业的发展。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;事件&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"代表发生的事项，包括会议、项目推进、公众咨询等。"</data>
+      <data key="d2">chunk-64e5e8943b3d963f4d39c4ec9f45022b</data>
+    </node>
+    <node id="&quot;电力接入&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"国家电网公司负责的电力接入活动。"</data>
+      <data key="d2">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </node>
+    <node id="&quot;学术机构&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"与项目运营效能评估相关的研究机构。"&lt;SEP&gt;"提供技术评估和咨询服务，支持项目的科学研究和发展。"</data>
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83&lt;SEP&gt;chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </node>
+    <node id="&quot;当地社区&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"项目影响地区的居民，参与环境影响评估。"</data>
+      <data key="d2">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </node>
+    <node id="&quot;技术合作伙伴关系的建立与发展&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"多家机构与公司为技术合作而建立关系，彼此提供技术支持和设备。"</data>
+      <data key="d2">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </node>
+    <node id="&quot;成本超支&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目可能出现成本超支，由中国电建负责控制建设成本以避免这种情况。"</data>
+      <data key="d2">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </node>
+    <node id="&quot;南方电网&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"南方电网公司，参与电网接入工程。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </node>
+    <node id="&quot;产学研合作&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"促进科研机构、高校与企业之间的合作，实现技术转化与创新。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;年收入&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"每年可获得的总收入为25亿元。"</data>
+      <data key="d2">chunk-fcdd488623b1e3c3ef8c4d31646c8eaa</data>
+    </node>
+    <node id="&quot;大唐集团&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"从事发电运营的企业。"&lt;SEP&gt;"大唐集团，参与项目运营的主要能源公司。"</data>
+      <data key="d2">chunk-30f2d8c85057d7f5255c8ea87d90cd9d&lt;SEP&gt;chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;项目宣传&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"媒体机构负责对项目进行宣传，帮助传播信息和形成舆论。"</data>
+      <data key="d2">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </node>
+    <node id="&quot;项目立项会议&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"在会议中确定了项目的可行性和初步规划，参与方包括国家能源局、省级发改委、项目发起方。"</data>
+      <data key="d2">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </node>
+    <node id="&quot;收益不达预期&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目收益未达到预期，由华能集团提供运营经验以帮助解决这个问题。"</data>
+      <data key="d2">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </node>
+    <node id="&quot;华为技术有限公司&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"提供智能控制系统的技术公司。"</data>
+      <data key="d2">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </node>
+    <node id="&quot;社区&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"地方居民构成的团体，面对社会风险时发出反对声音。"</data>
+      <data key="d2">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </node>
+    <node id="&quot;新能源技术&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"与新能源相关的各类技术，包括风能、太阳能等，推动可持续发展。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;政策变化&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指由国家能源局协调的政策支持变化，可能影响行业发展的不确定性。"</data>
+      <data key="d2">chunk-0e0ca6080e23b0f3757e9f4aed0762c1</data>
+    </node>
+    <node id="&quot;合作平台&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"促进企业、学校和研究机构之间交流与合作的机制。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;主要利益相关者&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"指在特定事件或项目中具有重要影响或参与的个人或组织。"</data>
+      <data key="d2">chunk-64e5e8943b3d963f4d39c4ec9f45022b</data>
+    </node>
+    <node id="&quot;华润电力&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"华润电力公司，参与项目运营的主要电力公司。"&lt;SEP&gt;"负责项目的运营管理。"</data>
+      <data key="d2">chunk-30f2d8c85057d7f5255c8ea87d90cd9d&lt;SEP&gt;chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </node>
+    <node id="&quot;舆论监督&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"媒体机构对项目的舆论进行监督，确保信息的真实和透明。"</data>
+      <data key="d2">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </node>
+    <node id="&quot;技术方案评审&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"评审会议，参与方确定了技术路线和设备选型，参与者有清华大学、中科院、华为、比亚迪。"</data>
+      <data key="d2">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </node>
+    <node id="&quot;监管要求&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指由生态环境部等监管方提出的监管和合规要求，影响企业的运营。"</data>
+      <data key="d2">chunk-0e0ca6080e23b0f3757e9f4aed0762c1</data>
+    </node>
+    <node id="&quot;运营经验&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"在特定行业中积累的管理和运营知识，帮助实施项目。"</data>
+      <data key="d2">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </node>
+    <node id="&quot;项目&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"一个包含融资、建设和运营多个环节的建设项目。"&lt;SEP&gt;"此项目涵盖了从立项、规划、建设到运营的全生命周期，体现了现代项目管理的复杂性和系统性。"&lt;SEP&gt;"相关项目的整体活动和进展，旨在实现特定目标。"</data>
+      <data key="d2">chunk-73ea157c618683c4dffe4a41dfdaffd9&lt;SEP&gt;chunk-bc059f1e33419b40e839ade8e8aeaa20&lt;SEP&gt;chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </node>
+    <node id="&quot;调试&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"设备在安装后进行的功能测试和优化。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </node>
+    <node id="&quot;技术发展&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"与技术创新和进步相关的活动，促进新兴技术的成熟。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;内部收益率&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"投资的内部收益率为12%。"</data>
+      <data key="d2">chunk-fcdd488623b1e3c3ef8c4d31646c8eaa</data>
+    </node>
+    <node id="&quot;南方电网公司&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责区域电网的运营。"</data>
+      <data key="d2">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </node>
+    <node id="&quot;环境保护措施&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"环保组织对环境保护措施的监督，为可持续发展提供支持。"</data>
+      <data key="d2">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </node>
+    <node id="&quot;环境影响评估&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"评估会议，通过了环保措施的审批，参与方包括生态环境部、环保组织、当地社区。"</data>
+      <data key="d2">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </node>
+    <node id="&quot;清华大学能源研究院&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"提供技术研发支持的研究机构。"</data>
+      <data key="d2">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </node>
+    <node id="&quot;项目融资服务&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"为项目提供资金支持和管理的服务。"</data>
+      <data key="d2">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </node>
+    <node id="&quot;财务风险&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与融资困难、成本超支及收益不达预期相关的财务风险。"</data>
+      <data key="d2">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </node>
+    <node id="&quot;项目建设阶段&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目建设的各个阶段，包括开工仪式、设备安装调试及电网接入工程等。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </node>
+    <node id="&quot;技术标准&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"各类技术的标准化文件，旨在确保技术的可用性和安全性。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;投资回收期&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"投资所需的回收时间为8年。"</data>
+      <data key="d2">chunk-fcdd488623b1e3c3ef8c4d31646c8eaa</data>
+    </node>
+    <node id="&quot;国家电网公司&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责电力接入和调度的主要电力公司。"</data>
+      <data key="d2">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </node>
+    <node id="&quot;战略投资者&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"在项目中投入资金并提供管理经验和支持，以推动成功。"</data>
+      <data key="d2">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </node>
+    <node id="&quot;技术评估&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"学术机构提供技术评估服务，以支持项目的科学决策和实施。"</data>
+      <data key="d2">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </node>
+    <node id="&quot;项目启动阶段&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"项目启动阶段是项目开展的初步阶段，包含了项目立项、技术方案评审和环境影响评估等重要环节。"</data>
+      <data key="d2">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </node>
+    <node id="&quot;审批延迟&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指由省级发改委协调的审批流程延迟，对项目进展造成影响。"</data>
+      <data key="d2">chunk-0e0ca6080e23b0f3757e9f4aed0762c1</data>
+    </node>
+    <node id="&quot;可再生能源投资方&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"专注于投资于可再生能源项目，以促进可持续发展。"</data>
+      <data key="d2">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </node>
+    <node id="&quot;自然资源部&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责土地使用审批的政府部门。"</data>
+      <data key="d2">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </node>
+    <node id="&quot;管理&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"指对项目活动和资源的组织和协调，以实现项目目标的过程。"</data>
+      <data key="d2">chunk-bc059f1e33419b40e839ade8e8aeaa20</data>
+    </node>
+    <node id="&quot;技术规范&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"用于特定技术领域的实施标准，确保产品和服务的质量。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;华能集团&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"华能集团，参与项目融资的能源集团。"&lt;SEP&gt;"战略投资者，提供运营经验。"&lt;SEP&gt;"提供运营经验的企业。"</data>
+      <data key="d2">chunk-6115ba410fb3e973bc11ead646191f57&lt;SEP&gt;chunk-30cdb0aa16d8e655635121c1428a1dc0&lt;SEP&gt;chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </node>
+    <node id="&quot;年发电量&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"每年可产生的电力总量为50亿千瓦时。"</data>
+      <data key="d2">chunk-fcdd488623b1e3c3ef8c4d31646c8eaa</data>
+    </node>
+    <node id="&quot;能源转型&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"全球各国在应对气候变化的背景下，推动能源结构转型，以实现可持续发展目标。"</data>
+      <data key="d2">chunk-055a5b33d58c515b4434a603e9e7e5f6</data>
+    </node>
+    <node id="&quot;中国电建&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"中国电力建设集团公司，参与设备安装调试。"&lt;SEP&gt;"在建设项目中负责控制建设成本的公司。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51&lt;SEP&gt;chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </node>
+    <node id="&quot;咨询服务&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"学术机构提供咨询服务，协助其他利益相关者进行科学决策。"</data>
+      <data key="d2">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </node>
+    <node id="&quot;2024年1月15日&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目立项会议的具体日期，参与各种项目立项相关方。"</data>
+      <data key="d2">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </node>
+    <node id="&quot;融资方&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"涉及提供资金支持的各方，包括银行和投资公司。"</data>
+      <data key="d2">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </node>
+    <node id="&quot;水利部&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责水资源使用监管的政府部门。"</data>
+      <data key="d2">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </node>
+    <node id="&quot;舆论压力&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"媒体机构对事件进行宣传以减轻公众对项目的舆论压力。"</data>
+      <data key="d2">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </node>
+    <node id="&quot;专业人才&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"具备高水平专业技能和知识的人才，支持行业需求。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;发电项目&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"该项目的年发电量为50亿千瓦时，并且产生的年收入为25亿元。"</data>
+      <data key="d2">chunk-fcdd488623b1e3c3ef8c4d31646c8eaa</data>
+    </node>
+    <node id="&quot;氢能&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"利用氢气作为能源的一种清洁能源形式，正在新能源领域中日益受到重视。"</data>
+      <data key="d2">chunk-055a5b33d58c515b4434a603e9e7e5f6</data>
+    </node>
+    <node id="&quot;融资困难&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目面临融资问题，由国家开发银行提供保障以应对这些困难。"</data>
+      <data key="d2">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </node>
+    <node id="&quot;中国电建集团&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"总承包商，负责工程建设，承担项目的整体协调和管理工作。"</data>
+      <data key="d2">chunk-10a16a651fbff9a1bdd62de8de5694e4</data>
+    </node>
+    <node id="&quot;并网条件&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"完成电网接入之后，项目具备的社会运营条件。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </node>
+    <node id="&quot;环保争议&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"涉及环境保护的争议，通过环保组织的监督和评估来进行处理。"</data>
+      <data key="d2">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </node>
+    <node id="&quot;三峡集团&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"可再生能源投资方，关注可持续发展的投资项目。"</data>
+      <data key="d2">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </node>
+    <node id="&quot;应急管理部&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责安全生产监管的政府部门。"</data>
+      <data key="d2">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </node>
+    <node id="&quot;项目方&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责项目实施的主办单位或公司。"&lt;SEP&gt;"负责项目管理和协调的相关单位。"</data>
+      <data key="d2">chunk-fc091b075983490e9119cf61f2029a51&lt;SEP&gt;chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </node>
+    <node id="&quot;技术领域&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"涉及特定技术和行业的环境，促进技术应用。"</data>
+      <data key="d2">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </node>
+    <node id="&quot;环境保护&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"涉及保护生态环境的整体措施与活动。"</data>
+      <data key="d2">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </node>
+    <node id="&quot;投资方的融资与投资关系&quot;">
+      <data key="d2">chunk-6115ba410fb3e973bc11ead646191f57</data>
+      <data key="d1">"三峡集团作为可再生能源投资方，推动绿色能源项目的实施。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;项目概述&quot;">
+      <data key="d2">chunk-055a5b33d58c515b4434a603e9e7e5f6</data>
+      <data key="d1">"该项目描述了开发新能源项目管理系统的目标和范围。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;融资和投资活动的开展&quot;">
+      <data key="d2">chunk-6115ba410fb3e973bc11ead646191f57</data>
+      <data key="d1">"融资方通过提供资金，支持项目的开展和实施。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;中国能建&quot;">
+      <data key="d2">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+      <data key="d1">"中国能建参与了设备采购招标，成为潜在的设备供应商。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;所有利益相关者&quot;">
+      <data key="d2">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+      <data key="d1">"所有利益相关者参与正式投产仪式，标志着项目的启航。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;公众&quot;">
+      <data key="d2">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+      <data key="d1">"公众通过舆论监督参与项目决策，影响项目的执行。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <edge source="&quot;风能&quot;" target="&quot;新能源项目管理系统&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"新能源项目管理系统涵盖风能作为其管理的一个关键领域。"</data>
+      <data key="d5">"领域包含,项目管理,可再生能源"</data>
+      <data key="d6">chunk-055a5b33d58c515b4434a603e9e7e5f6</data>
+    </edge>
+    <edge source="&quot;2024年11月15日&quot;" target="&quot;正式投产仪式&quot;">
+      <data key="d3">10.0</data>
+      <data key="d4">"正式投产仪式的日期，标志着项目进入投入运营阶段。"</data>
+      <data key="d5">"时间标志、项目启动、重要日期"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;2024年3月10日&quot;" target="&quot;环境影响评估&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"环境影响评估于2024年3月10日进行，评估环保措施的有效性。"</data>
+      <data key="d5">"会议时间, 环保评估, 方案审批"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;中国建设银行&quot;" target="&quot;融资协议签署&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"中国建设银行参与了融资协议的签署，为项目融资提供支持。"</data>
+      <data key="d5">"融资支持, 合作"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;中国建设银行&quot;" target="&quot;投资方的融资与投资关系&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"中国建设银行为该项目提供融资服务，支持投资活动。"</data>
+      <data key="d5">"融资服务、项目支持、金融机构"</data>
+      <data key="d6">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </edge>
+    <edge source="&quot;土地使用审批&quot;" target="&quot;自然资源部&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"自然资源部负责对土地使用进行审核和审批。"</data>
+      <data key="d5">"土地管理,审批流程,政府职能"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;土地使用审批&quot;" target="&quot;环境保护&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"土地使用审批过程中，会考虑环境保护因素。"</data>
+      <data key="d5">"环境考量,审批标准,土地管理"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;社区反对&quot;" target="&quot;媒体机构&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"媒体报道社区反对意见，促进对社会风险的理解。"</data>
+      <data key="d5">"社区声音, 媒体传播"</data>
+      <data key="d6">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </edge>
+    <edge source="&quot;社区反对&quot;" target="&quot;当地村委会&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"村委会协调社区反对意见并进行相关沟通。"</data>
+      <data key="d5">"社区协调, 决策支持"</data>
+      <data key="d6">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </edge>
+    <edge source="&quot;社区反对&quot;" target="&quot;社区&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"社区因社会风险而产生反对意见。"</data>
+      <data key="d5">"公众情绪, 社区反响"</data>
+      <data key="d6">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </edge>
+    <edge source="&quot;社区反对&quot;" target="&quot;社会风险&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"社会风险引发的社区反对。"</data>
+      <data key="d5">"风险管理, 社会反应"</data>
+      <data key="d6">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </edge>
+    <edge source="&quot;研究机构&quot;" target="&quot;专业人才&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"专业人才在研究机构内进行技术研究与开发，推动创新。"</data>
+      <data key="d5">"创新推动, 研究开发, 人才流动"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;太阳能&quot;" target="&quot;新能源项目管理系统&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"新能源项目管理系统将包括太阳能作为其管理的一个领域。"</data>
+      <data key="d5">"领域包含,项目管理,可再生能源"</data>
+      <data key="d6">chunk-055a5b33d58c515b4434a603e9e7e5f6</data>
+    </edge>
+    <edge source="&quot;国家电网&quot;" target="&quot;电网接入工程&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"参与电网接入工程，确保电网正常接入。"</data>
+      <data key="d5">"电网接入、项目建设、合作"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;国家开发银行&quot;" target="&quot;投资方的融资与投资关系&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"国家开发银行作为主要融资方，在融资项目中扮演关键角色。"</data>
+      <data key="d5">"融资、投资、金融支持"</data>
+      <data key="d6">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </edge>
+    <edge source="&quot;国家开发银行&quot;" target="&quot;融资协议签署&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"国家开发银行参与了融资协议的签署，为项目融资提供支持。"</data>
+      <data key="d5">"融资支持, 合作"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;国家开发银行&quot;" target="&quot;融资困难&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"国家开发银行为解决融资困难提供了保障。"</data>
+      <data key="d5">"融资保障、金融支持"</data>
+      <data key="d6">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </edge>
+    <edge source="&quot;水资源使用监管&quot;" target="&quot;水利部&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"水利部对水资源的使用进行监管，确保合规。"</data>
+      <data key="d5">"水资源管理,合规审核,政府职能"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;水资源使用监管&quot;" target="&quot;环境保护&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"水资源的使用需符合环境保护要求。"</data>
+      <data key="d5">"资源管理,环境保护,合规性"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;设备安装调试&quot;" target="&quot;比亚迪&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"参与设备安装调试，确保电动车相关设备的顺利安装。"</data>
+      <data key="d5">"设备安装、项目建设、合作"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;设备安装调试&quot;" target="&quot;运营方&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"协调各方参与设备安装调试工作。"</data>
+      <data key="d5">"协调工作、项目建设、管理"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;设备安装调试&quot;" target="&quot;华为&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"参与设备安装调试，提供必要的技术支持。"</data>
+      <data key="d5">"技术支持、项目建设、合作"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;设备安装调试&quot;" target="&quot;设备安装&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"设备安装是完成调试环节的重要步骤。"</data>
+      <data key="d5">"步骤关系、项目实施、连贯性"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;设备安装调试&quot;" target="&quot;调试&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"调试是安装完成后必需的操作，以确保设备正常运作。"</data>
+      <data key="d5">"设备管理、项目完成、标准"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;设备安装调试&quot;" target="&quot;中国电建&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"参与设备安装调试，确保设备正常运转。"</data>
+      <data key="d5">"设备安装、项目建设、合作"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;高校&quot;" target="&quot;专业人才&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"高校的教育与专业人才的培养紧密相关。"</data>
+      <data key="d5">"教育培训, 人才培养, 知识传授"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;新能源项目管理系统&quot;" target="&quot;项目概述&quot;">
+      <data key="d3">5.0</data>
+      <data key="d4">"该项目描述了开发新能源项目管理系统的目标和范围。"</data>
+      <data key="d5">"项目目标,技术支持,能源转型"</data>
+      <data key="d6">chunk-055a5b33d58c515b4434a603e9e7e5f6</data>
+    </edge>
+    <edge source="&quot;新能源项目管理系统&quot;" target="&quot;氢能&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"新能源项目管理系统将氢能作为一种重要的管理领域纳入其中。"</data>
+      <data key="d5">"领域包含,项目管理,可再生能源"</data>
+      <data key="d6">chunk-055a5b33d58c515b4434a603e9e7e5f6</data>
+    </edge>
+    <edge source="&quot;新能源项目管理系统&quot;" target="&quot;能源转型&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"该项目目标是为能源转型提供技术支持。"</data>
+      <data key="d5">"技术支持,能源转型,项目目标"</data>
+      <data key="d6">chunk-055a5b33d58c515b4434a603e9e7e5f6</data>
+    </edge>
+    <edge source="&quot;基础设施支持&quot;" target="&quot;市级政府&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"市级政府为项目建设提供基础设施支持，确保项目运作顺利。"</data>
+      <data key="d5">"基础设施建设, 项目运营"</data>
+      <data key="d6">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </edge>
+    <edge source="&quot;安全生产监管&quot;" target="&quot;应急管理部&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"应急管理部负责监管企业的安全生产情况。"</data>
+      <data key="d5">"安全生产,监管职责,政府职能"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;安全生产监管&quot;" target="&quot;环境保护&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"安全生产活动需遵循环保原则。"</data>
+      <data key="d5">"生产安全,环保要求,监管协调"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;土地支持&quot;" target="&quot;市级政府&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"市级政府提供土地支持以便项目顺利推进。"</data>
+      <data key="d5">"土地提供, 项目推进"</data>
+      <data key="d6">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </edge>
+    <edge source="&quot;减少碳排放&quot;" target="&quot;创造就业&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"减少碳排放将可能创造新的就业机会，提升经济发展。"</data>
+      <data key="d5">"环境保护，就业创造，经济促进"</data>
+      <data key="d6">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </edge>
+    <edge source="&quot;减少碳排放&quot;" target="&quot;改善当地基础设施&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"改善基础设施将配合减少碳排放的目标，推动可持续发展。"</data>
+      <data key="d5">"基础设施改善，环境保护，可持续发展"</data>
+      <data key="d6">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </edge>
+    <edge source="&quot;社会风险&quot;" target="&quot;环保争议&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"环境争议是社会风险的一部分，影响社会和社区。"</data>
+      <data key="d5">"环境影响, 社会关注"</data>
+      <data key="d6">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </edge>
+    <edge source="&quot;融资协议签署&quot;" target="&quot;华能集团&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"华能集团参与了融资协议的签署，为项目融资提供支持。"</data>
+      <data key="d5">"融资支持, 合作"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;融资协议签署&quot;" target="&quot;融资协议&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"融资协议是在融资协议签署的背景下，集合各方的协议过程。"</data>
+      <data key="d5">"融资协议, 多方合作"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;融资协议签署&quot;" target="&quot;项目总体规划&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"项目总体规划阶段包含融资协议的签署，确保资金到位。"</data>
+      <data key="d5">"项目规划, 融资支持"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;融资协议签署&quot;" target="&quot;华能集团融资参与&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"华能集团作为参与方，签署融资协议以确认其投资。"</data>
+      <data key="d5">"融资支持, 项目参与"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;监管方&quot;" target="&quot;运营效果评估&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"监管方参与运营效果评估，以确保项目的合规性和投资回报。"</data>
+      <data key="d5">"效果评估、合规审核、监管职责"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;监管方&quot;" target="&quot;试运行启动&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"监管方参与项目的试运行启动，确保合规与安全。"</data>
+      <data key="d5">"合规监管、安全检查、企业参与"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;项目支持政策&quot;" target="&quot;市级政府&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"市级政府依据省级发改委的政策提供必要的支持。"</data>
+      <data key="d5">"政策执行, 支持"</data>
+      <data key="d6">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </edge>
+    <edge source="&quot;创造就业&quot;" target="&quot;带动相关产业&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"创造的就业岗位能够带动相关产业的发展，从而提升整体经济产值。"</data>
+      <data key="d5">"就业与经济，产业发展，社会效益"</data>
+      <data key="d6">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </edge>
+    <edge source="&quot;土地征用谈判&quot;" target="&quot;市级政府&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"市级政府与项目方和当地村委会进行了土地征用谈判，完成了补偿方案的确定。"</data>
+      <data key="d5">"土地管理, 征用谈判"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;土地征用谈判&quot;" target="&quot;当地村委会&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"当地村委会参与了土地征用谈判，为项目方提供了社区代表的意见。"</data>
+      <data key="d5">"社区参与, 征用谈判"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;土地征用谈判&quot;" target="&quot;项目方&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目方与市级政府和当地村委会进行了土地征用谈判，完成了补偿方案的确定。"</data>
+      <data key="d5">"项目推进, 土地征用"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;土地征用谈判&quot;" target="&quot;土地征用&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"土地征用是在土地征用谈判的上下文中进行的，涉及市级政府和地方团体。"</data>
+      <data key="d5">"征用过程, 政府参与"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;土地征用谈判&quot;" target="&quot;项目总体规划&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"项目总体规划阶段包括土地征用谈判，确保项目场地可用。"</data>
+      <data key="d5">"项目规划, 土地管理"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;媒体&quot;" target="&quot;运营效果评估&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"媒体参与运营效果评估的报道，传播项目相关的信息。"</data>
+      <data key="d5">"信息传播、媒体报道、项目宣传"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;所有主要利益相关者&quot;" target="&quot;开工仪式&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"参与开工仪式，见证项目的开始。"</data>
+      <data key="d5">"利益相关者、项目启动、参与"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;所有主要利益相关者&quot;" target="&quot;项目建设阶段&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"各方参与项目建设的各个阶段，确保项目的顺利进行。"</data>
+      <data key="d5">"利益相关者、项目推进、合作"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;新能源项目管理体系&quot;" target="&quot;政府&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"政府在项目管理体系中起到立项和规划的关键作用。"</data>
+      <data key="d5">"项目管理, 政府参与, 立项规划"</data>
+      <data key="d6">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </edge>
+    <edge source="&quot;新能源项目管理体系&quot;" target="&quot;企业&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"企业在项目管理体系中负责项目的执行和实施。"</data>
+      <data key="d5">"项目执行, 企业角色, 实施主体"</data>
+      <data key="d6">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </edge>
+    <edge source="&quot;新能源项目管理体系&quot;" target="&quot;科研院所&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"科研院所提供技术支持，为项目的成功实施提供科学依据。"</data>
+      <data key="d5">"技术支持, 科研参与, 项目实施"</data>
+      <data key="d6">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </edge>
+    <edge source="&quot;新能源项目管理体系&quot;" target="&quot;金融机构&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"金融机构提供资金支持，确保项目的顺利进行。"</data>
+      <data key="d5">"资金支持, 金融参与, 项目顺利实施"</data>
+      <data key="d6">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </edge>
+    <edge source="&quot;地方政府资源&quot;" target="&quot;省级发改委&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"省级发改委与市级政府共同协调地方资源，以更好地支持项目。"</data>
+      <data key="d5">"资源协调, 支持"</data>
+      <data key="d6">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </edge>
+    <edge source="&quot;带动相关产业&quot;" target="&quot;改善当地基础设施&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"产业的带动可以促进基础设施的改善，从而提升整体区域发展。"</data>
+      <data key="d5">"产业促进，基础设施改善，区域发展"</data>
+      <data key="d6">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </edge>
+    <edge source="&quot;设备采购招标&quot;" target="&quot;中国能建&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"中国能建参与了设备采购招标，成为潜在的设备供应商。"</data>
+      <data key="d5">"设备采购, 供应商"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;设备采购招标&quot;" target="&quot;华为&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"华为参与了设备采购招标，成为潜在的设备供应商。"</data>
+      <data key="d5">"设备采购, 供应商"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;设备采购招标&quot;" target="&quot;比亚迪&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"比亚迪参与了设备采购招标，成为潜在的设备供应商。"</data>
+      <data key="d5">"设备采购, 供应商"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;设备采购招标&quot;" target="&quot;项目方&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目方确定了设备供应商和采购合同，以促进项目实施。"</data>
+      <data key="d5">"项目推进, 供应商确定"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;设备采购招标&quot;" target="&quot;设备采购&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"设备采购是在设备采购招标的上下文中，筛选供应商的过程。"</data>
+      <data key="d5">"采购流程, 设备选择"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;设备采购招标&quot;" target="&quot;项目总体规划&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"项目总体规划阶段涵盖了设备采购招标，以实施项目所需设备。"</data>
+      <data key="d5">"项目计划, 设备采购"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;设备采购招标&quot;" target="&quot;中国能建设备供应&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"中国能建作为潜在供应商，参与设备采购招标以提供设备。"</data>
+      <data key="d5">"供应商参与, 设备招标"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;设备采购招标&quot;" target="&quot;华为设备供应&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"华为作为潜在供应商，参与设备采购招标以提供设备。"</data>
+      <data key="d5">"供应商参与, 设备招标"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;设备采购招标&quot;" target="&quot;比亚迪设备供应&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"比亚迪作为潜在供应商，参与设备采购招标以提供设备。"</data>
+      <data key="d5">"供应商参与, 设备招标"</data>
+      <data key="d6">chunk-30cdb0aa16d8e655635121c1428a1dc0</data>
+    </edge>
+    <edge source="&quot;技术风险评估与管理&quot;" target="&quot;中科院&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"中科院作为技术评估的提供者，参与到了技术风险管理中。"</data>
+      <data key="d5">"技术评估, 风险管理"</data>
+      <data key="d6">chunk-e1175778db198a13ecf83c332a57b963</data>
+    </edge>
+    <edge source="&quot;技术风险评估与管理&quot;" target="&quot;清华大学&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"清华大学作为技术支持的提供者，参与到了技术风险管理中。"</data>
+      <data key="d5">"技术支持, 风险管理"</data>
+      <data key="d6">chunk-e1175778db198a13ecf83c332a57b963</data>
+    </edge>
+    <edge source="&quot;技术风险评估与管理&quot;" target="&quot;比亚迪&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"比亚迪作为技术保障的提供者，参与到了技术风险管理中。"</data>
+      <data key="d5">"技术保障, 风险管理"</data>
+      <data key="d6">chunk-e1175778db198a13ecf83c332a57b963</data>
+    </edge>
+    <edge source="&quot;技术风险评估与管理&quot;" target="&quot;华为&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"华为作为技术保障的提供者，参与到了技术风险管理中。"</data>
+      <data key="d5">"技术保障, 风险管理"</data>
+      <data key="d6">chunk-e1175778db198a13ecf83c332a57b963</data>
+    </edge>
+    <edge source="&quot;试运行启动&quot;" target="&quot;试运行&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"试运行作为项目启动的一部分，验证系统性能。"</data>
+      <data key="d5">"项目启动、系统运行、验证阶段"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;试运行启动&quot;" target="&quot;2024年10月1日&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"试运行启动的关键日期，为系统性能验证打开了大门。"</data>
+      <data key="d5">"时间标志、项目启动、事件发生"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;试运行启动&quot;" target="&quot;华润电力&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"华润电力参与了项目的试运行阶段，确保系统性能验证。"</data>
+      <data key="d5">"项目试运行、系统验证、企业参与"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;试运行启动&quot;" target="&quot;大唐集团&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"大唐集团参与了项目的试运行阶段，确保系统性能验证。"</data>
+      <data key="d5">"项目试运行、系统验证、企业参与"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;政策风险&quot;" target="&quot;生态环境部&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"生态环境部提供监管指导，影响政策风险的监管要求。"</data>
+      <data key="d5">"监管指导, 风险管理"</data>
+      <data key="d6">chunk-0e0ca6080e23b0f3757e9f4aed0762c1</data>
+    </edge>
+    <edge source="&quot;政策风险&quot;" target="&quot;省级发改委&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"省级发改委协调审批流程，影响审批延迟相关的政策风险。"</data>
+      <data key="d5">"审批协调, 风险管理"</data>
+      <data key="d6">chunk-0e0ca6080e23b0f3757e9f4aed0762c1</data>
+    </edge>
+    <edge source="&quot;政策风险&quot;" target="&quot;国家能源局&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"国家能源局负责协调政策支持，影响政策风险的管理。"</data>
+      <data key="d5">"政策协调, 风险管理"</data>
+      <data key="d6">chunk-0e0ca6080e23b0f3757e9f4aed0762c1</data>
+    </edge>
+    <edge source="&quot;国家能源局审查&quot;" target="&quot;国家能源局&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"国家能源局需审查项目以确保符合国家标准。"</data>
+      <data key="d5">"项目审查, 合规性"</data>
+      <data key="d6">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </edge>
+    <edge source="&quot;中科院&quot;" target="&quot;技术方案评审&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"中科院参与技术方案评审，确保技术方案的科学性。"</data>
+      <data key="d5">"技术评审, 科学支持, 合作"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;正式投产仪式&quot;" target="&quot;正式投产&quot;">
+      <data key="d3">10.0</data>
+      <data key="d4">"正式投产是在仪式上宣布项目进入运营阶段的重要事件。"</data>
+      <data key="d5">"项目启动、庆祝活动、行业参与"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;正式投产仪式&quot;" target="&quot;所有利益相关者&quot;">
+      <data key="d3">10.0</data>
+      <data key="d4">"所有利益相关者参与正式投产仪式，标志着项目的启航。"</data>
+      <data key="d5">"项目启动、利益相关者参与、庆祝活动"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;电网接入工程&quot;" target="&quot;南方电网&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"参与电网接入工程，确保南方电网接入电力。"</data>
+      <data key="d5">"电网接入、项目建设、合作"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;电网接入工程&quot;" target="&quot;项目方&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"负责电网接入的协调与管理。"</data>
+      <data key="d5">"项目管理、协调工作、建设"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;电网接入工程&quot;" target="&quot;并网条件&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"电网接入工程的完成，使项目具备并网条件。"</data>
+      <data key="d5">"电网项目、技术要求、基础"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;企业&quot;" target="&quot;合作平台&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"企业通过合作平台与其他机构建立联系，共同推动技术发展。"</data>
+      <data key="d5">"企业合作, 技术推动, 资源共享"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;生态环境部&quot;" target="&quot;自然资源部&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"生态环境部与自然资源部之间需要就土地使用的环保标准进行协作。"</data>
+      <data key="d5">"环境监管,土地审批,部门协作"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;生态环境部&quot;" target="&quot;水利部&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"生态环境部与水利部需要协作来确保水资源使用符合环保要求。"</data>
+      <data key="d5">"水资源监管,环保合规,部门协作"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;生态环境部&quot;" target="&quot;应急管理部&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"生态环境部与应急管理部合作，确保安全生产符合环保要求。"</data>
+      <data key="d5">"安全监管,环境保护,部门协作"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;生态环境部&quot;" target="&quot;环境保护&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"生态环境部负责实施国家的环保政策和措施。"</data>
+      <data key="d5">"环保政策,治理措施,监管部门"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;生态环境部&quot;" target="&quot;环境影响评估&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"生态环境部负责审核环境影响评估，确保环保措施符合标准。"</data>
+      <data key="d5">"环境保护, 监管审批, 社会责任"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;项目审批和政策支持&quot;" target="&quot;市级政府&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"市级政府提供土地和基础设施支持，以便项目顺利实施。"</data>
+      <data key="d5">"土地支持, 基础设施"</data>
+      <data key="d6">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </edge>
+    <edge source="&quot;项目审批和政策支持&quot;" target="&quot;省级发改委&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"省级发改委协调地方资源和支持政策，确保项目的顺利推进。"</data>
+      <data key="d5">"资源协调, 支持政策"</data>
+      <data key="d6">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </edge>
+    <edge source="&quot;项目审批和政策支持&quot;" target="&quot;国家能源局&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"国家能源局负责项目的审批和政策制定，推动项目的实施。"</data>
+      <data key="d5">"项目审批, 政策制定"</data>
+      <data key="d6">chunk-6a12df30eddba3b1259e73befbea4e60</data>
+    </edge>
+    <edge source="&quot;碳排放&quot;" target="&quot;碳排放&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"减少的碳排放量有助于提升空气质量和应对气候变化。"</data>
+      <data key="d5">"环境保护，气候变化，空气质量"</data>
+      <data key="d6">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </edge>
+    <edge source="&quot;碳排放&quot;" target="&quot;就业岗位&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"创造的就业岗位可能与减少碳排放相关，推动绿色经济。"</data>
+      <data key="d5">"绿色经济，就业创造，环境效益"</data>
+      <data key="d6">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </edge>
+    <edge source="&quot;正面宣传&quot;" target="&quot;舆论压力&quot;">
+      <data key="d3">6.0</data>
+      <data key="d4">"通过正面宣传来应对舆论压力。"</data>
+      <data key="d5">"舆论处理, 形象管理"</data>
+      <data key="d6">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </edge>
+    <edge source="&quot;清华大学&quot;" target="&quot;技术方案评审&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"清华大学参与技术方案评审，以提供技术支持。"</data>
+      <data key="d5">"技术评审, 学术支持, 合作"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;运营效果评估&quot;" target="&quot;运营评估报告&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"运营评估报告是对项目首年运行的总结和评估。"</data>
+      <data key="d5">"效果分析、项目评估、报告生成"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;运营效果评估&quot;" target="&quot;学术机构&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"学术机构参与项目的运营效果评估，提供数据分析与研究支持。"</data>
+      <data key="d5">"学术支持、数据分析、评估参与"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;运营效果评估&quot;" target="&quot;2024年12月30日&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"运营效果评估报告的重要截止日期，提供对项目表现的全面分析。"</data>
+      <data key="d5">"时间标志、评估报告、效果评估"</data>
+      <data key="d6">chunk-d29e369de8c8289c1f95d8106c965b83</data>
+    </edge>
+    <edge source="&quot;就业岗位&quot;" target="&quot;基础设施&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"改善基础设施有助于创造更多的直接就业岗位。"</data>
+      <data key="d5">"基础设施建设，就业机会，经济发展"</data>
+      <data key="d6">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </edge>
+    <edge source="&quot;就业岗位&quot;" target="&quot;相关产业&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"与经济活动相关的产业能够提供更多的就业机会。"</data>
+      <data key="d5">"产业发展，就业机会，经济活动"</data>
+      <data key="d6">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </edge>
+    <edge source="&quot;比亚迪&quot;" target="&quot;技术方案评审&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"比亚迪参与方案评审，旨在优化新能源技术方案。"</data>
+      <data key="d5">"项目评审, 新能源, 技术优化"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;相关产业&quot;" target="&quot;产值&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"相关产业的产值提升反映了经济的健康发展。"</data>
+      <data key="d5">"经济增长，产业产值，社会影响"</data>
+      <data key="d6">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </edge>
+    <edge source="&quot;华为&quot;" target="&quot;技术方案评审&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"华为在技术方案评审中负责相关设备的选型。"</data>
+      <data key="d5">"技术选型, 产业合作, 方案完善"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;开工仪式&quot;" target="&quot;项目方&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"组织开工仪式，标志着项目正式启动。"</data>
+      <data key="d5">"项目启动、组织管理、活动"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;利益相关者&quot;" target="&quot;项目&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"各利益相关者在项目中扮演不同角色，共同推动项目的实施。"</data>
+      <data key="d5">"利益相关者协作, 项目管理, 多方参与"</data>
+      <data key="d6">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </edge>
+    <edge source="&quot;省级发改委&quot;" target="&quot;项目立项会议&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"省级发改委参与了项目立项会议，确认了项目的初步规划。"</data>
+      <data key="d5">"项目立项, 地方支持, 协调作用"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;产值&quot;" target="&quot;基础设施&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"基础设施的改善可以促进相关产业的经济产值提升。"</data>
+      <data key="d5">"基础设施发展，经济促进，产业支持"</data>
+      <data key="d6">chunk-544f2cda9d8f25abf4cbbe6758692a9b</data>
+    </edge>
+    <edge source="&quot;运营方&quot;" target="&quot;项目建设阶段&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在项目建设阶段内，负责设备的安装和调试工作。"</data>
+      <data key="d5">"项目管理、实施、责任"</data>
+      <data key="d6">chunk-fc091b075983490e9119cf61f2029a51</data>
+    </edge>
+    <edge source="&quot;风险与挑战&quot;" target="&quot;项目&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目在实施过程中需要有效应对的各种风险与挑战。"</data>
+      <data key="d5">"风险管理, 项目挑战, 实施难点"</data>
+      <data key="d6">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </edge>
+    <edge source="&quot;国家能源局&quot;" target="&quot;项目立项会议&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"国家能源局在会议上参与确定项目的可行性和初步规划。"</data>
+      <data key="d5">"项目立项, 监管, 政策支持"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;发电运营&quot;" target="&quot;大唐集团&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"大唐集团负责发电运营，提供电力生产。"</data>
+      <data key="d5">"发电, 运营职责"</data>
+      <data key="d6">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </edge>
+    <edge source="&quot;2024年2月20日&quot;" target="&quot;技术方案评审&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"技术方案评审于2024年2月20日举行，讨论技术方案细节。"</data>
+      <data key="d5">"会议时间, 技术讨论, 方案审核"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;中科院电工研究所&quot;" target="&quot;技术合作伙伴关系的建立与发展&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"中科院电工研究所作为核心技术攻关方，在合作中发挥作用。"</data>
+      <data key="d5">"技术攻关, 合作关系, 研究开发"</data>
+      <data key="d6">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </edge>
+    <edge source="&quot;沟通协调机制&quot;" target="&quot;项目&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"良好的沟通协调机制有助于项目的顺利实施。"</data>
+      <data key="d5">"沟通效率, 协调机制, 项目进展"</data>
+      <data key="d6">chunk-73ea157c618683c4dffe4a41dfdaffd9</data>
+    </edge>
+    <edge source="&quot;项目运营管理&quot;" target="&quot;华润电力&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"华润电力承担项目的运营管理，确保项目正常运作。"</data>
+      <data key="d5">"项目管理, 运营职责"</data>
+      <data key="d6">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </edge>
+    <edge source="&quot;当地村委会&quot;" target="&quot;环保组织&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"当地村委会与环保组织协作，以代表村民的环保利益。"</data>
+      <data key="d5">"环保合作,利益维护"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;当地村委会&quot;" target="&quot;媒体机构&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"当地村委会通过媒体机构宣传项目以促进村民的了解和支持。"</data>
+      <data key="d5">"项目宣传,信息传播"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;当地村委会&quot;" target="&quot;项目宣传&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"当地村委会通过项目宣传与媒体机构合作，保护村民的权益。"</data>
+      <data key="d5">"利益维护, 项目信息"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;新能源技术发展&quot;" target="&quot;技术标准和规范&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"推动新能源技术发展需要建立相应的技术标准和规范来规范行业。"</data>
+      <data key="d5">"技术标准, 发展促进, 规范"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;新能源技术发展&quot;" target="&quot;专业技术人才培养&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"新能源技术的发展离不开专业技术人才的支持与培养。"</data>
+      <data key="d5">"人才培养, 技术发展, 支持"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;新能源技术发展&quot;" target="&quot;产学研合作&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"新能源技术的推广需要与生产、学术及研发的紧密合作。"</data>
+      <data key="d5">"合作, 技术推广, 产学研"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;电网运营&quot;" target="&quot;南方电网公司&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"南方电网公司负责电网的运营，以保障区域电力供应。"</data>
+      <data key="d5">"电网运营, 区域供应"</data>
+      <data key="d6">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </edge>
+    <edge source="&quot;环保组织&quot;" target="&quot;媒体机构&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"环保组织向媒体提供监督环保措施的信息，影响舆论和公众意识。"</data>
+      <data key="d5">"舆论监督,环境保护"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;环保组织&quot;" target="&quot;学术机构&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"环保组织与学术机构合作，进行技术评估和咨询以增强环保措施的有效性。"</data>
+      <data key="d5">"技术评估,合作研究"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;环保组织&quot;" target="&quot;环境影响评估&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"环保组织参与评估，提供环保意见和反馈。"</data>
+      <data key="d5">"环保反馈, 社会参与, 公众意见"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;环保组织&quot;" target="&quot;环境保护措施&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"环保组织监督并执行环境保护措施，以确保项目的可持续性。"</data>
+      <data key="d5">"环境监管, 可持续性"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;环保组织&quot;" target="&quot;技术评估&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"环保组织依赖学术机构的技术评估来增强其环保措施的有效性。"</data>
+      <data key="d5">"合作研究, 环保有效性"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;环保组织&quot;" target="&quot;环保争议&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"环保组织在环保争议中发挥监督和评估作用。"</data>
+      <data key="d5">"环境保护, 社会监督"</data>
+      <data key="d6">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </edge>
+    <edge source="&quot;技术标准和规范&quot;" target="&quot;产学研合作&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"技术标准和规范的制定需要产学研各方的积极合作与参与。"</data>
+      <data key="d5">"标准制定, 合作, 参与"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;技术标准和规范&quot;" target="&quot;专业技术人才培养&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"技术标准和规范的建立为专业技术人才的培养提供了依据与指导。"</data>
+      <data key="d5">"标准指导, 人才培养, 依据"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;电力调度&quot;" target="&quot;国家电网公司&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"国家电网公司负责电力调度的活动，确保电力分配和使用的合理性。"</data>
+      <data key="d5">"电力调度, 运营职责"</data>
+      <data key="d6">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </edge>
+    <edge source="&quot;媒体机构&quot;" target="&quot;学术机构&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"媒体机构获取学术机构的技术咨询，以支持其项目宣传的科学性。"</data>
+      <data key="d5">"科学支持,信息来源"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;媒体机构&quot;" target="&quot;项目宣传&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"媒体机构通过项目宣传增强公众对项目的关注和理解。"</data>
+      <data key="d5">"信息传播, 公众参与"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;媒体机构&quot;" target="&quot;舆论压力&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"媒体机构通过宣传进行正面报道，以减轻舆论压力。"</data>
+      <data key="d5">"媒体宣传, 舆论管理"</data>
+      <data key="d6">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </edge>
+    <edge source="&quot;媒体机构&quot;" target="&quot;环保争议&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"媒体机构对环保争议进行报道，以促进公众关注。"</data>
+      <data key="d5">"媒体关注, 社会问题"</data>
+      <data key="d6">chunk-2b0403e4c073ad16b564fd589acceebe</data>
+    </edge>
+    <edge source="&quot;项目发起方&quot;" target="&quot;项目立项会议&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目发起方在会议中提出项目可行性和规划。"</data>
+      <data key="d5">"项目立项, 规划, 责任方"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;比亚迪股份有限公司&quot;" target="&quot;技术合作伙伴关系的建立与发展&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"比亚迪为项目提供储能设备，增强技术能力。"</data>
+      <data key="d5">"储能设备, 合作关系, 技术支持"</data>
+      <data key="d6">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </edge>
+    <edge source="&quot;专业技术人才培养&quot;" target="&quot;产学研合作&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"专业技术人才的培养需要通过产学研合作来实现实际技能的提升。"</data>
+      <data key="d5">"技能提升, 合作, 培养"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;事件&quot;" target="&quot;主要利益相关者&quot;">
+      <data key="d3">5.0</data>
+      <data key="d4">"利益相关者与事件之间存在相互作用和影响。"</data>
+      <data key="d5">"利益相关者参与, 事件互动"</data>
+      <data key="d6">chunk-64e5e8943b3d963f4d39c4ec9f45022b</data>
+    </edge>
+    <edge source="&quot;电力接入&quot;" target="&quot;国家电网公司&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"国家电网公司负责电力接入的活动，确保电力顺利接入电网。"</data>
+      <data key="d5">"电力接入, 运营职责"</data>
+      <data key="d6">chunk-30f2d8c85057d7f5255c8ea87d90cd9d</data>
+    </edge>
+    <edge source="&quot;学术机构&quot;" target="&quot;技术评估&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"学术机构进行技术评估以提供科学依据，支持项目的实施。"</data>
+      <data key="d5">"技术支持, 科学依据"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;学术机构&quot;" target="&quot;咨询服务&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"学术机构提供咨询服务，协助其他利益相关者进行科学决策。"</data>
+      <data key="d5">"咨询合作, 信息共享"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;当地社区&quot;" target="&quot;环境影响评估&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"当地社区在评估中提供了反馈，强调项目对居民的影响。"</data>
+      <data key="d5">"社区反馈, 公众参与, 影响评估"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;技术合作伙伴关系的建立与发展&quot;" target="&quot;华为技术有限公司&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"华为为合作提供智能控制系统，推动项目进展。"</data>
+      <data key="d5">"智能控制, 合作关系, 技术提供"</data>
+      <data key="d6">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </edge>
+    <edge source="&quot;技术合作伙伴关系的建立与发展&quot;" target="&quot;清华大学能源研究院&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"清华大学能源研究院作为技术研发支持方，在合作中发挥作用。"</data>
+      <data key="d5">"技术支持, 合作关系, 研究开发"</data>
+      <data key="d6">chunk-352c77ddb8648abd8f2c16228d93893e</data>
+    </edge>
+    <edge source="&quot;成本超支&quot;" target="&quot;中国电建&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"中国电建负责控制项目成本，以防止出现成本超支。"</data>
+      <data key="d5">"成本控制、项目管理"</data>
+      <data key="d6">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </edge>
+    <edge source="&quot;成本超支&quot;" target="&quot;财务风险&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"成本超支是项目财务风险的一部分。"</data>
+      <data key="d5">"财务风险、成本问题"</data>
+      <data key="d6">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </edge>
+    <edge source="&quot;成本超支&quot;" target="&quot;项目&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目的预算执行可能受到成本超支的影响。"</data>
+      <data key="d5">"项目预算、成本管理"</data>
+      <data key="d6">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </edge>
+    <edge source="&quot;项目立项会议&quot;" target="&quot;项目启动阶段&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"项目启动阶段包括了项目立项会议，这是一项关键的评估活动。"</data>
+      <data key="d5">"项目启动, 初步评估, 重要活动"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;项目立项会议&quot;" target="&quot;2024年1月15日&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目立项会议在2024年1月15日举行，确定项目可行性。"</data>
+      <data key="d5">"会议时间, 关键决策, 项目启动"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;收益不达预期&quot;" target="&quot;华能集团&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"华能集团提供运营经验，以帮助项目实现预期收益。"</data>
+      <data key="d5">"运营经验、收益提升"</data>
+      <data key="d6">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </edge>
+    <edge source="&quot;收益不达预期&quot;" target="&quot;财务风险&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"收益不达预期是项目财务风险的一部分。"</data>
+      <data key="d5">"财务风险、收益问题"</data>
+      <data key="d6">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </edge>
+    <edge source="&quot;收益不达预期&quot;" target="&quot;项目&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目的成功与收益能否达到预期密切相关。"</data>
+      <data key="d5">"项目目标、收益管理"</data>
+      <data key="d6">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </edge>
+    <edge source="&quot;新能源技术&quot;" target="&quot;技术发展&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"新能源技术的推进依赖于其技术的发展和创新。"</data>
+      <data key="d5">"技术推进, 创新, 发展"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;舆论监督&quot;" target="&quot;公众&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"公众通过舆论监督参与项目决策，影响项目的执行。"</data>
+      <data key="d5">"公众参与, 决策影响"</data>
+      <data key="d6">chunk-4ef7dbb297d4281bff69e0ed70327762</data>
+    </edge>
+    <edge source="&quot;技术方案评审&quot;" target="&quot;项目启动阶段&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"项目启动阶段中的技术方案评审旨在确认技术路线和材料的合理性。"</data>
+      <data key="d5">"技术确认, 项目阶段, 评审过程"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;运营经验&quot;" target="&quot;融资和投资活动的开展&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"运营经验帮助项目在实施过程中解决实际问题。"</data>
+      <data key="d5">"经验分享、项目管理、战略实施"</data>
+      <data key="d6">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </edge>
+    <edge source="&quot;项目&quot;" target="&quot;融资困难&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目的顺利实施可能受到融资困难的影响。"</data>
+      <data key="d5">"项目实施、融资问题"</data>
+      <data key="d6">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </edge>
+    <edge source="&quot;技术发展&quot;" target="&quot;技术标准&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"技术的发展需要相应的标准来规范和保障其质量。"</data>
+      <data key="d5">"标准化, 质量保障, 技术发展"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;环境影响评估&quot;" target="&quot;项目启动阶段&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"项目启动阶段的环境影响评估确定了必要的环保措施并确保合规性。"</data>
+      <data key="d5">"环保合规, 项目阶段, 评估重要性"</data>
+      <data key="d6">chunk-b2df71dc6ebcfb568461086f521b77a8</data>
+    </edge>
+    <edge source="&quot;项目融资服务&quot;" target="&quot;融资和投资活动的开展&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"项目融资服务提供资金支持，使得各项活动得以顺利进行。"</data>
+      <data key="d5">"融资支持、项目进展、金融服务"</data>
+      <data key="d6">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </edge>
+    <edge source="&quot;财务风险&quot;" target="&quot;融资困难&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"融资困难是项目财务风险的一部分。"</data>
+      <data key="d5">"财务风险、融资问题"</data>
+      <data key="d6">chunk-9a749adf3ceadd64da3750c18f19a9c5</data>
+    </edge>
+    <edge source="&quot;技术标准&quot;" target="&quot;技术规范&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"技术标准的实施需要相应的技术规范来落实。"</data>
+      <data key="d5">"实施规范, 标准执行, 保障"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;战略投资者&quot;" target="&quot;融资和投资活动的开展&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"战略投资者通过资金和经验支持项目发展，确保其成功。"</data>
+      <data key="d5">"投资支持、战略发展、项目成功"</data>
+      <data key="d6">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </edge>
+    <edge source="&quot;可再生能源投资方&quot;" target="&quot;融资和投资活动的开展&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"可再生能源投资方关心环境可持续性，推动绿色项目发展。"</data>
+      <data key="d5">"可持续发展、绿色投资、环境保护"</data>
+      <data key="d6">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </edge>
+    <edge source="&quot;自然资源部&quot;" target="&quot;水利部&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"自然资源部与水利部需要合作进行土地使用和水资源的整合管理。"</data>
+      <data key="d5">"土地管理,水资源协调,部门合作"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;自然资源部&quot;" target="&quot;应急管理部&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"自然资源部与应急管理部协作，确保土地使用与安全生产标准相符。"</data>
+      <data key="d5">"安全生产,土地审核,部门配合"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;华能集团&quot;" target="&quot;投资方的融资与投资关系&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"华能集团作为战略投资者，利用其运营经验促进项目发展。"</data>
+      <data key="d5">"战略投资、运营经验、投资支持"</data>
+      <data key="d6">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </edge>
+    <edge source="&quot;融资方&quot;" target="&quot;融资和投资活动的开展&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"融资方通过提供资金，支持项目的开展和实施。"</data>
+      <data key="d5">"资金支持、项目实施、金融活动"</data>
+      <data key="d6">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </edge>
+    <edge source="&quot;水利部&quot;" target="&quot;应急管理部&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"水利部与应急管理部需要协调水资源的使用，确保安全生产。"</data>
+      <data key="d5">"水资源安全,生产监管,部门合作"</data>
+      <data key="d6">chunk-cc5660d1ff370bcdb49ef3bd89c93ee4</data>
+    </edge>
+    <edge source="&quot;专业人才&quot;" target="&quot;技术领域&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"专业人才与特定技术领域的结合，推动领域内专业的发展。"</data>
+      <data key="d5">"专业结合, 技能应用, 领域发展"</data>
+      <data key="d6">chunk-46ed940249642f5a144a7a2a1d6eb2d7</data>
+    </edge>
+    <edge source="&quot;三峡集团&quot;" target="&quot;投资方的融资与投资关系&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"三峡集团作为可再生能源投资方，推动绿色能源项目的实施。"</data>
+      <data key="d5">"可再生能源、投资方、绿色项目"</data>
+      <data key="d6">chunk-6115ba410fb3e973bc11ead646191f57</data>
+    </edge>
+  </graph>
+</graphml>

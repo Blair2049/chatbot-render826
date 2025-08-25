@@ -1,0 +1,2473 @@
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 56 
+points. This zone contains a significant volume of the overall in situ volume to be dredged, and there are many 
+shallow locales where strong tidal flows both inhibit settlement of fine suspended sediments and stimulate 
+significant levels of resuspension of sediments deposited after initial release in the water column. For 
+Scenarios 1A and 2A, where the offshore borrow ground is dredged for backfill material, an additional plume 
+signature results from recurrent elevations of near-seabed SSC north of Legendre Island and subsequent 
+resuspension of this material as it is transported towards Nickol Bay. 
+Concentrations of suspended sediment in the key activity areas will represent the combined influence of new 
+discharges and resuspension of fine sediments from earlier discharges. Temporal variations in intensity of the 
+dredging operations, including overlap of multiple operations in time or downtime periods, will also influence 
+turbidity peaks and troughs. At progressively more distant areas, the importance of resuspension as a 
+contributor to the distribution of SSC concentrations in general, and near-seabed concentrations in particular, 
+becomes a greater factor. The areas forecast to receive elevated concentrations are substantially larger than 
+would be affected by plumes only from the initial sources. The plume extents tend to expand over periods of 
+several weeks in the direction of net drift, indicating the progressive transport of fine sediments through 
+continuous patterns of settlement and resuspension. 
+With the duration of each scenario (ten months) spanning almost the entire range of seasonal conditions, the 
+direction of net drift will shift from summertime trends (generally longshore in a north-easterly direction) to 
+wintertime trends (generally longshore in a south-westerly direction), or vice versa, depending on 
+commencement times (winter for Scenarios 1A/1B and summer for Scenarios 2A/2B). A progressive shift in 
+the available source of resuspendable fine sediments is also indicated. Periodic high wave-energy events will 
+be a major contributor to estimates of high SSC in the near-seabed layer, particularly in shallow exposed areas. 
+While these processes are forecast to extend the influence of dredging activities over a wider area, the 
+longshore dispersal of finer sediments is indicated to be an important mechanism for limiting the trapping and 
+build-up of fine sediments in the local region around the key activity areas. The build-up of resuspendable fine 
+sediments in areas remote from dredging activities indicates that the supply of fines to these areas will be 
+greater than their removal due to ongoing resuspension and longshore transport, for as long as sediment input 
+from dredging activities continues. 
+5.1.2 Pipeline Dredging Activities 
+For pipeline dredging activities during winter conditions (Scenarios 1A and 1B), sediment plumes at low 
+concentrations are forecast to drift generally towards the south-west. The plumes tend to follow the bathymetric 
+contours between East Intercourse Island and East Lewis Island, and also between West Lewis Island and 
+Rosemary Island. 
+In contrast, the net drift direction forecast for sediment plumes from pipeline dredging activities during summer 
+conditions (Scenarios 2A and 2B) is towards the north-east, with the plumes following the bathymetric contours 
+as they turn around Legendre Island towards Delambre Island. This drift is imposed by the prevailing south-
+westerly winds over the summer season. In general, the majority of the dispersing suspended material is 
+forecast to migrate offshore rather than through Flying Foam Passage and Searipple Passage, which is 
+attributable to the local bathymetric features. Much of the dredging occurs in water depths greater than that 
+found within each passage, but strong tidal currents will drive significant sediment concentrations in and out 
+of the passages on a regular basis. 
+5.1.3 Pipeline Backfill Activities 
+For the scenarios in which backfilling of the pipeline is facilitated by dredging of the inshore borrow ground 
+(Scenarios 1B and 2B), the net drift direction of sediment plumes tends to be in opposition to that observed for 
+the plumes attributable to pipeline dredging activities. This is because a gap of several months has been 
+--- Page 953 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 57 
+assumed between pipeline dredging and backfilling operations (see Section 3.5.5), meaning that the seasonal 
+trend has reversed over time. Because similar loss rates are applied during both the pipeline dredging and 
+backfilling phases, the contribution of sediment suspended by dredging at the inshore borrow ground to the 
+overall plume footprint will be significant; the volume of backfill material to be dredged (~1.6 Mm3) is 
+comparable to that required to be dredged over the entire pipeline length (~1.9 Mm3), but is confined to a 
+relatively small area. Suspended sediments resulting from placement of the backfill material along the pipeline 
+will be concentrated near the seabed and will quickly settle due to the relative coarseness of the material. 
+For the scenarios in which backfilling of the pipeline is facilitated by dredging of the offshore borrow ground 
+(Scenarios 1A and 2A), the bulk of the sediment suspended by dredging is forecast to be dispersed in the 
+offshore area between the borrow ground and Legendre Island in both seasons. Strong tidal flows between 
+Hauy Island and Delambre Island will aid movement of sediment towards the shallow waters of Nickol Bay, 
+with this effect being greater during summer (Scenario 1A, following pipeline dredging activities in winter) due 
+to predominant net drift towards the east imposed by prevailing south-westerly winds. In contrast, the net drift 
+direction forecast during winter conditions (Scenario 2A) is towards the south-west, mostly following the 
+bathymetric contours to the north of Rosemary Island. The sediment plume from operations in this area is 
+forecast to migrate to the offshore pipeline and spoil ground areas, most noticeably in Scenario 2A when 
+borrow ground dredging occurs in winter (following pipeline dredging activities in summer) but at lower 
+concentrations than will have already occurred during pipeline dredging activities. 
+ 
+--- Page 954 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 58 
+ 
+5.1.4 Spatial Outcomes 
+5.1.4.1 Scenario 1A: Dredging Operations Commencing during Winter, with Backfill Material Sourced from Borrow 
+Ground A (Offshore) 
+ 
+ 
+--- Page 955 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 59 
+ 
+ 
+ 
+Predicted 80th percentile dredge-excess SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). 
+ 
+ 
+--- Page 956 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 60 
+ 
+ 
+ 
+Predicted 95th percentile dredge-excess SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). 
+ 
+ 
+--- Page 957 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 61 
+ 
+ 
+5.1.4.2 Scenario 1B: Dredging Operations Commencing during Winter, with Backfill Material Sourced from Borrow 
+Ground B (Inshore) 
+ 
+ 
+--- Page 958 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 62 
+ 
+ 
+ 
+Predicted 80th percentile dredge-excess SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). 
+ 
+ 
+--- Page 959 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 63 
+ 
+ 
+ 
+Predicted 95th percentile dredge-excess SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). 
+ 
+ 
+--- Page 960 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 64 
+ 
+ 
+5.1.4.3 Scenario 2A: Dredging Operations Commencing during Summer, with Backfill Material Sourced from Borrow 
+Ground A (Offshore) 
+ 
+ 
+--- Page 961 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 65 
+ 
+ 
+ 
+Predicted 80th percentile dredge-excess SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). 
+ 
+ 
+--- Page 962 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 66 
+ 
+ 
+ 
+Predicted 95th percentile dredge-excess SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). 
+ 
+ 
+--- Page 963 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 67 
+ 
+ 
+5.1.4.4 Scenario 2B: Dredging Operations Commencing during Summer, with Backfill Material Sourced from Borrow 
+Ground B (Inshore) 
+ 
+ 
+--- Page 964 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 68 
+ 
+ 
+ 
+Predicted 80th percentile dredge-excess SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). 
+ 
+ 
+--- Page 965 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 69 
+ 
+ 
+ 
+Predicted 95th percentile dredge-excess SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). 
+ 
+--- Page 966 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 70 
+5.2 
+Predictions of Management Zone Extents 
+5.2.1 Summary 
+entire program of dredging, disposal and backfill operations are listed in Table 5.1 for each scenario. 
+Presentation of the ZoI areas is done on the basis of 95th percentile threshold exceedances for the 24-hour 
+rolling average data. 
+It should be noted that the indicated management zone extents in each case represent a cumulative measure 
+of exceedances of the relevant thresholds over a ten-month period, following the threshold criteria described 
+in Section 4. They do not represent an instantaneous plume footprint at any point in time. 
+The indicated areas of threshold exceedances are largely a reflection of the areas of sediment confluence due 
+to the proximity to key activity areas, where there is a sustained input of suspended sediments over periods of 
+several months, and the influence of local metocean conditions acting to inhibit rates of settling and increase 
+rates of resuspension. 
+The ZoI extents in ecological Zones A and B are broadly similar in all scenarios. In the Offshore ecological 
+zone, a significantly larger ZoI is forecast along the pipeline in the vicinity of spoil grounds 2B and 5A for 
+Scenarios 1A and 1B (where pipeline dredging operations will occur during winter) than for Scenarios 2A and 
+2B (where these operations will occur during summer). This is largely a consequence of the lower thresholds 
+applicable during the winter period, and consequently the lower levels of dredge-excess SSC required to cause 
+exceedances. In a similar manner, the larger ZoI predicted at the offshore borrow ground for Scenario 2A 
+(where, following project commencement in summer, pipeline backfill operations will occur during winter) than 
+for Scenario 1A (where these operations will occur during summer) is attributable to the lower winter 
+thresholds. 
+The ZoMI/ZoHI threshold exceedances in isolated pockets of King Bay and around the Intercourse Islands 
+may be attributable to the combined effects of model bathymetry and hydrodynamics, representing sediments 
+that are transported into the shallowest-possible grid cells and then “trapped” upon reversal of the tide. While 
+it is clear that there is a potential for dredged sediments to be found in the indicated areas, the persistently 
+high concentrations at the water-land boundaries may be overstated – particularly in light of the long durations 
+required to trigger the ZoMI/ZoHI thresholds. 
+ 
+ 
+--- Page 967 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 71 
+Index of the ZoI, ZoMI and ZoHI figures for each scenario. 
+Management Zone 
+Scenario 1A 
+Scenario 1B 
+Scenario 2A 
+Scenario 2B 
+Zone of Influence (95th percentile): 24-
+hour rolling average of total SSC 
+Zone of Moderate Impact: 3-day 
+(Zones A and B) and 28-day 
+(Offshore) rolling average of total SSC 
+Zone of Moderate Impact: 7-day 
+(Zones A and B) and 28-day 
+(Offshore) rolling average of total SSC 
+Zone of Moderate Impact: 10-day 
+(Zones A and B) and 28-day 
+(Offshore) rolling average of total SSC 
+Zone of Moderate Impact: 14-day 
+(Zones A and B) and 28-day 
+(Offshore) rolling average of total SSC 
+Zone of High Impact: 3-day (Zones A 
+and B) and 28-day (Offshore) rolling 
+average of total SSC 
+Zone of High Impact: 7-day (Zones A 
+and B) and 28-day (Offshore) rolling 
+average of total SSC 
+Zone of High Impact: 10-day (Zones A 
+and B) and 28-day (Offshore) rolling 
+average of total SSC 
+Zone of High Impact: 14-day (Zones A 
+and B) and 28-day (Offshore) rolling 
+average of total SSC 
+ 
+--- Page 968 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 72 
+ 
+5.2.2 Spatial Outcomes 
+5.2.2.1 Scenario 1A: Dredging Operations Commencing during Winter, with Backfill Material Sourced from Borrow 
+Ground A (Offshore) 
+ 
+ 
+--- Page 969 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 73 
+ 
+ 
+ 
+Predicted 95th percentile Zone of Influence following application of the appropriate spatial thresholds in Table 4.2 to a 24-hour rolling 
+average of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). 
+ 
+ 
+--- Page 970 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 74 
+ 
+ 
+ 
+28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th 
+April 2017). 
+ 
+ 
+--- Page 971 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 75 
+ 
+ 
+ 
+28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th 
+April 2017). 
+ 
+ 
+--- Page 972 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 76 
+ 
+ 
+ 
+and 28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 
+30th April 2017). 
+ 
+ 
+--- Page 973 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 77 
+ 
+ 
+ 
+and 28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 
+30th April 2017). 
+ 
+ 
+--- Page 974 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 78 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+ 
+ 
+--- Page 975 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 79 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+ 
+ 
+--- Page 976 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 80 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+ 
+ 
+--- Page 977 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 81 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+ 
+ 
+--- Page 978 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 82 
+ 
+ 
+5.2.2.2 Scenario 1B: Dredging Operations Commencing during Winter, with Backfill Material Sourced from Borrow 
+Ground B (Inshore) 
+ 
+ 
+--- Page 979 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 83 
+ 
+ 
+ 
+average of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). 
+ 
+ 
+--- Page 980 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 84 
+ 
+ 
+ 
+28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th 
+April 2017). 
+ 
+ 
+--- Page 981 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 85 
+ 
+ 
+ 
+28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th 
+April 2017). 
+ 
+ 
+--- Page 982 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 86 
+ 
+ 
+ 
+and 28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 
+30th April 2017). 
+ 
+ 
+--- Page 983 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 87 
+ 
+ 
+ 
+and 28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 
+30th April 2017). 
+ 
+ 
+--- Page 984 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 88 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+ 
+ 
+--- Page 985 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 89 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+ 
+ 
+--- Page 986 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 90 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+ 
+ 
+--- Page 987 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 91 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+ 
+ 
+--- Page 988 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 92 
+ 
+ 
+5.2.2.3 Scenario 2A: Dredging Operations Commencing during Summer, with Backfill Material Sourced from Borrow 
+Ground A (Offshore) 
+ 
+ 
+--- Page 989 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 93 
+ 
+ 
+ 
+average of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). 
+ 
+ 
+--- Page 990 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 94 
+ 
+ 
+ 
+28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 
+31st October 2017). 
+ 
+ 
+--- Page 991 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 95 
+ 
+ 
+ 
+28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 
+31st October 2017). 
+ 
+ 
+--- Page 992 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 96 
+ 
+ 
+ 
+and 28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 
+to 31st October 2017). 
+ 
+ 
+--- Page 993 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 97 
+ 
+ 
+ 
+and 28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 
+to 31st October 2017). 
+ 
+ 
+--- Page 994 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 98 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). 
+ 
+ 
+--- Page 995 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 99 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). 
+ 
+ 
+--- Page 996 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 100 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). 
+ 
+ 
+--- Page 997 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 101 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). 
+ 
+ 
+--- Page 998 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 102 
+ 
+ 
+5.2.2.4 Scenario 2B: Dredging Operations Commencing during Summer, with Backfill Material Sourced from Borrow 
+Ground B (Inshore) 
+ 
+ 
+--- Page 999 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 103 
+ 
+ 
+ 
+average of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). 
+ 
+ 
+--- Page 1000 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 104 
+ 
+ 
+ 
+28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 
+31st October 2017). 
+ 
+ 
+--- Page 1001 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 105 
+ 
+ 
+ 
+28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 
+31st October 2017). 
+ 
+ 
+--- Page 1002 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 106 
+ 
+ 
+ 
+and 28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 
+to 31st October 2017). 
+ 
+ 
+--- Page 1003 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 107 
+ 
+ 
+ 
+and 28-day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 
+to 31st October 2017). 
+ 
+ 
+--- Page 1004 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 108 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). 
+ 
+ 
+--- Page 1005 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 109 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). 
+ 
+ 
+--- Page 1006 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 110 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). 
+ 
+ 
+--- Page 1007 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 111 
+ 
+ 
+ 
+day (Offshore) rolling averages of total (dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). 
+ 
+--- Page 1008 ---
+REPORT 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 112 
+6 
+REFERENCES 
+West Perth, WA, Australia. 
+Anchor Environmental 2003, Literature review of effects of resuspended sediments due to dredging operations, 
+prepared for Los Angeles Contaminated Sediments Task Force. Los Angeles, CA, USA by Anchor 
+Environmental CA LP, Irvine, CA, USA. 
+Andersen, E, Johnson, B, Isaji, T & Howlett, E 2001, ‘SSFATE (Suspended Sediment FATE), a model of 
+sediment movement from dredging operations’, presented at WODCON XVI, World Dredging 
+Congress and Exposition, Kuala Lumpur, Malaysia. 
+Applied Science Associates (ASA) 2004, SSFATE user manual, Applied Science Associates (now RPS), 
+Narragansett, RI, USA. 
+Blaauw, HG & van de Kaa, EJ 1978, ‘Erosion of bottom and sloping banks caused by the screw race of 
+manoeuvring ships’, publication 202, Waterloopkundig Laboratorium Delft (Hydraulics Laboratory), 
+Delft, Netherlands, 12pp. 
+Bleck, R 2002, 'An oceanic general circulation model framed in hybrid isopycnic-Cartesian coordinates', Ocean 
+Modelling, vol. 4, no. 1, pp. 55-88. 
+Chassignet, EP, Smith, LT, Halliwell, GR & Bleck, R 2003, 'North Atlantic simulations with the Hybrid 
+Coordinate Ocean Model (HYCOM): impact of the vertical coordinate choice, reference pressure, 
+and thermobaricity', Journal of Physical Oceanography, vol. 33, pp. 2504-2526. 
+Coastline Surveys Limited (CSL) 1999, Marine aggregate mining benthic & surface plume study final report, 
+report prepared for United States Department of the Interior Minerals Management Service, 
+Washington, DC, USA by Coastline Surveys Ltd, Falmouth, UK. 
+Coastal Sediment Management Workgroup (CSMW) 2005, Results from CSMW task 2 (natural and 
+anthropogenic turbidity), prepared by the Coastal Sediment Management Workgroup, Government 
+of California, CA, USA. 
+Fisher, R, Jones, R & Bessell-Browne, P 2019, Effects of dredging and dredging related activities on water 
+quality: Impacts on coral mortality and threshold development, report of Theme 4 – Project 4.9, 
+prepared for the Dredging Science Node, Western Australian Marine Science Institution, Perth, WA, 
+Australia, 94 pp. 
+Flater, D 1998, XTide: harmonic tide clock and tide predictor (www.flaterco.com/xtide/). 
+Halliwell, GR 2004, 'Evaluation of vertical coordinate and vertical mixing algorithms in the HYbrid-Coordinate 
+Ocean Model (HYCOM)', Ocean Modelling, vol. 7, no. 3-4, pp. 285-322. 
+Hayes, D & Wu, PY 2001, ‘Simple approach to TSS source strength estimates’, in Proceedings of the WEDA 
+XXI Conference, Western Dredging Association, Houston, TX, USA. 
+Hitchcock, DR & Bell, S 2004, ‘Physical impacts of marine aggregate dredging on seabed resources in coastal 
+deposits, Journal of Coastal Research, vol. 20, no. 1, pp. 101-114. 
+HR Wallingford 2003, Protocol for the field measurement of sediment release from dredgers: a practical guide 
+to measuring sediment release from dredging plant for calibration and verification of numerical 
+models, produced for VBKO TASS Project by HR Wallingford Ltd & Dredging Research Ltd, 
+Wallingford, UK. 
+--- Page 1009 ---
+REPORT 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 113 
+Johnson, BH, Andersen, E, Isaji, T, Teeter, AM & Clarke, DG 2000, ‘Description of the SSFATE numerical 
+modeling system’, DOER Technical Notes Collection (ERDC TN-DOER-E10), US Army Engineer 
+Research and Development Center, Vicksburg, MS, USA. 
+Kemps, H & Masini, R 2017, Estimating dredge source terms – a review of contemporary practice in the context 
+of Environmental Impact Assessment in Western Australia, report of Theme 2 – Project 2.2 prepared 
+for the Dredging Science Node, Western Australian Marine Science Institution, Perth, WA, Australia, 
+29 pp. 
+Mills & Kemps 2016, Generation and release of sediments by hydraulic dredging: a review, report of Theme 2 
+– Project 2.1 prepared for the Dredging Science Node, Western Australian Marine Science 
+Institution, Perth, WA, Australia, 97 pp. 
+MScience 2010, Pluto LNG Development: Final report on coral and water quality monitoring, report 
+MSA93R160, prepared for Woodside Burrup Pty Ltd by MScience Pty Ltd, Highgate, WA, Australia. 
+MScience 2019, Woodside Scarborough dredging threshold levels for model interrogation, provided to RPS 
+by Advisian Pty Ltd, West Perth, WA, Australia. 
+National Centers for Environmental Prediction (NCEP) 2016, The Global Forecast System (GFS) - Global 
+Spectral 
+Model 
+(GSM) 
+(www.emc.ncep.noaa.gov/GFS/doc.php), 
+National 
+Centers 
+for 
+Environmental Prediction, College Park, MD, USA. 
+National Environment & Planning Agency (NEPA) 2001, Port Bustamante Container Terminal: Environmental 
+Impact Assessment, National Environment & Planning Agency, Kingston, Jamaica. 
+National 
+Oceanic 
+and 
+Atmospheric 
+Administration 
+(NOAA) 
+2018, 
+WAVEWATCH 
+III 
+(polar.ncep.noaa.gov/waves/index.shtml), National Oceanic and Atmospheric Administration, 
+College Park, MD, USA. 
+Oakajee Port and Rail (OPR) 2010, Oakajee Deepwater Port: Dredging, Breakwater Construction and Land 
+Reclamation Management Plan [301012-01054-1000-EN-PLN-0003 rev. 0], prepared for Oakajee 
+Port and Rail Pty Ltd, Perth, WA, Australia by Oceanica Consulting Pty Ltd, Nedlands, WA, Australia. 
+Pineda, MC, Strehlow, B, Duckworth, A, Webster, NS 2017, Effects of dredging-related stressors on sponges: 
+laboratory experiments, report of Theme 6 – Project 6.4, prepared for the Dredging Science Node, 
+Western Australian Marine Science Institution, Perth, WA, Australia, 157 pp. 
+RPS 2016, Rio Tinto Pilbara Ports: Dredge spoil placement stability study, provided to Rio Tinto Iron Ore and 
+Woodside Energy Ltd, Perth, WA, Australia. 
+Sun, C, Shimizu, K & Symonds, G 2016, Numerical modelling of dredge plumes: a review, report of Theme 3 
+– Project 3.1.3 prepared for the Dredging Science Node, Western Australian Marine Science 
+Institution, Perth, WA, Australia, 55 pp. 
+Swanson, JC, Isaji, T, Ward, M, Johnson, BH, Teeter, A & Clarke, DG 2000, ‘Demonstration of the SSFATE 
+numerical modelling system’, DOER Technical Notes Collection (ERDC TN-DOER-E12), US Army 
+Engineer Research and Development Center, Vicksburg, MS, USA. 
+Swanson, JC, Isaji, T, Clarke, D & Dickerson, C 2004, ‘Simulations of dredging and dredged material disposal 
+operations in Chesapeake Bay, Maryland and Saint Andrew Bay, Florida’, in Proceedings of the 
+WEDA XXIV Conference/36th TAMU Dredging Seminar, Western Dredging Association, Orlando, 
+FL, USA. 
+--- Page 1010 ---
+REPORT 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 114 
+Swanson, JC, Isaji, T & Galagan, C 2007, ‘Modeling the ultimate transport and fate of dredge-induced 
+suspended sediment transport and deposition’, presented at WODCON XVIII, World Dredging 
+Congress and Exposition, Orlando, FL, USA. 
+Teeter, AM 2000, ‘Clay-silt sediment modeling using multiple grain classes: Part I: settling and deposition’, in 
+WH McAnally & AJ Mehta (Eds.), Proceedings in Marine Science: Coastal and Estuarine Fine 
+Sediment Processes, pp. 157-171, Elsevier BV, Amsterdam, Netherlands. 
+US Army Corps of Engineers (USACE) 2008, The four Rs of environmental dredging: Resuspension, release, 
+residual, and risk (ERDC/EL TR-08-4), Dredging Operations and Environmental Research Program, 
+US Army Corps of Engineers, Washington, DC, USA. 
+van Rijn, LC 1989, Sediment transport by currents and waves, report H461, Delft Hydraulics Laboratory, Delft, 
+Netherlands. 
+Woodside 2018a, 20181210 - Estimated cycle times required for plume modeling, extract of dredge contractor 
+input data provided to RPS by Woodside Energy Ltd, Perth, WA, Australia. 
+Woodside 2018b, Pluto trunkline PSDs, extract of geotechnical survey field report provided to RPS by 
+Woodside Energy Ltd, Perth, WA, Australia. 
+ 
+--- Page 1011 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by 
+any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+Appendix K  
+Scarborough Desktop Light Assessment 
+--- Page 1012 ---
+ADVISAN 
+SCARBOROUGH DESKTOP LIGHT ASSESSMENT 
+Prepared by 
+Pendoley Environmental Pty Ltd 
+For 
+21 February 2020 
+--- Page 1014 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+iii | P a g e  
+TABLE OF CONTENTS 
+Acronyms ............................................................................................................................................... iv 
+1 
+INTRODUCTION ............................................................................................................................... 1 
+1.1 
+Exclusions ................................................................................................................................ 1 
+2 
+BACKGROUND ................................................................................................................................. 2 
+2.1 
+Project Description .................................................................................................................. 2 
+2.2 
+Light Sources and Area of Impact ........................................................................................... 3 
+2.3 
+Relevant Marine Turtle Species .............................................................................................. 3 
+2.3.1 
+Life Cycle ......................................................................................................................... 4 
+2.3.2 
+Habitat use ...................................................................................................................... 5 
+3 
+IMPACT ASSESSMENT ................................................................................................................... 11 
+3.1 
+Rationale ............................................................................................................................... 11 
+3.1 
+Nesting .................................................................................................................................. 14 
+3.2 
+Mating, Internesting, Foraging and Migration ...................................................................... 14 
+3.3 
+Emerging hatchlings .............................................................................................................. 15 
+3.4 
+Dispersing hatchlings ............................................................................................................ 16 
+4 
+SUMMARY ..................................................................................................................................... 19 
+5 
+RECOMMENDATIONS.................................................................................................................... 24 
+5.1 
+Control measures .................................................................................................................. 24 
+5.1.1 
+Avoid night work in sensitive windows ......................................................................... 24 
+5.1.2 
+Activity-specific Lighting Management Plan ................................................................. 24 
+5.1.3 
+Adaptive management .................................................................................................. 25 
+6 
+REFERENCES .................................................................................................................................. 27 
+ 
+LIST OF TABLES 
+within 20 km of land ............................................................................................................................... 2 
+the Dampier Archipelago (CALM, 1990; Pendoley et al., 2016; Biota, 2009) ......................................... 6 
+turtles in the North West Shelf region. ................................................................................................... 7 
+LIST OF FIGURES 
+ 
+--- Page 1015 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+iv | P a g e  
+Acronyms 
+ALARP
+As low as reasonably practicable
+BIA
+Biologically Important Areas
+E
+East
+EPBC
+Environment Protection and Biodiversity Conservation
+F-Pil
+Flatback turtle Pilbara breeding stock
+G-NWS
+Green turtle north west shelf breeding stock
+H-WA
+Hawksbill Western Australia breeding stock
+KP
+Kilometre point
+m/s-1
+Meters per second
+MODU
+Mobile Offshore Drilling Unity
+N
+North
+NE
+Northeast
+NNW
+North-northwest
+NW
+Northwest
+NWS
+North West Shelf
+S
+South
+SW
+Southwest 
+TSHD
+Trailing suction hopper dredger
+W
+West 
+ 
+ 
+--- Page 1016 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+1 | P a g e  
+1 
+INTRODUCTION 
+Woodside Energy Limited (Woodside), is proposing to develop the Scarborough gas resource through 
+new offshore facilities. These facilities are proposed to be connected to the mainland through an 
+approximately 430 km trunkline to an onshore facility.  
+Installation of the trunkline will involve pre-lay dredging and pipelay, followed by post-lay backfill 
+within a Trunkline Project Area. Backfill material will be dredged from a separate area, the Borrow 
+Grounds Project Area. Specialised vessels will be utilized for specific activities. 
+The Trunkline and Borrow Grounds Project Areas overlap, and are in proximity to, areas designated as 
+Biologically Important Areas (BIAs) and habitat critical for the survival of a species (‘habitat critical’) 
+for marine turtles. The Recovery Plan for Marine Turtles in Australia 2017-2027 (the ‘Recovery Plan’) 
+(Commonwealth of Australia, 2017) identifies light pollution as high risk threat to marine turtles in the 
+North West Shelf (NWS) region. 
+impact assessment to support demonstration that the received levels of light within BIAs and habitat 
+critical (including nesting beaches) associated with trunkline installation and borrow ground activities 
+will be of an acceptable level and managed consistently with the Recovery Plan. 
+1.1 
+Exclusions 
+ 
+This report assesses the potential impacts of activities undertaken in Commonwealth waters 
+only. 
+ 
+This report assesses the impacts of artificial light on marine turtles only, no other receptors 
+are considered. 
+--- Page 1017 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+2 | P a g e  
+2 
+BACKGROUND 
+2.1 
+Project Description 
+Activities associated with the trunkline installation within 20 km of land are summarised in Table 2-1. 
+The main activities of trunkline trenching, pipelay and backfill are required to be completed 
+sequentially and will not occur concurrently. Of the vessels described in Table 2-1, the TSHD and 
+pipelay vessels have the greatest potential for light emissions based on their size. Although an 
+approximate schedule for activities is available, start dates are estimates only and are subject to 
+change. Therefore, for the purpose of this report it is assumed that the activities below could occur at 
+any time of year.  
+All activities will be undertaken in the Trunkline Project Area with the exception of dredging activities 
+in the Borrow Grounds Project Area. The dredging will involve removal of sand from the borrow 
+grounds to be transported to the trunkline for backfill.  
+within 20 km of land 
+Activity 
+Estimated duration 
+Location 
+Vessels 
+Hydrographic, 
+geophysical and 
+geotechnical 
+surveys 
+2 months 
+ 
+Vessel continuously present within project 
+areas and constantly moving 
+Trunkline and 
+Borrow Grounds 
+Project Areas 
+Survey vessels 
+Pre-lay trenching 
+and spoil disposal 
+8 weeks 
+ 
+Vessel continuously present within project 
+areas and constantly moving 
+Trunkline Project 
+Area 
+Trailing suction hopper 
+dredger (TSHD) 
+Pipelay  
+3.5 weeks 
+ 
+Vessel continuously present within project 
+areas and constantly moving 
+Trunkline Project 
+Area 
+Pipelay vessel (largest vessel), 
+plus: 
+ 
+B-type bulk carrier  
+OR 
+ 
+1 - 2 primary support 
+vessels 
+ 
+General Supply Vessels 
+Pre- and post-lay 
+span rectification 
+2 weeks 
+ 
+Intermittent activity: 
+Activities at individual location ~48 hours 
+Trunkline Project 
+Area 
+Construction Vessel  
+Post-lay dredging 
+and backfill 
+ 
+8 weeks 
+ 
+Intermittent cyclical activity: 
+2 hours dredging ion borrow grounds, 
+material transported to trunkline for 
+backfill. Material from borrow grounds 
+placed in trench (5 hours), return to 
+borrow grounds 
+Trunkline and 
+Borrow Grounds 
+Project Area s 
+TSHD  
+ 
+--- Page 1018 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+3 | P a g e  
+2.2 
+Light Sources and Area of Impact 
+Light may appear as a direct light source from an unshielded lamp with direct line of sight to the 
+observer or through sky glow. Where direct light falls upon a surface, be it land or ocean, this area of 
+light is referred to as light spill. Sky glow is the diffuse glow caused by light that is screened from view 
+but through reflection and refraction creates a glow in the atmosphere. Scattering of light by dust, salt 
+and other atmospheric aerosols increases the visibility of light as sky glow, while the presence of 
+clouds reflecting light back to earth can substantially illuminate the landscape (Kyba et al., 2011). 
+White/blue light scatters more easily and further in the atmosphere compared to yellow-orange light 
+(Kyba et al., 2011). Therefore, the distance at which direct light and sky glow may be visible from the 
+source is dependent on the number, intensity and types of lights, and how such lights are orientated 
+or shielded, in addition to environmental conditions. 
+Existing light sources at the eastern end of the Trunkline Project Area (within 20 km of land) include 
+heavy vessel traffic within the Pilbara Port Authority Management area and 26 designated anchorages 
+for bulk carriers, petroleum and gas tankers, drilling rigs, offshore platforms, and pipelay vessels 
+located offshore of Rosemary Island. These anchorages are located between Rosemary Island and the 
+Trunkline Project Area (Figure 2-1). Although light monitoring within the Dampier Archipelago has not 
+been undertaken, existing light pollution in this area is expected. 
+As described in Section 2.1, the TSHD and pipelay vessels have the greatest potential for light 
+emissions based on size. In absence of representative light monitoring or modelling, or the required 
+level of detail to allow meaningful comparison to existing information, it is assumed for this 
+assessment that received light intensity within 20 km of the Project Areas may result in impacts to 
+marine turtle behaviour. A 20 km buffer was selected based on recommendations proposed in the 
+National Light Pollution Guidelines for Wildlife (Commonwealth of Australia, 2020; and references 
+therein).  
+2.3 
+Relevant Marine Turtle Species 
+Five species of marine turtle may occur in the Trunkline and Borrow Grounds Project Areas: flatback 
+(Natator depressus), green (Chelonia mydas), hawksbill (Eretmochelys imbricata), loggerhead (Caretta 
+caretta) and leatherback (Dermochelys coriacea) turtles.  
+Although CALM (1990) reports loggerhead turtle nesting activity on Cohen Island, Pendoley et al. 
+(2016) did not find any evidence of loggerhead nesting activity in over 20 years of track data. The 
+northernmost key loggerhead nesting areas include the North West Cape and Muiron Islands and any 
+nesting activity by loggerhead turtles in the Dampier Archipelago will not represent significant 
+rookeries for this species. No major leatherback turtle rookeries are known to occur in Australia, with 
+scattered nesting reported in Queensland (Limpus & MacLachlan, 1979, 1994; Limpus et al., 1984) and 
+the Northern Territory (Hamann et al., 2006; Limpus & MacLachlan, 1994) only. As such, loggerhead 
+and leatherback turtles are not considered further. 
+Marine turtles in Australia belong to discrete genetic stocks, within each species, that are defined by 
+the presence of regional breeding aggregations. Marine turtles breeding in the vicinity of the activities 
+belong to the Green North West Shelf (G-NWS), Flatback – Pilbara (F-Pil) and Hawksbill – Western 
+--- Page 1019 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+4 | P a g e  
+Australia (H-WA) genetic stocks.  The Recovery Plan provides information for each stock which is 
+summarised below: 
+ 
+Green turtles: The trend for the G-NWS stock is reported as stable. Important nesting areas 
+include the Montebello Islands (major), and Rosemary Island, Legendre Island and Delambre 
+Island (minor).  
+ 
+Flatback turtles: The trend of the F-Pil genetic stock is currently unknown. Important nesting 
+areas include Delambre Island (major), and the Montebello Islands and Dampier Archipelago 
+(minor).  
+ 
+Hawksbill turtles: The trend for the H-WA stock is also unknown. Rosemary Island, Delambre 
+Island and the Dampier Archipelago are all listed as major important nesting areas for this 
+hawksbill stock.  
+ 
+Light pollution was assessed as a high-risk threat to all three genetic stocks (green, G-NWS; 
+flatback, F-Pil; hawksbill, H-WA).   
+2.3.1 Life Cycle 
+In general, marine turtle species share a very similar life cycle pattern.  During non-breeding, adults of 
+both sexes, and sexually immature juveniles, inhabit open ocean foraging habitat. Breeding adults 
+then undergo a breeding migration from foraging areas to mating areas, which may or may not be 
+close to the nesting beach (Miller, 1996).  After mating, the males return to the foraging areas while 
+the females will spend several months in internesting habitat in proximity to nesting beaches.  Females 
+typically demonstrate strong site fidelity, laying each of their clutches on the same group of beaches 
+or island.  As capital breeders, marine turtles are understood to show inactive behaviour during the 
+internesting period (the period between a successful clutch and the next nesting attempt) (Hays et al., 
+1999, Fossette et al., 2012), presumably to conserve energy for successive reproductive events (see 
+Hays et al., 1999).  Once the last clutch of eggs is laid, females will return to the foraging areas, building 
+up their fat reserves before the next breeding migration. Most females will not nest in consecutive 
+years (Miller, 1996).   
+Hatchlings emerge from the nest and orient towards the sea using the low elevation light horizon 
+(Witherington & Bjorndal, 1991).  After entering the water, hatchlings use a combination of cues (wave 
+direction and currents) to orient and travel into deeper offshore waters (Lohmann & Lohmann, 1992; 
+Wilson et al., 2018; Wilson et al., submitted). Crossing and swimming away from the beach is thought 
+to imprint the hatchlings with the cues that allow individuals to return to their natal region to breed 
+as adults (Lohmann et al., 1997). Hatchlings do not feed for the first few days of life, relying on the 
+remains of internalised yolk resources (Witherington, 1991). In general, hatchlings disperse into 
+oceanic currents and gyres where they will stay in these pelagic environments (the pelagic juvenile 
+stage) until large enough to settle in coastal feeding habitats (Boyle et al., 2009; Car, 1987; 
+Witherington, 1991). Flatback turtles have a slightly different life cycle to this generalised life cycle, as 
+they do not have a pelagic phase. Juveniles grow to maturity in shallow coastal waters, thought to be 
+close to their natal beaches (Musick & Limpus, 1996).  
+--- Page 1020 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+5 | P a g e  
+2.3.2 Habitat use 
+The Recovery Plan identifies BIAs and habitat critical for flatback, hawksbill and green turtles. Areas 
+overlapping the Trunkline and Borrow Grounds Project Areas include:  
+ 
+Flatback turtle internesting BIA (80 km) around the Montebello Islands and Dampier 
+Archipelago. 
+ 
+Green turtle internesting BIA (20 km) around the Dampier Archipelago. 
+ 
+Hawksbill turtle internesting BIA (20 km) around the Dampier Archipelago. 
+ 
+Flatback turtle internesting habitat critical (60 km) around the Montebello Islands and 
+Dampier Archipelago. 
+Nesting areas identified as habitat critical for flatback, green and hawksbill turtles in the vicinity of the 
+Project Areas include: 
+ 
+Green turtle: Montebello Islands (all with sandy beaches) and Dampier Archipelago. 
+ 
+Flatback turtle: Montebello Islands, Dampier Archipelago (including Delambre Island and Huay 
+Island [adjacent to Legendre Island]). 
+ 
+Hawksbill turtle: Dampier Archipelago (including Rosemary Island and Delambre Island) and 
+Montebello Islands (including Ah Chong Island, South East Island and Trimouille Island). 
+Turtle nesting activity has been observed on a number of islands of the Dampier Archipelago, as 
+summarised in Table 2-2 and shown in Figure 2-1 (CALM, 1990; Pendoley et al., 2016). Islands that 
+could occur within 20 km of the Project Areas are indicated in Table 2-2. The Montebello Islands also 
+have important nesting beaches for flatback, green and hawksbill turtles (Pendoley et al., 2016).  
+Within the Dampier Archipelago, Rosemary Island has the most significant nesting beaches, 
+determined as mean number of hawksbill, green and flatback turtle tracks per day (Pendoley et al., 
+2016) and is recognised as an internationally significant rookery for hawksbill turtles (Limpus, 2009). 
+On Rosemary Island, the majority of hawksbill nesting occurs on the north-western (NW) beaches (K. 
+Pendoley, pers. comm.) with lower density flatback and green nesting occurring at beaches on the 
+east of the island. An analysis of turtle track data from these beaches on Rosemary Island between 
+1990 and 2017 has been undertaken (Whiting, 2018), whichconcluded that nest counts were 
+dominated by hawksbill turtles (9860 nesting events, or 92.1%), with lower flatback and green nests 
+counts at 366 (3.4%) and 478 (4.5%), respectively. These results corroborate other conclusions that 
+the nesting population of hawksbill turtles at Rosemary Island is one of the largest populations in 
+Australia and globally (Limpus, 2009). 
+Other islands also with moderate nesting activity (11 – 100 tracks per day) for all three species, include 
+Delambre Island, Enderby Island and Eaglehawk Island (Pendoley et al., 2016). Although track data 
+confirmed presence of flatback turtles only at Legendre Island (Pendoley et al., 2016), a tagging 
+program conducted in 2008 demonstrated that flatbacks, hawksbill and green turtles nested in 
+notable numbers at this island (Biota, 2009). Delambre Island has been recognised as the largest 
+flatback turtle rookery in Australia with an estimated 3500 nesting females per year (Chaloupka, 
+--- Page 1021 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+6 | P a g e  
+2018). Track counts at Angel Island also demonstrate low nesting activity of hawksbill turtles and 
+records of flatback turtle nesting. No additional published information regarding turtle nesting on 
+Angel Island is available. 
+Seasonality of nesting differs between flatback, green and hawksbill turtles; Table 2-3 outlines the 
+generalised seasonality across the NWS region. Whiting (2018) provides defined seasonality specific 
+nesting data for Rosemary Island (indicated in Table 2-3 by *) and found that hawksbill turtles have a 
+much earlier peak (October/November) compared to flatback turtles (December/January peak). 
+Seasonality for green turtles was not well defined from the available data (Whiting, 2018). Given the 
+discrete duration of surveys at Legendre Island (Biota, 2009), insufficient data is available to refine 
+seasonality for this location.  
+of the Dampier Archipelago (CALM, 1990; Pendoley et al., 2016; Biota, 2009) 
+Angel 
+Burrup Peninsula 
+Conzinc 
+Delambre 
+Dolphin 
+Eaglehawk 
+East Goodwyn 
+East Intercourse 
+Elphick Nob 
+Enderby 
+Hauy 
+Intercourse 
+Keast 
+Lady Nora 
+Legendre 
+Rosemary 
+West Intercourse 
+West Mid Intercourse 
+Trunkline 
+Project Area 
+distance 
+(km) 
+17 
+22 
+22 
+38 
+17 
+41 
+25 
+32 
+14 
+27 
+27 
+34 
+13 
+12 
+12 
+14 
+36 
+35 
+Borrow 
+ground 
+Project Area 
+distance 
+(km) 
+21 
+26 
+28 
+20 
+16 
+57 
+41 
+42 
+32 
+43 
+14 
+45 
+10 
+28 
+6.6 
+40 
+48 
+46 
+Flatback 
+X 
+X 
+X 
+M 
+X 
+L 
+X 
+X 
+X 
+M 
+X 
+X 
+X 
+X 
+L 
+M 
+X 
+X 
+Green 
+- 
+X 
+- 
+L 
+X 
+L 
+- 
+X 
+- 
+L 
+X 
+- 
+- 
+- 
+X 
+M 
+X 
+- 
+Hawksbill 
+L 
+- 
+- 
+L 
+- 
+L 
+X 
+- 
+X 
+M 
+- 
+- 
+- 
+- 
+X 
+H 
+- 
+- 
+Key 
+ 
+Island is within 20 km of the Project Areas plus nesting at ‘Low’ or above 
+ 
+Island is within 20 km of the Project Areas, but nesting is less than ‘Low’ 
+ 
+Island is more than 20 km from Project Areas 
+- 
+Absent 
+X 
+Present  
+L 
+Low: 1 – 10 tracks per day 
+M 
+Moderate: 11 – 100 tracks per day 
+H 
+High: 101 – 500 tracks per day 
+ 
+ 
+ 
+--- Page 1022 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+7 | P a g e  
+turtles in the North West Shelf region. 
+Species 
+Activity 
+Jul 
+Aug 
+Sep 
+Oct 
+Nov 
+Dec 
+Jan 
+Feb 
+Mar 
+Apr 
+May 
+Jun 
+Green 
+Nesting 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Emergence 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Hawksbill 
+Nesting 
+ 
+ 
+ 
+*
+*
+*
+*
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Emergence 
+ 
+ 
+ 
+ 
+ 
+ 
+*
+*
+*
+*
+ 
+ 
+ 
+ 
+Flatback 
+Nesting 
+ 
+ 
+ 
+ 
+ 
+ 
+*
+*
+*
+*
+ 
+ 
+ 
+ 
+Emergence 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+*
+*
+*
+*
+*Peak nesting reported for Rosemary Island (Whiting, 2018), peak hatchling emergence based on ~two month 
+incubation (Commonwealth of Australia, 2017) 
+Although the body of literature describing marine turtle movement patterns during the breeding 
+season is increasing, information specific to the Dampier Archipelago is more limited. Pendoley (2005) 
+provides details of tracking data for green and hawksbill turtles nesting on Rosemary Island. Results 
+suggested that nesting female hawksbill turtles remained within 1 km of nesting beaches on Rosemary 
+Island (Pendoley, 2005). Female green turtles travelled greater distances, up to 5 km, but typically 
+remained within shallow, nearshore waters between 0 and 10 m deep (Pendoley, 2005). Studies on 
+the movements of internesting flatback turtles nesting within the Dampier Archipelago are lacking. 
+However, an exhaustive analysis of a large dataset of satellite tracking data showed that flatback 
+females remained in water depths of <44 m and favoured a mean depth of <10 m (Whittock et al., 
+2016a). Flatback turtles generally demonstrate internesting displacement distances of 3.4 – 62 km 
+from the nesting beach, typically confined to longshore movements in nearshore coastal waters or 
+travelling between island rookeries and the adjacent mainland (Whittock et al., 2014). There is no 
+evidence to date to indicate that flatback turtles swim out into deep offshore waters during the 
+internesting period. Incorporating tracking data, along with environmental variables, into a habitat 
+suitability model, Whittock et al., (2016) defined suitable internesting habitat as water 0 – 16 m deep 
+and within 5 – 10 km of the coastline, while unsuitable internesting habitat was defined as water >25 
+m deep and >27 km from the coastline (Whittock et al., 2016a).  
+Based on this understanding, it is considered unlikely that internesting turtles will occur in the 
+Trunkline Project Area around the Montebello Islands where water depths range from 46 m to 214 m. 
+At the shallowest point, which is in water adjacent to the Dampier Archipelago, water depths in the 
+Trunkline Project Area are approximately 30 m. Water depths of the Borrow Grounds Project Area 
+range between approximately ’30 to 40 m. Internesting green and hawksbill turtles are unlikely to 
+utilise habitat at these water depths. Flatback turtles nesting on beaches of the Dampier Archipelago 
+may internest in the shallower waters of the Trunkline Project Area and Borrow Grounds Project Area, 
+however, large numbers are not expected. 
+Following incubation, hatchlings emerge from the sand, crawl to the ocean and swim offshore, in a 
+behaviour termed the “swim frenzy”, under the influence of tides and currents before reaching 
+deeper, less predator rich, waters. This offshore migration occurs in the top 30 cm of the ocean and 
+this swimming behaviour is regularly interrupted by rest periods when hatchlings float on or near 
+seaweed at the sea surface (Duran & Dunbar, 2015, Bell et al., 2016). Current data for the Project Area 
+at the closest point to the Montebello Islands and islands of the Dampier Archipelago are presented 
+in RPS (2019). Estimates of the net currents were derived by combining predictions of the drift 
+currents, available from mesoscale ocean models, with estimates of the tidal currents (RPS, 2019).  
+--- Page 1023 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+8 | P a g e  
+During peak hatchling season (November to April, inclusive of all species) currents at the Montebello 
+Islands location flow in a westerly direction. Current speed ranged between <0.1 to 0.5 m/s-1 with the 
+greatest proportion of records within the 0.1 – 0.2 m/s-1 range. At the Dampier Archipelago location, 
+currents were predominantly in a northeast (NE) direction over the same time period. Current speed 
+ranged from <0.04 to 0.16 m/s-1 (RPS, 2019). When modelled to include tidal influences incorporated, 
+current speed at the Dampier Archipelago location increased to range between <0.1 – 0.5 m/s-1 and 
+were predominantly in a west (W) or east (E) direction.  Tidal influences had less of an effect on current 
+speed at the Montebello Islands location, although the proportion of current speeds recorded in the 
+0.4 – 0.5 m/s-1 range increased. Currents in an easterly direction were also as dominant as those in a 
+westerly direction (RPS, 2019). 
+Non-breeding habitat use may include migratory pathways (adults) or foraging areas (adults and 
+pelagic juveniles) for loggerhead, green, hawksbill, leatherback and flatback turtles. During non-
+breeding, green turtles typically occupy nearshore, coastal bays, feeding on seagrasses and 
+macroalgae (Bjorndal, 1997; Bolten, 2003). They are herbivorous for the majority of their life history; 
+however, post-hatching green turtles are omnivorous in their pelagic stage, and recent findings point 
+to an oceanic diet including sea jellies for some populations (Arthur et al., 2008; Bolten, 2003). Flipper 
+tagging data suggest WA waters are probable foraging grounds for green turtles that nest not only in 
+WA, but also the Northern Territory and Indonesia (Prince, 1997). Flatback turtle foraging areas have 
+been found to occur in waters shallower than 130 m and within 315 km of the shore, with many areas 
+located in 50 m water depth and 66 km from shore (Whittock et al., 2016b). Their main diet comprises 
+algae, squid, invertebrates, and molluscs. Loggerheads feed on benthic invertebrates including 
+molluscs and crustaceans (Shigenaka, 2003).  Loggerhead turtles are a nearshore species who prefer 
+warm, shallow continental shelves and coastal bays and estuaries (Shigenaka, 2003). Hawksbill turtles 
+are the most tropical of all sea turtle species and are found within rock and reef habitats, coastal areas 
+and lagoons. They are known to forage amongst vertical underwater cliffs, on coral reefs and on 
+gorgonian (soft coral) flats, as well as seagrass or algae meadows (Bjorndal, 1996). Hawksbills feed 
+primarily on sponges, but will also consume shrimp, squid, anemones, algae, seagrass, sea cucumber 
+and soft corals (Bjorndal, 1996).  
+Benthic surveys of the trunkline route between the State waters boundary and approximately 
+kilometre point (KP) 50, to determine the presence and extent of any sessile benthic assemblages 
+adjacent to the proposed trunkline route, found that the seabed was characterised as fine to coarse 
+sand with low species abundance and diversity with sparse sponges and soft corals typical of habitat 
+on the NWS (Woodside, 2009). Benthic habitat surveys within the Borrow Grounds Project Area 
+suggested that the benthic habitat is dominated by sandy bottom and with little to no biota (Advisian, 
+2019). Based on the key food sources of marine turtle species, and the relative abundance of epifauna 
+and infauna found in the Trunkline and Borrow Grounds Project Areas, the trunkline and borrow 
+grounds are unlikely to support foraging aggregations of marine turtles. 
+Tracking data has highlighted the importance of the Dampier Archipelago for both green and hawksbill 
+turtles on migration, though tracks indicated individuals stayed outside the furthermost islands of the 
+Archipelago, and the eastern side of the Burrup Peninsula (Pendoley, 2005). The tracking data from 
+Pendoley (2005) did not identify any foraging grounds for greens and hawksbills within the Dampier 
+Archipelago.  However, foraging aggregations of unidentified marine turtles during a mid-winter aerial 
+--- Page 1024 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+9 | P a g e  
+marine fauna survey of the NWS region were concentrated in warm shallow waters off the offshore 
+islands (Prince, 2001).   
+--- Page 1025 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+10 | P a g e  
+ 
+--- Page 1026 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+11 | P a g e  
+3 
+IMPACT ASSESSMENT 
+3.1 
+Rationale 
+As described in Section 2.2, this impact assessment assumes that received light intensity at nesting 
+beaches within 20 km of the Project Area may result in impacts to marine turtle behaviour at these 
+nesting beaches (Figure 2-1). The assessment is focused upon islands which have recorded at least 1 
+– 10 tracks per day (i.e low or above low activity) for either flatback, hawksbill or green turtles, as 
+summarised in Table 2-2. These islands include Rosemary Island (14 km south (S) of the Trunkline 
+Project Area), Legendre Island (12 km E of the Trunkline Project Area and 6.5 km S of the Borrow 
+Grounds Project Area), and Angel Island (17 km southeast (SE) of the Trunkline Project Area). Although 
+Delambre Island is located 20 km SE of the Borrow Grounds Project Area, the area within 20 km 
+comprises rocky coastline unsuitable for turtle nesting. The sandy beaches where turtle nesting will 
+occur at higher density are located more than 20 km from the Project Area. Therefore, potential 
+impacts to nesting habitat of Delambre Island are not considered further. 
+Although the Project Areas are located in a general offshore direction from the islands listed above, 
+variations in the coastline exist such that, at an individual beach level, the orientation of the vessels 
+from individual nesting turtles may not always be in an offshore direction. Furthermore, as the vessels 
+traverse through the Project Areas, the relative orientation to nesting beaches will change. Figure 3-1 
+presents the relative orientation of the Project Area from three nesting beaches on Rosemary Island, 
+and one from Legendre Island. A generalised representation of unfavourable orientation of the Project 
+Areas to these beaches was based on angles either less than 45°, or more than 135°, assuming that 
+90° was the most direct line to the ocean. The portions of the Project Areas that are considered to be 
+at an unfavourable orientation to the nesting beaches are shown in red hatching. These hatched areas 
+represent an area of increased vulnerability to behavioural impacts due to artificial light as a 
+visualisation tool only; they do not constitute a definitive threshold at which an impact will or will not 
+occur. Factors such as the aspect, including the location of individual nests/clutches on the beach, and 
+surrounding topography, will all influence the vulnerability of individual turtles to behavioural impacts. 
+The majority of hawksbill nesting on Rosemary Island occurs on the west coast, while lower density 
+nesting occurs on NE and E facing beaches (Whiting, 2018; K. Pendoley, pers. comm.). The portion of 
+the Project Area that occurs within 20 km of Rosemary Island includes an area which ranges in 
+orientation from north-northwest (NNW) to northeast (NE), resulting in potentially unfavourable 
+orientations presented in Figure 3-1. Legendre Island runs on a northwest (NW) to SE axis; turtle 
+nesting beaches are predominantly found on the NE and southwest (SW) coasts of the eastern half of 
+the island (Biota, 2009; K. Pendoley, pers. comm.). The orientation of the Trunkline Project Area to 
+Legendre Island ranges from E to NE and the orientation of the borrow grounds Project Area to 
+Legendre Island range from NNW to north (N). Given the combination of distance and orientation, 
+relatively small proportions of either the borrow grounds or Trunkline Project Areas overlap with areas 
+of potentially unfavourable orientation (Figure 3-1). Nesting beaches on Angel Island face in a NW 
+direction, with orientation of the Trunkline Project Area in a NNW direction.  
+Although the TSHD or pipelay vessels may be consistently present in the Trunkline Project Area for up 
+to eight weeks, depending on the activity being undertaken, the continual movement of the vessel 
+will prevent any one specific receptor (e.g. a particular nesting beach or an individual turtle) being 
+--- Page 1027 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+12 | P a g e  
+exposed for the duration of each activity and is most likely limited to less than eight weeks, depending 
+on the nesting beach. Dredging activities in the Borrow Grounds, and backfill activities in the Trunkline 
+Project Areas, will be undertaken intermittently; cycling between two hours in the borrow grounds 
+followed by five hours in the Trunkline Project Area. 
+ 
+--- Page 1028 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+13 | P a g e  
+ 
+--- Page 1029 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+14 | P a g e  
+3.1 
+Nesting 
+Adult female marine turtles return to land, predominantly at night, to nest on sandy beaches, relying 
+on visual cues to select, and orient on, nesting beaches. That artificial lighting on or near beaches has 
+been shown to disrupt nesting behaviour is relatively well documented (see Witherington & Martin, 
+2003 for review). Beaches with light spill, such as those located adjacent to urban developments, 
+roadways and piers, often have lower densities of nesting females compared to beaches with less 
+development (Salmon, 2003; Hu et al., 2018). Further, on completion of laying, nesting females are 
+thought to use light cues in order to return to open ocean, orientating towards the brightest light 
+(Witherington & Martin, 2003). However, observations of nesting females and emerging hatchlings at 
+the same beach showed that females were disorientated much less frequently than hatchlings 
+(Witherington, 1992) indicating that nesting females are less vulnerable to impacts of artificial light on 
+sea-finding. 
+Although it is assumed that artificial light emitted from project vessels may be visible at nesting 
+beaches, given the distance between the light sources and the beaches (minimum of 6.5 km from 
+Borrow ground and 12 km from Trunkline Project Area), direct light spill onto the beach is not 
+considered credible. As such, the vessel light sources are not expected to discourage females from 
+nesting, or effect nest site selection, and hence will not displace females from nesting habitat. There 
+is a possibility that the orientation of light sources relative to individual nesting females returning to 
+sea, may be in a longshore direction that could cause disruption to sea-finding behaviour. Although 
+the maximum duration of a pipelay or TSHD vessel activity is eight weeks (Table 2-1), these vessels are 
+either continually moving (within the Trunkline Project Area) or have intermittent presence (in the 
+Borrow Ground Project Area), and, therefore, the relative orientation between the vessel and an 
+individual beach will not occur for the duration of the activity. Intermittent activities are limited to a 
+maximum of five hours in the Trunkline Project Area or two hours in the Borrow Grounds Project Area. 
+The continuous movement, or intermittent presence, will unlikely result in the TSHD and pipelay vessel 
+being located at an unfavourable orientation for the duration of the activity, limiting the number of 
+females at risk to an insignificant proportion of the nesting population. Since females are not 
+considered highly vulnerable to disorientation due to artificial light, the risk of artificial light preventing 
+nesting behaviour at nesting beaches is considered low. 
+3.2 
+Mating, Internesting, Foraging and Migration 
+The Project Areas overlap habitat critical (internesting buffers) and BIAs for the flatback turtle around 
+the Dampier Archipelago and Montebello Islands, and internesting BIAs for green and hawksbill turtles 
+around the Dampier Archipelago (see Section 2.3). However, as described in Section 2.3.2, green and 
+hawksbill internesting turtles showed preference for water depths less than 10 m and suitable flatback 
+turtle internesting habitat is considered to be less than 25 m deep. 
+Minimum water depths within the Project Areas are 32 m suggesting that the majority of flatback, 
+green and hawksbill turtles are not expected to use waters within the Project Areas for internesting, 
+although some individual turtles may be encountered. Individuals may migrate through the Project 
+Areas, and although foraging aggregations have not been identified, individuals may forage in low 
+densities. No mating aggregations have been identified in the Project Areas. 
+--- Page 1030 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+15 | P a g e  
+Although individuals undertaking internesting, migration, mating (adults) or foraging (adults and 
+pelagic juveniles) may occur within the Project Areas, marine turtles do not use light cues to guide 
+these behaviours. Further, there is no evidence, published or anecdotal, to suggest that internesting, 
+mating, foraging or migrating turtles are impacted by light from offshore vessels. As such, light 
+emissions from the vessels are unlikely to result in displacement of, or behavioural changes to, 
+individuals in these life stages. 
+3.3 
+Emerging hatchlings 
+Hatchling turtles emerge from the nest, typically at night (Mrosovsky & Shettleworth, 1968), and must 
+rapidly reach the ocean to avoid predation (Salmon, 2003). Hatchlings locate the ocean using a 
+combination of topographic and brightness cues, orienting towards the lower, brighter oceanic 
+horizon, and away from elevated darkened silhouettes of dunes and/or vegetation behind the beach 
+(Pendoley & Kamrowski, 2015; Lohmann et al., 1997; Limpus & Kamrowski, 2013).  
+Artificial lights interfere with natural light levels and silhouettes, which disrupts hatchling sea-finding 
+behaviour (Withington & Martin, 2003; Pendoley & Kamrowski, 2015; Kamrowski, et al., 2014). 
+Hatchlings may become disorientated - where hatchlings crawl on circuitous paths; or become 
+misorientated - where they move in the wrong direction, possibly attracted to artificial lights 
+(Withington & Martin, 2003; Lohmann et al., 1997; Salmon, 2003). Hatchling orientation has been 
+shown to be disrupted by light produced at distances of up to 18 km from the nesting beach (Hodge 
+et al., 2007, Kamrowski et al., 2014), although the degree of impact will be influenced by a number of 
+factors including light intensity, visibility (a function of lamp orientation and shielding), spectral power 
+distribution (wavelength and colour), atmospheric scattering, cloud reflectance, spatial extent of sky 
+glow, duration of exposure, horizon elevation and lunar phase. Hatchlings disoriented or misoriented 
+by artificial lighting may take longer, or fail, to reach the sea. This may result in increased mortality 
+through dehydration, predation or exhaustion (Salmon & Witherington, 1995).  
+Studies of hatchling sea-finding behaviour found that, on Curtis Island in Queensland, 20% of hatchling 
+fans within proximity to artificial light associated with an onshore LNG plant had an offset bearing of 
+>90°, indicating severe sea-finding disruption (Kamrowski et al., 2014). However, the number of 
+individual hatchlings that traversed the beach at bearings that indicated misorientation or 
+disorientation are not reported.  Although direct comparisons between light emissions of the 
+proposed vessels and the LNG plant in this study are not possible (given the size of the LNG plant), it 
+is considered credible that light emissions from the LNG plant will exceed those from the project 
+vessels.  
+Disruption to orientation of emerging hatchlings has been found to occur most often during the new 
+moon phase and least frequent during full moon phases (Salmon & Witherington, 1995). Experiments 
+showed that background illumination from the moon (while in phases closer to full moon), restored 
+normal seafinding behaviour in hatchlings but did not result in attraction in the direction of the moon. 
+It was concluded that background illumination from the moon reduced light intensity gradients of 
+artificial light, reducing, but not eliminating, its effect on hatchling orientation (Salmon & 
+Witherington, 1995).  
+Although the Project Areas are located offshore, the orientation of vessels in relation to individual 
+clutches at the local beach scale may occur in a longshore direction (as described above and presented 
+--- Page 1031 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+16 | P a g e  
+in Figure 3-1) providing the potential for emerging hatchlings to become mis- or disorientated. 
+However, the proportion of hatchlings that may become mis or disorientated is unlikely to comprise 
+a significant proportion of the total number of hatchlings emerging from nesting beaches for the 
+following reasons: 
+ 
+Since the TSHD and pipelay vessels will be continually moving within the Trunkline Project 
+Area, and the TSHD will only be intermittently present in the Borrow Grounds Project Area, 
+vessels will only be temporarily (i.e. days to weeks) located at an orientation that could result 
+in hatchling mis- or disorientation.  
+ 
+The potential impact of artificial light may be reduced during the full moon period (Salmon & 
+Witherington, 1995), further reducing the overall timeframe within which an impact could 
+occur.  
+ 
+It is not credible that all nests on a given beach will hatch during the activity duration (less 
+than eight weeks) given the length of the peak hatchling emergence season (Table 2-3), and 
+considering the effects of moon phase (above), meaning that the number at risk of 
+behavioural impact will be less than the total number of hatchlings hatching on any given 
+beach.  
+ 
+Even if it is assumed that sea-finding is disrupted for all hatchlings in a given clutch, which is 
+highly unlikely (K. Pendoley, pers. comm.), the proportion of clutches that could demonstrate 
+sea-finding disruption is expected to be less than 20% (assuming a lower probability of impact 
+compared to that reported in Kamrowski et al., (2014)). 
+Therefore, should light emissions from the project vessels result in sea-finding disruption, it would 
+likely be limited to a small proportion of individual hatchlings, which is not expected to result in 
+significant impacts to flatback, green or hawksbill turtles within important nesting areas in the 
+Dampier Archipelago and Montebello Islands (as defined in the Recovery Plan) or at the level of the 
+genetic stock. While disruption to the behaviour of a small number of hatchlings may occur, the 
+temporary presence of the light sources allows hatchling sea-finding behaviour to continue, once the 
+vessel has moved away. Since the vessel activities are not planned to occur in multiple breeding 
+seasons, such behavioural response are highly unlikely to result in impacts at a population level or 
+result in decreasing trends in nesting abundance. 
+3.4 
+Dispersing hatchlings 
+Once in nearshore waters, artificial lights on land can also interfere with the dispersal of hatchlings. 
+Presence of artificial light can slow down their in-water dispersal (Witherington & Bjorndal, 1991; 
+Wilson et al., 2018) or increase their dispersion path, potentially depleting yolk reserves, or even 
+attract hatchings back to shore (Truscott et al., 2017). In addition to interfering with swimming, 
+artificial light can influence predation rates, with increased predation of hatchlings in areas with 
+significant sky glow (Gyuris, 1994; Pilcher et al., 2000).  Since the nearshore area tends to be predator-
+rich, hatchling survival may depend on them exiting this area rapidly (Gyuris, 1994).  Should this be 
+the case, aggregation of predatory fish occurring in artificially lit areas (e.g. Wilson et al., 2019) may 
+further increase predation of hatchlings. 
+--- Page 1032 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+17 | P a g e  
+An internal compass set while crawling down the beach, together with wave cues, are used to reliably 
+guide hatchlings offshore (Lohmann & Lohmann, 1992, Stapput & Wiltschko, 2005; Wilson et al., 
+submitted). In the absence of wave cues, however, swimming hatchlings have been shown to orient 
+towards light cues (Lorne & Salmon, 2007, Harewood & Horrocks, 2008) and in some cases, wave cues 
+were overridden by light cues (Thums et al., 2013, 2016; Wilson et al., 2018).  
+The speed and direction of at-sea dispersal is substantially influenced by currents; the offshore 
+trajectory of flatback hatchlings at Thevenard Island was displaced by tidal currents that ran parallel 
+to the beach, an effect that increased as the hatchlings moved further offshore (Wilson et al., 2018, 
+2019). However, when light was present this effect was diminished, showing that hatchlings actively 
+swam against currents and towards the light source, which slowed their offshore dispersal from 0.5 
+m/s-1 when no light was present, to 0.35 - 0.44 m/s-1, depending on the type of light (Wilson et al., 
+2018).  Wilson et al. (2018) demonstrated that when flatback hatchlings were within 150 m of the 
+beach, they were able to swim against currents up to 0.3 m/s-1. 
+These results suggest that hatchlings can move in any direction when their swimming speed is greater 
+than the speed of the nearshore current, although the speed at which currents can no longer be 
+overcome by hatchlings will be species specific and related to swimming speeds.  The mean swimming 
+of flatback hatchlings under natural light conditions (0.5 m/s-1) were similar to speeds of green turtle 
+hatchlings (0.49 m/s-1) (Thums et al., 2016), both of which are greater that hawksbill turtle hatchlings 
+(0.21 m/s-1) (Chung et al., 2009). Given the similarities in swim speeds between flatback and green 
+turtles, it is possible that green turtles will have the ability to swim against similar strength currents 
+as reported for flatback turtles (0.3 m/s-1).  However, the slower swimming speeds recorded for 
+hawksbill turtles suggest that current speeds at which hawksbill hatchlings could swim against would 
+be weaker than 0.3 m/s-1, though to what extent is currently unknown.   
+When tidal influences were considered, modelled currents around the Dampier Archipelago and 
+Montebello Islands ranged from <0.1 to 0.5 m/s.-1, with the greatest proportion of records within the 
+0.1 – 0.2 m/s-1 range (RPS, 2019). These modelling results suggest that flatback and green turtle 
+hatchlings may be able to swim against currents, for at least a proportion of the activity, should they 
+be attracted to artificial light. Hawksbill turtles may be able to swim against currents at the lowest end 
+of the predicted range, which is less likely to comprise a significant proportion of the activity duration. 
+In the event that hatchlings are able to swim against current speeds, there is a risk that they could 
+become entrapped in areas of light spill. Wilson et al., (2018) observed flatback hatchlings becoming 
+entrapped in the light spill from a small survey vessel for up to one hour.  Other reports of the duration 
+of time in which hatchlings may be entrapped in direct light spill varies widely; while Thums et al. 
+(2016) found that light trapping was very temporary (minutes), anecdotal observations of hatchlings 
+entrapped by light spill from a pipelay vessel off Barrow Island found hatchlings remained within the 
+light spill in the lee of the barge all night until dawn (K. Pendoley, pers. obs. 2003). It is possible that 
+larger vessels, such as the pipelay vessel, provide shelter on the leeward side from tidal currents 
+allowing hatchlings to remain trapped in the light spill longer (K. Pendoley, pers. obs. 2003).   
+Hatchlings emerging from nesting beaches of the Montebello Islands are expected to be carried E or 
+W by the predominant current direction, and not in the direction of the Trunkline Project Area. Since 
+the light sources are located more than 20 km from the nesting beaches, the risk of dispersing 
+hatchlings becoming attracted to light sources in the Project Area is not considered credible. 
+--- Page 1033 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+18 | P a g e  
+The majority of hatchlings emerging from nesting beaches of Rosemary Island are hawksbill turtles, 
+which, given their swimming speeds, are considered less likely to swim against the predominant 
+currents for a significant proportion of the activity duration. Further, the predominant current 
+direction (E or W) are unlikely to carry hatchlings (of any species) from Rosemary Island towards an 
+artificial light source in the Trunkline Project Area. At Legendre Island, the predominant current 
+direction (E or W) is unlikely to carry hatchlings in the direction of the Borrow Grounds Project Area. 
+Should light emissions be at a level that results in attraction, green and flatback hatchlings may be 
+able to swim against currents towards the TSHD light sources.  However, given that the TSHD will only 
+be present for two hours at a time within the Borrow Grounds Project Area, any attraction will be 
+temporary, and once the TSHD has left the Project Area, dispersing behaviour under can continue 
+under natural conditions.  Since the Trunkline Project Area is W of Legendre Island, it is possible that 
+hatchlings could be carried towards vessels within this area. However, while not tested empirically 
+due to the logistical constraints of tracking large numbers of hatchlings concurrently, the density of 
+hatchlings will decrease with distance from the nesting beach as individuals disperse in open ocean 
+(see ambient treatment results in Thums et al.,2016, Wilson et al., 2016, Wilson et al.,2019). Since the 
+distance between Legendre Island and the Trunkline Project Area is 14 km, the number of hatchlings 
+emerging from Legendre Island occurring within the Trunkline Project Area is likely be a small 
+proportion of the total number emerging from the closest nesting beaches.  
+In the unlikely event that dispersing hatchlings from Rosemary Island or Legendre Island are carried 
+by currents into the vicinity of the TSHD or pipelay vessel and become attracted to sources of artificial 
+light, the impact will be temporary in that attraction will only occur during hours of darkness; following 
+sunrise, the attraction will cease hatchling dispersal will return.  Although attraction to light sources 
+may have consequences at the individual level (e.g. energy depletion and increased predation risk), 
+the numbers that could be impacted is unlikely to comprise a significant proportion of the annual 
+number of hatchlings emerging from the nesting beaches.  
+--- Page 1034 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+19 | P a g e  
+4 
+SUMMARY 
+This impact assessment was conservatively based on the assumption that light emissions (in the form 
+of either direct light or sky glow) from project vessels within the Trunkline and Borrow Ground Project 
+Areas may be received at intensities that could result in behavioural disturbance at nesting beaches 
+with 20 km of the light sources.   
+While conservative, the impact assessment concluded that the light emissions from vessel activities in 
+the Trunkline and Borrow Grounds Project Areas would not have a significant impact on marine turtle 
+species across the whole life cycle, when assessed against the EPBC Act Matters of National 
+Environmental Significance Significant Impact Guidelines 1.1 (Commonwealth of Australia, 2013), as 
+described in Table 4-1.  Although behavioural impacts to marine turtles may occur, it is not expected 
+that these impacts will be contrary to the priority actions or the measure of success criteria outlined 
+in the Recovery Plan (Commonwealth of Australia, 2017) for the relevant marine turtle genetic stocks, 
+or management of artificial light (Table 4-1). 
+ 
+--- Page 1035 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+20 | P a g e  
+Consideration
+Conclusion 
+Recovery Plan
+Marine turtles are not displaced from identified 
+habitat critical to the survival 
+Vessel light sources are not expected to discourage females from nesting, or effect nest site selection, 
+and hence will not displace females from nesting habitat.  
+There is no evidence to suggest that internesting females are impacted by artificial light and, therefore, 
+internesting females will not be displaced from internesting habitat. 
+That biologically important behaviour can 
+continue in biologically important areas 
+Vessel light sources are not expected to discourage females from nesting, or affect nest site selection, 
+meaning that impacts to nesting behaviour is not expected to occur. While there is a small potential for 
+impact on post-nesting sea-finding behaviour of nesting females to occur, nesting females are not 
+considered highly vulnerable to disorientation due to artificial light. Further, since vessels are either 
+continually moving or intermittently present within the Project Areas, the number of adult females 
+potentially impacted is further reduced.  
+There is no evidence, published or anecdotal, to suggest that internesting turtles are impacted by light 
+from offshore vessels and, therefore, changes to internesting behaviour are not expected to occur. 
+While disruption to the behaviour of an insignificant proportion of the total annual number of emerging 
+hatchlings may occur, the pipelay and TSHD vessels are continually moving within the Trunkline Project 
+Area (at least 12 km away) meaning that specific beaches are not exposed to unfavourable orientation 
+of light sources that could result in disruption of sea-finding behaviour for the duration of activities in 
+this area. Once the vessels have moved out of an unfavourable orientation from individual beaches 
+(which is likely to occur within days to weeks), hatchling sea-finding behaviour can continue.  The Borrow 
+Grounds Project Area is located 6.6 km from Legendre Island, the closest point to shore. However, 
+activities within the borrow grounds are intermittent (approximately two-hour presence in the area and 
+--- Page 1036 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+21 | P a g e  
+Consideration
+Conclusion 
+absent for at least five hours) further reducing the timeframe in which behavioural impacts to emerging 
+hatchlings could occur.  
+While disruption to hatchling dispersal behaviour (e.g. attraction to or trapping by light at a vessel) of an 
+insignificant proportion of the annual number of hatchlings emerging from a given beach is credible, 
+following sunrise, any effect of the light sources on hatchlings will be eliminated allowing dispersal 
+behaviour to resume. Further, the potential for hatchling dispersal behaviour to be affected decreases 
+with distance to shore. The closest point between the Project Areas and turtle nesting beaches, where 
+the potential of impacts to hatchling dispersal are more likely, is 6.6 km between the Borrow Ground 
+Project Area and Legendre Island. However, TSHD activities within the borrow grounds are intermittent, 
+as described above, further reducing the timeframe in which behavioural impacts could occur in the 
+borrow grounds. 
+While the above behavioural impacts are credible, under a conservative assessment, it is not expected 
+these impacts will impede recovery of the relevant green (G-NWS), flatback (F-Pil) or hawksbill (H-WA) 
+genetic stocks, or result in a decreasing trend in numbers/abundance and, therefore, the project will not 
+impact the measure of success criteria of the Recovery Plan (Commonwealth of Australia, 2017). 
+Develop and implement best practice light 
+management guidelines for existing and future 
+developments adjacent to turtle nesting beaches
+Additional controls outlined in Section 5 will ensure that the activity is conducted in a manner consistent 
+with the National Light Pollution Guidelines for Wildlife (Commonwealth of Australia, 2020). 
+Identify the cumulative impact on turtles from 
+multiple sources of onshore and offshore light 
+pollution 
+The TSHD and pipelay vessels will not operate concurrently since activities are required to be undertaken
+sequentially. Although these vessels may be in the Project Areas for up to eight weeks, depending on the 
+activity being undertaken, the continual movement of the vessels will prevent any one specific receptor 
+(e.g. a particular nesting beach or an individual turtle) being exposed for the duration of each activity. 
+Dredging activities in the borrow grounds Project Area, and backfill activities in the Trunkline Project 
+Area, will also be undertaken intermittently, with periods of time in which the vessel will be absent. 
+--- Page 1037 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+22 | P a g e  
+Consideration
+Conclusion 
+Additional support vessels may be present during some activities (e.g. pipelay activities), however, given 
+the size of the support vessels in comparison to the pipelay vessel, light emissions from the support 
+vessels are unlikely to contribute significantly to overall light emissions. 
+When considered in the context of existing industrial light sources in the region, light emissions from the 
+activities are unlikely to significantly increase light pollution of the Dampier Archipelago. Specifically, at 
+Rosemary Island, visibility of light emissions from the TSHD and pipelay vessels may be limited by existing 
+light emissions from vessels at the designated anchorages. 
+Significant impact criteria
+Lead to a long-term decrease in the size of a 
+population or important population 
+Behavioural impacts are limited to an insignificant proportion of the overall annual number of hatchlings 
+emerging from nesting beaches when considered at the ‘important nesting area’* level.  
+Reduce the area of occupancy of important 
+population 
+The activity will not permanently displace marine turtles from habitats occupied during different life 
+stages. 
+Fragment an existing important population into 
+two or more populations 
+Given the temporary nature of the activity (as described in Section 3.1), fragmentation of important 
+population is not credible.  
+Adversely affect habitat critical to the survival of 
+a species 
+The activity is not expected to adversely affect nesting or internesting habitat due to the temporary 
+nature of the activity (as described in Section 3.1), and that impacts at the individual level are unlikely. 
+Disrupt the breeding cycle of an important 
+population 
+Behavioural impacts are limited to an insignificant proportion of the overall annual number of hatchlings 
+emerging from nesting beaches when considered at the ‘important nesting area’ scale (‘important 
+nesting areas’ as defined in the Recovery Plan). Disruption to mating, migration, internesting or nesting 
+is not expected. 
+--- Page 1038 ---
+SCARBOROUGH DESKTOP LIGHTING ASSESSMENT 
+23 | P a g e  
+Consideration
+Conclusion 
+Modify, destroy, remove, isolate or decrease the 
+availability or quality of habitat to the extent 
+that the species is likely to decline 
+Given the temporary nature of the activity (as described in Section 3.1), the availability or quality of the 
+habitat will not be affected so that marine turtle species may decline. 
+Result in invasive species that are harmful to an 
+endangered or vulnerable species becoming 
+established in the species’ habitat 
+Not applicable to light emissions.
+Introduce disease that may cause the species to 
+decline 
+Not applicable to light emissions.
+Substantially interfere with the recovery of the 
+species 
+Behavioural impacts are limited to an insignificant proportion of the overall annual number of hatchlings 
+emerging from nesting beaches when considered at the ‘important nesting area’* level. Such impacts 
+will be temporary in nature (as described in Section 3.1) and will not interfere with the recovery at neither 
+the species nor genetic stock level. 
+* Important nesting areas as defined in the Recovery Plan. 
+ 
+--- Page 1039 ---
+ 
+24 | P a g e  
+5 
+RECOMMENDATIONS 
+It is recommended that Woodside consider the application of a hierarchy or controls in accordance 
+with the National Light Pollution Guidelines for Wildlife (Commonwealth of Australia, 2020) to reduce 
+potential impacts to as low as reasonably practicable (ALARP) and acceptable levels. Controls for 
+consideration are described below.  
+5.1 
+Control measures 
+These control measures are consistent with the National Light Pollution Guidelines for Wildlife 
+(Commonwealth of Australia, 2020). 
+5.1.1 Avoid night work in sensitive windows 
+ 
+Trunkline Project Area: peak hatchling emergence periods at Rosemary Island, Legendre 
+Island. 
+ 
+Activities in borrow grounds Project Area: peak hatchling emergence periods at Legendre 
+Island. 
+ 
+If night work cannot be avoided, limit non-routine activities at night. For example, heavy lift 
+activities or crew transfers which may require additional or higher intensity of lighting, or 
+orientation of lighting towards nesting beaches. 
+5.1.2 Activity-specific Lighting Management Plan 
+The Lighting Management Plan for specific activities should include details on: 
+Light modelling 
+Modelling can estimate light emissions from the worst-case scenario and identify: 
+ 
+Specific nesting beaches that may receive light levels at an intensity that could result in 
+behavioural impact. 
+ 
+The distance from the vessel at which light radiance is considered ambient. 
+ 
+Identify lights which contribute most to overall light emissions. 
+The modelling could therefore inform: 
+ 
+The credibility of impacts at nesting beaches occurring (nesting females and emerging 
+hatchlings). 
+ 
+The distance at which hatchlings would need to swim offshore before encountering light 
+sources that could result in disturbance to dispersal behaviour. 
+ 
+The size of spatial buffers around important habitats within which additional or adaptive 
+management may be required. 
+Light model accuracy can be increased by incorporating measurements of existing lighting levels within 
+the region. This model could show that light from the pipelay vessel will not add significantly to light 
+--- Page 1040 ---
+ 
+25 | P a g e  
+intensity and sky glow at regional scale, when accounting for existing light sources (i.e. moorings and 
+anchorages between Rosemary Island and the Trunkline Project Area).  
+Light type and positioning 
+If light modelling indicates impacts at beaches is credible, the following controls should be considered: 
+ 
+Adjusting orientation of lights to minimise horizontal light spill (all lights) 
+ 
+Apply additional shielding to a) all lights, or, if not practicable, b) the highest intensity lights, 
+where practicable 
+ 
+Change a) all lights, or, if not practicable, b) the highest intensity lights, to amber wavelength 
+were safety standards allow. 
+Where orientation and additional shielding can be applied, the model can be rerun to indicate efficacy 
+of these control measures. 
+Housekeeping 
+In all cases, additional housekeeping controls would reduce overall light emissions, including: 
+ 
+Closing blinds during hours of darkness 
+ 
+Switching off non-operational lights when not required 
+ 
+Consider motion activated lights were safety standards allow 
+Vessel inspection 
+Prior to the vessel entering within 20 km of nesting beaches, or a spatial buffer informed by modelling, 
+a vessel inspection would occur to: 
+ 
+Ensure orientation of lights is such that only the intended object is illuminated 
+ 
+Identify areas of direct light spill on the water and apply additional shielding 
+ 
+Ensure compliance with housekeeping control measures 
+5.1.3 Adaptive management 
+If the activity is undertaken during peak hatchling season, and modelling predicts impacts are credible, 
+adaptive management could be applied, such as: 
+ 
+Dedicated observers will monitor the area of light spill for entrapped hatchlings. If a number 
+of hatchlings, to be determined, are observed in an area of light spill, the lights will be switched 
+off for half an hour (to allow dispersal behaviour to continue).  
+ 
+If impacts at the nesting beach are credible, and activity is undertaken in hatchling season, 
+hatchling orientation data will be collected when the vessel is operating within distances at 
+which impacts may occur. If either the spread or offset angle is considered to deviate 
+--- Page 1041 ---
+ 
+26 | P a g e  
+significantly (to be determined) from a known baseline, restrictions in night operations will be 
+considered. 
+--- Page 1042 ---
+ 
+27 | P a g e  
+6 
+REFERENCES 
+ADVISIAN (2019) Dampier Marine Park Benthic Habitat Survey. Prepared for Woodside Energy Ltd. 
+ARTHUR, K.E., BOYLE, M.C., & LIMPUS, C.J. (2008) Ontogenetic changes in diet and habitat use in green 
+sea turtles (Chelonia mydas) life history. Marine Ecology Progress Series, 362: 303-311. 
+BELL, C. B., MORO, D. & PENDOLEY, K. (2016) Patterns and pathways: marine construction and patterns 
+of dispersal in hatchling flatback turtles at Barrow Island. Proceedings of the 34th Annual 
+Symposium on Sea Turtle Biology and Conservation: 2014 International Sea Turtle Symposium, 
+New Orleans Louisiana 10 – 17 April 2014. NOAA Technical Memorandum NMFS-SEFSC ; 701 
+BIOTA (2009) Turtle Monitoring at Bell’s Beach and Selected Rookeries of the Dampier Archipelago: 
+2008/09 Season. Report for Rio Tinto Iron Ore. 
+BJORNDAL, K.A. (1997) Foraging Ecology and Nutrition in Sea Turtles. In: The Biology of Sea Turtles (eds. 
+P.L. Lutz & J.A. Musick), Vol. 1, pp. 199-231. CRC Press, Boca Raton. 
+BOLTEN, A.B. (2003) Variation in Sea Turtle Life History Patterns: Neritic vs Oceanic Developmental 
+Stages. In: The Biology of Sea Turtles, Volume II (eds P.L. Lutz, J.A. Musick & J. Wyneken), Vol. 2, 
+pp. 243-257. CRC Press, Boca Raton. 
+BOYLE, M. C., FITZSIMMONS, N. N., LIMPUS, C. J., KELEZ, S., VELEZ-ZUAZO, X., & WAYCOTT, M. (2009) 
+Evidence for transoceanic migrations by loggerhead sea turtles in the southern Pacific Ocean. 
+Proceedings of the Royal Society B, 276: 1993 – 1999 . 
+CALM (1990) Dampier Archipelago Nature Reserves Management Plan 1990 – 2000. Department of 
+Conservation and Land Management. 
+CARR, A. (1987) Impact of non-degradable marine debris on the ecology and survival outlook of sea 
+turtles. Marine Pollution Bulletin, 18: 352-356. 
+CHALOUPKA, M. (2018) presentation to DBCA / NWS committee 8/5/2018. https://rstudio-pubs-
+static.s3.amazonaws.com/448533_0eb04559be1c4df4934c9f69b22b9256.html   
+CHUNG, F.C., PILCHER, N.J., SALMON, M., & WYNEKEN, J. (2009) Offshore migratory activity of hawksbill 
+turtle (Eretmochelys 27ehaviour) hatchlings, ii. Swimming gaits, swimming speed, and 
+morphological comparisons. Chelonian Conservation and Biology, 8: 35-42  
+COMMONWEALTH OF AUSTRALIA (2013) EPBC Act Matters of National Environmental Significance 
+Significant Impact Guidelines 1.1  
+COMMONWEALTH OF AUSTRALIA (2017) Recovery Plan for Marine Turtles in Australia (2017-2027). 
+COMMONWEALTH OF AUSTRALIA (2020) National Light Pollution Guidelines for Wildlife Including 
+Marine Turtles, Seabirds and Migratory Shorebirds. January 2020. 
+--- Page 1043 ---
+ 
+28 | P a g e  
+DURAN, N. & DUNBAR, S.G. (2015) Differences in diurnal and nocturnal swimming patterns of olive ridley 
+hatchlings in the Gulf of Fonseca, Honduras. Journal of Experimental Marine Biology and 
+Ecology, 472: 63 – 71. 
+FOSSETTE, S., PUTMAN, N. F., LOHMANN, K. J., MARSH, R. & HAYS, G. C. (2012) A biologist’s guide to 
+assessing ocean currents: a review. Marine Ecology Progress Series, 457: 285e30 
+GYURIS., E. (1994) The rate of predation by fishes on hatchlings of the green turtle (Chelonia mydas). 
+Coral Reefs, 13: 137-144. 
+HAMANN, M., LIMPUS, C.J., HUGHES, G., MORTIMER, J.A., & PILCHER N.J. (2006) Assessment of the 
+Conservation Status of the Leatherback Turtle in the Indian Ocean and South-East Asia. Bangkok. 
+IOSEA Marine Turtle MoU Secretariat. Pp 174. 
+HAREWOOD, A. & HORROCKS, J.A. (2008) Impacts of coastal development on hawksbill hatchling survival 
+and swimming success during the initial offshore migration. Biological Conservation, 141, 394-
+401. 
+HAYS, G.C., LUSCHI, P., PAPI, F., SEPPIA, C. & MARSH, R. (1999) Changes in behaviour during the inter-
+nesting and post-nesting migration for Ascension Island green turtles. Marine Ecology Progress 
+Series, 189, 263– 273. 
+HODGE, W., LIMPUS, C. J., & SMISSEN, P. (2007) Queensland turtle conservation project: Hummock Hill 
+Island nesting turtle study December 2006 Conservation Technical and Data Report (pp. 1-10). 
+Queensland, Australia: Environmental Protection Agency. 
+HU, Z., H. HU, & HUANG, Y. (2018) Association between nighttime artificial light pollution and sea turtle 
+nest density along Florida coast: A geospatial study using VIIRS remote sensing data. 
+Environmental Pollution, 239: 30-42. 
+KAMROWSKI R.L., LIMPUS C., PENDOLEY K. & HAMANN M. (2014) Influence of industrial light pollution 
+on the sea-finding behaviour of flatback turtle hatchlings. Wildlife Research 41: 421-434. 
+KYBA, C.C.M., RUHTZ, T., FISCHER, J. & HÖLKER, F. (2011) Cloud coverage acts as an amplifier for 
+ecological light pollution in urban ecosystems. PloS ONE, 6(3): e17307.  
+LIMPUS C.J. (2009) A Biological Review of Australian Marine Turtles. Brisbane, Queensland. Queensland 
+Government Environmental Protection Agency. Pp 324. 
+LIMPUS, C.J. & N. MACLACHLIN (1979) Observations on the leatherback turtle, Dermochelys 
+coriacea (L.), in Australia. Australian Wildlife Research, 6: 105-116. 
+LIMPUS, C.J. & N. MACLACHLIN (1994) The conservation status of the Leatherback Turtle, Dermochelys 
+coriacea, in Australia. In: James, R, ed. Proceedings of the Australian Marine Turtle Conservation 
+Workshop, Gold Coast 14-17 November 1990. Page(s) 63-67. Queensland Department of 
+Environment and Heritage. Canberra: ANCA. 
+LIMPUS, C.J. & R.L. KAMROWSKI (2013) Ocean-finding in marine turtles: The importance of low horizon 
+elevation as an orientation cue. Behaviour, 150: 863-893. 
+--- Page 1044 ---
+ 
+29 | P a g e  
+LIMPUS, C.J., A. FLEAY & M. GUINEA (1984). Sea turtles of the Capricornia section, Great Barrier 
+Reef. Royal Society Queensland Symposium. Page(s) 61-78. 
+LOHMANN, C.M.F. & LOHMANN, K.J. (1992) Geomagnetic orientation by sea turtle hatchlings. In: 
+Proceedings of the 12th International Symposium on Sea Turtle Biology and Conservation (eds. 
+J.I. Richardson & T.H. Richardson), Jekyll Island. 
+LOHMANN, K.J., WITHERINGTON B.E., LOHMANN C.M.F. & SALMON M. (1997) Orientation, navigation, 
+and natal beach homing in sea turtles. In: The Biology of Sea Turtles. Volume I, P.L. Lutz and J.A. 
+Musick, Editors., CRC Press: Washington D.C. p. 107-135. 
+LORNE, J.K. & SALMON, M. (2007) Effects of Exposure to Artificial Lighting on Orientation of Hatchling 
+Sea Turtles on the Beach and in the Ocean. Endangered Species Research, 3: 23-30. 
+MILLER, J.D. (1996) Reproduction in Sea Turtles. In: The Biology of Sea Turtles (eds P.L. Lutz & J.A. 
+Musick), Vol. 1, pp. 51-81. CRC Press, Boca Raton. 
+MROSOVSKY, N. & S.J. SHETTLEWORTH (1968) Wavelength preferences and brightness cues in the water 
+finding behaviour of sea turtles. Behaviour, 32: 211-257. 
+MUSICK, J.A. & LIMPUS, C.J. (1997) Habitat utilization and migration in juvenile sea turtles. The Biology 
+of Sea Turtles, 1: 137 – 163. 
+PENDOLEY, K. & R.L. KAMROWSKI (2015) Influence of horizon elevation on the sea-finding behaviour of 
+hatchling flatback turtles exposed to artificial light glow. Marine Ecology Progress Series, 529: 
+279-288. 
+PENDOLEY, K. (2005) Sea Turtles and Industrial Activity on the North West Shelf, Western Australia. PhD 
+dissertation, Murdoch University, Perth, Australia.  
+PENDOLEY, K., WHITTOCK P.A., VITENBERGS A. & BELL, C. (2016) Twenty years of turtle tracks: marine 
+turtle nesting activity at remote locations in the Pilbara, Western Australia. Australian Journal 
+of Zoology,  64: 217–226. 
+PILCHER N., ENDERBY S., STRINGELL T. & BATEMAN L. (2000) Nearshore turtle hatchling distribution and 
+predation. In: Sea turtles of the Indo-Pacific: research management and conservation. 
+Proceedings of the Second ASEAN Symposium and Workshop on Sea Turtle Biology and 
+Conservation, N. Pilcher and G. Ismail, Editors. ASEAN Academic Press: London. 
+PRINCE, R.I.T. (1997) Marine Turtle Conservation: The Links Between Populations in Western Australia 
+and the Northern Australian Region. People and Turtles. In: Marine Turtle Conservation and 
+Management in Northern Australia (eds. R. Kennett, A. Webb, G. Duff, M. Guinea & G. Hill). 
+Centre for Indigenous Natural and Cultural Resource Management, Centre for Tropical Wetland 
+Studies, Northern Territory University, Darwin. 
+PRINCE, R.I.T. (2001) Aerial survey of the distribution and abundance of dugongs and associated 
+macrovertebrate fauna – Pilbara coastal and offshore region, WA. Environment Australia, 
+Marine Species Protection Program and Department of Conservation and Land Management 
+WA, May 2001. 
+--- Page 1045 ---
+ 
+30 | P a g e  
+RPS (2019) Woodside Scarborough Project – Quantitative Spill Risk Assessment. Rev 1, 17 April 2019. 
+SALMON, M., & WITHERINGTON, B. (1995) Artificial lighting and seafinding by loggerhead hatchlings: 
+Evidence for lunar modulation. Copeia, 1995: 931 – 938.  
+SALMON, M., (2003) Artificial night lighting and sea turtles. Biologist, 50: 163-168. 
+SALMON, M., WYNEKEN, J., FRITZ, E. & LUCAS, M. (1992) Sea finding by hatchling sea turtles: role of 
+brightness, silhouette and beach slope orientation cues. Behaviour, 122: 56-77. 
+SHIGENAKA, G. (2003) Oil and sea turtle. Biology, planning and response NOAA. 
+STAPPUT, K. & WILTSCHKO, W. (2005). The sea-finding 30ehaviour of hatchling olive ridley sea turtles, 
+Lepidochelys olivacea, at the beach of San Miguel (Costa Rica). Naturwissenschaften, 92(5): 250-
+253. 
+THUMS, M., WAAYERS, D., HUANG, Z., PATTIARATCHI, C., BERNUS, J. & MEEKAN, M. (2017) 
+Environmental predictors of foraging and transit behaviour in flatback turtles Natator depressus. 
+Endangered Species Research, 32: 333 – 349.  
+THUMS, M., WHITING, S.D, REISSER, J.W., PENDOLEY, K.L., PATTIARATCHI C.B., HARCOURT, R.G., 
+MCMAHON, C.R. & MEEKAN, M.G. (2013) Tracking sea turtle hatchlings—A pilot study using 
+acoustic telemetry. Journal of Experimental Marine Biology and Ecology, 440: 156-163. 
+THUMS, M., WHITING, S.D, REISSER, J.W., PENDOLEY, K.L., PATTIARATCHI C.B., PROIETTI, M., HETZEL, Y., 
+FISHER, R. & MEEKAN, M.G. (2016) Artificial light on water attracts turtle hatchlings during their 
+near shore transit. Royal Society Open Science 3, doi: 10.1098/rsos.160142. 
+TRUSCOTT, Z., BOOTH, D.T. & LIMPUS C.J. (2017) The effect of on-shore light pollution on seaturtle 
+hatchlings commencing their off-shore swim. Wildlife Research, 3(5): 127-134. 
+WHITING, A.U. (2018) Analyses of turtle track count data from Rosemary Island, Dampier Archipelago: 
+1990 to 2017. Unpublished report to the Parks and Wildlife Service, Department of Biodiversity, 
+Conservation and Attractions, Pilbara Region. 
+WHITTOCK P.A, PENDOLEY K.L. & HAMANN, M. (2014) Internesting distribution of flatback turtles 
+(Natator depressus) and industrial development in Western Australia. Endangered Species 
+Research, 26: 25-38. 
+WHITTOCK, P.A., PENDOLEY, K.L. & HAMANN, M. (2016a) Using habitat suitability models in an industrial 
+setting: the case for internesting flatback turtles. Ecosphere, 7(11): e01551. 10.1002/ecs2.1551. 
+WHITTOCK P.A, PENDOLEY K.L &, HAMANN, M. (2016b) Flexible foraging: post-nesting flatback turtles 
+on the Australian continental shelf. Journal of Experimental Marine Biology and Ecology, 477: 
+112–119. 
+WILSON, P., THUMS, M., PATTIARATCHI, C., MEEKAN, M., PENDOLEY, K., FISHER, R. & WHITING, S. (2018) 
+Artificial light disrupts the nearshore dispersal of neonate flatback turtles Natator depressus. 
+Marine Ecology Progress Series, 600: 179-192. Doi: https://doi.org/10.3354/meps12649 
+--- Page 1046 ---
+ 
+31 | P a g e  
+WILSON, P., THUMS, M., PATTIARATCHI, C., WHITING, S., PENDOLEY, K., FERREIRA, L. C. & MEEKAN, M. 
+(2019) High predation of marine turtle hatchlings near a coastal jetty. Biological Conservation, 
+236: 571-579.  
+WILSON, .P THUMS, M., PATTIARATCHIA, C., WHITING, S., MEEKAN, M., PENDOLEY, K. (submitted) 
+Nearshore wave characteristics as cues for swimming orientation in flatback turtle hatchlings. 
+WITHERINGTON, B. & R.E. MARTIN (2003) Understanding, Assessing, and Resolving Light-Pollution 
+Problems on Sea Turtle Nesting Beaches. Florida Fish and Wildlife Conservation Commission 
+FMRI Technical Report TR-2: Jensen Beach, Florida. P. 84 
+WITHERINGTON, B.E. (1992). Behavioral responses of nesting sea turtles to artificial lighting. 
+Herpetologica, 48: 31–39. 
+WITHERINGTON, B.E. & K.A. BJORNDAL (1991) Influences of artificial lighting on the seaward orientation 
+of hatchling loggerhead turtles Caretta caretta. Biological Conservation 55(2): 139-149. 
+WOODSIDE (2009). Pluto LNG Project Spoil Ground 5A Survey Report. 
+--- Page 1047 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by 
+any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+Appendix L  
+Scarborough Light Modelling 
+ 
+--- Page 1048 ---
+SCARBOROUGH LIGHT MODELLING 
+Prepared by 
+Pendoley Environmental Pty Ltd 
+For 
+21 February 2020 
+--- Page 1050 ---
+SCARBOROUGH LIGHT MODELLING 
+ii | P a g e  
+TABLE OF CONTENTS 
+ACCRONYMS .......................................................................................................................................... iii 
+1 
+INTRODUCTION ............................................................................................................................... 1 
+2 
+METHODOLOGY .............................................................................................................................. 2 
+2.1 
+Model Inputs ........................................................................................................................... 2 
+2.2 
+Scenarios ................................................................................................................................. 3 
+2.3 
+Interpretation and Limitations ................................................................................................ 4 
+3 
+RESULTS........................................................................................................................................... 6 
+3.1 
+Pipelay vessel .......................................................................................................................... 6 
+3.2 
+TSHD ....................................................................................................................................... 7 
+4 
+CONCLUSION ................................................................................................................................. 11 
+4.1 
+Model Results ....................................................................................................................... 11 
+4.2 
+Impact Assessment ............................................................................................................... 11 
+5 
+REFERENCES .................................................................................................................................. 17 
+ 
+LIST OF TABLES 
+impact assessment ................................................................................................................................ 13 
+LIST OF FIGURES 
+to Rosemary Island) and b) point 2 (closest point to Legendre Island). Radiance (full moons) of 10 
+equals the radiance of ten full moons and 0.01 equals 100th the radiance of one full moon .............. 7 
+Rosemary Island) and b) point 3 (closest point to Legendre Island).. Radiance (full moons) of 10 equals 
+the radiance of ten full moons and 0.01 equals 100th the radiance of one full moon. ......................... 9 
+one full moon. Radiance (full moons) of 10 equals the radiance of ten full moons and 0.01 equals 100th 
+the radiance of one full moon. ............................................................................................................. 10 
+LIST OF ANNEXES 
+Annex 1: Vessel light inventory details: Casterone pipelay vessel ....................................................... 18 
+Annex 2: Vessel light inventory details: Gateway TSHD ...................................................................... 19 
+ 
+--- Page 1051 ---
+SCARBOROUGH LIGHT MODELLING 
+iii | P a g e  
+ACCRONYMS 
+ALAN
+Artificial Light At Night
+km
+Kilometer
+m
+Meters 
+NWS
+North West Shelf
+SME
+Subject Matter Expert
+sr
+steradian
+TSHD
+Trailing suction hopper dredger
+W
+Watts
+ 
+--- Page 1052 ---
+SCARBOROUGH LIGHT MODELLING 
+1 | P a g e  
+1 
+INTRODUCTION 
+Woodside Energy Limited (Woodside), is proposing to develop the Scarborough gas resource, 
+located on the North West Shelf (NWS), through new offshore facilities. These facilities are 
+proposed to be connected to the mainland through an approximately 430 km trunkline to an 
+onshore facility.  
+Installation of the trunkline will involve pre-lay dredging and pipelay, followed by post-lay backfill 
+within a Trunkline Project Area. Backfill material will be dredged from a separate area, the Borrow 
+Grounds Project Area. Specialised vessels will be utilized for specific activities. As described in the 
+National Light Pollution Guidelines for Wildlife Including Marine Turtles, Seabirds and Migratory 
+Shorebirds (Commonwealth of Australia, 2020), light emissions from project vessels have the 
+potential to impact marine turtles at nesting beaches and in open ocean. 
+A conservative desktop assessment of potential impacts of ALAN on marine turtles was undertaken in 
+absence of light modelling by assuming that potential impacts were credible within 20 km of the light 
+sources (Pendoley Environmental, 2020). While this impact assessment is considered conservative, 
+due to the uncertainties associated with predicting light emissions of the vessels without relevant 
+information, Advisian engaged Pendoley Environmental on behalf of Woodside to undertake light 
+modelling to aid assessment of light emissions from the proposed pipelay vessel and trailing suction 
+hopper dredger (TSHD) vessel.  
+ 
+ 
+--- Page 1053 ---
+SCARBOROUGH LIGHT MODELLING 
+2 | P a g e  
+2 
+METHODOLOGY 
+Light modelling was undertaken for the proposed pipelay and TSHD vessels to predict the extent 
+of biologically relevant light spill. Specifics of the respective vessel’s lighting design and luminaire 
+specifications were applied to the ILLUMINA Artificial Light At Night (ALAN) model (Aube et al. 
+2005). The ILLUMINA model is a three-dimensional model that accounts for both line of sight and 
+atmospheric scattering, allowing the attenuation of light over distance and extent of light glow 
+to be modelled.  The reader is directed to Aube et al. (2005) for details of equations and model 
+parameterisation. 
+Unlike a simple line of sight model based on the inverse square law formula, this is a more 
+sophisticated model which allows individual light sources (i.e. individual luminaires) to be placed 
+within the area of interest (as opposed to assuming a single large light point source for the entire 
+vessel). The model input parameters also include project specific details about light type, spectral 
+distribution, height and orientation of individual luminaires, including any shielding, which 
+substantially increases the model precision and accuracy.  
+2.1 
+Model Inputs 
+Information regarding the light inventory was extracted from lighting layout drawings and light 
+manufacturer data sheets provided to Pendoley Environmental by Woodside for both the 
+Casterone pipelay vessel and Gateway TSHD, and included:  
+ 
+number of each type of light 
+ 
+spectral output of light type 
+ 
+angular distribution of light (shielding) 
+ 
+lumen output of each type of light 
+ 
+height of each light 
+Details of individual lights are summarised in (Annex 1). 
+Because the atmospheric conditions over the NWS are typically clear, the model simulations 
+presented here assumed no contribution of light from cloud reflectance. 
+Surface reflectance and elevation values are incorporated into the model from aerial imagery 
+supplied by NASA (National Aeronautics and Space Administration) Earthdata and the NOAA 
+(National Oceanic and Atmospheric Administration) (NASA, 2020; NOAA, 2020) as per the 
+methodology outlined in Aube et al. (2005).  
+Model outputs are provided in radiance (W/m2/sr, where W = watts, m2 =meters squared and sr 
+= steradian). 
+ 
+--- Page 1054 ---

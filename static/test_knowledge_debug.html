@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Base Debug</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .debug-section { margin: 20px 0; padding: 15px; border: 1px solid #ccc; }
+        .success { color: green; }
+        .error { color: red; }
+        .info { color: blue; }
+        button { margin: 5px; padding: 10px; }
+        #results { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Knowledge Base Debug Page</h1>
+    
+    <div class="debug-section">
+        <h3>1. 测试API连接</h3>
+        <button onclick="testAPI()">测试API连接</button>
+        <div id="api-results"></div>
+    </div>
+    
+    <div class="debug-section">
+        <h3>2. 测试文档列表</h3>
+        <button onclick="testListDocuments()">获取文档列表</button>
+        <div id="documents-results"></div>
+    </div>
+    
+    <div class="debug-section">
+        <h3>3. 测试文档选择</h3>
+        <button onclick="testSelectDocument()">选择gasproject</button>
+        <div id="select-results"></div>
+    </div>
+    
+    <div class="debug-section">
+        <h3>4. 测试知识图谱</h3>
+        <button onclick="testGraph()">测试知识图谱</button>
+        <div id="graph-results"></div>
+    </div>
+    
+    <div class="debug-section">
+        <h3>5. 测试聊天功能</h3>
+        <button onclick="testChat()">测试聊天</button>
+        <div id="chat-results"></div>
+    </div>
+    
+    <div id="results"></div>
+
+    <script>
+        const BASE_URL = 'http://127.0.0.1:8081';
+        let sessionCookie = null;
+        
+        function log(message, type = 'info') {
+            const results = document.getElementById('results');
+            const div = document.createElement('div');
+            div.className = type;
+            div.textContent = `[${new Date().toLocaleTimeString()}] ${message}`;
+            results.appendChild(div);
+        }
+        
+        async function login() {
+            try {
+                const response = await fetch(`${BASE_URL}/login`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        username: 'admin',
+                        password: 'password'
+                    })
+                });
+                
+                if (response.ok) {
+                    // 获取cookies
+                    const cookies = response.headers.get('set-cookie');
+                    if (cookies) {
+                        sessionCookie = cookies.split(';')[0];
+                    }
+                    log('登录成功', 'success');
+                    return true;
+                } else {
+                    log('登录失败', 'error');
+                    return false;
+                }
+            } catch (error) {
+                log(`登录错误: ${error.message}`, 'error');
+                return false;
+            }
+        }
+        
+        async function testAPI() {
+            log('开始测试API连接...', 'info');
+            const results = document.getElementById('api-results');
+            results.innerHTML = '';
+            
+            try {
+                const response = await fetch(`${BASE_URL}/health`);
+                if (response.ok) {
+                    results.innerHTML = '<div class="success">✅ API连接正常</div>';
+                    log('API连接正常', 'success');
+                } else {
+                    results.innerHTML = '<div class="error">❌ API连接失败</div>';
+                    log('API连接失败', 'error');
+                }
+            } catch (error) {
+                results.innerHTML = `<div class="error">❌ API连接错误: ${error.message}</div>`;
+                log(`API连接错误: ${error.message}`, 'error');
+            }
+        }
+        
+        async function testListDocuments() {
+            log('开始测试文档列表...', 'info');
+            const results = document.getElementById('documents-results');
+            results.innerHTML = '';
+            
+            // 先登录
+            if (!await login()) {
+                results.innerHTML = '<div class="error">❌ 登录失败</div>';
+                return;
+            }
+            
+            try {
+                const response = await fetch(`${BASE_URL}/list_documents`, {
+                    credentials: 'include'
+                });
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    const documents = data.documents || [];
+                    results.innerHTML = `
+                        <div class="success">✅ 获取到 ${documents.length} 个文档</div>
+                        <ul>
+                            ${documents.map(doc => `<li>${doc.id}: ${doc.name}</li>`).join('')}
+                        </ul>
+                    `;
+                    log(`获取到 ${documents.length} 个文档`, 'success');
+                } else {
+                    results.innerHTML = '<div class="error">❌ 获取文档列表失败</div>';
+                    log('获取文档列表失败', 'error');
+                }
+            } catch (error) {
+                results.innerHTML = `<div class="error">❌ 获取文档列表错误: ${error.message}</div>`;
+                log(`获取文档列表错误: ${error.message}`, 'error');
+            }
+        }
+        
+        async function testSelectDocument() {
+            log('开始测试文档选择...', 'info');
+            const results = document.getElementById('select-results');
+            results.innerHTML = '';
+            
+            // 先登录
+            if (!await login()) {
+                results.innerHTML = '<div class="error">❌ 登录失败</div>';
+                return;
+            }
+            
+            try {
+                const response = await fetch(`${BASE_URL}/select_document`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    credentials: 'include',
+                    body: JSON.stringify({ doc_id: 'gasproject' })
+                });
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    if (data.success) {
+                        results.innerHTML = '<div class="success">✅ 文档选择成功</div>';
+                        log('文档选择成功', 'success');
+                    } else {
+                        results.innerHTML = `<div class="error">❌ 文档选择失败: ${data.message}</div>`;
+                        log(`文档选择失败: ${data.message}`, 'error');
+                    }
+                } else {
+                    results.innerHTML = '<div class="error">❌ 文档选择请求失败</div>';
+                    log('文档选择请求失败', 'error');
+                }
+            } catch (error) {
+                results.innerHTML = `<div class="error">❌ 文档选择错误: ${error.message}</div>`;
+                log(`文档选择错误: ${error.message}`, 'error');
+            }
+        }
+        
+        async function testGraph() {
+            log('开始测试知识图谱...', 'info');
+            const results = document.getElementById('graph-results');
+            results.innerHTML = '';
+            
+            try {
+                const response = await fetch(`${BASE_URL}/static/graph_visualization.html`);
+                if (response.ok) {
+                    results.innerHTML = '<div class="success">✅ 知识图谱文件可访问</div>';
+                    log('知识图谱文件可访问', 'success');
+                } else {
+                    results.innerHTML = '<div class="error">❌ 知识图谱文件不可访问</div>';
+                    log('知识图谱文件不可访问', 'error');
+                }
+            } catch (error) {
+                results.innerHTML = `<div class="error">❌ 知识图谱错误: ${error.message}</div>`;
+                log(`知识图谱错误: ${error.message}`, 'error');
+            }
+        }
+        
+        async function testChat() {
+            log('开始测试聊天功能...', 'info');
+            const results = document.getElementById('chat-results');
+            results.innerHTML = '';
+            
+            // 先登录
+            if (!await login()) {
+                results.innerHTML = '<div class="error">❌ 登录失败</div>';
+                return;
+            }
+            
+            try {
+                const response = await fetch(`${BASE_URL}/chat`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    credentials: 'include',
+                    body: JSON.stringify({
+                        message: 'Hello, this is a test',
+                        language: 'english'
+                    })
+                });
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    if (data.success) {
+                        results.innerHTML = `
+                            <div class="success">✅ 聊天功能正常</div>
+                            <div>响应长度: ${data.response.length} 字符</div>
+                            <div>使用模式: ${data.mode_used}</div>
+                        `;
+                        log('聊天功能正常', 'success');
+                    } else {
+                        results.innerHTML = `<div class="error">❌ 聊天失败: ${data.error}</div>`;
+                        log(`聊天失败: ${data.error}`, 'error');
+                    }
+                } else {
+                    results.innerHTML = '<div class="error">❌ 聊天请求失败</div>';
+                    log('聊天请求失败', 'error');
+                }
+            } catch (error) {
+                results.innerHTML = `<div class="error">❌ 聊天错误: ${error.message}</div>`;
+                log(`聊天错误: ${error.message}`, 'error');
+            }
+        }
+        
+        // 页面加载时自动测试API连接
+        window.onload = function() {
+            log('页面加载完成，开始调试...', 'info');
+            testAPI();
+        };
+    </script>
+</body>
+</html> 

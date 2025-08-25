@@ -1,0 +1,4367 @@
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 96 
+ 
+release of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 853 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 97 
+ 
+release of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 854 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 98 
+ 
+release of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 855 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 99 
+ 
+of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 856 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 100 
+ 
+of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 857 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 101 
+ 
+of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 858 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 102 
+ 
+surface release of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 859 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 103 
+ 
+surface release of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 860 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 104 
+ 
+surface release of marine diesel after a vessel collision at the FPU location. 
+--- Page 861 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 105 
+3.4.2.2 Entrained Oil 
+Expected annualised entrained oil outcomes at sensitive receptors resulting from an 
+instantaneous surface release of marine diesel after a vessel collision at the FPU location. 
+Receptor 
+Probability (%) of 
+entrained oil 
+concentration ≥500 ppb 
+Minimum time to 
+receptor (hours) for 
+entrained oil at 
+≥500 ppb 
+Maximum entrained oil 
+concentration (ppb) 
+averaged over all 
+replicate simulations 
+Maximum entrained oil 
+concentration (ppb), at 
+any depth, in the worst 
+replicate simulation 
+Ningaloo Coast North 
+WHA 
+<1 
+NC 
+<1 
+52 
+Ningaloo RUZ 
+<1 
+NC 
+<1 
+52 
+Abrolhos Islands MP 
+<1 
+NC 
+2 
+167 
+Carnarvon Canyon MP 
+<1 
+NC 
+3 
+196 
+Gascoyne MP 
+8 
+62 
+185 
+7,236 
+NC: No contact to receptor predicted for specified threshold. 
+* Probabilities and maximum concentrations calculated at depth of submerged feature. 
+ 
+--- Page 862 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 106 
+ 
+diesel after a vessel collision at the FPU location. 
+ 
+--- Page 863 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 107 
+ 
+release of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 864 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 108 
+ 
+release of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 865 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 109 
+ 
+surface release of marine diesel after a vessel collision at the FPU location. 
+--- Page 866 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 110 
+ 
+for an instantaneous surface release of marine diesel after a vessel collision at the FPU 
+location. Transect locations are shown in Figure 3.1. 
+ 
+ 
+--- Page 867 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 111 
+3.4.2.3 Dissolved Aromatic Hydrocarbons 
+Expected annualised dissolved aromatic hydrocarbon outcomes at sensitive receptors 
+resulting from an instantaneous surface release of marine diesel after a vessel collision 
+at the FPU location. 
+Receptor 
+Probability (%) of dissolved 
+aromatic hydrocarbon 
+concentration ≥500 ppb 
+Maximum dissolved aromatic 
+hydrocarbon concentration 
+(ppb) averaged over all 
+replicate simulations 
+Maximum dissolved aromatic 
+hydrocarbon concentration 
+(ppb), at any depth, in the 
+worst replicate simulation 
+Ningaloo Coast North WHA 
+<1 
+<1 
+2 
+Ningaloo RUZ 
+<1 
+<1 
+3 
+Abrolhos Islands MP 
+<1 
+<1 
+<1 
+Carnarvon Canyon MP 
+<1 
+<1 
+6 
+Gascoyne MP 
+<1 
+6 
+462 
+NC: No contact to receptor predicted for specified threshold. 
+* Probabilities and maximum concentrations calculated at depth of submerged feature. 
+ 
+--- Page 868 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 112 
+ 
+surface release of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 869 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 113 
+ 
+instantaneous surface release of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 870 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 114 
+ 
+instantaneous surface release of marine diesel after a vessel collision at the FPU location. 
+ 
+--- Page 871 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 115 
+ 
+an instantaneous surface release of marine diesel after a vessel collision at the FPU location. 
+--- Page 872 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 116 
+ 
+hydrocarbon concentrations for an instantaneous surface release of marine diesel after a 
+vessel collision at the FPU location. Transect locations are shown in Figure 3.1. 
+--- Page 873 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 117 
+4 
+DETERMINISTIC ASSESSMENT RESULTS 
+4.1 
+Overview 
+For each scenario, deterministic model runs of interest were selected from the stochastic set of replicate 
+simulations according to the following criteria: 
+• 
+Maximum distance in a south-westerly direction from the release site reached by entrained oil (at a 
+threshold of 500 ppb); 
+• 
+Maximum total area covered by entrained oil (at a threshold of 500 ppb) over the course of a simulation. 
+A time series compilation of figures from each deterministic replicate simulation (i.e. a single spill event) for 
+each scenario is presented in the following sections. Each of the figure compilations includes areal exposure 
+at discrete time intervals during the simulation. 
+ 
+--- Page 874 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 118 
+4.2 
+Scenario 1: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel 
+Collision outside Mermaid Sound 
+4.2.1 Simulation with Maximal South-Westerly Extent of Entrained Oil at the 500 ppb Threshold 
+ 
+Time-varying areal extent of potential exposure at defined floating oil, entrained oil, dissolved aromatic hydrocarbon and shoreline oil 
+threshold concentrations, resulting from an instantaneous surface release of marine diesel after a vessel collision outside Mermaid Sound, 
+for the replicate simulation where entrained oil at the 500 ppb threshold is forecast to reach the greatest distance in a south-westerly direction 
+from the release site. 
+ 
+--- Page 875 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 119 
+4.2.2 Simulation with Maximal Overall Swept Area of Entrained Oil at the 500 ppb Threshold 
+ 
+Time-varying areal extent of potential exposure at defined floating oil, entrained oil, dissolved aromatic hydrocarbon and shoreline oil 
+threshold concentrations, resulting from an instantaneous surface release of marine diesel after a vessel collision outside Mermaid Sound, 
+for the replicate simulation where entrained oil at the 500 ppb threshold is forecast to cover the greatest total area over the course of a 
+simulation. 
+ 
+ 
+--- Page 876 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 120 
+4.3 
+Scenario 2: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel 
+Collision within Montebello Marine Park 
+4.3.1 Simulation with Maximal South-Westerly Extent of Entrained Oil at the 500 ppb Threshold 
+ 
+Time-varying areal extent of potential exposure at defined floating oil, entrained oil, dissolved aromatic hydrocarbon and shoreline oil 
+threshold concentrations, resulting from an instantaneous surface release of marine diesel after a vessel collision within Montebello Marine 
+Park, for the replicate simulation where entrained oil at the 500 ppb threshold is forecast to reach the greatest distance in a south-westerly 
+direction from the release site. 
+ 
+--- Page 877 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 121 
+4.3.2 Simulation with Maximal Overall Swept Area of Entrained Oil at the 500 ppb Threshold 
+ 
+Time-varying areal extent of potential exposure at defined floating oil, entrained oil, dissolved aromatic hydrocarbon and shoreline oil 
+threshold concentrations, resulting from an instantaneous surface release of marine diesel after a vessel collision within Montebello Marine 
+Park, for the replicate simulation where entrained oil at the 500 ppb threshold is forecast to cover the greatest total area over the course of a 
+simulation. 
+ 
+ 
+--- Page 878 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 122 
+4.4 
+Scenario 3: Short-Term (Instantaneous) Surface Release of Marine Diesel after a Vessel 
+Collision at the FPU Location 
+4.4.1 Simulation with Maximal South-Westerly Extent of Entrained Oil at the 500 ppb Threshold 
+ 
+Time-varying areal extent of potential exposure at defined floating oil, entrained oil, dissolved aromatic hydrocarbon and shoreline oil 
+threshold concentrations, resulting from an instantaneous surface release of marine diesel after a vessel collision at the FPU location, for the 
+replicate simulation where entrained oil at the 500 ppb threshold is forecast to reach the greatest distance in a south-westerly direction from 
+the release site. 
+ 
+--- Page 879 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 123 
+4.4.2 Simulation with Maximal Overall Swept Area of Entrained Oil at the 500 ppb Threshold 
+ 
+Time-varying areal extent of potential exposure at defined floating oil, entrained oil, dissolved aromatic hydrocarbon and shoreline oil 
+threshold concentrations, resulting from an instantaneous surface release of marine diesel after a vessel collision at the FPU location, for the 
+replicate simulation where entrained oil at the 500 ppb threshold is forecast to cover the greatest total area over the course of a simulation. 
+ 
+--- Page 880 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 124 
+5 
+CONCLUSIONS 
+The main findings of this study are as follows: 
+Metocean Influences 
+• 
+Tidal flows will have a significant influence on the trajectory of any oil spilled at the modelled release sites, 
+irrespective of the seasonal conditions. 
+• 
+Large-scale drift currents will have a significant influence on the trajectory of any oil spilled at the modelled 
+release sites, irrespective of the seasonal conditions. The prevailing drift currents will determine the 
+trajectory of oil that is entrained beneath the water surface. 
+• 
+Interactions with the prevailing wind will provide additional variation in the trajectory of spilled oil. 
+• 
+Due to the location of the hypothetical spill site and the dominance of tidal flows, the coastal areas 
+predicted to be most likely to be impacted by spilled oil are those bordering Mermaid Sound and its 
+numerous passages. 
+Oil Characteristics and Weathering Behaviour 
+• 
+Marine diesel is a mixture of volatile and persistent hydrocarbons with low percentages of highly volatile 
+and residual components. If exposed to the atmosphere, around 41% of the mass would be expected to 
+evaporate in around 24 hours, another 54% within a few days, and the remaining 5% would be expected 
+to persist in the marine environment until decayed. The influence of entrainment will regulate the degree 
+of mass retention in the environment. 
+• 
+During the surface release, floating oil will be susceptible to entrainment into the wave-mixed layer under 
+typical wind conditions. Evaporation rates will be significant, given the moderate proportion of volatile 
+compounds in the oil (41%). The low-volatility fraction of the oil (54%) will take longer durations of the 
+order of days to evaporate, and the residual fraction of 5% is expected to persist in the environment until 
+degradation processes occur. Considering the spill volume, there is a low potential for dissolution of 
+soluble aromatic compounds. 
+Summary of Stochastic Assessment Results 
+Scenario 1: Short-Term (Instantaneous) Surface Release of Marine 
+Diesel after a Vessel Collision outside Mermaid Sound 
+• 
+Floating oil at concentrations equal to or greater than the 10 g/m2, 50 g/m2 and 100 g/m2 thresholds could 
+potentially be found up to 29 km, 21 km and 18 km from the spill site, respectively. 
+• 
+The Dampier Archipelago shoreline receptor is predicted to be contacted by floating oil concentrations at 
+the 10 g/m2 threshold with a probability of 2% and a minimum time to contact of 27 hours. 
+• 
+Potential for accumulation of oil on shorelines is predicted to be low, with a maximum accumulated volume 
+and concentration of 3 m3 and 156 g/m2, respectively, forecast at the Dampier Archipelago. 
+• 
+Entrained oil at concentrations equal to or greater than the 500 ppb threshold is predicted to be found up 
+to around 163 km from the spill site. 
+• 
+The Dampier MP and Dampier Archipelago receptors are predicted to receive entrained oil concentrations 
+at the 500 ppb threshold with probabilities of 44% and 23%, respectively. 
+--- Page 881 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 125 
+• 
+The maximum entrained oil concentration forecast for any receptor is predicted as 10.9 ppm within the 
+Dampier Archipelago. 
+• 
+Dissolved aromatic hydrocarbons at concentrations equal to or greater than the 500 ppb threshold are 
+predicted to be found up to around 34 km from the spill site. 
+• 
+The Dampier MP is predicted to receive dissolved aromatic hydrocarbon concentrations at the 500 ppb 
+threshold with a probability of 2%. 
+• 
+The maximum dissolved aromatic hydrocarbon concentration forecast for any receptor is predicted as 
+635 ppb within the Dampier MP. 
+Scenario 2: Short-Term (Instantaneous) Surface Release of Marine 
+Diesel after a Vessel Collision within Montebello Marine Park 
+• 
+Floating oil at concentrations equal to or greater than the 10 g/m2, 50 g/m2 and 100 g/m2 thresholds could 
+potentially be found up to 39 km, 36 km and 33 km from the spill site, respectively. 
+• 
+Given that the spill location lies within the Montebello MP receptor area, floating oil at concentrations 
+equal to or greater than 100 g/m2 are forecast with a probability of 100% and a minimum time to contact 
+of less than 1 hour. 
+• 
+Potential for accumulation of oil on shorelines is predicted to be low, with a maximum accumulated volume 
+and concentration of <1 m3 and 1 g/m2, respectively, forecast at Barrow Island. 
+• 
+Entrained oil at concentrations equal to or greater than the 500 ppb threshold is predicted to be found up 
+to around 308 km from the spill site. 
+• 
+The Montebello MP and Muiron Islands MMA-WHA receptors are predicted to receive entrained oil 
+concentrations at the 500 ppb threshold with probabilities of 70% and 7%, respectively. 
+• 
+The maximum entrained oil concentration forecast for any receptor is predicted as 157.0 ppm within the 
+Montebello MP. 
+• 
+Dissolved aromatic hydrocarbons at concentrations equal to or greater than the 500 ppb threshold are 
+predicted to be found up to around 85 km from the spill site. 
+• 
+The Montebello MP is predicted to receive dissolved aromatic hydrocarbon concentrations at the 500 ppb 
+threshold with a probability of 2%. 
+• 
+The maximum dissolved aromatic hydrocarbon concentration forecast for any receptor is predicted as 
+2.0 ppm within the Montebello MP. 
+Scenario 3: Short-Term (Instantaneous) Surface Release of Marine 
+Diesel after a Vessel Collision at the FPU Location 
+• 
+Floating oil at concentrations equal to or greater than the 10 g/m2, 50 g/m2 and 100 g/m2 thresholds could 
+potentially be found up to 113 km, 60 km and 58 km from the spill site, respectively. 
+• 
+No shoreline receptors are predicted to be contacted by floating oil concentrations at any of the assessed 
+thresholds. 
+• 
+No accumulation of oil on shorelines is predicted. 
+• 
+Entrained oil at concentrations equal to or greater than the 500 ppb threshold is predicted to be found up 
+to around 476 km from the spill site. 
+--- Page 882 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 126 
+• 
+The Gascoyne MP receptor is predicted to receive entrained oil concentrations at the 500 ppb threshold 
+with a probability of 8%. 
+• 
+The maximum entrained oil concentration forecast for any receptor is predicted as 7.2 ppm within the 
+Gascoyne MP. 
+• 
+Dissolved aromatic hydrocarbons at concentrations equal to or greater than the 500 ppb threshold are 
+predicted to be found up to around 74 km from the spill site. 
+• 
+No receptors are predicted to receive dissolved aromatic hydrocarbon concentrations at the 500 ppb 
+threshold. 
+• 
+The maximum dissolved aromatic hydrocarbon concentration forecast for any receptor is predicted as 
+462 ppb within the Gascoyne MP. 
+ 
+--- Page 883 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 127 
+6 
+REFERENCES 
+Australia. 
+Andersen, OB 1995, ‘Global ocean tides from ERS 1 and TOPEX/POSEIDON altimetry’, Journal of 
+Geophysical Research: Oceans, vol. 100, no. C12, pp. 25249-25259. 
+Australian Maritime Safety Authority (AMSA) 2002, National marine oil spill contingency plan, Australian 
+Maritime Safety Authority, Canberra, ACT, Australia. 
+Australian Maritime Safety Authority (AMSA) 2015, National plan guidance on: Response, assessment and 
+termination of cleaning for oil contaminated foreshores, NP-GUI-025, Australian Maritime Safety 
+Authority, Canberra, ACT, Australia. 
+Davies, AM 1977a, ‘The numerical solutions of the three-dimensional hydrodynamic equations using a B-spline 
+representation of the vertical current profile’, in Bottom Turbulence: Proceedings of the 8th Liege 
+Colloquium on Ocean Hydrodynamics, ed. Nihoul, JCJ, Elsevier. 
+Davies, AM 1977b, ‘Three-dimensional model with depth-varying eddy viscosity’, in Bottom Turbulence: 
+Proceedings of the 8th Liege Colloquium on Ocean Hydrodynamics, ed. Nihoul, JCJ, Elsevier. 
+Flater, D 1998, XTide: harmonic tide clock and tide predictor (www.flaterco.com/xtide/). 
+French, D, Reed, M, Jayko, K, Feng, S, Rines, H, Pavignano, S, Isaji, T, Puckett, S, Keller, A, French III, FW, 
+Gifford, D, McCue, J, Brown, G, MacDonald, E, Quirk, J, Natzke, S, Bishop, R, Welsh, M, Phillips, 
+M & Ingram, BS 1996 ‘Final Report, The CERCLA Type A Natural Resource Damage Assessment 
+Model for Coastal and Marine Environments (NRDAM/CME)’, Technical Documentation, Vol. I – V, 
+Submitted to the Office of Environmental Policy and Compliance, U.S. Department of the Interior, 
+Washington, DC, USA. 
+French, DP & Rines, HM 1997, ‘Validation and use of spill impact modelling for impact assessment’, in 
+Proceedings of the 1997 International Oil Spill Conference, Fort Lauderdale, FL, USA, pp. 829-834. 
+French, DP 1998, ‘Modelling the impacts of the North Cape oil spill’, in Proceedings of the 21st Arctic and 
+Marine Oilspill Program (AMOP) Technical Seminar, Edmonton, AB, Canada, pp. 387-430. 
+French, DP, Schuttenberg, H & Isaji, T 1999, ‘Probabilities of oil exceeding thresholds of concern: Examples 
+from an evaluation for Florida Power and Light’, in Proceedings of the 22nd Arctic and Marine Oilspill 
+Program (AMOP) Technical Seminar, Calgary, AB, Canada, pp. 243-270. 
+French, DP 2000, ‘Estimation of oil toxicity using an additive toxicity model’, in Proceedings of the 23rd Arctic 
+and Marine Oil Spill Program Technical Seminar, Vancouver, British Columbia, Canada, pp. 561-
+600. 
+French-McCay, DP 2003, ‘Development and application of damage assessment modelling: Example 
+assessment for the North Cape oil spill’, Marine Pollution Bulletin, vol. 47, no. 9-12, pp. 341-359. 
+French-McCay, DP 2004, ‘Oil spill impact modelling: development and validation’, Environmental Toxicology 
+and Chemistry, vol. 23, no. 10, pp. 2441-2456. 
+French McCay, D, Whittier, N, Sankaranarayanan, S, Jennings, J & Etkin, DS 2004, ‘Estimation of potential 
+impacts and natural resource damages of oil’, Journal of Hazardous Materials, vol. 107, no. 1-2, pp. 
+11-25. 
+--- Page 884 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 128 
+French-McCay, DP 2009, ‘State-of-the-art and research needs for oil spill impact assessment modelling’, in 
+Proceedings of the 32nd Arctic and Marine Oilspill Program (AMOP) Technical Seminar on 
+Environmental Contamination and Response, Vancouver, BC, Canada, pp. 601-654. 
+French-McCay, D, Reich, D, Rowe, J, Schroeder, M & Graham, E 2011, ‘Oil spill modeling input to the offshore 
+environmental cost model (OECM) for US-BOEMRE's spill risk and costs evaluations’, in 
+Proceedings of the 34th Arctic and Marine Oilspill Program (AMOP) Technical Seminar on 
+Environmental Contamination and Response, Banff, AB, Canada, pp. 146-168. 
+French-McCay, D, Reich, D, Michel, J, Etkin, DS, Symons, L, Helton, D & Wagner J 2012, ‘Oil spill 
+consequence analysis of potentially-polluting shipwrecks’, in Proceedings of the 35th Arctic and 
+Marine Oilspill Program (AMOP) Technical Seminar on Environmental Contamination and 
+Response, Environment Canada, Ottawa, ON, Canada. 
+Gordon, R 1982, Wind driven circulation in Narragansett Bay, PhD thesis, University of Rhode Island, Kingston, 
+RI, USA. 
+Isaji, T & Spaulding, ML 1984, ‘A model of the tidally induced residual circulation in the Gulf of Maine and 
+Georges Bank’, Journal of Physical Oceanography, vol. 14, no. 6, pp. 1119-1126. 
+Isaji, T & Spaulding, ML 1986, ‘A numerical model of the M2 and K1 tide in the northwestern Gulf of Alaska’, 
+Journal of Physical Oceanography, vol. 17, no. 5, pp. 698-704. 
+Isaji, T, Howlett, E, Dalton, C & Anderson, E 2001, ‘Stepwise-continuous-variable-rectangular grid 
+hydrodynamics model’, in Proceedings of the 24th Arctic and Marine Oilspill Program (AMOP) 
+Technical Seminar, Edmonton, AB, Canada, pp. 597-610. 
+King, B & McAllister, FA 1998, ‘Modelling the dispersion of produced water discharges’, APPEA Journal, pp. 
+681-691. 
+Koops, W, Jak, RG & van der Veen, DPC 2004, ‘Use of dispersants in oil spill response to minimize 
+environmental damage to birds and aquatic organisms’, in Proceedings of Interspill 2004, 
+Trondheim, Norway, paper no. 429. 
+Kostianoy, AG, Ginzburg, AI, Lebedev, SA, Frankignoulle, M & Delille, B 2003, ‘Fronts and mesoscale 
+variability in the southern Indian Ocean as inferred from the TOPEX/POSEIDON and ERS-2 
+Altimetry data’, Oceanology, vol. 43, no. 5, pp. 632-642. 
+Locarnini, RA, Mishonov, AV, Antonov, JI, Boyer, TP, Garcia, HE, Baranova, OK, Zweng, MM, Paver, CR, 
+Reagan, JR, Johnson, DR, Hamilton, M & Seidov, D 2013, World Ocean Atlas 2013, Volume 1: 
+Temperature. S. Levitus, Ed., A. Mishonov, Technical Ed., NOAA Atlas NESDIS 73, Silver Spring, 
+MD, USA, 40 pp. 
+Ludicone, D, Santoleri, R, Marullo, S & Gerosa, P 1998, ‘Sea level variability and surface eddy statistics in the 
+Mediterranean Sea from TOPEX/POSEIDON data’, Journal of Geophysical Research I, vol. 103, 
+no. C2, pp. 2995-3011. 
+Matsumoto, K, Takanezawa, T & Ooe, M 2000, ‘Ocean tide models developed by assimilating 
+TOPEX/POSEIDON altimeter data into hydrodynamical model: A global model and a regional model 
+around Japan’, Journal of Oceanography, vol. 56, no. 5, pp. 567-581. 
+National Oceanic and Atmospheric Administration (NOAA) 2013a, World Ocean Atlas 2013, National Oceanic 
+and Atmospheric Administration, Silver Spring, MD, USA (www.nodc.noaa.gov/OC5/WOA13/). 
+National Oceanic and Atmospheric Administration (NOAA) 2013b, Screening Level Risk Assessment 
+Package: Manzanillo, National Oceanic and Atmospheric Administration, Washington, DC, USA. 
+--- Page 885 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 129 
+National Research Council (NRC) 2005, Oil Spill Dispersants: Efficacy and Effects, National Research Council 
+of the National Academies, The National Academies Press, Washington, DC, USA. 
+Oke, PR, Brassington, GB, Griffin, DA & Schiller, A 2008, ‘The Bluelink ocean data assimilation system 
+(BODAS)’, Ocean Modeling, vol. 21, no. 1-2, pp. 46-70. 
+Oke, PR, Brassington, GB, Griffin, DA & Schiller, A 2009, ‘Data assimilation in the Australian Bluelink system’, 
+Mercator Ocean Quarterly Newsletter, no. 34, pp. 35-44. 
+Okubo, A 1971, ‘Oceanic diffusion diagrams’, Deep Sea Research and Oceanographic Abstracts, vol. 18, no. 
+8, pp. 789-802. 
+Owen, A 1980, ‘A three-dimensional model of the Bristol Channel’, Journal of Physical Oceanography, vol. 10, 
+no. 8, pp. 1290-1302. 
+Pace, CB, Clark, JR & Bragin, GE 1995, ‘Comparing crude oil toxicity under standard and environmentally 
+realistic exposures’, in Proceedings of the 1995 International Oil Spill Conference, Long Beach, CA, 
+USA, paper no. 327. 
+Qiu, B & Chen, S 2010, ‘Eddy-mean flow interaction in the decadally modulating Kuroshio Extension system’, 
+Deep-Sea Research II, vol. 57, no. 13, pp. 1098-1110. 
+Saha, S, Moorthi, S, Pan, HL, Wu, X, Wang, J, Nadiga, S 2010, ‘The NCEP climate forecast system reanalysis’, 
+Bulletin of the American Meteorological Society, vol. 91, pp. 1015-1057. 
+Schiller, A, Oke, PR, Brassington, GB, Entel, M, Fiedler, R, Griffin, DA & Mansbridge, JV 2008, ‘Eddy-resolving 
+ocean circulation in the Asian-Australian region inferred from an ocean reanalysis effort’, Progress 
+in Oceanography, vol. 76, no. 3, pp. 334-365. 
+Yaremchuk, M & Tangdong, Q 2004, ‘Seasonal variability of the large-scale currents near the coast of the 
+Philippines’, Journal of Physical Oceanography, vol. 34, no. 4, pp. 844-855. 
+Zigic, S, Zapata, M, Isaji, T, King, B & Lemckert, C 2003, ‘Modelling of Moreton Bay using an ocean/coastal 
+circulation model’, in Proceedings of the Coasts & Ports 2003 Australasian Conference, Auckland, 
+New Zealand, paper no. 170. 
+Zweng, MM, Reagan, JR, Antonov, JI, Locarnini, RA, Mishonov, AV, Boyer, TP, Garcia, HE, Baranova, OK, 
+Johnson, DR, Seidov, D & Biddle MM 2013, World Ocean Atlas 2013, Volume 2: Salinity. S. Levitus, 
+Ed., A. Mishonov, Technical Ed., NOAA Atlas NESDIS 74, Silver Spring, MD, USA, 39 pp. 
+--- Page 886 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by 
+any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+Appendix J  
+Scarborough Development Dredged Sediment Dispersion Modelling  
+ 
+ 
+--- Page 887 ---
+www.rpsgroup.com/mst 
+SCARBOROUGH DEVELOPMENT DREDGED SEDIMENT 
+DISPERSION MODELLING 
+Report 
+MAW0753J
+Scarborough Development 
+Dredged Sediment 
+Dispersion Modelling
+Rev 4
+07 June 2019
+--- Page 888 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page ii 
+Document status 
+Version 
+Purpose of document 
+Authored by 
+Reviewed by 
+Approved by 
+Review date 
+Rev A 
+Internal review 
+N. Page 
+R. Alexander 
+D. Wright 
+D. Wright 
+14/03/2019 
+Rev 0 
+Client review 
+N. Page 
+R. Alexander 
+D. Wright 
+D. Wright 
+21/03/2019 
+Rev 1 
+Client review 
+N. Page 
+R. Alexander 
+D. Wright 
+D. Wright 
+10/05/2019 
+Rev 2 
+Client review 
+R. Alexander 
+D. Wright 
+D. Wright 
+24/05/2019 
+Rev 3 
+Client review 
+R. Alexander 
+D. Wright 
+D. Wright 
+30/05/2019 
+Rev 4 
+Client review 
+R. Alexander 
+D. Wright 
+D. Wright 
+07/06/2019 
+ 
+Approval for issue 
+David Wright 
+ 
+7 June 2019 
+ 
+This report was prepared by RPS within the terms of RPS’ engagement with its client and in direct response to a scope of services. This 
+report is supplied for the sole and specific purpose for use by RPS’ client. The report does not account for any changes relating the 
+subject matter of the report, or any legislative or regulatory changes that have occurred since the report was produced and that may 
+affect the report. RPS does not accept any responsibility or liability for loss whatsoever to any third party caused by, related to or arising 
+out of any use or reliance on the report. 
+ 
+Prepared by: 
+Prepared for: 
+RPS 
+David Wright 
+Manager - Perth 
+Paul Nichols 
+Marine Sciences Manager (APAC) 
+Level 2, 27-31 Troode Street 
+West Perth WA 6005 
+Level 4, Signet House 
+600 Murray Street 
+West Perth WA 6005 
+ 
+ 
+ 
+ 
+ 
+--- Page 889 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page iii 
+Contents 
+1 
+INTRODUCTION .......................................................................................................................... 1 
+1.1 
+Background .................................................................................................................................. 1 
+1.2 
+Modelling Scope ........................................................................................................................... 3 
+1.3 
+Definitions of Relevant Terms and Abbreviations ........................................................................ 4 
+2 
+HYDRODYNAMIC AND WAVE MODELLING ............................................................................ 5 
+2.1 
+Overview ...................................................................................................................................... 5 
+2.2 
+Hydrodynamic Model (D-FLOW) .................................................................................................. 5 
+2.2.1 
+Model Description ......................................................................................................................... 5 
+2.2.2 
+Bathymetry and Domain Definition ............................................................................................... 6 
+2.2.3 
+Boundary and Initial Conditions ................................................................................................... 9 
+2.2.4 
+Model Validation ........................................................................................................................... 9 
+2.3 
+Wave Model (D-WAVE).............................................................................................................. 14 
+2.3.1 
+Model Description ....................................................................................................................... 14 
+2.3.2 
+Model Implementation ................................................................................................................ 14 
+3 
+SEDIMENT FATE MODELLING ................................................................................................ 15 
+3.1 
+General Approach ...................................................................................................................... 15 
+3.2 
+Model Description ....................................................................................................................... 15 
+3.3 
+Model Limitations ....................................................................................................................... 17 
+3.4 
+Model Domain and Bathymetry .................................................................................................. 18 
+3.5 
+Dredging Project Description and Model Operational Assumptions .......................................... 20 
+3.5.1 
+Overview .................................................................................................................................... 20 
+3.5.2 
+Methods and Equipment ............................................................................................................ 20 
+3.5.3 
+Quantities and Production Rates ............................................................................................... 25 
+3.5.4 
+Schedules ................................................................................................................................... 27 
+3.5.5 
+Scenario Summary ..................................................................................................................... 28 
+3.6 
+Geotechnical Information ........................................................................................................... 29 
+3.7 
+Model Sediment Sources ........................................................................................................... 32 
+3.7.1 
+Overview .................................................................................................................................... 32 
+3.7.2 
+Representation of BHD Dredging ............................................................................................... 32 
+3.7.3 
+Representation of Disposal of BHD-Dredged Material .............................................................. 35 
+3.7.4 
+Representation of TSHD Dredging ............................................................................................ 37 
+3.7.5 
+Representation of Disposal of TSHD-Dredged Material ............................................................ 41 
+3.7.6 
+Representation of BHD Barge Tug/TSHD Propeller Wash ........................................................ 43 
+3.7.7 
+Representation of TSHD Backfill ................................................................................................ 44 
+3.7.8 
+Representation of Side-Dump Vessel Backfill ........................................................................... 46 
+3.7.9 
+Summary of Source Rates and Volumes ................................................................................... 47 
+4 
+ENVIRONMENTAL THRESHOLD ANALYSIS ......................................................................... 49 
+4.1 
+Overview .................................................................................................................................... 49 
+4.2 
+Baseline Water Quality ............................................................................................................... 49 
+4.3 
+Zone of Influence (ZoI) ............................................................................................................... 51 
+4.4 
+Zone of Moderate Impact (ZoMI) ............................................................................................... 52 
+4.5 
+Zone of High Impact (ZoHI) ........................................................................................................ 53 
+5 
+RESULTS OF SEDIMENT FATE MODELLING ........................................................................ 55 
+5.1 
+Spatial Distributions of SSC ....................................................................................................... 55 
+5.1.1 
+Summary .................................................................................................................................... 55 
+5.1.2 
+Pipeline Dredging Activities ........................................................................................................ 56 
+5.1.3 
+Pipeline Backfill Activities ........................................................................................................... 56 
+--- Page 890 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page iv 
+5.1.4 
+Spatial Outcomes ....................................................................................................................... 58 
+5.2 
+Predictions of Management Zone Extents ................................................................................. 70 
+5.2.1 
+Summary .................................................................................................................................... 70 
+5.2.2 
+Spatial Outcomes ....................................................................................................................... 72 
+6 
+REFERENCES ......................................................................................................................... 112 
+ 
+ 
+--- Page 891 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page v 
+dredged from the borrow grounds. ............................................................................................................. 23 
+for dredging of each pipeline section. ......................................................................................................... 26 
+sand backfill material for each pipeline section from the borrow grounds. ................................................. 26 
+pipeline section. .......................................................................................................................................... 27 
+section. 
+27 
+section. 
+28 
+to be dredged, derived from available geotechnical information. ............................................................... 30 
+material of each pipeline section if it were dredged from borrow ground A, derived from available 
+geotechnical information. ............................................................................................................................ 31 
+material of each pipeline section if it were dredged from borrow ground B, derived from available 
+geotechnical information. ............................................................................................................................ 31 
+material of each pipeline section, assumed as typical values for well-graded limestone rubble. .............. 31 
+dredging operations along the pipeline route while the barge is not dewatering. ...................................... 33 
+dredging operations along the pipeline route while the barge is dewatering. ............................................ 34 
+during BHD dredging operations along the pipeline route while the barge is not dewatering. ................... 34 
+during BHD dredging operations along the pipeline route while the barge is dewatering. ......................... 34 
+hopper barge disposal operations at spoil ground AB. ............................................................................... 36 
+--- Page 892 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page vi 
+during split hopper barge disposal operations at spoil ground AB. ............................................................ 36 
+dredging operations along the pipeline route while the hopper is not overflowing. .................................... 38 
+dredging operations along the pipeline route while the hopper is overflowing. .......................................... 39 
+dredging operations at borrow grounds A and B while the hopper is not overflowing. .............................. 39 
+dredging operations at borrow grounds A and B while the hopper is overflowing. .................................... 39 
+during TSHD dredging operations along the pipeline route and at borrow grounds A and B while the 
+hopper is not overflowing. ........................................................................................................................... 40 
+during TSHD dredging operations along the pipeline route and at borrow grounds A and B while the 
+hopper is overflowing. ................................................................................................................................. 40 
+hopper disposal operations at spoil grounds AB, 2B and 5A. .................................................................... 42 
+during TSHD hopper disposal operations at spoil grounds AB, 2B and 5A. .............................................. 42 
+backfill operations using material dredged at borrow grounds A and B. .................................................... 45 
+during TSHD backfill operations using material dredged at borrow grounds A and B. .............................. 45 
+vessel backfill operations using material from an onshore quarry. ............................................................ 47 
+during side-dump vessel backfill operations using material from an onshore quarry. ............................... 47 
+during the LNG Foundation Project (2007-2010), categorised into summer and winter seasons for 
+each of the three ecological zones. ............................................................................................................ 51 
+ZoI outer boundary within each ecological zone. ....................................................................................... 52 
+ecological zone. .......................................................................................................................................... 53 
+ecological zone. .......................................................................................................................................... 54 
+ 
+ 
+--- Page 893 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page vii 
+North West Shelf of Australia, and locations of the existing spoil grounds (AB, 2B and 5A) and 
+sediment borrow grounds (A and B) that will be utilised during disposal and backfill activities. .................. 2 
+outermost grids. ............................................................................................................................................ 7 
+innermost grid. .............................................................................................................................................. 8 
+from the XTide database (x-axis) at 14 stations located within the model domain. ................................... 10 
+with those predicted by the XTide database (green line) over the validation period of October-
+November 2010 at two selected station locations. ..................................................................................... 11 
+column depth interval at the Woodside LNG Channel AWAC location during the 2010 validation 
+period. 
+13 
+hopper barge and the vertical distribution of material set up by entrainment and billowing (source: 
+ASA, 2004). ................................................................................................................................................ 37 
+spreader barge pipe (source: Swanson et al., 2004). ................................................................................ 46 
+of known habitat areas and types. Thresholds used to define the management zones will vary in 
+magnitude between the ecological zones................................................................................................... 50 
+July 2016 to 30th April 2017). ...................................................................................................................... 59 
+July 2016 to 30th April 2017). ...................................................................................................................... 60 
+July 2016 to 30th April 2017). ...................................................................................................................... 62 
+July 2016 to 30th April 2017). ...................................................................................................................... 63 
+January 2017 to 31st October 2017). .......................................................................................................... 65 
+January 2017 to 31st October 2017). .......................................................................................................... 66 
+January 2017 to 31st October 2017). .......................................................................................................... 68 
+--- Page 894 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page viii 
+January 2017 to 31st October 2017). .......................................................................................................... 69 
+thresholds in Table 4.2 to a 24-hour rolling average of total (dredge and background) SSC throughout 
+the entire scenario duration (1st July 2016 to 30th April 2017). ................................................................... 73 
+thresholds in Table 4.3 to 3-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+74 
+thresholds in Table 4.3 to 7-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+75 
+thresholds in Table 4.3 to 10-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+76 
+thresholds in Table 4.3 to 14-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+77 
+in Table 4.4 to 3-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). ................... 78 
+in Table 4.4 to 7-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). ................... 79 
+in Table 4.4 to 10-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). ................... 80 
+in Table 4.4 to 14-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). ................... 81 
+spatial thresholds in Table 4.2 to a 24-hour rolling average of total (dredge and background) SSC 
+throughout the entire scenario duration (1st July 2016 to 30th April 2017). ................................................. 83 
+thresholds in Table 4.3 to 3-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+84 
+thresholds in Table 4.3 to 7-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+--- Page 895 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page ix 
+(dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+85 
+thresholds in Table 4.3 to 10-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+86 
+thresholds in Table 4.3 to 14-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 
+2017). 
+87 
+in Table 4.4 to 3-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). ................... 88 
+in Table 4.4 to 7-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). ................... 89 
+in Table 4.4 to 10-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). ................... 90 
+in Table 4.4 to 14-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st July 2016 to 30th April 2017). ................... 91 
+spatial thresholds in Table 4.2 to a 24-hour rolling average of total (dredge and background) SSC 
+throughout the entire scenario duration (1st January 2017 to 31st October 2017). ..................................... 93 
+thresholds in Table 4.3 to 3-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). ............................................................................................................................................ 94 
+thresholds in Table 4.3 to 7-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). ............................................................................................................................................ 95 
+thresholds in Table 4.3 to 10-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). ............................................................................................................................................ 96 
+thresholds in Table 4.3 to 14-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). ............................................................................................................................................ 97 
+--- Page 896 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page x 
+in Table 4.4 to 3-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). ....... 98 
+in Table 4.4 to 7-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). ....... 99 
+in Table 4.4 to 10-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). ..... 100 
+in Table 4.4 to 14-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). ..... 101 
+spatial thresholds in Table 4.2 to a 24-hour rolling average of total (dredge and background) SSC 
+throughout the entire scenario duration (1st January 2017 to 31st October 2017). ................................... 103 
+thresholds in Table 4.3 to 3-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). .......................................................................................................................................... 104 
+thresholds in Table 4.3 to 7-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). .......................................................................................................................................... 105 
+thresholds in Table 4.3 to 10-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). .......................................................................................................................................... 106 
+thresholds in Table 4.3 to 14-day (Zones A and B) and 28-day (Offshore) rolling averages of total 
+(dredge and background) SSC throughout the entire scenario duration (1st January 2017 to 31st 
+October 2017). .......................................................................................................................................... 107 
+in Table 4.4 to 3-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). ..... 108 
+in Table 4.4 to 7-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). ..... 109 
+in Table 4.4 to 10-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). ..... 110 
+in Table 4.4 to 14-day (Zones A and B) and 28-day (Offshore) rolling averages of total (dredge and 
+background) SSC throughout the entire scenario duration (1st January 2017 to 31st October 2017). ..... 111 
+--- Page 897 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 1 
+1 
+INTRODUCTION 
+1.1 
+Background 
+RPS was commissioned by Advisian Pty Ltd (Advisian), on behalf of Woodside Energy Ltd (Woodside), to 
+undertake sediment dispersion modelling of dredging, disposal and backfill operations associated with the 
+development of Scarborough, in support of the State and Commonwealth referrals and an Offshore Project 
+Proposal to NOPSEMA. The Scarborough gas field is located within offshore permit WA-1-R. 
+Dredging, disposal and backfill operations along the Scarborough pipeline route, from the mainland of the 
+Burrup Peninsula outwards to a chainage of KP50, are proposed as part of the project (Figure 1.1). 
+RPS has conducted sediment dispersion modelling to quantify the potential magnitude, intensity and spatial 
+distribution of suspended sediment concentrations (SSC) and sedimentation that would be expected for the 
+dredging, disposal and backfill operations proposed for the development of Scarborough. The predicted 
+outcomes are to be used to inform the assessment of the potential for influence or impact upon water quality 
+and benthic habitats in the region. 
+This technical report contains a summary of the sediment fate model inputs, methodologies and assumptions, 
+and the model outcomes following analysis of specified threshold criteria. 
+ 
+--- Page 898 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 2 
+ 
+ 
+ 
+Route of the inner sections (KP0 to KP50) of the proposed Scarborough pipeline on the North West Shelf of Australia, and locations of 
+the existing spoil grounds (AB, 2B and 5A) and sediment borrow grounds (A and B) that will be utilised during disposal and backfill 
+activities. 
+ 
+--- Page 899 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 3 
+1.2 
+Modelling Scope 
+RPS was commissioned to conduct sediment dispersion modelling for the following activities: 
+• 
+Dredging of sediment along the pipeline route and disposal of dredged sediment at three nominated spoil 
+grounds; 
+• 
+Dredging of the borrow ground and backfill and stabilisation of the pipeline. 
+The scope of work required to complete the sediment dispersion modelling included: 
+1. 
+Hydrodynamic Modelling. 
+a. 
+An initial assessment of the existing D-FLOW hydrodynamic model framework in the Mermaid Sound 
+region determined that refinements were necessary to suit the requirements of this scope of work. 
+Reconfiguration of the model was conducted, followed by re-validation of the model predictions 
+against available measurements of water levels and currents for the same validation period as 
+utilised previously. 
+b. 
+Two years (2016-2017) of hydrodynamic simulation data was produced for use as input to the 
+sediment dispersion model. 
+2. 
+Wave Modelling. 
+a. 
+An initial assessment of the existing D-WAVE wave model framework in the Mermaid Sound region 
+determined that refinements were necessary to suit the requirements of this scope of work. 
+Reconfiguration of the model was conducted, followed by re-validation of the model predictions 
+against available predictions from an operational RPS model for the same validation period as 
+utilised previously. 
+b. 
+Two years (2016-2017) of wave simulation data was produced for use as input to the sediment 
+dispersion model. 
+3. 
+Sediment Dispersion Modelling. 
+a. 
+Inputs for the dredging program were prepared for the DREDGEMAP model, accounting for all 
+potential concurrent sources of sediment characterised by location, intensity, particle size 
+distribution, vertical distribution in the water column, and levels of cohesivity. 
+b. 
+Four dredging, disposal and backfill scenarios were simulated: (i) dredging commencing in winter 
+including an offshore borrow ground; (ii) dredging commencing in winter including an inshore borrow 
+ground; (iii) dredging commencing in summer including an offshore borrow ground; (iv) dredging 
+commencing in summer including an inshore borrow ground. 
+c. 
+Simulation outputs from each separate dredging, disposal and backfill activity were post-processed, 
+combined and analysed to determine outcomes including zones of impact and influence for each 
+scenario based on specified threshold criteria. 
+d. 
+Key model outcomes were provided as spatial datasets in GIS shapefile format. 
+4. 
+Reporting. A technical report detailing the sediment fate model inputs, methodologies, assumptions and 
+model outcomes following analysis of specified threshold criteria was provided. 
+ 
+ 
+--- Page 900 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 4 
+1.3 
+Definitions of Relevant Terms and Abbreviations 
+BHD: 
+Backhoe Dredge. A pontoon equipped with a hydraulic excavator. The pontoon is stabilised and secured by 
+three spuds. The excavator uses a large arm fitted with a bucket to excavate material from the seabed and 
+discharge it into (typically) a split hopper barge moored alongside. BHDs are mainly used for dredging or 
+breaking up the sedimentary rock below a layer of unconsolidated sediments, or for dredging in areas 
+inaccessible to larger self-propelled vessels. 
+Dewatering: 
+Draining of excess water from a split hopper barge using its drainage system. 
+Overflow: 
+Excess water and suspended solids that leave a TSHD hopper and are discharged to the water column via a 
+weir and discharge pipe located at the base of the vessel. 
+Resuspension: 
+Removal of deposited material from the seabed to the water column as a result of natural or artificial agitation. 
+Sedimentation rate: 
+Rate of sediment accumulation on the seabed following deposition of SSC from the water column. 
+Side-dump vessel: 
+Self-propelled vessel that is capable of transporting and installing a variety of different sizes of rock. Large 
+cranes of fall pipes are used to dump rocks from the vessels to the seabed. 
+Split hopper barge: 
+Vessel with a large open hold used to load and transport dredged material. The unloading is performed by 
+splitting the two halves of the hull to release the material towards the seabed. 
+SSC: 
+Suspended Solids Concentration (or Suspended Sediment Concentration). The concentration of sediment 
+material in the water column following natural or artificial resuspension from the seabed. 
+TSHD: 
+Trailer Suction Hopper Dredge. A self-propelled vessel with one or two suction tubes/arms, equipped with 
+drag-heads that are lowered to the seabed and trailed over the bottom. The vessel has a powerful pump 
+system that sucks up a mixture of sediment and water and discharges it in the hopper (hold) of the vessel. 
+TSHDs are mainly used for dredging loose and soft soils such as sand, gravel, silt or clay. 
+ 
+--- Page 901 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 5 
+2 
+HYDRODYNAMIC AND WAVE MODELLING 
+2.1 
+Overview 
+Modelling of the potential sediment dispersion from the dredging, disposal and backfill activities associated 
+with the development of Scarborough required temporal and spatial representation of the hydrodynamic and 
+wave conditions within the project area. A hydrodynamic and wave model framework for the Mermaid Sound 
+area was constructed, calibrated and validated for a past marine modelling study of dredge spoil stability and 
+navigation for Woodside (RPS, 2016). This model framework has been refined for the Scarborough scope of 
+work and is described in the following sections. 
+The hydrodynamic and wave modelling for the project was conducted using the Delft3D suite of software. The 
+Delft3D suite is a fully integrated computer software package composed of several modules (e.g. flow, waves, 
+sediment, water quality, and ecology) grouped around a common interface. This software suite has been 
+developed to carry out studies with a multi-disciplinary approach and multi-dimensional calculations (e.g. 2-D 
+and 3-D) for a range of systems, such as oceanic, coastal, estuarine and river environments. It can simulate 
+the interaction of flows, waves, sediment transport, morphological developments, water quality and aquatic 
+ecology. Specific modules of the Delft3D suite are referenced in this report, following the convention of the 
+software developers, with the suffix D- (e.g. D-FLOW for the Delft3D Hydrodynamics module and D-WAVE for 
+the Delft3D Spectral Wave module). 
+The Delft3D suite has been developed by Deltares, an independent institute for applied research on water with 
+over 30 years of experience in modelling aquatic systems (http://www.deltares.nl/en). The Delft3D suite of 
+models adheres to the International Association for Hydro-Environment Engineering and Research guidelines 
+for documenting the validity of computational modelling software, closely replicating an array of analytical, 
+laboratory, schematic and real-world data. 
+The configuration of the current and wave models is in line with recommendations of best practice for sediment 
+dispersion modelling in Western Australia as outlined by WAMSI Dredging Science Node guidance (Sun et al., 
+2016). Inclusion of mesoscale ocean currents is recommended, as these currents have a significant influence 
+on the net drift of suspended material over the time scales of dredging operations (days to weeks) and are 
+therefore important to predictions of sediment transport. The use of three-dimensional current modelling with 
+a series of interconnected grids of progressively finer resolution is also recommended, as are coupling of the 
+current and wave models and validation of current predictions against measured data. 
+2.2 
+Hydrodynamic Model (D-FLOW) 
+2.2.1 Model Description 
+To simulate the hydrodynamics within Mermaid Sound and the surrounding area, a three-dimensional model 
+with accurate representations of the bathymetry, bottom roughness and spatially-varying wind stress was 
+utilised for the region. The model framework was developed through the combination of a large-scale regional 
+model with smaller refined regions, or sub-domains. 
+The D-FLOW model is ideally suited to represent the hydrodynamics of complex coastal waters, including 
+regions where the tidal range creates large intertidal zones and where buoyancy processes are important. 
+RPS has applied the model for numerous studies in the region. 
+D-FLOW is a multi-dimensional (2-D or 3-D) hydrodynamic (and transport) simulation program which 
+calculates non-steady flow and transport phenomena that result from tidal, meteorological and baroclinic 
+forcing on a rectilinear or a curvilinear, boundary-fitted grid. In three-dimensional simulations, the vertical grid 
+--- Page 902 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 6 
+can be defined following the sigma-coordinate approach, where the local water depth is divided into a series 
+of layers with thickness at a set proportion of the depth. 
+D-FLOW allows for the establishment of a series of interconnected (two-way, dynamically-nested) curvilinear 
+grids of varying resolution; a technique referred to as “domain decomposition”. This allows for the generation 
+of a series of grids with progressively increasing spatial resolution, down to an appropriate scale for accurate 
+resolution of the hydrodynamics associated with features such as dredged channels. The main advantage of 
+domain decomposition over traditional one-way, or static, nesting systems is that the model domains interact 
+seamlessly, allowing transport and feedback between the regions of different scales. The ability to dynamically 
+couple multiple model domains offers a flexible framework for hydrodynamic model development. This 
+modelling method was applied in this study. 
+Inputs to the model, as discussed in the following sections, included: 
+• 
+Bathymetry of the study area, including shipping channels, islands, and adjacent features. The wetting 
+and drying of the intertidal zones was simulated in applicable areas. 
+• 
+Boundary elevation forcing data. 
+• 
+Spatially-varying surface wind and pressure data. 
+2.2.2 Bathymetry and Domain Definition 
+The hydrodynamic model was established over the domain shown in Figure 2.1. Accurate bathymetry is a 
+significant factor in development of a model framework required to resolve highly variable wave and current 
+conditions. The bathymetry was developed using data provided by Woodside and supplemented with data 
+from Geoscience Australia and the C-MAP electronic chart database where relevant and required. 
+The composite bathymetric data was interpolated onto the D-FLOW Cartesian grid. The resultant bathymetry 
+is shown in Figure 2.2. The extent and shape of the model coastline will change as water levels rise and fall 
+with tidal movements due to the inclusion of wetting and drying within the model system. 
+The vertical grid of the model comprised five layers of varying thickness, depending on location, throughout 
+the domain. Five layers was found to be enough to resolve the circulation and provide suitable bed level 
+currents, without overly compromising model performance. As the model was set up as a proportional sigma-
+grid in the vertical dimension, these layers therefore represented a terrain-following arrangement with a layer 
+thickness of 20% of the total local water depth. 
+To offset the computational effort required for a large, multi-layered model domain, and to achieve adequate 
+horizontal and temporal resolution, a multiple-grid (domain-decomposition) strategy was applied using three 
+sub-domains of varying horizontal grid cell size (Figure 2.1 and Figure 2.2). Horizontal resolutions within each 
+sub-domain were 250 m for the Mermaid Sound region from Enderby Island to Legendre Island (sub-grid 2), 
+500 m for the intermediate region (sub-grid 1) and 2 km for the outer domain (sub-grid 0). 
+Each sub-domain is an individual hydrodynamic model simulated in parallel with the others, with dynamic 
+coupling at the shared boundaries between sub-domains. The outermost sub-domain captured large-scale 
+oceanographic phenomena which progressively fed into the finer-resolution domains representing the area of 
+interest. The resolution of the innermost sub-domain was specified after assessment of the requirement to 
+adequately resolve the variation in current fields, and in turn the sediment dynamics. 
+ 
+--- Page 903 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 7 
+ 
+ 
+ 
+Model grid setup showing the domain-decomposition scheme applied, highlighting the two outermost grids. 
+ 
+--- Page 904 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 8 
+ 
+ 
+ 
+Model grid setup showing the domain-decomposition scheme applied, highlighting the innermost grid.
+--- Page 905 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 9 
+2.2.3 Boundary and Initial Conditions 
+2.2.3.1 Overview 
+As the hydrodynamics in the study area are controlled primarily by tidal flows and wind forcing, these processes 
+were explicitly included in the developed model. 
+The model was forced on the open boundaries of the outer sub-domain with time series of water elevation 
+obtained for the chosen simulation period. Spatially-varying wind speed and wind direction data was used to 
+force the model across the entire domain. 
+2.2.3.2 Water Elevation 
+Water elevations at hourly intervals were obtained from the TPXO8.0 database, which is the most recent 
+iteration of a global model of ocean tides derived from measurements of sea-surface topography by the 
+TOPEX/Poseidon satellite-borne radar altimeters. Tides are provided as complex amplitudes of earth-relative 
+sea-surface elevation for eight primary (M2, S2, N2, K2, K1, O1, P1, Q1), two long-period (Mf, Mm) and three non-
+linear (M4, MS4, MN4) harmonic constituents at a spatial resolution of 0.25°. 
+The tidal sea level data was augmented with non-tidal sea level elevation data from the global Hybrid 
+Coordinate Ocean Model (HYCOM; Bleck, 2002; Chassignet et al., 2003; Halliwell, 2004), created by the 
+USA’s National Ocean Partnership Program (NOPP) as part of the Global Ocean Data Assimilation Experiment 
+(GODAE). The HYCOM model is a three-dimensional model that assimilates observations of sea surface 
+temperature, sea surface salinity and surface height, obtained by satellite instrumentation, along with 
+atmospheric forcing conditions from atmospheric models to predict drift currents generated by such forces as 
+wind shear, density, sea height variations and the rotation of the Earth. 
+The HYCOM model is configured to combine the three vertical coordinate types currently in use in ocean 
+models: depth (z-levels), density (isopycnal layers), and terrain-following (σ-levels). HYCOM uses isopycnal 
+layers in the open, stratified ocean, but uses the layered continuity equation to make a dynamically smooth 
+transition to a terrain-following coordinate in shallow coastal regions, and to z-level coordinates in the mixed 
+layer and/or unstratified seas. Thus, this hybrid coordinate system allows for the extension of the geographic 
+range of applicability to shallow coastal seas and unstratified parts of the world ocean. It maintains the 
+significant advantages of an isopycnal model in stratified regions while allowing more vertical resolution near 
+the surface and in shallow coastal areas, hence providing a better representation of the upper ocean physics 
+than non-hybrid models. The model has global coverage with a horizontal resolution of 1/12th of a degree 
+(~7 km at mid-latitudes) and a temporal resolution of 24 hours. 
+2.2.3.3 Wind Forcing 
+Spatially-variable wind data was sourced from the Global Data Assimilation System (GDAS), which is used by 
+the National Centers for Environmental Prediction (NCEP) Global Forecast System (GFS) model to place 
+observations into a gridded model space for the purpose of starting, or initializing, weather forecasts with 
+observed data. The GFS Forecasts model variant used has a horizontal resolution of 1/12th of a degree and a 
+temporal resolution of 6 hours (NCEP, 2016). 
+2.2.4 Model Validation 
+2.2.4.1 Comparison of Modelled and Measured Water Elevation 
+Validation of the water level changes predicted by the D-FLOW hydrodynamic model configuration was 
+provided through comparisons to independent predictions from the XTide tidal constituent database (Flater, 
+--- Page 906 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 10 
+1998). Comparison of model tidal amplitudes with the XTide database showed strong agreement (Figure 2.3), 
+with slight overprediction of tidal amplitudes at some stations. Time series comparisons for two tide stations 
+situated at locations that are relevant to this study also showed good agreement (Figure 2.4). 
+In general, a consistent match is observed between water elevations calculated by the D-FLOW model and 
+those predicted by XTide (Figure 2.4). Both the amplitude and phase of the semidiurnal tidal signal are clearly 
+reproduced at each station, as is the timing of the spring-neap cycle. The D-FLOW model slightly overpredicts 
+high tides and underpredicts low tides, which indicates there was a small difference between the datums used 
+to compare these different data sets rather than actual amplitude differences. 
+ 
+ 
+Comparison of tidal amplitudes from the D-FLOW hydrodynamic model (y-axis) with those 
+from the XTide database (x-axis) at 14 stations located within the model domain. 
+ 
+--- Page 907 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 11 
+ 
+ 
+ 
+ 
+Comparisons of water elevations predicted by the D-FLOW hydrodynamic model (blue line) with those predicted by the XTide database 
+(green line) over the validation period of October-November 2010 at two selected station locations. 
+ 
+--- Page 908 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 12 
+2.2.4.2 Comparison of Modelled and Measured Currents 
+Validation of the model-predicted currents was conducted for a spring/neap tide period during October and 
+November 2010 by comparing the model results to measured data from the Woodside LNG Channel AWAC 
+that was located within Mermaid Sound (116.738° E, 20.561° S) in water depth of approximately 12 m. 
+Comparisons of current speed and direction at a depth interval representative of the mid-water column are 
+provided in Figure 2.5. 
+Overall, the comparison indicates that the model provides a good prediction of tidal currents at the comparison 
+site. There was a minor mismatch in the phase of the tidal oscillations, with a slight lag apparent in the modelled 
+data. However, this lag was not evident in the XTide water level comparisons (Figure 2.4). 
+The amplitudes of the modelled and measured current fluctuations were generally well-matched, but there 
+were some spikes in the measured data that were not reproduced. These spikes in the measured data, 
+assuming they were not instrument errors, may have been caused by local-scale events related to wind-driven 
+currents. These events are difficult to reproduce in the model because the horizontal grid scale of the model 
+in this region is 250 m. The GFS wind driving the model can be less accurate close to the coast when sea 
+breeze effects are dominant. The inability of the model to reproduce some spikes observed in the measured 
+data might be explained by inaccuracies in the NCEP wind data near to the Woodside LNG Channel AWAC 
+location. 
+ 
+ 
+--- Page 909 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 13 
+ 
+Comparisons of modelled (blue line) and measured (green line) currents for a mid-water 
+column depth interval at the Woodside LNG Channel AWAC location during the 2010 
+validation period. 
+ 
+--- Page 910 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 14 
+2.3 
+Wave Model (D-WAVE) 
+2.3.1 Model Description 
+Reliable forecasting for the fate of fine sediments in the study location, which is a wave-exposed coastal region, 
+required the input of wave spectra information to calculate the shear-stress and orbital velocities imposed by 
+waves which will affect the settlement and re-suspension of fine material that is initially suspended by dredging 
+and related operations. D-WAVE is a variant of the well-known SWAN wave model that has been customised 
+for compatibility with the Delft3D software suite. 
+The D-WAVE model is a spectral phase-averaging wave model originally developed by the Delft University of 
+Technology. D-WAVE, a third-generation model based on the energy balance equation, is a numerical model 
+for simulating realistic estimates of wave parameters in coastal areas for given wind, bottom and current 
+conditions. 
+D-WAVE includes algorithms for the following wave propagation processes: propagation through geographic 
+space; refraction and shoaling due to bottom and current variations; blocking and reflections by opposing 
+currents; and transmission through or blockage by obstacles. The model also accounts for dissipation effects 
+due to white-capping, bottom friction and wave breaking as well as non-linear wave-wave interactions. D-
+WAVE is fully spectral (in all directions and frequencies) and computes the evolution of wind waves in coastal 
+regions with shallow water depths and ambient currents. 
+RPS has successfully applied D-WAVE in many studies in the region, including ambient condition modelling 
+in Mermaid Sound and dredging fate projects in the wider Pilbara region. 
+2.3.2 Model Implementation 
+The D-WAVE model was developed to cover the same grid regions defined by the hydrodynamic model (Figure 
+2.1 and Figure 2.2). The bathymetry and wind data input to the wave model was the same as used for the 
+hydrodynamic model. Time-varying water level information for each grid node in the wave model was provided 
+by the output of the hydrodynamic model. The boundary data to represent swells imposed from a distance was 
+sourced from the WAVEWATCH III 0.5° model, operated by the National Oceanic and Atmospheric 
+Administration (NOAA) (NOAA, 2018). 
+The wave model was run in a coupled mode with the hydrodynamic model for the years of 2016 and 2017. 
+The model results were independently validated by comparison to other modelled wave data for the Mermaid 
+Sound region that is held internally by RPS. 
+ 
+--- Page 911 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 15 
+3 
+SEDIMENT FATE MODELLING 
+3.1 
+General Approach 
+Estimates for the three-dimensional distribution of sediments suspended by dredging, disposal and backfill 
+operations have been derived for the full duration of the pipeline dredging and backfill program using numerical 
+modelling. The approach of modelling dredging operations in full and in three dimensions is in line with best 
+practice for sediment dispersion modelling in Western Australia as outlined by WAMSI Dredging Science Node 
+guidance (Sun et al., 2016). 
+This modelling relied upon specification of sediment discharges over time for each of the expected sources of 
+sediment suspension, and predicted the evolution of the combined sediment plumes via current transport, 
+dispersion, sinking and sedimentation. The model allowed for the subsequent resuspension of settling 
+sediments due to the erosive effects of currents and waves. Thus, the fate of sediments was assessed beyond 
+their initial settling. 
+Forcing was provided using predictions of three-dimensional current fields and two-dimensional wave fields 
+for the study area, which are described in Section 2. 
+3.2 
+Model Description 
+Modelling of the dispersion of suspended sediment resulting from the various dredging, disposal and backfill 
+operations was undertaken using an advanced sediment fate model, Suspended Sediment FATE (SSFATE), 
+operating within the RPS DREDGEMAP model framework. This model computes the advection, dispersion, 
+differential sinking, settlement and resuspension of sediment particles. The model can be used to represent 
+inputs from a wide range of suspension sources, producing predictions of sediment fate both over the short-
+term (minutes to days following a discharge source) and longer term (days to years following a discharge 
+source). 
+SSFATE allows the three-dimensional predictions of SSC and seabed sedimentation to be assessed against 
+allowable exposure thresholds. Sedimentation thresholds often relate to burial depths or rates, while SSC 
+thresholds are usually more complicated, involving tiered exposure duration and intensities. As a result, 
+assessing the project-generated sediment distributions against these thresholds in both three-dimensional 
+space and time is a computationally intensive task. A variety of SSC threshold formulations have recently been 
+applied in Western Australian coastal waters and at present there are no general guidelines. 
+SSFATE is a computer model originally developed jointly by the US Army Corps of Engineers (USACE) 
+Engineer Research and Development Center (ERDC) and RPS to estimate SSC generated in the water 
+column and deposition patterns generated due to dredging operations in a current-dominated environment, 
+such as a river (Johnson et al., 2000; Swanson et al., 2000, 2004). RPS has significantly enhanced the 
+capability of SSFATE to allow the prediction of sediment fate in marine and coastal environments where wave 
+forcing becomes important for reworking the distribution of sediments (Swanson et al., 2007). 
+SSFATE is formulated to simulate far-field effects (~25 m or larger scale) in which the mean transport and 
+turbulence associated with ambient currents are dominant over the initial turbulence generated at the 
+discharge point. A five-class particle-based model predicts the transport and dispersion of the suspended 
+material. The classes include the 0-130 µm range of sediment grain sizes that typically result in plumes. 
+Heavier sediments tend to settle very rapidly, remain more stable over time and are not relevant over the 
+longer durations (>1 hour) and larger spatial scales (>25 m) of interest here. Table 3.1 shows the standard 
+material classes used in SSFATE for suspended sediment. 
+ 
+ 
+--- Page 912 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 16 
+Material size classes used in SSFATE. 
+Material Class Description 
+Particle Size Range (µm) 
+Clay 
+<7 
+Fine Silt 
+8-34 
+Coarse Silt 
+35-74 
+Fine Sand 
+75-130 
+Coarse Sand 
+>130 
+ 
+Particle advection is calculated using three-dimensional current fields, obtained from hydrodynamic modelling, 
+thus the model can account for vertical changes in the currents within the water column. For example, as 
+particles sink towards the seabed they will tend to be moved at slower speeds due to the slowing of currents 
+by friction at the seabed. Particle diffusion is assumed to follow a random walk process using a Lagrangian 
+approach of calculating transport, which uses a grid-less space to remove limitations of grid resolution, 
+artefacts due to grid boundaries, and also maintain a high degree of mass conservation. 
+Following release into the model space, the sediment cloud evolves according to the following processes: 
+• 
+Advection due to the three-dimensional current field. 
+• 
+Diffusion by a random walk model with the mass diffusion rate specified, ideally, from measurements at 
+the site. As particles represent an ensemble of real particles, each particle in the model has an associated 
+Gaussian distribution governed by particle age and the mass diffusion properties of the surrounding water. 
+• 
+Settlement or sinking of the sediment due to buoyancy forces. Settlement rates are determined from the 
+particle class sizes and include allowance for flocculation and other concentration-dependent behaviour, 
+following the model of Teeter (2000). 
+• 
+Potential deposition to the seabed determined using a model that couples the deposition across particle 
+classes (Teeter, 2000). The likelihood and rate of deposition depends on the shear stress at the seabed. 
+High shear inhibits deposition, and in some cases excludes it altogether with sediment remaining in 
+suspension. The model allows for partial deposition of individual particles according to a practical 
+deposition rate, thereby allowing the bulk sediment mass to be represented by fewer particles. 
+• 
+Potential resuspension from the seabed, if previously deposited, at a rate governed by exceedance of a 
+shear stress threshold at the seabed due to the combined action of waves and currents. Different 
+thresholds are applied for resuspension depending upon the size of the particle and the duration of 
+sedimentation, based on empirical studies that have demonstrated that newly-settled sediments will have 
+higher water content and are more easily resuspended by lower shear stresses (Swanson et al., 2007). 
+The resuspension flux calculation also accounts for armouring of fine particles within the interstitial spaces 
+of larger particles. Thus, the model can indicate whether deposits will stabilise or continue to erode over 
+time given the shear forces that occur at the site. Resuspended material is released back into the water 
+column to be affected by the processes defined above. 
+SSFATE formulations and proof of performance have been documented in a series of USACE Dredging 
+Operations and Environmental Research (DOER) Program technical notes (Johnson et al., 2000; Swanson et 
+al., 2000), and published in the peer-reviewed literature (Andersen et al., 2001; Swanson et al., 2004; Swanson 
+et al., 2007). SSFATE has been applied and validated by RPS against observations of sedimentation and 
+suspended sediments at multiple locations in Australia, notably Cockburn Sound for Fremantle Ports and 
+Mermaid Sound for the LNG Foundation Project dredging program. 
+--- Page 913 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 17 
+3.3 
+Model Limitations 
+There are inherent limitations to the accuracy of numerical models. The possible sources of uncertainty within 
+the modelling conducted for the sediment fate assessment of the Scarborough development include: 
+• 
+The equations and algorithms applied in the model. The formulations included in the model, as discussed 
+in Section 3.2, were selected to achieve the best possible representation of the relevant processes and 
+have been proven to be valid over a range of projects. 
+• 
+The accuracy of the physical (current and wave) inputs to the model. Current and wave forcing inputs 
+were provided from validated three-dimensional hydrodynamic and wave models created and customised 
+for the study area. The accuracy of these models is suitable, as good correlations with field measurements 
+and independent model predictions have been achieved, with the uncertainties minimised and 
+quantifiable. The hydrodynamic and wave models are described in Section 2. It should be noted that the 
+model inputs are a hindcast of past metocean conditions; the overall trends reflected in this data will be 
+broadly reflected in future conditions, but conditions on any given day during the actual dredging 
+operations may be quite different. 
+• 
+The accuracy of dredge methodology inputs to the model. Specification of the proposed dredge and 
+disposal methodologies was provided by Woodside after consultation with the dredging contractors that 
+may be engaged to perform the work. Any assumptions made to achieve a realistic representation of the 
+dredging and disposal activities are outlined in Section 3.5 and were based on extensive past project 
+experience. 
+• 
+The accuracy of the material properties input to the model. Geotechnical information obtained during 
+previous site investigations for the LNG Foundation Project was provided by Woodside (Woodside, 
+2018b) and is discussed in Section 3.6. From this data, the properties of the in situ material to be dredged 
+are reasonably well-known. However, it is not possible to determine how the material properties will be 
+changed by the action of the dredge and the mixing of the material with seawater in the process of 
+pumping it to the hopper. Therefore, assumptions were made in the model with regard to the material that 
+is released into the water column from dredging and the material properties of the sediments that are to 
+be placed at the spoil grounds. 
+• 
+The accuracy of the dredging and disposal sediment source terms input to the model. The source 
+definition in the model is flexible and can be applied to any sediment source by specifying the time-varying 
+flux rate, particle size distribution (PSD) and vertical profile in the water column. This information will be 
+specific to the equipment used and the material encountered at the site, and therefore can only be 
+determined with confidence from a pilot study at the site or field measurements during dredging. In the 
+absence of such data, assumptions were made with regard to these parameters. The assumptions are 
+outlined in Section 3.7 and were based on literature review, including the recent WAMSI Dredging Science 
+Node reports, and extensive past project experience. 
+The major sources of uncertainty for the sediment fate modelling are the modelled dredging methodology and 
+sediment source inputs to the model. The assumptions made were based on literature review and experience, 
+and aimed to give a good representation of the sources of suspended sediment that will result from the 
+proposed dredging, disposal and backfill activities. However, as there were uncertainties in the inputs to the 
+model, the results should be considered as indicative of the expected ranges in magnitude and distribution of 
+suspended sediments and sedimentation, rather than an exact prediction. 
+--- Page 914 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 18 
+3.4 
+Model Domain and Bathymetry 
+The DREDGEMAP model domain established for the Scarborough dredging works extended approximately 
+95 km north-south by 115 km east-west (Figure 3.1). The model grid covers the section of the Western 
+Australian coastline from Regnard Bay, south of West Intercourse Island, to Point Samson in the east. The 
+offshore boundaries of the domain were imposed at a reasonable distance from the proposed dredging areas, 
+to allow potential sediment drift patterns in offshore directions to be adequately captured. 
+This region lies within the model domain of the Delft3D hydrodynamic and wave models that provide the current 
+and wave inputs to DREDGEMAP (see Section 2). A grid resolution of 100 m by 100 m was selected to ensure 
+that existing features in the domain, including the many bays, islands and passages of the Dampier 
+Archipelago, were adequately defined. 
+ 
+--- Page 915 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 19 
+ 
+ 
+ 
+DREDGEMAP model domain and bathymetry (m MSL). 
+ 
+--- Page 916 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 20 
+3.5 
+Dredging Project Description and Model Operational 
+Assumptions 
+3.5.1 Overview 
+Information outlining the proposed dredging, disposal and backfill operations for the development of 
+Scarborough has been drawn from the Scope of Work document (Advisian, 2018), subsequent email 
+discussions, and input data provided by Woodside and its potential dredging contractors. At the time of 
+commencement of modelling, the collated information represented the best available data with regard to 
+geotechnical properties of the project areas, the dredging and construction methodologies expected to be used 
+within these areas, and the typical characteristics of vessels that may be engaged for the work. 
+The operations modelled have been broken into two phases with four main activities: 
+• 
+Phase 1 (Dredging): 
+– 
+Dredging of sediment along the pipeline route; 
+– 
+Disposal of dredged sediment at three nominated spoil grounds. 
+• 
+Phase 2 (Backfilling): 
+– 
+Dredging of the borrow ground; 
+– 
+Backfill and stabilisation of the pipeline. 
+The pipeline route, spoil grounds and borrow grounds will cover State and Commonwealth Waters (Figure 
+1.1). 
+The following sections outline the details of the operations for each of these activities and highlight any 
+assumptions that were made. 
+3.5.2 Methods and Equipment 
+3.5.2.1 Pipeline Route Dredging 
+The material to be dredged from the pipeline route will consist mainly of marine sediments (approximately 
+3.8 Mm3) and marine sediment/coarse material mix (approximately 0.2 Mm3). 
+The dredging operations for the pipeline route have been divided into ten sections as outlined in Table 3.2, 
+with seven of these sections requiring dredging. The dredging in each of the seven sections was assumed to 
+be completed with either a backhoe dredge (BHD) or a trailing suction hopper dredge (TSHD). Typically, a 
+TSHD will dredge unconsolidated sediments and a BHD will dredge sedimentary rock, and the quantities of 
+each material type assumed in this case are detailed in Section 3.5.3. The assumed BHD bucket size was in 
+the range of 20 m3 (rock) to 30 m3 (general purpose), while the TSHD hopper size was assumed to be 
+12,000 m3 (filled 98% to capacity). It has been specified that overflow of fines from the TSHD hopper and 
+dewatering of the split hopper barges that accompany the BHD will be permitted. 
+The estimated cycle times for dredging within each pipeline section where the BHD will operate are presented 
+in Table 3.3, and those for each pipeline section where the TSHD will operate are presented in Table 3.4 
+(Woodside, 2018a). 
+The potential for sediment mobilisation by TSHD propeller-wash effects has been considered along all relevant 
+pipeline sections. This has been done using supplied data on vessel characteristics, and local depth and 
+--- Page 917 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 21 
+seabed composition. For the purposes of the modelling assessment, the relevant specifications were as 
+follows: 
+• 
+Vessel draft: 10.0 m loaded and 6.0 m empty. 
+• 
+Number of propellers: 2 (ducted). 
+• 
+Diameter of propellers: 4.0 m. 
+• 
+Thrust power: 5,800 kW per propeller. 
+ 
+Provisional outline of proposed pipeline dredging and disposal activities. 
+Pipeline Zone 
+Pipeline Location 
+Vessel 
+Task Description 
+Disposal Location 
+PRE1 
+KP0.1 – KP0.6 
+BHD & barges 
+Dredging of a 3.5 m deep trench. 
+Dredging of pre-treated sediment if 
+required. 
+AB 
+PRE2 
+KP0.6 – KP3.6 
+BHD & barges 
+and TSHD 
+Dredging of a 3.5-4.0 m deep trench. 
+AB 
+PRE3 
+KP3.6 – KP4.6 
+TSHD 
+Clearing out of a pre-excavated 
+trench across the NWS Shipping 
+Channel. 
+AB 
+PRE4 
+KP4.6 – KP6.2 
+BHD & barges 
+and TSHD 
+Dredging of a 3.0 m deep trench. 
+AB 
+PRE5 
+KP6.2 – KP11.0 
+N/A 
+No dredging. 
+N/A 
+PRE6 
+KP11.0 – KP18.4 
+TSHD 
+Dredging of a 2.0-3.0 m deep trench. 
+2B 
+PRE7 
+KP18.4 – KP19.3 
+N/A 
+No dredging. 
+N/A 
+PRE8 
+KP19.3 – KP21.3 
+TSHD 
+Dredging of a 2.5-3.0 m deep trench. 
+2B 
+PRE9 
+KP21.3 – KP24.4 
+N/A 
+No dredging. 
+N/A 
+PRE10 
+KP24.4 – KP50.0 
+TSHD 
+Dredging of a 2.5-3.5 m trench along 
+sections with unconsolidated 
+sediment. 
+5A 
+ 
+Estimated cycle times for each pipeline section where the BHD will be operating. 
+Pipeline Zone 
+Non-Dewatering 
+Time (min) 
+Dewatering Time 
+(min) 
+Disposal Time 
+(min) 
+Sailing Time 
+(min) 
+Total Cycle Time 
+(min) 
+PRE1 
+90 
+360 
+20 
+84 
+464 
+PRE2 
+160 
+640 
+20 
+72 
+732 
+PRE4 
+160 
+640 
+20 
+48 
+708 
+ 
+ 
+--- Page 918 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 22 
+Estimated cycle times for each pipeline section where the TSHD will be operating. 
+Pipeline Zone 
+Non-Overflow 
+Time (min) 
+Overflow Time 
+(min) 
+Disposal Time 
+(min) 
+Sailing Time 
+(min) 
+Total Cycle Time 
+(min) 
+PRE2 
+45 
+210 
+20 
+77 
+352 
+PRE3 
+45 
+210 
+20 
+64 
+339 
+PRE4 
+45 
+210 
+20 
+58 
+333 
+PRE6 
+45 
+210 
+20 
+102 
+377 
+PRE8 
+45 
+210 
+20 
+83 
+358 
+PRE10 
+45 
+210 
+20 
+40 
+315 
+ 
+3.5.2.2 Spoil Ground Disposal 
+As outlined in Table 3.2, it was assumed that all material dredged by the BHD will be placed into a waiting split 
+hopper barge and transported to the offshore disposal areas, while all material dredged by the TSHD will be 
+transported directly to the offshore disposal areas. 
+It was assumed that the BHD will be accompanied by two split hopper barges, assumed to be approximately 
+3,800 m3 in capacity, to be used for disposal of dredged material. Material discharges from the split hopper 
+barges were assumed to occur between depths of 5.8 m and 1.5 m below mean sea level. 
+The TSHD hopper doors, from which discharge will occur, were assumed to be opened at a depth of 12.75 m 
+below sea level. The modelled vessel draft will be reduced as spoil is discharged to a minimum depth of 8.75 m 
+below sea level when empty. 
+The split hopper barges will be pushed or towed by a harbour tug. The potential for sediment mobilisation by 
+tug propeller-wash effects has been considered along all relevant pipeline sections. This has been done using 
+supplied data on vessel characteristics, and local depth and seabed composition. For the purposes of the 
+modelling assessment, the relevant specifications were as follows: 
+• 
+Vessel draft: 4.5 m (tug). 
+• 
+Number of propellers: 2 (ducted). 
+• 
+Diameter of propellers: 2.5 m. 
+• 
+Thrust power: 1,850 kW per propeller. 
+The allocations of dredge spoil from each pipeline section to each spoil ground are shown in Table 3.5. It was 
+assumed that the broad aim of the spoil disposal patterns will be to evenly distribute the total volume of 
+allocated material across the entire spoil ground area by the conclusion of all activities, so the spacing of 
+individual disposal operations (which are restricted to a comparatively small area within the spoil ground) was 
+designed to achieve this. 
+ 
+ 
+--- Page 919 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 23 
+Anticipated spoil ground allocations of dredge volumes from each pipeline section. 
+Spoil Ground 
+Pipeline Zone 
+Spoil Volume (m3) 
+Spoil Ground Area 
+(m2) 
+Theoretical 
+Thickness (m) 
+AB 
+PRE1-4 
+501,832 
+4,000,000 
+0.13 
+2B 
+PRE6 & 8 
+424,677 
+2,600,000 
+0.16 
+5A 
+PRE10 
+943,032 
+3,200,000 
+0.29 
+ 
+3.5.2.3 Borrow Ground Dredging 
+Dredging of backfill material from the borrow ground locations will consist of the removal of approximately 
+2 Mm3 of sandy sediments with a low proportion of fines. 
+It was assumed that dredging of the borrow grounds will be conducted using a TSHD, with two options 
+modelled. For Option A all material will be dredged from borrow ground A, and for Option B all material will be 
+dredged from borrow ground B (Figure 1.1). The TSHD hopper size was assumed to be 9,700 m3 (filled at a 
+rate of approximately 90 m3/min). It has been specified that overflow of fines from the TSHD hopper will be 
+permitted. 
+The estimated cycle times for TSHD dredging within the borrow grounds and placement of material within each 
+pipeline section are presented in Table 3.6 (Woodside, 2018a). 
+The pipeline route runs through the eastern edge of borrow ground B. Although the dredging and backfill 
+activities are obviously not coincident in time, it has been assumed that dredging of backfill material will be 
+restricted to approximately the western three-quarters of the borrow ground to avoid disturbing the previously-
+dredged pipeline route. 
+The potential for sediment mobilisation by TSHD propeller-wash effects has been considered in both borrow 
+grounds. This has been done using supplied data on vessel characteristics, and local depth and seabed 
+composition. For the purposes of the modelling assessment, the relevant specifications were as follows: 
+• 
+Vessel draft: 10.0 m loaded and 6.0 m empty. 
+• 
+Number of propellers: 2 (ducted). 
+• 
+Diameter of propellers: 4.0 m. 
+• 
+Thrust power: 5,800 kW per propeller. 
+ 
+Estimated cycle times for each pipeline section where the TSHD will be placing material 
+dredged from the borrow grounds. 
+Pipeline Zone 
+Non-Overflow 
+Time (min) 
+Overflow Time 
+(min) 
+Placement Time 
+(min) 
+Sailing Time 
+(min) 
+Total Cycle Time 
+(min) 
+POST2 
+30 
+74 
+107 
+46 
+257 
+POST4 
+30 
+74 
+107 
+46 
+257 
+POST6 
+30 
+74 
+107 
+53 
+264 
+POST8 
+30 
+74 
+107 
+53 
+264 
+POST10 
+30 
+74 
+107 
+58 
+269 
+--- Page 920 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 24 
+3.5.2.4 Pipeline Route Backfill 
+The backfill operations for the pipeline route have been divided into ten sections as outlined in Table 3.7. It 
+was assumed that rock backfill will be placed by a side-dump vessel and sand backfill will be placed by a 
+TSHD. 
+The side-dump vessel was assumed to have a capacity of 4,500 tonnes with an average installation rate of 
+approximately 2,250 tonnes/hr, with rock dumped from a fixed height at the sea surface. The TSHD hopper 
+size was assumed to be 9,700 m3 (emptied at a rate of approximately 90 m3/min), with sand discharged 
+through the suction pipe at an elevation of approximately 5 m above the pipeline. 
+The potential for sediment mobilisation by TSHD and side-dump vessel propeller-wash effects has been 
+considered along the relevant pipeline sections. This has been done using supplied data on vessel 
+characteristics, and local depth and seabed composition. For the purposes of the modelling assessment, the 
+relevant specifications were as follows: 
+• 
+Vessel draft: 
+– 
+10.0 m loaded and 6.0 m empty (TSHD). 
+– 
+4.8 m loaded (side-dump vessel). 
+• 
+Number of propellers: 
+– 
+2 (ducted; TSHD). 
+– 
+2+2 (ducted; side-dump vessel). 
+• 
+Diameter of propellers: 
+– 
+4.0 m (TSHD). 
+– 
+2.5 m (side-dump vessel). 
+• 
+Thrust power: 
+– 
+5,800 kW per propeller (TSHD). 
+– 
+2 x 1,250 kW and 2 x 1,000 kW (side-dump vessel). 
+ 
+ 
+--- Page 921 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 25 
+Provisional outline of proposed pipeline backfill and stabilisation activities. 
+Pipeline Zone 
+Pipeline Location 
+Vessel 
+Task Description 
+Borrow Location 
+POST1 
+KP0.1 – KP0.6 
+Side-dump vessel 
+Rock backfill (1.2-2.0 m cover over 
+top of pipe). 
+Rock from the 
+Nickol Bay Quarry. 
+POST2 
+KP0.6 – KP3.6 
+TSHD 
+Sand backfill (≥3.0 m cover over top 
+of pipe). 
+Sand from the 
+borrow grounds 
+indicated in Figure 
+1.1. 
+POST3 
+KP3.6 – KP4.6 
+Side-dump vessel Rock backfill (2.0 m cover over top of 
+pipe). 
+Rock from the 
+Nickol Bay Quarry. 
+POST4 
+KP4.6 – KP6.2 
+TSHD 
+Sand backfill (1.7-2.5 m cover over 
+top of pipe). 
+Sand from the 
+borrow grounds 
+indicated in Figure 
+1.1. 
+POST5 
+KP6.2 – KP11.0 
+Side-dump vessel 
+No cover rock berm (flush to top of 
+pipe). 
+Rock from the 
+Nickol Bay Quarry. 
+POST6 
+KP11.0 – KP18.4 
+TSHD 
+Sand backfill (0.8-1.7 m cover over 
+top of pipe). 
+Sand from the 
+borrow grounds 
+indicated in Figure 
+1.1. 
+POST7 
+KP18.4 – KP19.3 
+Side-dump vessel 
+No cover rock berm (flush to top of 
+pipe). 
+Rock from the 
+Nickol Bay Quarry. 
+POST8 
+KP19.3 – KP21.3 
+TSHD 
+Sand backfill (1.2-1.7 m cover over 
+top of pipe). 
+Sand from the 
+borrow grounds 
+indicated in Figure 
+1.1. 
+POST9 
+KP21.3 – KP24.4 
+Side-dump vessel 
+No cover rock berm (flush to top of 
+pipe). 
+Rock from the 
+Nickol Bay Quarry. 
+POST10 
+KP24.4 – KP50.0 
+TSHD 
+Sand backfill (0.7-1.7 m cover over 
+top of pipe). 
+Sand from the 
+borrow grounds 
+indicated in Figure 
+1.1. 
+ 
+3.5.3 Quantities and Production Rates 
+For dredging of each section along the pipeline route, the proposed dredge depths, quantities for each material 
+type, and production rates for each material type were specified for input to the modelling (Table 3.8). The 
+table has two material categories, defined as “soft” (unconsolidated sediments) and “moderate” (calcareous 
+sedimentary rock). It is understood that no “hard” material (andesite igneous rock) will be present due to its 
+removal during capital dredging activities for the LNG Foundation Project (Woodside, 2018b). 
+For sand backfill of each relevant section along the pipeline route, which involves dredging of one of the two 
+potential borrow grounds, the proposed quantities and production rates for each material type were specified 
+for input to the modelling (Table 3.9). The sole material category within the borrow grounds was assumed to 
+be unconsolidated sediments (“soft” material). It was also assumed that production rates for dredging at each 
+potential borrow ground were identical. 
+For rock backfill section where rock is to be placed, quantities for each material category were specified (Table 
+3.10). 
+--- Page 922 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 26 
+It is understood that: 
+• 
+The estimated material quantities were based on the latest surveyed bathymetry and a geotechnical 
+model incorporating existing geotechnical data; 
+• 
+The estimated production rates were based on the material type and equipment that may be used for 
+dredging; 
+• 
+The estimated production rates were average values inclusive of expected downtime estimates. 
+ 
+Modelled dredge depths, quantities of material type, and production rates by material type 
+for dredging of each pipeline section. 
+Pipeline Zone 
+Dredge Depth 
+(m CD) 
+Dredged Quantities (m3) 
+Production Rates (m3/week) 
+ 
+Target 
+Soft Material 
+Moderate 
+Material 
+Total 
+Soft Material 
+Moderate 
+Material 
+PRE1 
++4.3 / -5.5 
+13,811 
+10,131 
+23,942 
+40-60,000 
+15-20,000 
+PRE2 
+-13.1 / -11.1 
+216,995 
+21,256 
+238,251 
+175-225,000 
+15-20,000 
+PRE3 
+-10.7 / -18.6 
+131,992 
+- 
+131,992 
+175-225,000 
+- 
+PRE4 
+-9.7 / -11.3 
+87,890 
+19,760 
+107,650 
+175-225,000 
+15-20,000 
+PRE6 
+-13.0 / -16.0 
+349,334 
+- 
+349,334 
+175-225,000 
+- 
+PRE8 
+-14.4 / -17.7 
+75,343 
+- 
+75,343 
+175-225,000 
+- 
+PRE10 
+-24.0 / -44.9 
+943,032 
+- 
+943,032 
+175-225,000 
+- 
+Totals 
+1,818,397 
+51,147 
+1,869,544 
+- 
+- 
+ 
+Modelled quantities of material type and production rates by material type for dredging of 
+sand backfill material for each pipeline section from the borrow grounds. 
+Pipeline Zone 
+Dredged/Backfill Quantities (m3) 
+Production Rates (m3/week) 
+Soft Material 
+Soft Material 
+POST2 
+159,992 
+325,000 
+POST4 
+80,394 
+325,000 
+POST6 
+349,334 
+325,000 
+POST8 
+75,343 
+325,000 
+POST10 
+943,032 
+325,000 
+Totals 
+1,608,095 
+- 
+ 
+ 
+--- Page 923 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 27 
+Modelled quantities of material type for placement of rock backfill material within each 
+pipeline section. 
+Pipeline Zone 
+Backfill Quantities (m3) 
+Material Category 1 
+Material Category 2 
+Total 
+POST1 
+4,577 
+5,399 
+9,976 
+POST3 
+8,395 
+21,979 
+30,374 
+POST5 
+6,384 
+10,032 
+16,416 
+POST7 
+2,170 
+3,410 
+5,580 
+POST9 
+4,270 
+6,710 
+10,980 
+Totals 
+25,896 
+47,530 
+73,426 
+ 
+3.5.4 Schedules 
+For dredging of each section along the pipeline route, the proposed duration and sequencing of operations 
+has been specified for input to the modelling (Table 3.11). The table has two material categories, as described 
+in Section 3.5.3. 
+The sequence of dredging has been assumed to start in zone PRE1 and proceed consecutively to zone 
+PRE10. Modelling of each section involves a series of dredging and related disposal activities. Allocations of 
+spoil material from each pipeline section to each of the three spoil grounds are outlined in Table 3.2. 
+For backfill of each section along the pipeline route, the proposed duration and sequencing of operations has 
+been specified for input to the modelling (Table 3.12). The table has two material categories, as described in 
+Section 3.5.3. 
+The sequence of backfilling has been assumed to involve completing all sand backfill tasks (proceeding 
+consecutively from zone POST2 to zone POST10) and then completing all rock backfill tasks (proceeding 
+consecutively from zone POST1 to zone POST9). Modelling of each section involves a series of dredging and 
+related backfill activities. For the pipeline sections where rock backfill will be placed, no associated borrow 
+ground dredging will occur. 
+ 
+Modelled durations of dredging and disposal operations by material type for each pipeline 
+section. 
+Pipeline Zone 
+Duration of Operations (weeks) 
+Material Category 1 
+Material Category 2 
+Total 
+PRE1 
+0.3 
+0.6 
+0.9 
+PRE2 
+0.9 
+1.2 
+2.1 
+PRE3 
+0.5 
+- 
+0.5 
+PRE4 
+0.4 
+1.1 
+1.5 
+PRE6 
+1.4 
+- 
+1.4 
+PRE8 
+0.3 
+- 
+0.3 
+PRE10 
+3.8 
+- 
+3.8 
+Totals 
+7.6 
+2.9 
+10.5 
+--- Page 924 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 28 
+Modelled durations of dredging and backfill operations by material type for each pipeline 
+section. 
+Pipeline Zone 
+Duration of Operations (weeks) 
+Material Category 1 
+Material Category 2 
+Total 
+POST1 
+0.2 
+0.2 
+0.4 
+POST2 
+1.0 
+0.0 
+1.0 
+POST3 
+0.3 
+0.9 
+1.2 
+POST4 
+0.5 
+0.0 
+0.5 
+POST5 
+0.3 
+0.4 
+0.7 
+POST6 
+2.0 
+0.0 
+2.0 
+POST7 
+0.1 
+0.1 
+0.2 
+POST8 
+0.5 
+0.0 
+0.5 
+POST9 
+0.2 
+0.3 
+0.5 
+POST10 
+6.0 
+0.0 
+6.0 
+Totals 
+11.1 
+1.9 
+13.0 
+ 
+3.5.5 Scenario Summary 
+The provisional schedule for the dredging works indicates a July 2021 start for dredging of the pipeline route 
+followed by a December 2021 start for backfill and stabilisation works. Analysis of wind data in the region from 
+1993-2017 has shown that the period of 2016-2017 is likely to be representative of typical conditions. The 
+dredge modelling simulations were conducted using hydrodynamic and wave data drawn from this period, with 
+nominal start dates for model simulation purposes being chosen as 1st July 2016 (winter) and 1st January 2017 
+(summer). 
+A summary of the scenarios that were modelled is as follows: 
+• 
+Dredging works to commence on 1st July 2016 (winter start): 
+– 
+Option A: dredging of backfill material from borrow ground A (Scenario 1A). 
+○ 
+TSHD dredging and disposal operations were programmed to occur between 1st July 2016 and 
+21st August 2016. 
+○ 
+BHD dredging and disposal operations were programmed to occur between 21st August 2016 
+and 10th September 2016. 
+○ 
+A simulation run-on period was assumed to occur between 10th September 2016 and 1st 
+December 2016. Sediments suspended in the water column during previous operations were 
+subject to settlement and progressively-reducing levels of resuspension during this time. 
+○ 
+TSHD dredging and sand backfill operations were programmed to occur between 1st December 
+2016 and 9th February 2017. 
+○ 
+Side-dump vessel rock backfill operations were programmed to occur between 9th February 
+2017 and 2nd March 2017. 
+--- Page 925 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 29 
+○ 
+A further simulation run-on period was assumed to occur between 2nd March 2017 and 30th April 
+2017. Sediments suspended in the water column during previous operations were subject to 
+settlement and progressively-reducing levels of resuspension during this time. 
+– 
+Option B: dredging of backfill material from borrow ground B (Scenario 1B). 
+○ 
+Sequence of operations as per Option A, but with the use of the alternate borrow ground. 
+• 
+Dredging works to commence on 1st January 2017 (summer start): 
+– 
+Option A: dredging of backfill material from borrow ground A (Scenario 2A). 
+○ 
+TSHD dredging and disposal operations were programmed to occur between 1st January 2017 
+and 21st February 2017. 
+○ 
+BHD dredging and disposal operations were programmed to occur between 21st February 2017 
+and 13th March 2017. 
+○ 
+A simulation run-on period was assumed to occur between 13th March 2017 and 1st June 2017. 
+Sediments suspended in the water column during previous operations were subject to 
+settlement and progressively-reducing levels of resuspension during this time. 
+○ 
+TSHD dredging and sand backfill operations were programmed to occur between 1st June 2017 
+and 10th August 2017. 
+○ 
+Side-dump vessel rock backfill operations were programmed to occur between 10th August 2017 
+and 31st August 2017. 
+○ 
+A further simulation run-on period was assumed to occur between 31st August 2017 and 31st 
+October 2017. Sediments suspended in the water column during previous operations were 
+subject to settlement and progressively-reducing levels of resuspension during this time. 
+– 
+Option B: dredging of backfill material from borrow ground B (Scenario 2B). 
+○ 
+Sequence of operations as per Option A, but with the use of the alternate borrow ground. 
+The outcomes of the summer-start and winter-start scenarios have been analysed and presented separately, 
+for comparison, in Section 5. The outcomes of each borrow ground dredging option have also been analysed 
+and presented separately for each of the two seasonal scenarios. 
+3.6 
+Geotechnical Information 
+The dredged material from the pipeline route will consist mainly of marine sediments (approximately 3.8 Mm3) 
+and marine sediment/coarse material mix (approximately 0.2 Mm3). The backfill material to be dredged from 
+the borrow ground locations will consist of the removal of 2 Mm3 of sandy sediments with a low proportion of 
+fines. 
+The critical geotechnical information required as input to the modelling is PSD data for the sediments to be 
+dredged along the pipeline route, for the sediments to be dredged from the borrow grounds and for the quarry-
+rock material. 
+This data has been specified (Woodside, 2018b) for the dredging and sand backfill operations relating to each 
+pipeline section. The resultant PSDs for each pipeline section have been redistributed to match the material 
+size classes used in the DREDGEMAP model, as shown in Table 3.13, Table 3.14 and Table 3.15. 
+For the rock backfill operations, in the absence of grading information it has been conservatively assumed that 
+the fraction of material within the quarry rubble classified as “fines” in this context (diameters less than 100 mm) 
+--- Page 926 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 30 
+will be 5% of the total volume. From experience, this is a typical upper limit for the “fines” fraction of well-
+graded limestone rubble, with the breakdown of this figure into smaller size classes usually unknown. Although 
+the most conservative approach would be to further assume that all of the “fines” material is potentially 
+available for resuspension into the water column, the assumed PSD has been heavily slanted towards the 
+least-mobile coarse sand (>130 μm) category to account for the typically minimal proportion of the finest 
+material categories. The chosen PSD is shown in Table 3.16. 
+The PSD data for borrow ground A can be characterised mainly as coarse sand with a low fines fraction, with 
+coarseness and layer thickness increasing towards the eastern part of the borrow ground. For modelling 
+purposes, PSDs measured close to the proposed trunkline route between KP30 and KP50 have been used. 
+These PSDs consider a medium sand with higher fines content and are thus considered conservative. 
+The PSD data for borrow ground B is aligned with measured PSDs close to the proposed trunkline route 
+between KP14 and KP19. For backfill purposes, a material with a PSD curve showing a d10 > 100 µm and a 
+d50 > 300 µm is required to ensure the long-term stability of the pipeline. Borrow ground B is expected to have 
+a substantially lower yield of acceptable material for trench backfill use. 
+In addition to PSD information, data and assumptions relating to the dry bulk density of the material to be 
+dredged from the pipeline route and borrow grounds, and of the quarry-rock material, was used as input to the 
+modelling. A typical average dry bulk density value of 2,150 kg/m3 was assumed. 
+ 
+In situ PSDs broken down into DREDGEMAP material classes for each pipeline section to 
+be dredged, derived from available geotechnical information. 
+Sediment Grain 
+Size Class 
+Size Range 
+(µm) 
+Zone 
+PRE1 
+(%) 
+Zone 
+PRE2 
+(%) 
+Zone 
+PRE3 
+(%) 
+Zone 
+PRE4 
+(%) 
+Zone 
+PRE6 
+(%) 
+Zone 
+PRE8 
+(%) 
+Zone 
+PRE10 
+(%) 
+Clay 
+<7 
+10.0 
+10.0 
+10.0 
+10.0 
+10.0 
+(<KP16.5) 
+1.0 
+(>KP16.5) 
+1.0 
+8.0 
+(<KP30) 
+2.5 
+(>KP30) 
+Fine Silt 
+8-34 
+14.0 
+14.0 
+14.0 
+14.0 
+14.0 
+(<KP16.5) 
+1.0 
+(>KP16.5) 
+1.0 
+12.0 
+(<KP30) 
+2.5 
+(>KP30) 
+Coarse Silt 
+35-74 
+16.0 
+16.0 
+16.0 
+16.0 
+16.0 
+(<KP16.5) 
+4.0 
+(>KP16.5) 
+4.0 
+14.0 
+(<KP30) 
+10.0 
+(>KP30) 
+Fine Sand 
+75-130 
+20.0 
+20.0 
+20.0 
+20.0 
+20.0 
+(<KP16.5) 
+2.0 
+(>KP16.5) 
+2.0 
+14.0 
+(<KP30) 
+15.0 
+(>KP30) 
+Coarse Sand 
+>130 
+40.0 
+40.0 
+40.0 
+40.0 
+40.0 
+(<KP16.5) 
+92.0 
+(>KP16.5) 
+92.0 
+52.0 
+(<KP30) 
+70.0 
+(>KP30) 
+ 
+ 
+--- Page 927 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 31 
+In situ PSDs broken down into DREDGEMAP material classes for the sand backfill material 
+of each pipeline section if it were dredged from borrow ground A, derived from available 
+geotechnical information. 
+Sediment Grain 
+Size Class 
+Size Range 
+(µm) 
+Zone POST2 
+(%) 
+Zone POST4 
+(%) 
+Zone POST6 
+(%) 
+Zone POST8 
+(%) 
+Zone POST10 
+(%) 
+Clay 
+<7 
+2.5 
+2.5 
+2.5 
+2.5 
+2.5 
+Fine Silt 
+8-34 
+2.5 
+2.5 
+2.5 
+2.5 
+2.5 
+Coarse Silt 
+35-74 
+10.0 
+10.0 
+10.0 
+10.0 
+10.0 
+Fine Sand 
+75-130 
+15.0 
+15.0 
+15.0 
+15.0 
+15.0 
+Coarse Sand 
+>130 
+70.0 
+70.0 
+70.0 
+70.0 
+70.0 
+ 
+In situ PSDs broken down into DREDGEMAP material classes for the sand backfill material 
+of each pipeline section if it were dredged from borrow ground B, derived from available 
+geotechnical information. 
+Sediment Grain 
+Size Class 
+Size Range 
+(µm) 
+Zone POST2 
+(%) 
+Zone POST4 
+(%) 
+Zone POST6 
+(%) 
+Zone POST8 
+(%) 
+Zone POST10 
+(%) 
+Clay 
+<7 
+1.0 
+1.0 
+1.0 
+1.0 
+1.0 
+Fine Silt 
+8-34 
+1.0 
+1.0 
+1.0 
+1.0 
+1.0 
+Coarse Silt 
+35-74 
+4.0 
+4.0 
+4.0 
+4.0 
+4.0 
+Fine Sand 
+75-130 
+2.0 
+2.0 
+2.0 
+2.0 
+2.0 
+Coarse Sand 
+>130 
+92.0 
+92.0 
+92.0 
+92.0 
+92.0 
+ 
+In situ PSDs broken down into DREDGEMAP material classes for the rock backfill material 
+of each pipeline section, assumed as typical values for well-graded limestone rubble. 
+Sediment Grain 
+Size Class 
+Size Range 
+(µm) 
+Zone POST1 
+(%) 
+Zone POST3 
+(%) 
+Zone POST5 
+(%) 
+Zone POST7 
+(%) 
+Zone POST9 
+(%) 
+Clay 
+<7 
+0.5 
+0.5 
+0.5 
+0.5 
+0.5 
+Fine Silt 
+8-34 
+0.5 
+0.5 
+0.5 
+0.5 
+0.5 
+Coarse Silt 
+35-74 
+0.5 
+0.5 
+0.5 
+0.5 
+0.5 
+Fine Sand 
+75-130 
+0.5 
+0.5 
+0.5 
+0.5 
+0.5 
+Coarse Sand 
+>130 
+98.0 
+98.0 
+98.0 
+98.0 
+98.0 
+ 
+ 
+--- Page 928 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 32 
+3.7 
+Model Sediment Sources 
+3.7.1 Overview 
+To accurately represent the pipeline dredging, disposal and backfill operations in DREDGEMAP, a range of 
+information was defined for the proposed operations, including dredge, disposal and backfill methodology, 
+production rates, sediment/rock types and quantities (see Section 3.5). It is evident that there will be seven 
+different sources of suspended sediment plumes during dredging, disposal and backfill operations, which can 
+be broadly defined as: 
+• 
+Direct suspension of material from the BHD bucket, from grabbing and lifting unconsolidated sediments 
+and sedimentary rock through the water column, accounting for periods of no-dewatering and dewatering 
+from the split hopper barge; 
+• 
+Disposal of sediment and rock excavated by the BHD from split hopper barges to the nominated spoil 
+grounds; 
+• 
+Direct suspension of material by the TSHD during dredging of unconsolidated sediments, accounting for 
+no-overflow and overflow periods; 
+• 
+Disposal of sediment dredged by the TSHD to the nominated spoil grounds; 
+• 
+Indirect suspension of material due to the propeller wash of the BHD barge tug and TSHD while dredging; 
+• 
+Suspension of material during backfill activities, via TSHD, using sediments dredged from the borrow 
+ground; 
+• 
+Suspension of material during backfill activities, via side-dump vessel, using rock from onshore quarries. 
+Each of these sources of suspended sediment plumes will vary in strength and persistence depending on the 
+nature of the operations. In the DREDGEMAP model, each source is defined by specifying the time-varying 
+flux rate, PSD and vertical profile in the water column. The following sections outline how the information 
+provided has been used to represent the dredging operations in the model and explain any assumptions that 
+have been made to supplement the available information. 
+3.7.2 Representation of BHD Dredging 
+A BHD will be used to excavate all unconsolidated sediments and sedimentary rock material from zone PRE1, 
+and all sedimentary rock material from zones PRE2 and PRE4 (following TSHD dredging of unconsolidated 
+sediments in these zones). The BHD will use a large excavator arm fitted with an open bucket of (nominally) 
+20-30 m3 capacity. The excavator will lift material in the bucket and deliver it to one of two waiting split hopper 
+barges – assumed for the purposes of modelling to be 3,800 m3 in capacity – for transport to spoil ground AB 
+for disposal. 
+Sources of sediment suspension from this type of operation include: 
+• 
+Disturbance of the seabed sediments by the excavator bucket; 
+• 
+Dewatering of the split hopper barge, resulting in the discharge of water and entrained sediments. 
+Past observations have shown that material is suspended due to the initial grab at the seabed. Further 
+suspension is generated as sediment spills from the bucket as it is lifted through the water column. Spillage of 
+water and sediment also occurs as the bucket breaks free of the water surface and drains freely. Only 
+sediments <130 μm in diameter are considered “lost” (i.e. suspended into the water column), because the 
+coarser material spilled from the bucket while being lifted to the surface will fall immediately to the bottom 
+--- Page 929 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 33 
+where it will be re-dredged during subsequent grabs. As such, the distribution of material suspended by the 
+bucket spillage is assumed to be distributed across the four smaller sediment size classes in the model. 
+For the dredging of the unconsolidated sediments during periods with no dewatering from the barge, the PSD 
+used in the model is based on PSDs from nearby boreholes (see Section 3.6), with the proportion >130 μm 
+removed and the remaining distribution normalised to 100% by scaling up the proportions in the four remaining 
+size classes (Table 3.17). The same PSD is used for the sedimentary rock component, assuming that due to 
+the excavation action of the BHD the rock will break down into similar proportions of fines. Because the 
+dredging action of the excavator involves no cutting or hydraulic pumping, this is a conservative assumption. 
+During dewatering periods, an increase in the rate of release of fine sediments, and hence initial turbidity, is 
+observed (Anchor Environmental, 2003). The water released during dewatering of the barge contains a high 
+proportion of fines because the coarse material settles rapidly in the barge while the fine material remains in 
+suspension. After the barge begins dewatering, a PSD heavily weighted towards finer particles has been 
+assumed based on previous field measurements of hopper barge dewatering at Geraldton Port (OPR, 2010), 
+with the proportion >75 μm removed and the remaining distribution normalised to 100% by scaling up the 
+proportions in the three remaining size classes (Table 3.18). 
+the barge is not dewatering. The distribution is higher at the seabed and water surface, to represent the larger 
+loss rate of material during the initial grab and as the bucket breaks free of the water column. After the barge 
+begins dewatering, a uniform distribution of sediments throughout the water column, between the hull depth 
+and the seabed, has been assumed to represent a continuous stream of material being discharged from the 
+barge (Table 3.20). 
+ 
+Assumed PSDs of sediments initially suspended into the water column during BHD 
+dredging operations along the pipeline route while the barge is not dewatering. 
+Sediment Grain 
+Size Class 
+Size Range 
+(µm) 
+PSD (%) for Sediment 
+and Sedimentary Rock 
+Removal – Zone PRE1 
+PSD (%) for Sedimentary 
+Rock Removal – Zone 
+PRE2 
+PSD (%) for Sedimentary 
+Rock Removal – Zone 
+PRE4 
+Clay 
+<7 
+16.7 
+16.7 
+16.7 
+Fine Silt 
+8-34 
+23.3 
+23.3 
+23.3 
+Coarse Silt 
+35-74 
+26.7 
+26.7 
+26.7 
+Fine Sand 
+75-130 
+33.3 
+33.3 
+33.3 
+Coarse Sand 
+>130 
+0.0 
+0.0 
+0.0 
+ 
+ 
+--- Page 930 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 34 
+Assumed PSDs of sediments initially suspended into the water column during BHD 
+dredging operations along the pipeline route while the barge is dewatering. 
+Sediment Grain 
+Size Class 
+Size Range 
+(µm) 
+PSD (%) for Sediment 
+and Sedimentary Rock 
+Removal – Zone PRE1 
+PSD (%) for Sedimentary 
+Rock Removal – Zone 
+PRE2 
+PSD (%) for Sedimentary 
+Rock Removal – Zone 
+PRE4 
+Clay 
+<7 
+43.0 
+43.0 
+43.0 
+Fine Silt 
+8-34 
+30.2 
+30.2 
+30.2 
+Coarse Silt 
+35-74 
+26.8 
+26.8 
+26.8 
+Fine Sand 
+75-130 
+0.0 
+0.0 
+0.0 
+Coarse Sand 
+>130 
+0.0 
+0.0 
+0.0 
+ 
+Assumed vertical distribution of sediments initially suspended into the water column 
+during BHD dredging operations along the pipeline route while the barge is not 
+dewatering. 
+Elevation 
+Example Elevation (m ASB) – 10 m 
+Water Depth 
+Vertical Distribution (%) of 
+Sediments 
+Surface/water depth 
+10.0 
+23.0 
+0.8 x water depth 
+8.0 
+16.0 
+0.5 x water depth 
+5.0 
+14.0 
+0.3 x water depth 
+3.0 
+19.0 
+0.1 x water depth 
+1.0 
+28.0 
+ 
+Assumed vertical distribution of sediments initially suspended into the water column 
+during BHD dredging operations along the pipeline route while the barge is dewatering. 
+Elevation 
+Example Elevation (m ASB) – 10 m 
+Water Depth and 5.8 m Hull Depth 
+Vertical Distribution (%) of 
+Sediments 
+Hopper hull elevation 
+4.2 
+20.0 
+0.75 x hull elevation 
+3.2 
+20.0 
+0.50 x hull elevation 
+2.1 
+20.0 
+0.25 x hull elevation 
+1.0 
+20.0 
+0.50 m (ASB) 
+0.5 
+20.0 
+ 
+Loss rates from similar operations are known to vary based on such factors as the size and type of bucket (i.e. 
+open or closed), nature of the seabed material, presence of debris, current speed and depth of water, as well 
+as the care of the operator (Hayes & Wu, 2001; Anchor Environmental, 2003). Reported rates compared by 
+Anchor Environmental (2003) varied from 0.1% to 10%, with a mean of 2.1%. In the absence of measurements 
+for the specific situation and equipment, the mean of 2.1% of production rate is assumed for all BHD operations 
+during periods with no dewatering, and a rate of 2.4% of production rate is assumed for all BHD operations 
+--- Page 931 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 35 
+during dewatering periods. The latter value is in line with the overflow rate calculated for the TSHD hopper 
+overflow (see Section 3.7.4). 
+3.7.3 Representation of Disposal of BHD-Dredged Material 
+All material dredged by the BHD will be placed into one of two waiting 3,800 m3 split hopper barges and 
+transported (by harbour tug) to spoil ground AB for disposal. This material will include all unconsolidated 
+sediments and sedimentary rock material from zone PRE1, and all sedimentary rock material from zones PRE2 
+and PRE4. 
+For the disposal of the unconsolidated sediments dredged by BHD, the PSD used in the model is based on 
+PSDs from nearby boreholes (see Section 3.6). The same PSD is used for the sedimentary rock component, 
+assuming that due to the excavation action of the BHD the rock will break down into similar proportions of 
+fines. Because the dredging action of the excavator involves no cutting or hydraulic pumping, this is a 
+conservative assumption. This PSD is adjusted by removal of the component treated as suspended during 
+dredging (see Section 3.7.2), but as this represents only 2.1% of the mass for the minor components, the 
+modified PSD is not significantly different to the in situ PSD (Table 3.21). 
+Once at the AB spoil ground, the split hopper barge will open to release the sediments from the bottom of the 
+hull at a depth of approximately 5.8 m below sea level. Previous observations of sediment dumping from 
+hopper vessels (e.g. CSMW, 2005) have shown that there is an initial rapid descent of solids, with the heavy 
+particles tending to entrain lighter particles, followed by a billowing of lighter components back into the water 
+column after contact with the seabed (Figure 3.2). A proportion of the lighter components will also remain 
+suspended and may be trapped by density layers, if present. 
+Because simulations in this study focused on the far-field fate of sediment particles due to transport and sinking 
+after the initial dump phase, simulations were run with the initial vertical distribution specified to represent the 
+post-collision phase for a case where a high proportion of the sediments are resuspended after collision with 
+the seabed. To represent this, an assumed vertical distribution for the sediments (Table 3.22) has been 
+specified following published information from previous hopper disposal operations (CSMW, 2005; NEPA, 
+2001). This vertical distribution, with the majority of the material input near the seabed and only 7% of the 
+material released in the upper half of the water column, is in line with values quoted in the recent literature 
+review by Mills & Kemps (2016), which found that sediment resuspension from individual dredged material 
+disposal events was generally less than 10% of the disposed material load. 
+It is estimated that 95-99% of the bulk load deposits directly onto the seabed in a typical case, with the 
+remainder released into the water column (CSMW, 2005, NEPA, 2001). It is difficult to find other definitive 
+source values in the literature, but a value of 5% of each load agrees well with past experience and appears 
+to be a conservative estimate based on the values quoted above. Accordingly, 5% of each hopper load was 
+placed in suspension in the water column in the sediment fate model. 
+In addition to the proportion of material immediately suspended in the water column, disposal from the barge 
+will result in the stockpiling of sediment as a mound on the seabed that will be subject to resuspension by tidal 
+and wave forces. Because fine sediments in the deposited mass may be subject to ongoing resuspension and 
+dispersion over time, it was necessary to specify the deposits as a further source of sediment potentially subject 
+to resuspension. For this purpose, it was assumed that 5% of the deposited mass – representing the upper 
+surface layer – would be subject to resuspension. It should be noted that the model maintains a mass balance 
+estimate of the remaining sediment of each size class within each grid cell to derive an estimate of the median 
+particle size in the surface-layer sediments. In turn, the potential for ongoing resuspension of fines is 
+calculated. In this way, the model represents the increased armouring of sediments as the average particle 
+size increases. 
+--- Page 932 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 36 
+The disposal time for the barge material within each dredge cycle was assumed to be 20 minutes (Table 3.3). 
+The disposal location within spoil ground AB was varied for each dredge cycle in a randomised manner, with 
+the ultimate aim of ensuring an even distribution of dredged material within the spoil ground by the conclusion 
+of all activities. 
+ 
+Assumed PSDs of sediments initially suspended into the water column during split 
+hopper barge disposal operations at spoil ground AB. 
+Sediment Grain 
+Size Class 
+Size Range 
+(µm) 
+PSD (%) for Sediment 
+and Sedimentary Rock 
+Disposal – Zone PRE1 
+PSD (%) for Sedimentary 
+Rock Disposal – Zone 
+PRE2 
+PSD (%) for Sedimentary 
+Rock Disposal – Zone 
+PRE4 
+Clay 
+<7 
+9.7 
+9.7 
+9.7 
+Fine Silt 
+8-34 
+13.5 
+13.5 
+13.5 
+Coarse Silt 
+35-74 
+15.4 
+15.4 
+15.4 
+Fine Sand 
+75-130 
+19.3 
+19.3 
+19.3 
+Coarse Sand 
+>130 
+42.1 
+42.1 
+42.1 
+ 
+Assumed vertical distribution of sediments initially suspended into the water column 
+during split hopper barge disposal operations at spoil ground AB. 
+Elevation 
+Example Elevation (m ASB) – 10 m 
+Water Depth 
+Vertical Distribution (%) of 
+Sediments 
+Surface/water depth 
+10.0 
+2.0 
+0.6 x water depth 
+6.0 
+5.0 
+0.4 x water depth 
+4.0 
+15.0 
+0.15 x water depth 
+1.5 
+35.0 
+0.1 x water depth 
+1.0 
+43.0 
+ 
+ 
+--- Page 933 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 37 
+ 
+Conceptual diagram showing the general behaviour of sediments dumped from a split 
+hopper barge and the vertical distribution of material set up by entrainment and billowing 
+(source: ASA, 2004). 
+ 
+3.7.4 Representation of TSHD Dredging 
+A TSHD will be used to excavate all unconsolidated sediments from zones PRE2, PRE3 and PRE4 with 
+disposal at spoil ground AB, zones PRE6 and PRE8 with disposal at spoil ground 2B, and zone PRE10 with 
+disposal at spoil ground 5A. A smaller TSHD will be used to dredge backfill material from the borrow grounds, 
+with disposal along the pipeline route. For the purposes of modelling, the capacities of the TSHDs to be used 
+for dredging of the pipeline route and borrow grounds were assumed as 12,000 m3 and 9,700 m3, respectively. 
+TSHD vessels remove sediments by dragging a large drag-head over the seabed and drawing up the disturbed 
+sediment by hydraulic suction. Sources of sediment suspension from this type of operation include: 
+• 
+Hydraulic disturbance of the seabed sediments by the trailing arm; 
+• 
+Propeller-wash generated as the vessel manoeuvres; 
+• 
+Overflow of the on-board hoppers, resulting in the discharge of water and entrained sediments. 
+The characteristics of each of these sources vary greatly due to a wide range of factors (USACE, 2008) making 
+the generalisation of source terms difficult. It appears however, that the overflow source term is dominant, 
+being typically an order of magnitude greater than the drag-head and propeller-wash terms. 
+For the dredging of the unconsolidated sediments during periods with no overflow, the PSDs used in the model 
+are based on PSDs from nearby boreholes (see Section 3.6). The PSDs applied to dredging along the pipeline 
+--- Page 934 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 38 
+route and within the borrow grounds are shown in Table 3.23 and Table 3.25, respectively. During overflow 
+periods, an increase in the rate of release of fine sediments, and hence initial turbidity, is observed (Anchor 
+Environmental, 2003). The overflow water contains a high proportion of fines because the coarse material 
+settles rapidly in the hopper while the fine material remains in suspension. After the hopper begins overflowing, 
+PSDs heavily weighted towards finer particles has been assumed based on previous field measurements of 
+hopper barge overflow at Geraldton Port (OPR, 2010), with the proportion >75 μm removed and the remaining 
+distribution normalised to 100% by scaling up the proportions in the three remaining size classes. The PSDs 
+applied to dredging along the pipeline route and within the borrow grounds are shown in Table 3.24 and Table 
+3.26, respectively. 
+while the hopper is not overflowing. The distribution is concentrated near the seabed and decreases in intensity 
+towards the surface, to represent the disturbance of seabed material by the drag-head and propeller-wash 
+effects (HR Wallingford, 2003). After the hopper begins overflowing, a uniform distribution of sediments 
+throughout the water column, between the hull depth and the seabed, has been assumed to represent a 
+continuous stream of material being discharged from the hopper (Table 3.28). This is consistent with measured 
+ADCP profiles presented by Hitchcock & Bell (2004), which show a reasonably even distribution of sediment 
+through the water column during hopper overflow. 
+ 
+Assumed PSDs of sediments initially suspended into the water column during TSHD 
+dredging operations along the pipeline route while the hopper is not overflowing. 
+Sediment Grain 
+Size Class 
+Size Range 
+(µm) 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone PRE2 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone PRE3 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone PRE4 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone PRE6 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone PRE8 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone 
+PRE10 
+Clay 
+<7 
+10.0 
+10.0 
+10.0 
+10.0 
+(<KP16.5) 
+1.0 
+(>KP16.5) 
+1.0 
+8.0 
+(<KP30) 
+2.5 
+(>KP30) 
+Fine Silt 
+8-34 
+14.0 
+14.0 
+14.0 
+14.0 
+(<KP16.5) 
+1.0 
+(>KP16.5) 
+1.0 
+12.0 
+(<KP30) 
+2.5 
+(>KP30) 
+Coarse Silt 
+35-74 
+16.0 
+16.0 
+16.0 
+16.0 
+(<KP16.5) 
+4.0 
+(>KP16.5) 
+4.0 
+14.0 
+(<KP30) 
+10.0 
+(>KP30) 
+Fine Sand 
+75-130 
+20.0 
+20.0 
+20.0 
+20.0 
+(<KP16.5) 
+2.0 
+(>KP16.5) 
+2.0 
+14.0 
+(<KP30) 
+15.0 
+(>KP30) 
+Coarse Sand 
+>130 
+40.0 
+40.0 
+40.0 
+40.0 
+(<KP16.5) 
+92.0 
+(>KP16.5) 
+92.0 
+52.0 
+(<KP30) 
+70.0 
+(>KP30) 
+ 
+ 
+--- Page 935 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 39 
+Assumed PSDs of sediments initially suspended into the water column during TSHD 
+dredging operations along the pipeline route while the hopper is overflowing. 
+Sediment Grain 
+Size Class 
+Size Range 
+(µm) 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone PRE2 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone PRE3 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone PRE4 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone PRE6 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone PRE8 
+PSD (%) for 
+Sediment 
+Removal – 
+Zone 
+PRE10 
+Clay 
+<7 
+43.0 
+43.0 
+43.0 
+43.0 
+(<KP16.5) 
+52.7 
+(>KP16.5) 
+52.7 
+52.7 
+(<KP30) 
+44.3 
+(>KP30) 
+Fine Silt 
+8-34 
+30.2 
+30.2 
+30.2 
+30.2 
+(<KP16.5) 
+26.4 
+(>KP16.5) 
+26.4 
+26.4 
+(<KP30) 
+29.8 
+(>KP30) 
+Coarse Silt 
+35-74 
+26.8 
+26.8 
+26.8 
+26.8 
+(<KP16.5) 
+20.9 
+(>KP16.5) 
+20.9 
+20.9 
+(<KP30) 
+25.9 
+(>KP30) 
+Fine Sand 
+75-130 
+0.0 
+0.0 
+0.0 
+0.0 
+0.0 
+0.0 
+Coarse Sand 
+>130 
+0.0 
+0.0 
+0.0 
+0.0 
+0.0 
+0.0 
+ 
+Assumed PSDs of sediments initially suspended into the water column during TSHD 
+dredging operations at borrow grounds A and B while the hopper is not overflowing. 
+Sediment Grain 
+Size Class 
+Size Range 
+(μm) 
+PSD (%) for Sediment Removal – 
+Borrow Ground A 
+PSD (%) for Sediment Removal – 
+Borrow Ground B 
+Clay 
+<7 
+2.5 
+1.0 
+Fine Silt 
+7-34 
+2.5 
+1.0 
+Coarse Silt 
+35-74 
+10.0 
+4.0 
+Fine Sand 
+75-130 
+15.0 
+2.0 
+Coarse Sand 
+>130 
+70.0 
+92.0 
+ 
+Assumed PSDs of sediments initially suspended into the water column during TSHD 
+dredging operations at borrow grounds A and B while the hopper is overflowing. 
+Sediment Grain 
+Size Class 
+Size Range 
+(μm) 
+PSD (%) for Sediment Removal – 
+Borrow Ground A 
+PSD (%) for Sediment Removal – 
+Borrow Ground B 
+Clay 
+<7 
+49.2 
+52.7 
+Fine Silt 
+7-34 
+25.5 
+26.4 
+Coarse Silt 
+35-74 
+25.3 
+20.9 
+Fine Sand 
+75-130 
+0.0 
+0.0 
+Coarse Sand 
+>130 
+0.0 
+0.0 
+--- Page 936 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 40 
+Assumed vertical distribution of sediments initially suspended into the water column 
+during TSHD dredging operations along the pipeline route and at borrow grounds A and 
+B while the hopper is not overflowing. 
+Elevation 
+Example Elevation (m ASB) – 30 m 
+Water Depth 
+Vertical Distribution (%) of 
+Sediments 
+10.0 m (ASB) 
+10.0 
+5.0 
+7.0 m (ASB) 
+7.0 
+15.0 
+3.0 m (ASB) 
+3.0 
+20.0 
+2.0 m (ASB) 
+2.0 
+40.0 
+1.0 m (ASB) 
+1.0 
+20.0 
+ 
+Assumed vertical distribution of sediments initially suspended into the water column 
+during TSHD dredging operations along the pipeline route and at borrow grounds A and 
+B while the hopper is overflowing. 
+Elevation 
+Example Elevation (m ASB) – 30 m 
+Water Depth and 10 m Hull Depth 
+Vertical Distribution (%) of 
+Sediments 
+Hopper hull elevation 
+20.0 
+20.0 
+0.75 x hull elevation 
+15.0 
+20.0 
+0.50 x hull elevation 
+10.0 
+20.0 
+0.25 x hull elevation 
+5.0 
+20.0 
+0.50 m (ASB) 
+0.5 
+20.0 
+ 
+The resuspension of sediment when the TSHD hopper is not overflowing was estimated by combining the 
+drag-head and propeller-wash terms. The propeller-wash component typically dominates the drag-head 
+component, but both sources were assessed. Propeller wash generation was estimated by applying a model 
+of the bed-induced shear stress from the larger of the TSHD vessels (12,000 m3 capacity) over the range of 
+under-keel clearances expected during the dredging operations. 
+Field measurements of drag-head-induced sediment suspension was reported by Coastline Surveys Ltd (CSL, 
+1999). The inferred production rate was less than 1 kg/s and it was concluded that, generally, drag-head 
+production is small in comparison to the quantity of sediment released via overflow. Given the above, a loss 
+rate of 0.6% of the gross production rate, representing a combined sediment flux due to losses from the drag-
+head and propeller-wash, was assumed when the TSHD is not overflowing. This rate is within the range of 
+values (less than 1%) summarised in a review of contemporary practice conducted as part of the WAMSI 
+Dredging Science Node by Kemps & Masini (2017). 
+The resuspension of sediment when the TSHD hopper is overflowing was estimated based on measurements 
+taken of the concentrations within overflowing waters, which are generally less than 10,000 mg/L adjacent to 
+the hopper (Hitchcock & Bell, 2004). Typical values appear to be in the 5,000-6,000 mg/L range, which 
+correlate well with data drawn from other Western Australian projects that cannot be cited here for reasons of 
+confidentiality. A conservative hopper overflow concentration of 10,000 mg/L was assumed for this study, 
+which – when balanced with the expected pumping and loading rates of the dredge – resulted in a source 
+estimate of 2.4% of the gross production rate. This flux rate is a conservative rate compared to the range of 
+--- Page 937 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 41 
+published measurements from TSHD operations (0.1-5.0%; Hayes & Wu, 2001) and is within the range of 
+values used in modelling studies (0.3-9.8%) outlined in a review of contemporary practice by Kemps & Masini 
+(2017). 
+3.7.5 Representation of Disposal of TSHD-Dredged Material 
+All material dredged by the TSHD along the pipeline route will be transported to spoil ground AB, 2B or 5A (as 
+appropriate) for disposal. This material will include all unconsolidated sediments from zones PRE2, PRE3, 
+PRE4, PRE6, PRE8 and PRE10. 
+For the disposal of the unconsolidated sediments dredged by TSHD, the PSDs used in the model are based 
+on PSDs from nearby boreholes (see Section 3.6). These PSDs are adjusted by removal of the component 
+treated as suspended during dredging along the pipeline route (see Section 3.7.4), but as this represents only 
+between 0.6% and 2.4% (averaged value depending on the relative contributions of overflow and non-overflow 
+periods to the overall mass flux) of the mass for the minor components, the modified PSDs are not significantly 
+different to the in situ PSDs (Table 3.29). 
+Once at the appropriate spoil ground, the hopper will open to release the sediments from the bottom of the hull 
+at a depth of approximately 12.75 m below sea level. Previous observations of sediment dumping from hopper 
+vessels (e.g. CSMW, 2005) have shown that there is an initial rapid descent of solids, with the heavy particles 
+tending to entrain lighter particles, followed by a billowing of lighter components back into the water column 
+after contact with the seabed (Figure 3.3). A proportion of the lighter components will also remain suspended 
+and may be trapped by density layers, if present. 
+Because simulations in this study focused on the far-field fate of sediment particles due to transport and sinking 
+after the initial dump phase, simulations were run with the initial vertical distribution specified to represent the 
+post-collision phase for a case where a high proportion of the sediments are resuspended after collision with 
+the seabed. To represent this, an assumed vertical distribution for the sediments (Table 3.30) has been 
+specified following published information from previous hopper disposal operations (CSMW, 2005; NEPA, 
+2001). This vertical distribution, with the majority of the material input near the seabed and only 15% of the 
+material released at hull depth or above, is in line with values quoted in the recent literature review by Mills & 
+Kemps (2016), which found that sediment resuspension from individual dredged material disposal events was 
+generally less than 10% of the disposed material load. 
+It is estimated that 95-99% of the bulk load deposits directly onto the seabed in a typical case, with the 
+remainder released into the water column (CSMW, 2005, NEPA, 2001). It is difficult to find other definitive 
+source values in the literature, but a value of 5% of each load agrees well with past experience and appears 
+to be a conservative estimate based on the values quoted above. Accordingly, 5% of each hopper load was 
+placed in suspension in the water column in the sediment fate model. 
+In addition to the proportion of material immediately suspended in the water column, disposal from the hopper 
+will result in the stockpiling of sediment as a mound on the seabed that will be subject to resuspension by tidal 
+and wave forces. Because fine sediments in the deposited mass may be subject to ongoing resuspension and 
+dispersion over time, it was necessary to specify the deposits as a further source of sediment potentially subject 
+to resuspension. For this purpose, it was assumed that 5% of the deposited mass – representing the upper 
+surface layer – would be subject to resuspension. It should be noted that the model maintains a mass balance 
+estimate of the remaining sediment of each size class within each grid cell to derive an estimate of the median 
+particle size in the surface-layer sediments. In turn, the potential for ongoing resuspension of fines is 
+calculated. In this way, the model represents the increased armouring of sediments as the average particle 
+size increases. 
+--- Page 938 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 42 
+The disposal time for the hopper material within each dredge cycle was assumed to be 20 minutes (Table 3.4). 
+The disposal location within the relevant spoil ground was varied for each dredge cycle in a randomised 
+manner, with the ultimate aim of ensuring an even distribution of dredged material within each spoil ground by 
+the conclusion of all activities (Table 3.5). 
+ 
+Assumed PSDs of sediments initially suspended into the water column during TSHD 
+hopper disposal operations at spoil grounds AB, 2B and 5A. 
+Sediment Grain 
+Size Class 
+Size Range 
+(µm) 
+PSD (%) for 
+Sediment 
+Disposal – 
+Zone PRE2 
+PSD (%) for 
+Sediment 
+Disposal – 
+Zone PRE3 
+PSD (%) for 
+Sediment 
+Disposal – 
+Zone PRE4 
+PSD (%) for 
+Sediment 
+Disposal – 
+Zone PRE6 
+PSD (%) for 
+Sediment 
+Disposal – 
+Zone PRE8 
+PSD (%) for 
+Sediment 
+Disposal – 
+Zone 
+PRE10 
+Clay 
+<7 
+9.0 
+9.0 
+9.0 
+9.0 
+(<KP16.5) 
+0.0 
+(>KP16.5) 
+0.0 
+0.0 
+(<KP30) 
+6.9 
+(>KP30) 
+Fine Silt 
+8-34 
+13.3 
+13.3 
+13.3 
+13.3 
+(<KP16.5) 
+0.1 
+(>KP16.5) 
+0.1 
+0.1 
+(<KP30) 
+11.3 
+(>KP30) 
+Coarse Silt 
+35-74 
+15.3 
+15.3 
+15.3 
+15.3 
+(<KP16.5) 
+3.5 
+(>KP16.5) 
+3.5 
+3.5 
+(<KP30) 
+13.4 
+(>KP30) 
+Fine Sand 
+75-130 
+20.0 
+20.0 
+20.0 
+20.0 
+(<KP16.5) 
+2.0 
+(>KP16.5) 
+2.0 
+2.0 
+(<KP30) 
+14.0 
+(>KP30) 
+Coarse Sand 
+>130 
+42.4 
+42.4 
+42.4 
+42.4 
+(<KP16.5) 
+94.4 
+(>KP16.5) 
+94.4 
+94.4 
+(<KP30) 
+54.4 
+(>KP30) 
+ 
+Assumed vertical distribution of sediments initially suspended into the water column 
+during TSHD hopper disposal operations at spoil grounds AB, 2B and 5A. 
+Elevation 
+Example Elevation (m ASB) – 20 m 
+Water Depth and 12.75 m Hull Depth 
+Vertical Distribution (%) of 
+Sediments 
+Surface/water depth 
+20.0 
+5.0 
+Hopper hull elevation 
+7.5 
+10.0 
+0.75 x hull elevation 
+5.6 
+20.0 
+0.50 x hull elevation 
+3.8 
+30.0 
+0.25 x hull elevation 
+1.9 
+35.0 
+ 
+ 
+--- Page 939 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 43 
+3.7.6 Representation of BHD Barge Tug/TSHD Propeller Wash 
+Modelling of sediment suspended by propeller-induced motion at the seabed was conducted to estimate likely 
+sediment concentrations generated by the TSHD and harbour tug propellers while manoeuvring during 
+dredging operations. A specialised numerical model developed by RPS, named PROPMAP, was used to 
+estimate a time- and space-varying rate of sediment flux from the seabed due to the thrust imposed by each 
+vessel’s propellers at the seabed level behind the moving vessel. The model uses characteristics of the vessel 
+of interest to estimate the three-dimensional thrust-field generated by the propellers. This thrust-field is then 
+combined with the grain size and degree of cohesion of the seabed sediments, and the varying under-keel 
+clearance along the typical vessel paths, to calculate variations in the suspended sediment flux from the 
+seabed in time and space. 
+The following details were used as input to PROPMAP to calculate variable rates of sediment flux from the 
+seabed due to propeller-wash effects: 
+• 
+Vessel tracks and speeds; 
+• 
+Vessel draft, engine power and propeller size; 
+• 
+Bathymetry along the vessel tracks; 
+• 
+Grain size distributions of the sediment, defining the proportions of clay and silt along the vessel tracks. 
+The calculation steps applied by PROPMAP at discrete intervals along each vessel path were as follows: 
+• 
+Based on the vessel's engine power and propeller size, determine the propeller-induced velocity profile; 
+• 
+Based on the vessel's draft and the local bathymetry, determine the intersection of the thrust-field with 
+the seabed and find the thrust imposed on it; 
+• 
+Based on the velocity of water flow at the seabed, calculate the shear stress acting on it; 
+• 
+Based on the calculated shear stress, and the sediment grain size and cohesiveness, calculate a 
+theoretical erosion flux (mass per unit time) for seabed sediment. 
+Propeller-induced velocity profiles were calculated using empirical expressions from Blaauw & van de Kaa 
+(1978). Thrust at the seabed will depend upon the level of the bed, which will intersect as a plane (Figure 3.3). 
+For an under-keel clearance of 1 m, a velocity field exceeding 5 m/s would intersect the bed in this example, 
+while at a clearance of 4 m the bed velocity would be reduced to <2 m/s. The influence of this thrust will vary 
+with the sediment grain size. Consequently, outcomes will be sensitive to the magnitude of the thrust, the 
+under-keel clearance and the PSD of the bed. 
+Sediment erosion flux was estimated from the derived velocity field using the empirical formulations of van Rijn 
+(1989). The sediment flux component attributable to propeller wash was found to be depth-limited for areas 
+where the under-keel clearance was less than 3 m, assuming a fully-loaded vessel (maximum draft). 
+Simulations over deeper areas, including the areas where vessels would transit to the spoil grounds, indicated 
+that flux would be minimal (compared to other sources) and representative of short-lived suspension of the 
+surface-layer sediments followed by rapid settlement. This settlement time was estimated to be shorter than 
+the simulation output time-step. Propeller-wash was found to be more significant in the shallow areas and 
+would be greater over sediments previously suspended by dredging. 
+These findings were used to inform the definition of the sediment flux rates during TSHD dredging operations 
+(see Section 3.7.4). 
+ 
+ 
+--- Page 940 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 44 
+ 
+Two-dimensional view of a propeller-induced velocity profile. 
+ 
+In summary, propeller-wash effects were considered: (i) along each pipeline section during dredging; (ii) 
+between each pipeline section and the spoil grounds during dredging; and (iii) between borrow ground B and 
+each pipeline section during backfilling. For borrow ground A, and the waters between it and the pipeline, 
+propeller-wash effects are not relevant due to the greater water depths. 
+In the absence of definitive information relating to the seabed composition of the areas traversed by the barge 
+tug or TSHD between the pipeline and the spoil grounds (or traversed by the TSHD between borrow ground 
+B and the pipeline), for simplicity the seabed composition was assumed to be described by the PSD of the 
+area from which the vessel began its journey. 
+3.7.7 Representation of TSHD Backfill 
+All material dredged by the TSHD within the borrow grounds will be transported to sections POST2, POST4, 
+POST6, POST8 and POST10 of the pipeline route for placement. 
+For the backfill of the pipeline using unconsolidated sediments dredged by TSHD, the PSDs used in the model 
+are based on PSDs from nearby boreholes (see Section 3.6). These PSDs are adjusted by removal of the 
+component treated as suspended during dredging within the borrow grounds (see Section 3.7.4), but as this 
+represents only between 0.6% and 2.4% (averaged value depending on the relative contributions of overflow 
+and non-overflow periods to the overall mass flux) of the mass for the minor components, the modified PSDs 
+are not significantly different to the in situ PSDs (Table 3.31). It has been assumed, conservatively, that all 
+sediment dredged from the borrow grounds is available for use as backfill material. 
+Once at the appropriate location, the TSHD suction pipe will discharge material at an elevation of 
+approximately 5 m above the pipeline. Sediment release from the suction pipe will occur as a jet of slurry that 
+will have an initial rapid descent of solids followed by a billowing of lighter components back into the water 
+column after contact with the seabed/pipeline (Swanson et al., 2004). The plume that results from disposal of 
+a jet of slurry from a pipe is typically concentrated near the seabed, with most of the material within 3 m of the 
+--- Page 941 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 45 
+bottom, and lower concentrations extend up towards the surface (Figure 3.4). Table 3.32 shows the assumed 
+vertical distribution of the suspended material for the TSHD backfill source. 
+It is estimated that 95-99% of the bulk load deposits directly onto the seabed in a typical case, with the 
+remainder released into the water column (CSMW, 2005, NEPA, 2001). It is difficult to find other definitive 
+source values in the literature, and no site-specific sampling has been conducted for TSHD backfill placement 
+operations, but a value of 5% of each load agrees well with past experience and appears to be a conservative 
+estimate based on the values quoted above. Accordingly, 5% of each hopper load was placed in suspension 
+in the water column in the sediment fate model. 
+The placement time for the hopper material within each dredge cycle was assumed to be 107 minutes (Table 
+3.6). 
+ 
+Assumed PSDs of sediments initially suspended into the water column during TSHD 
+backfill operations using material dredged at borrow grounds A and B. 
+Sediment Grain 
+Size Class 
+Size Range 
+(μm) 
+PSD (%) for Sediment Backfill – 
+Borrow Ground A 
+PSD (%) for Sediment Backfill – 
+Borrow Ground B 
+Clay 
+<7 
+1.3 
+0.0 
+Fine Silt 
+7-34 
+1.9 
+0.1 
+Coarse Silt 
+35-74 
+9.4 
+3.5 
+Fine Sand 
+75-130 
+15.0 
+2.0 
+Coarse Sand 
+>130 
+72.4 
+94.4 
+ 
+Assumed vertical distribution of sediments initially suspended into the water column 
+during TSHD backfill operations using material dredged at borrow grounds A and B. 
+Elevation 
+Example Elevation (m ASB) – 20 m 
+Water Depth and 5 m Pipe Elevation 
+Vertical Distribution (%) of 
+Sediments 
+Surface/water depth 
+20.0 
+5.0 
+Suction pipe elevation 
+5.0 
+10.0 
+0.75 x pipe elevation 
+3.8 
+15.0 
+0.50 x pipe elevation 
+2.5 
+20.0 
+0.25 x pipe elevation 
+1.3 
+50.0 
+ 
+ 
+--- Page 942 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 46 
+ 
+Example of a vertical cross-section through a typical open-water discharge plume from a 
+spreader barge pipe (source: Swanson et al., 2004). 
+ 
+3.7.8 Representation of Side-Dump Vessel Backfill 
+Rock material from an onshore quarry source will be transported by a side-dump vessel to sections POST1, 
+POST3, POST5, POST7 and POST9 of the pipeline route for placement. 
+Based on previous project experience, quarry rock used for breakwater core construction or pipeline armouring 
+typically contains around 5% material with diameters less than 100 mm. Therefore, a conservative loss rate of 
+5% of the total volume of dumped rock material was applied in the modelling. Based on material testing from 
+previous projects, the volume of quarried core/rock material less than 130 µm in size is typically even lower, 
+in the order of 2%. Table 3.33 (equivalent to Table 3.16) presents the PSD that was applied in the modelling 
+of the rock backfill source. The composition of the material is dominated by coarse sand and larger particles, 
+with the 2% of finer material assumed to be evenly spread over the four smaller material classes. Although 
+coarse sand material will be initially suspended in the water column, it will not be available for resuspension 
+once it settles. 
+Because the rock backfill material will be dumped from the deck of the vessel, it will move through the whole 
+water column as it falls to the seabed. Therefore, a uniform vertical distribution of suspended material in the 
+water column has been assumed (Table 3.34). 
+The placement time for the rock material within each cycle was assumed to be 120 minutes (Woodside, 2018a). 
+Other than an increased placement time, the operational cycle is assumed to be equivalent to that for TSHD 
+backfill operations outlined in Table 3.6. 
+ 
+ 
+--- Page 943 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 47 
+Assumed PSDs of sediments initially suspended into the water column during side-dump 
+vessel backfill operations using material from an onshore quarry. 
+Sediment Grain 
+Size Class 
+Size Range 
+(μm) 
+PSD (%) for Rock Backfill 
+Clay 
+<7 
+0.5 
+Fine Silt 
+7-34 
+0.5 
+Coarse Silt 
+35-74 
+0.5 
+Fine Sand 
+75-130 
+0.5 
+Coarse Sand 
+>130 
+98.0 
+ 
+Assumed vertical distribution of sediments initially suspended into the water column 
+during side-dump vessel backfill operations using material from an onshore quarry. 
+Elevation 
+Example Elevation (m ASB) – 10 m 
+Water Depth 
+Vertical Distribution (%) of 
+Sediments 
+Surface/water depth 
+10.0 
+20.0 
+0.8 x water depth 
+8.0 
+20.0 
+0.6 x water depth 
+6.0 
+20.0 
+0.4 x water depth 
+4.0 
+20.0 
+0.2 x water depth 
+2.0 
+20.0 
+ 
+3.7.9 Summary of Source Rates and Volumes 
+For each source of suspended sediment plumes during dredging, disposal and backfill operations, as 
+described in the preceding sections, Table 3.35 summaries the associated loss rates and approximate volumes 
+of suspended sediment expected. The volumes assigned to the respective non-overflow and overflow periods 
+for TSHD dredging, and non-dewatering and dewatering periods for BHD dredging, are based on the modelled 
+cycle times detailed in Table 3.3, Table 3.4 and Table 3.6. 
+A total of approximately 246,230 m3 of sediment is expected to be initially suspended in the water column over 
+the course of the modelled program. This volume represents approximately 6.9% of the in situ dredged (and 
+quarry) volume. If all deposited material assumed to be available for potential resuspension following spoil 
+ground disposal operations is actually resuspended, a total of 339,076 m3 of sediment will be suspended in 
+the water column over the program duration; this will represent approximately 9.5% of the in situ dredged (and 
+quarry) volume. 
+ 
+ 
+--- Page 944 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 48 
+Summary of sediment sources applied in the model. 
+Phase 
+Operation 
+Source Rate 
+(% Production Rate) 
+Dredged Volume 
+(m3) 
+Suspended Volume 
+(m3) 
+Pipeline dredging 
+BHD excavator bucket 
+2.1 
+51,147 
+215 
+BHD excavator bucket 
++ dewatering from 
+barge 
+2.4 
+982 
+Disposal from hopper 
+barge 
+5 (water column) 
+5 (seabed; potential) 
+2,557 
+2,557 
+TSHD drag-head + 
+propeller-wash 
+0.6 
+1,818,397 
+1,925 
+TSHD drag-head + 
+propeller-wash + 
+overflow 
+2.4 
+35,940 
+Disposal from TSHD 
+5 (water column) 
+5 (seabed; potential) 
+90,920 
+90,920 
+Pipeline backfilling 
+TSHD drag-head + 
+propeller-wash 
+0.6 
+1,608,095 
+2,783 
+TSHD drag-head + 
+propeller-wash + 
+overflow 
+2.4 
+27,461 
+Placement from TSHD 
+5 
+80,405 
+Placement from side-
+dump vessel 
+5 
+73,426 
+3,671 
+Totals 
+3,551,065 
+246,229 
+339,076 
+ 
+--- Page 945 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 49 
+4 
+ENVIRONMENTAL THRESHOLD ANALYSIS 
+4.1 
+Overview 
+Predictions of SSC for each scenario were assessed against a series of water quality thresholds to categorise 
+the modelled outcomes into management zones of influence and impact, defined with regard to environmental 
+sensitivities in the study region. These thresholds, and the technical justification which followed guidance from 
+the WAMSI Dredging Science Node, were supplied to RPS by Advisian (MScience, 2019). Thresholds were 
+selected for benthic habitats on the basis of past and present mapping of communities in the project area. 
+Thresholds for three management zones – a Zone of Influence (ZoI), a Zone of Moderate Impact (ZoMI) and 
+a Zone of High Impact (ZoHI) – were defined. The criteria associated with each management zone also varied 
+across three ecological zones, which were broadly defined based on past studies of these areas. The 
+ecological zones are named as follows, with reference to the pipeline chainages shown in Figure 1.1, and with 
+the spatial extents agreed for this study shown in Figure 4.1: 
+• 
+Offshore: the pipeline area beyond KP25, and generally all areas north of a boundary line containing 
+Rosemary Island, Legendre Island and Delambre Island. 
+• 
+Zone B: the pipeline area between KP8 and KP25, adjacent coral and macroalgae habitats within Mermaid 
+Sound, and generally all coral, macroalgae and mixed community habitats between Dolphin Island and 
+Bezout Island. 
+• 
+Zone A: the pipeline area between the shoreline and KP8, adjacent macroalgae and mangrove habitats 
+within Mermaid Sound, and generally all mangrove, marsh and seagrass habitats between Nickol Bay 
+and Point Samson. 
+Thresholds for coral habitats within Zone B were developed with the aid of data collected during a previous 
+dredging campaign at Barrow Island, which is considered a similar habitat. Water quality within Zone A is more 
+turbid, and coral communities are comprised of more sediment-tolerant or resilient species. Offshore habitats 
+are not likely to contain corals. 
+In developing the thresholds, it was assumed that benthic communities around Spoil Ground 2B and Borrow 
+Ground A (see Figure 1.1) will be sparse and made up largely of sponges and filter feeders without corals. 
+4.2 
+Baseline Water Quality 
+Water quality data collected during the LNG Foundation Project over the period of 2007 to 2010 (MScience, 
+2010) demonstrated that turbidity at sites within the Zone A and Zone B management areas was raised by 
+0.7 NTU and 0.3 NTU, respectively, as a result of dredging activities. Subtraction of these dredge-induced 
+values across the 2007-2010 data set yielded a set of baseline turbidity measurements. 
+measurements in each zone. For the purposes of threshold assessment, it has been assumed that the summer 
+season comprises the period of November to March and the winter season contains the months of April to 
+October. 
+ 
+--- Page 946 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 50 
+ 
+ 
+ 
+Delineation of the proposed ecological zones (Zone A, Zone B and Offshore) in the context of known habitat areas and types. Thresholds 
+used to define the management zones will vary in magnitude between the ecological zones. 
+ 
+--- Page 947 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 51 
+Baseline mean and 80th percentile SSC values calculated from measurements undertaken 
+during the LNG Foundation Project (2007-2010), categorised into summer and winter 
+seasons for each of the three ecological zones. 
+Ecological Zone 
+Season 
+Mean SSC (mg/L) 
+80th Percentile SSC (mg/L) 
+A 
+Summer 
+4.1 
+5.0 
+Winter 
+1.8 
+2.3 
+B 
+Summer 
+2.5 
+2.7 
+Winter 
+1.2 
+1.6 
+Offshore 
+Summer 
+1.8 
+1.8 
+Winter 
+0.6 
+0.9 
+ 
+4.3 
+Zone of Influence (ZoI) 
+The ZoI is defined as “a zone where impacts to water quality will be detectable but below a level causing 
+detectable impacts to biota” (MScience, 2019). This is generally considered equivalent to the area around 
+dredging activities where a plume may be visible to the naked eye. 
+The ZoI threshold will be exceeded at any point within the model domain where dredging is forecast to increase 
+the depth-averaged concentration of SSC (specifically the contribution attributable to dredging activities) by a 
+level greater than the seasonal 80th percentile baseline SSC over a 24-hour average period. 
+appropriate for each ecological zone and month of the year was added to the dredge-induced SSC predictions 
+from the sediment fate model prior to evaluation of the thresholds. 
+Potential exceedances of the threshold were evaluated over the duration of each dredge scenario by 
+calculating a rolling 24-hour average of SSC concentrations in each model grid cell and checking for breaches 
+as this time-window progressed through the data set at hourly increments (the temporal resolution of the data 
+set). If the 24-hour average SSC concentration exceeds the threshold value at any time, even if only on one 
+occasion, the model grid cell is included in the ZoI area. With each scenario spanning a period of ten months, 
+ZoI threshold checks were undertaken for more than 7,000 time steps. This approach allowed an increased 
+opportunity to detect threshold exceedance events, compared with that afforded by the alternative method of 
+simply analysing each unique 24-hour sequence in turn (i.e. with no temporal overlap) from the start to the end 
+of the data set. 
+Typically, averaging discrete data points over an arbitrary time period will serve to reduce the influence of 
+transient spikes in concentration, thereby reducing the possibility of spurious exceedances. More rarely, a 
+transient concentration spike of sufficient magnitude to skew the rolling average to an above-threshold state 
+may result in exceedances being recorded for a longer period than will be the case in reality. Generally, 
+applying a time-average to a data set for the purposes of threshold analysis will result in a smaller zone of 
+effect than if instantaneous data is evaluated. This methodology also has a strong connection to critical 
+exposure times for benthic habitats or species of concern in the project area. 
+ 
+ 
+--- Page 948 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 52 
+Background, dredge-excess and threshold SSC values used as the criteria to define the 
+ZoI outer boundary within each ecological zone. 
+Ecological Zone 
+Season 
+Time-Averaged 
+Period (hours) 
+Background SSC 
+(mg/L) a 
+Dredge-Excess 
+SSC (mg/L) b 
+Threshold SSC 
+(mg/L) c 
+A 
+Summer 
+24 
+4.1 
+5.0 
+9.1 
+Winter 
+24 
+1.8 
+2.3 
+4.1 
+B 
+Summer 
+24 
+2.5 
+2.7 
+5.2 
+Winter 
+24 
+1.2 
+1.6 
+2.8 
+Offshore 
+Summer 
+24 
+1.8 
+1.8 
+3.6 
+Winter 
+24 
+0.6 
+0.9 
+1.5 
+a Background values are equivalent to ‘Mean SSC’ values in Table 4.1. 
+b Dredge-excess values are equivalent to ‘80th Percentile SSC’ values in Table 4.1. 
+c Threshold values are the sum of background and dredge-excess values. 
+ 
+4.4 
+Zone of Moderate Impact (ZoMI) 
+The ZoMI is defined as “a zone where impacts are sub-lethal or lethal but recoverable (in terms of the 
+community) within a five-year period” (MScience, 2019). 
+The ZoMI threshold will be exceeded at any point within the model domain where dredging is forecast to 
+increase the depth-averaged concentration of SSC to a level sufficient to trigger impacts to EC10 (10% Effect 
+Concentration or 10% Inhibition) or to cause bleaching through loss of light or sedimentation. 
+Thresholds chosen to indicate a transition between the ZoI and ZoMI areas are largely based on the ‘possible 
+mortality’ thresholds of Fisher et al. (2019). These thresholds are based on analysis of water quality and coral 
+monitoring data collected during a previous dredging project at Barrow Island, where coral communities exist 
+in clear, near-oceanic conditions. Distinctions must be made between the thresholds most appropriate for each 
+ecological zone. 
+Within the offshore zone, only thresholds of relevance to sponges and filter feeders are appropriate because 
+corals, seagrasses and macroalgae are not known to form significant communities. A threshold relating to an 
+LC10 (10% Lethal Concentration) effect on filter feeder-sponge habitats over a 28-day exposure period was 
+selected (Pineda et al., 2017). 
+For Zone B, coral communities experience similar conditions to those monitored at Barrow Island and the 
+moderate-impact thresholds of Fisher et al. (2019) for coral/mixed benthos communities were deemed to be 
+appropriate (MScience, 2019). 
+For Zone A, coral communities experience more turbid conditions and are more tolerant of elevated SSC levels 
+and lowered light levels than their neighbours in Zone B due to adaptation and a different mix of species. To 
+account for this greater tolerance, the moderate-impact thresholds in Zone A were defined as those of Zone B 
+multiplied by a factor of 1.5, which is believed to be a conservative multiplier (MScience, 2019). Within both 
+Zones A and B, spongers and filter feeders will occur among the corals, and the mixed community is best 
+evaluated using coral-focused thresholds. 
+The taxa-specific thresholds and appropriate time-averaging periods (related to exposure times from 
+experimental data) used to define the extents of the ZoMI are detailed in Table 4.3. A background SSC value 
+appropriate for each ecological zone and month of the year was added to the dredge-induced SSC predictions 
+from the sediment fate model prior to evaluation of the thresholds. 
+--- Page 949 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 53 
+Potential exceedances of the thresholds were evaluated over the duration of each dredge scenario by 
+calculating rolling 3-day, 7-day, 10-day, 14-day and 28-day averages (as appropriate in each ecological zone) 
+of SSC concentrations in each model grid cell and checking for breaches as this time-window progressed 
+through the data set at hourly increments (the temporal resolution of the data set). If any time-average SSC 
+concentration exceeds the corresponding threshold value at any time, even if only on one occasion, the model 
+grid cell is included in the appropriate ZoMI area. 
+ 
+Threshold SSC values used as the criteria to define the ZoMI outer boundary within each 
+ecological zone. 
+Ecological Zone 
+Time-Averaged Period (days) 
+Threshold SSC (mg/L) 
+A 
+3 
+29.1 
+7 
+22.5 
+10 
+19.6 
+14 
+17.6 
+B 
+3 
+19.4 
+7 
+14.7 
+10 
+13.1 
+14 
+11.7 
+Offshore 
+28 
+22.5 
+ 
+4.5 
+Zone of High Impact (ZoHI) 
+Thresholds chosen to indicate a transition between the ZoMI and ZoHI areas are largely based on the ‘probable 
+mortality’ thresholds of Fisher et al. (2019). 
+Within the offshore zone, a threshold relating to an LC50 (50% Lethal Concentration) effect on filter feeder-
+sponge habitats over a 28-day exposure period was selected (Pineda et al., 2017). 
+For Zone B, the high-impact thresholds of Fisher et al. (2019) for coral/mixed benthos communities were 
+deemed to be appropriate (MScience, 2019). 
+For Zone A, the high-impact thresholds were defined as those of Zone B multiplied by a factor of 1.5, which is 
+believed to be a conservative multiplier (MScience, 2019). 
+The taxa-specific thresholds and appropriate time-averaging periods (related to exposure times from 
+experimental data) used to define the extents of the ZoHI are detailed in Table 4.4. A background SSC value 
+appropriate for each ecological zone and month of the year was added to the dredge-induced SSC predictions 
+from the sediment fate model prior to evaluation of the thresholds. 
+Potential exceedances of the thresholds were evaluated over the duration of each dredge scenario by 
+calculating rolling 3-day, 7-day, 10-day, 14-day and 28-day averages (as appropriate in each ecological zone) 
+of SSC concentrations in each model grid cell and checking for breaches as this time-window progressed 
+through the data set at hourly increments (the temporal resolution of the data set). If any time-average SSC 
+concentration exceeds the corresponding threshold value at any time, even if only on one occasion, the model 
+grid cell is included in the appropriate ZoHI area. 
+ 
+--- Page 950 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 54 
+Threshold SSC values used as the criteria to define the ZoHI outer boundary within each 
+ecological zone. 
+Ecological Zone 
+Time-Averaged Period (days) 
+Threshold SSC (mg/L) 
+A 
+3 
+53.6 
+7 
+36.8 
+10 
+31.4 
+14 
+27.0 
+B 
+3 
+35.7 
+7 
+24.5 
+10 
+20.9 
+14 
+18.0 
+Offshore 
+28 
+47.0 
+ 
+--- Page 951 ---
+REPORT 
+ 
+MAW0753J  |  Scarborough Development Dredged Sediment Dispersion Modelling  |  Rev 4  |  07 June 2019 
+www.rpsgroup.com/mst 
+Page 55 
+5 
+RESULTS OF SEDIMENT FATE MODELLING 
+5.1 
+Spatial Distributions of SSC 
+5.1.1 Summary 
+Simulations indicated that there may be significant spatial patchiness in the distribution of SSC at any point in 
+time during the dredging, disposal and backfill operations because of variability in the number of sediment 
+suspension sources, variability in the flux from each of these sources, and the varying dynamics of the 
+transport, settlement and resuspension processes affecting the sediments. 
+The most pronounced differences in the predicted concentrations at any point in time are found in the vertical 
+distributions, with a distinct increase in concentration towards the seabed. Most material will initially be 
+suspended low in the water column, and material suspended higher in the water column will sink as it moves 
+away from the source. Frequent resuspension of material will also mostly affect the lower reaches. Thus, the 
+spatial area affected above a given concentration is typically greater in the near-seabed layer than in the near-
+surface layer. It should be noted, however, that there are instances throughout the simulations where elevated 
+concentrations will occur in the near-surface layers – during TSHD overflow or split hopper barge dewatering 
+operations, or during strong resuspension events affecting sediments that have migrated to shallow areas – 
+but these will typically not be sustained for extended periods of time. 
+Although many of the activities related to dredging and backfilling of the pipeline will take place within Mermaid 
+Sound, which is dominated by tidal currents year-round and is relatively sheltered from the variations in large-
+scale circulation observed beyond approximately KP30, reasonably distinct seasonal trends are evident in the 
+modelling outcomes of each scenario. 
+The results observed on any given day will not always be representative of the given season’s prevailing 
+transport patterns, and plume concentrations and distributions are forecast to vary markedly. To explore this 
+variability, statistical distributions for each scenario are examined. Percentile distributions will summarise the 
+outcomes over the entire scenario and do not represent an instantaneous plume footprint at any point in time. 
+In the scenarios where the inshore borrow ground is utilised, forecasts of median depth-averaged SSC 
+concentrations (values exceeded 50% of the time) for project works commencing in summer (Scenario 2B) 
+were in the range 0.1-1 mg/L over an area stretching from the south-western end of Angel Island to the waters 
+between Enderby Island and West Intercourse Island. For project works commencing in winter (Scenario 1B), 
+the equivalent area is restricted to the waters between the inshore borrow ground and spoil ground AB. At the 
+95th percentile (values exceeded only 5% of the time), forecasts of depth-averaged SSC concentrations 5 mg/L 
+or greater in both seasons are found between Intercourse Island and the waters between the Malus Islands 
+and Gidley Island (Scenario 1B, Figure 5.4; Scenario 2B, Figure 5.8). 
+In the scenarios where the offshore borrow ground is utilised, forecasts of 50th percentile (median) depth-
+averaged SSC concentrations do not exceed 0.1 mg/L for works commencing in either season. At the 95th 
+percentile, forecasts of depth-averaged SSC concentrations 5 mg/L or greater are found in nearshore areas 
+between Intercourse Island and King Bay for project works commencing in summer (Scenario 2A, Figure 5.6), 
+and also near Angel Island and Conzinc Island for project works commencing in winter (Scenario 1A, Figure 
+5.2). 
+When examined over the course of an entire scenario, the sediment distributions reveal areas that broadly 
+straddle the dredging and disposal zones where recurrent elevations of near-seabed SSC are expected as a 
+consequence of dredging operations. The forecast in each scenario is that the greatest concentrations will 
+typically be found in the inshore waters of Mermaid Sound along the pipeline between the KP5 and KP25 
+--- Page 952 ---

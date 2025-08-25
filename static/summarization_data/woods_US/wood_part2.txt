@@ -1,0 +1,3456 @@
+81
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 4: ACCOUNTABILITY THROUGH RISK MANAGEMENT
+Exhibit 4.0: Enterprise Risk Management Process Steps 
+Risk Title
+Risk Type
+Funding Uncertainty
+Opportunity
+Schedule Monitoring and Management
+Threat
+Stakeholder Engagement 
+Opportunity
+Third-Party Management
+Threat
+Workforce Planning
+Threat
+Program Integration Management
+Threat
+Infrastructure and Asset Maintenance
+Threat
+Procurement Planning
+Threat
+Quality Control and Assurance (Construction)
+Threat
+Macroeconomic Impacts
+Threat
+Legislative Impact and Policymaker Support
+Opportunity
+Track and Passenger Rail Rights 
+Threat
+Litigation 
+Threat
+--- Page 104 ---
+82
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+CHAPTER 4: ACCOUNTABILITY THROUGH RISK MANAGEMENT
+Overview of Top  
+Risk Priorities
+The following risks constitute several of the 
+Authority’s top strategic risks and mitigation plans 
+as determined by the CEO and Enterprise Risk 
+Committee: 
+Funding Uncertainty
+Seeking additional funding sources remains a 
+strong opportunity to support the future of the 
+project. If the Authority receives new funding, it 
+can continue and expand construction, and reduce 
+risks associated with insufficient cash including 
+project slowdowns and potential employee layoffs. 
+The following mitigations represent how the 
+Authority is managing this upside risk.
+These controls have been established: 
+Proposition 1A and Cap-and-Trade Funding
+ 
+■Submission of annual deliverables and reports 
+to the Department of Finance and to the 
+California Legislature to retain confidence of 
+legislators.
+Grants Funding Opportunities
+ 
+■Submission of quality applications for new 
+competitive federal funding opportunities. 
+ 
+■Implementation of a dynamic grant funding 
+strategy that considers the best match for the 
+Authority scope by federal program, both for 
+large and small awards.
+Forecasting and Managing Expenditures
+ 
+■Active monitoring of projected expenditures 
+and available cash to mitigate any potential 
+short-term funding issues.
+Schedule Monitoring 
+and Management
+While the project may experience unknown 
+events, the Authority is committed to effectively 
+manage, monitor, and report progress toward 
+program schedule milestones to its internal and 
+external stakeholders to inspire public trust and 
+to detect and mitigate potential delays. The 
+following mitigations represent how the Authority 
+is managing this risk.
+These controls have been established: 
+Basis of Schedule
+ 
+■Basis of Schedule was established in alignment 
+with the 2023 Project Update Report and will 
+be updated (with assumptions and reasons 
+for schedule changes) as program status and 
+delivery strategy evolves.
+Schedule Maintenance and Reporting
+ 
+■Monthly coordination with project teams and 
+functional directors to document schedule 
+milestone completion dates, precursor/
+interdependent activities, etc. for monthly 
+project reporting (e.g., Central Valley Status 
+Report, Program Delivery Status Report).
+Schedule Interface Management
+ 
+■Monthly meetings and coordination activities 
+with project teams to evaluate proposed 
+schedule updates and proactively identify 
+project interface risks that could prompt 
+governance actions.
+Documented Processes
+ 
+■The Authority has established standard 
+operating procedures, such as its program 
+controls manual, to dictate schedule monitoring 
+and maintenance processes that help ensure 
+consistency in how we review, update, and 
+approve project schedules.
+--- Page 105 ---
+83
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 4: ACCOUNTABILITY THROUGH RISK MANAGEMENT
+ 
+■Educated and trained internal staff on the 
+Salesforce system to provide a single location 
+for events information, stakeholder contact 
+information, and notes from crisis incidents/
+public affairs/stakeholder meetings.
+External Communication Strategy
+ 
+■Monthly scheduled meetings for consistent 
+communication with key funding partners, 
+legislators, and community members regarding 
+updates, benefits, and progress of the project.
+Regional Outreach Efforts
+ 
+■The Authority has three regional offices 
+(Northern, Central, Southern) within its 
+organizational structure that host and attend 
+stakeholder events to understand and address 
+specific priorities and concerns in each region, 
+and to highlight benefits of the high-speed rail 
+program to impacted cities and counties.
+Third-Party Management
+The Authority works diligently to coordinate with 
+third parties to identify and resolve risks, interfaces, 
+dependencies, and changed conditions related 
+to advancing the project. This helps to address 
+the potential for additional scope/requirements 
+that can delay the program schedule or adversely 
+impact the program budget. The following 
+mitigations represent how the Authority is 
+managing this risk.
+These controls have been established:  
+Third-Party Strikeforce and Accountability
+ 
+■Weekly coordination meetings with functional 
+directors to document, discuss, and resolve 
+critical risks and issues impeding construction 
+progress. Alongside, the third-party strike 
+force team has developed an issue tracker 
+to document and monitor the progress of 
+resolving potential conflicts with third parties 
+during construction.
+These controls are in progress:
+Schedule Governance
+ 
+■The Authority’s Business Oversight Committee 
+(BOC) is designated powers to review and 
+approve any changes to the Master Program 
+Schedule. Schedule governance and change 
+management procedures for project schedules 
+will be rolled out across the program by Q3 
+2024. 
+Stakeholder Engagement
+The Authority is committed to effectively 
+coordinate and communicate internally and 
+externally so it can proactively detect and manage 
+events and issues that could impact stakeholder 
+relations and support for the project (e.g., funding 
+partners, local communities, public, etc.). The 
+following mitigations represent how the Authority 
+is managing this upside risk
+These controls have been established:  
+Internal Coordination
+ 
+■Collaboration and early awareness through 
+ongoing internal executive staff meetings, led 
+by the CEO, where executive and senior level 
+managers can collaborate and discuss priority 
+opportunities or issues.
+ Salesforce Events Management System
+ 
+■Implemented a Salesforce Events Management 
+System, which serves as single source of 
+organization statewide for stakeholder 
+events and information to inform the 
+Authority's outreach plans and engagement. 
+In conjunction with this, internal staff were 
+educated and trained on this Salesforce 
+system to ensure a seamless transition and a 
+comprehensive understanding of the platform.
+--- Page 106 ---
+84
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+CHAPTER 4: ACCOUNTABILITY THROUGH RISK MANAGEMENT
+ 
+■Regular meetings with staff and project 
+construction managers to identify and mitigate 
+potential adverse conditions that require third-
+party dialogue and agreements.
+Weekly External Coordination Meetings to 
+Address Third-Party Concerns
+ 
+■External meetings conducted with key third 
+parties to resolve third-party concerns to 
+account for changing conditions for projects 
+that are in advanced design or in active 
+construction.
+These controls are in progress:
+Ongoing Engagement and Outreach 
+ 
+■The Authority holds regular meetings with third 
+parties regarding segments in advanced design 
+and construction phases to clarify construction 
+and design plans and resolve conflicts (for 
+both parties) and will continue to establish 
+any necessary MOUs or other cooperative 
+agreements as they become applicable.
+Workforce Planning
+The Authority will be unable to deliver the high-
+speed rail project if it cannot secure appropriate 
+staffing to meet its demands and requirements. 
+This can be achieved by successfully securing 
+additional positions through the budget change 
+proposal process, reclassifying existing positions, 
+and/or efficiently managing staffing priorities to 
+support the future demands and requirements of 
+the project. The following mitigations represent 
+how the Authority is managing this risk.
+These controls have been established:  
+Enhancing Authority’s Workload Planning and 
+Staffing Through Ongoing Discussions and 
+Streamlined Budget Change Proposals
+ 
+■Conducted, and continues to carry out, Form to 
+Function activities (assessments, reorganization, 
+and budget change proposal [BCP] training) 
+to streamline the adding of new state staff 
+positions and replace consultant staff where 
+appropriate.
+Continued Execution of the RDP-PDS 
+Transition Plan
+ 
+■Developed, and continues to execute, a 
+comprehensive contractor transition plan 
+in short-, medium-, and long-term stages 
+to ensure seamless transitions of functions, 
+maintain project momentum, and extend 
+existing support where necessary, preventing 
+loss or disruption of expertise.
+These controls are in progress:
+Workforce Planning Strategies to Support 
+Program Objectives
+ 
+■The Authority is conducting organizational 
+gap and risk assessments through surveying 
+and program engagement to inform the 
+development of workforce solutions and 
+strategies that close critical gaps and mitigate 
+workforce and succession risks. A revised 
+workforce and succession plan is scheduled to 
+be updated as a result by Q2 of 2025.
+--- Page 107 ---
+85
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 4: ACCOUNTABILITY THROUGH RISK MANAGEMENT
+Establish Clear Roles and Responsibilities for 
+Managing Key Interfaces Across the Project
+ 
+■To support integration, in Q2 of 2024 the 
+Authority plans to publish its Organizational 
+Management Plan, which defines key roles 
+and responsibilities of each functional area, 
+including key interfaces with other areas of 
+the program to avoid gaps in integration 
+management and inform decision-making 
+across the organization.
+Integration Strategy Support
+ 
+■The Authority plans to initiate the onboarding 
+of several track and systems contractors, 
+beginning with a track and OCS designer in 
+Q3 2024, to support the integration of all rail 
+components across the alignment. 
+Litigation
+A megaproject of this nature will experience 
+various legal risks. These include potential litigation 
+and adjudicatory administrative processes related 
+to project funding, environmental clearances, 
+property acquisition, and contract disputes. For 
+example, when environmentally clearing the 119 
+miles in the Central Valley, the Authority faced 
+close to a dozen California Environmental Quality 
+Act (CEQA) lawsuits.
+Today, despite having environmentally cleared 
+three times the amount of the guideway (422 
+miles), the Authority has faced just four CEQA 
+lawsuits. The Authority has seen significant success 
+in litigation (see the Successful Mitigation of 
+Previous Risk Priorities section) due to strategies 
+and mitigations implemented by the Authority’s 
+legal team, improved third-party communication 
+and coordination, and more definitive project 
+advancement. Major litigation will consistently
+Program Integration 
+Management
+With the advancement of the project, including the 
+prospect of additional funding, the Authority has 
+initiated scopes of work for Merced and Bakersfield 
+extensions, stations, and track and systems. The 
+alignment of these various projects is crucial. If the 
+Authority is unable to manage interfaces efficiently 
+and effectively between moving the organization 
+from the construction phase to the rail operations 
+phase of the project, then schedule delays, 
+increased costs, and other adverse impacts could 
+result. The following mitigations represent how the 
+Authority is managing this risk.
+These controls have been established:   
+Program-Wide Governance and Oversight of 
+Interface Risks and Issues
+ 
+■Established program-level governance 
+committees and working groups, which play a 
+pivotal role in reviewing critical integration risks 
+and issues, supporting effective management, 
+and informing the integration strategy.
+Defined Roles and Responsibilities in the 
+Program Management Plan
+ 
+■To avoid gaps or duplication in effort, 
+the Authority has established a Program 
+Management Plan (PMP), which segregates the 
+authority, stewardship, and key responsibilities 
+for each office, branch, section, and unit.
+These controls are in progress:
+Data Integration Strategy Meetings to Design 
+and Prepare to Deliver an Integrated Rail 
+System and Digital Strategy
+ 
+■Digital strategy meetings led by the Authority’s 
+Rail Operations Branch are held weekly to 
+establish a digital integration roadmap by Q2 
+2024, which will provide a foundation for key 
+interface management activities.
+--- Page 108 ---
+86
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+CHAPTER 4: ACCOUNTABILITY THROUGH RISK MANAGEMENT
+be an area of risk for the Authority with potential 
+impact to cost, environmental clearance, property 
+acquisition, funding, public perception, and 
+schedule of delivery; however, the Authority has 
+instituted enhanced controls and resources to 
+manage and mitigate the risk.
+These controls have been established:  
+Tolling Agreements or Agreements to Stay 
+Litigation
+ 
+■Developed and put tolling agreements in place 
+to avoid litigation.
+ 
+■Executed litigation stays to provide opportunity 
+for settlement negotiations and reduce 
+litigation costs.
+Records Management Policies, Procedures, 
+Processes, and Retention Schedules
+ 
+■Documentation published to all Authority 
+staff regarding document retention, providing 
+confidence to courts when litigation occurs that 
+the Authority has properly maintained records.
+Specialized Trainings to Project Teams, 
+Clients, and Contractors
+ 
+■In February 2024, our team initiated a training 
+program on contract management and 
+record retention for our staff to support future 
+litigation. After a successful start, we're planning 
+a second round of training in Q2 of 2024.
+Successful Mitigation of 
+Previous Risk Priorities
+Since the 2023 PUR, the Authority has been 
+successful in several areas deemed as risks in 
+prior plans. These risks are related to right-of-way 
+acquisition in the Central Valley, litigation risks, and 
+third-party relocations:
+Right-of-Way Progress Within 
+the Current Construction 
+Packages
+As of December 2023, the Authority had met its 
+goal for parcels delivered in the Central Valley to 
+the design-builder, with 98 percent delivered. 
+ 
+■CP 4 right-of-way (ROW) is 100 percent 
+complete for civil construction.
+ 
+■The Authority’s third-party strike force has 
+resolved 66 out of 68 third-party issues (97 
+percent). Emerging issues are being monitored, 
+managed, and reported.
+ 
+■Revised schedule baselines have been 
+established for all construction packages.
+Successful Burbank 
+Settlement
+ 
+■On November 16, the Authority and the 
+Burbank-Glendale-Pasadena Airport Authority 
+reached an agreement that dismisses the 
+Airport Authority’s lawsuit regarding the high-
+speed rail project. 
+ 
+■The new agreement creates the framework for a 
+collaborative process for the Authority to build 
+a station with a direct connection to Hollywood 
+Burbank Airport.
+ 
+■The settlement commits the Authority and the 
+Airport Authority to a collaborative process 
+during advanced design, construction, and 
+operation of the high-speed rail station adjacent 
+to the airport to ensure compatibility with the 
+replacement passenger terminal and other 
+airport facilities.
+ 
+■The agreement clears the way to advance from 
+Burbank to Los Angeles Union Station, which 
+positions us to move quickly in that section 
+when funding becomes available.
+--- Page 109 ---
+87
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 4: ACCOUNTABILITY THROUGH RISK MANAGEMENT
+Summary
+As the high-speed rail program expands and 
+work is completed, some uncertainties and risks 
+decline while emerging risks become more 
+relevant. With the continued collaborative efforts 
+across the Authority, facilitated by the RMO, the 
+Authority is committed to continue inspiring trust 
+through transparency as it detects, monitors, and 
+manages potential threats and opportunities to 
+our objectives. 
+Progress on Other  
+CEQA Settlements
+ 
+■The Authority has negotiated stays with three 
+other parties with the intent to advance 
+negotiations toward settlements.
+ 
+■Quality of work on environmental documents 
+has reduced litigation, and our strategy to 
+timely settle CEQA litigation is allowing the 
+project to advance.
+Semitropic Water Storage 
+District Agreement
+ 
+■In November 2023, the Authority announced 
+the completion of one of the last canal 
+realignments in CP 4.
+ 
+■The canal, owned by Semitropic Water Storage 
+District, intersected with the Authority’s 
+alignment but has now been rerouted into a 
+siphon that passes underneath.
+ 
+■Earthen channel segments were constructed 
+on the siphon's end to facilitate water flow 
+back into the canal. The abandoned portions 
+of the canal were backfilled with approximately 
+11,000 cubic yards of material to allow for the 
+construction of the guideway.
+ 
+■Semitropic Water Storage District recharged the 
+canal in December 2023 and is in full operation.
+ 
+■Restructuring of the third-party, ROW, and Legal 
+teams contributed to this success.
+ 
+■We continue to make progress on utility 
+relocation and have lessons learned.
+--- Page 110 ---
+88
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+Rendering: Merced Station interior
+--- Page 111 ---
+89
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+Introduction
+The 2023 Project Update Report (PUR) provided 
+major updates to capital costs, schedules, 
+and project progression for each phase of the 
+Authority’s statewide work. 
+The forecasts and estimates prepared for this 
+2024 Business Plan were developed pursuant to 
+statutory requirements and include: 
+ 
+■Capital cost estimates (shown in a range) 
+ 
+■Ridership and revenue forecasts (high, medium, 
+and low) 
+ 
+■Operations and maintenance (O&M) cost 
+estimates (high, medium, and low) 
+ 
+■Life cycle cost estimates (high, medium, and 
+low) 
+ 
+■Cash flow estimates (high, medium, and low)
+ 
+■A breakeven analysis (prepared with a Monte 
+Carlo analysis to evaluate three scenarios) 
+ 
+CHAPTER 5:  
+FORECASTS AND ESTIMATES 
+To prepare its forecasts and estimates, the 
+Authority must make assumptions regarding the 
+phasing of the system. However, because full 
+funding has not been identified, assumptions 
+are used only for the purpose of preparing an 
+estimate and are for illustrative purposes only 
+(where applicable). Detailed methodologies 
+and assumptions for all forecasts are included 
+in supporting technical documents posted on 
+the Authority’s website. The Authority is funding 
+and implementing delivery the same way high-
+speed rail systems have been, and continue to 
+be, developed throughout the world. Specifically, 
+we have a clear, long-term vision and a long-term 
+plan for implementing that vision. The Authority 
+is advancing through a series of phases allowing 
+for incremental extensions as funding becomes 
+available. That is the implementation strategy that 
+the Authority has laid out in past business plans 
+and that we continue to follow. 
+--- Page 112 ---
+90
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Cost estimates vary based on where each 
+project section is in terms of development and 
+delivery. The Authority utilizes industry standard 
+methodologies for estimating risks and costs, 
+including guidance set forth by the Association of 
+for the Advancement of Cost Engineering (AACE) 
+and the federal government (FTA Oversight 
+Procedure 40 – Risk and Contingency Review). 
+Additional details are in the 2024 Capital Cost Basis 
+of Estimate technical document. Business Plan - 
+Technical Supporting Document - Capital Cost 
+Basis of Estimate Report
+Key Updates 
+As the project advances through the 
+environmental, design, procurement, and/or 
+construction phases, cost estimates are refreshed 
+at specific intervals (e.g., in the Business Plan or 
+PUR) to inform our stakeholders. The following are 
+highlights in this 2024 Business Plan (some of these 
+items were reported in the 2023 PUR). 
+ 
+■Completed: Updated scope, schedule, and 
+risk-based cost estimates associated with the 
+171-mile Merced to Bakersfield early operating 
+segment: 
+ 
+■
+Updated cost estimates for operational 
+elements including stations, trainsets, 
+track, systems, and other operational 
+elements including facilities and power. 
+ 
+■
+Updated cost estimates for extensions to 
+Merced and Bakersfield. 
+ 
+■
+Updated cost estimates for the 119-mile 
+Central Valley section. 
+ 
+■
+Updated cost estimates for program 
+management and contingency. 
+ 
+■Completed: Updated capital costs for the San 
+Francisco to San José project section, which 
+reflected the needs of the local community in 
+designing the preferred alignment. 
+“We recognize that, given the 
+project’s magnitude, all the 
+funds will not be available in 
+one single installment and that 
+we will have to build the system 
+sequentially, demonstrating 
+progress and value incrementally.” 
+— Brian Kelly, 
+Chief Executive Officer
+Developing Business  
+Plan Cost Estimates 
+There are various types of capital cost estimates 
+presented in this Business Plan based on levels of 
+certainty and funding availability. The estimates 
+were impacted by three categories, first identified 
+in the 2023 PUR, including escalation/inflation, 
+scope increases/transfers, and new work to 
+complete the Early Operating Segment Merced to 
+Bakersfield project. 
+For instance, we have project segments, such 
+as Los Angeles to Anaheim, making progress 
+through the environmental phase. Other projects 
+are moving to advanced design stages to further 
+define the scope, such as the Central Valley 
+stations, extensions to Merced and Bakersfield, 
+and various rail projects advancing through 
+the procurement stage (i.e., trainsets, systems/
+communications). Lastly, we have projects such 
+as the civil works in the 119-mile Central Valley 
+Segment, for which funding has been identified 
+and secured, design definition is predominately 
+known, and risks have mostly been identified.
+--- Page 113 ---
+91
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Capital Cost Estimates 
+No major capital costs updates are presented in 
+this Business Plan. The Authority covered the major 
+updates to the 2022 Business Plan in the 2023 PUR 
+just months ago, and developments since then 
+have not necessitated a revision. The main issues 
+that resulted in cost changes in the 2023 PUR 
+included:
+ 
+■The Authority’s progress on the 119-mile 
+segment on completion of right-of-way 
+(currently 98 percent acquired), completion 
+of the design for the high-speed rail civil 
+infrastructure (currently 100 percent complete), 
+and completion of the utility relocations 
+(currently more than 61 percent complete). 
+ 
+■New schedules and estimates for existing 
+construction work that incorporated significant 
+scopes of work that needed to be settled via 
+change orders, additional risk contingency, and 
+updates due to high levels of global inflation 
+and revised construction schedules.
+A comprehensive update of the cost estimates 
+for the Merced to Bakersfield segment consistent 
+with Senate Bill 198, which defined the scope of 
+the Merced to Bakersfield segment as a 171-mile 
+electrified dual-track segment usable for high-
+speed rail service in the Central Valley from Merced 
+to Bakersfield, with a new intermodal station in 
+downtown Merced and connections to the Amtrak 
+San Joaquins and the Altamont Corridor Express.
+ 
+■Creation of a schedule envelope for revenue 
+service between Merced and Bakersfield.
+ 
+■Global inflation in 2021 and 2022, which was at 
+a 40-year high.
+ 
+■Completed: Updated ARRA Grant, including 
+scope, schedule, and cost changes that are 
+more reflective of the delivery progress in the 
+Central Valley.
+ 
+■In Progress: Capital cost estimates for the 
+remaining Southern California project sections. 
+As stated in the 2023 PUR, the Palmdale to 
+Burbank project section is expected to carry a 
+cost above the baseline estimate, and the same 
+is likely for the Los Angeles to Anaheim project 
+section. Updated cost estimates with the 
+Record-of-Decisions (ROD) are as follows:
+ 
+■
+Palmdale to Burbank — expected early 
+Spring/Summer 2024, following Board 
+action on the environmental ROD for this 
+section. 
+ 
+■
+Los Angeles to Anaheim — expected 
+toward the end of 2025, following Board 
+action on the environmental ROD for this 
+section. 
+ 
+■In Progress: Updated capital costs once the 
+advanced design stage is completed for the 
+stations, Merced extension, and Bakersfield 
+extension. 
+ 
+■In Progress: Projects advancing through 
+the procurement stage, such as track design, 
+construction, systems and communications 
+development, and associated operational 
+elements.
+ 
+■Pending: Project sections that have completed 
+the environmental process and are pending 
+additional funding for moving into the 
+advanced design stage, including San Francisco 
+to San José, San José to Merced, Bakersfield to 
+Palmdale, and Burbank to Los Angeles project 
+sections.
+--- Page 114 ---
+92
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Scope Element 
+Estimate 
+YOE 
+P30 
+P50 
+P65 
+Expenditures
+Central Valley Construction 
+9,589
+10,329
+10,427
+10,514
+6,996
+Central Valley ROW
+1,896
+1,917
+1,930
+1,941
+1,475
+Track & Systems 119 Single Track 
+2,722 
+3,236 
+3,541 
+3,813 
+1
+Program Management & Support 
+686 
+728 
+743 
+769 
+505
+Project Reserve 
+46 
+46 
+46 
+46 
+0
+Interim Use 
+162 
+162 
+162 
+162 
+54
+Program Wide Unallocated Contingency 
+0 
+318 
+368 
+410 
+0
+Subtotal Central Valley Segment Construction 
+15,101 
+16,736 
+17,217 
+17,655 
+9,031
+Project Development, Management, and Support 
+544 
+575 
+589 
+607 
+546
+Total Central Valley Segment 
+15,645 
+17,311 
+17,806 
+18,262 
+9,577
+Note: Expenditures as of December 2023
+The following tables reflect a range of uncertainty 
+with the various projects in different project 
+development and delivery phases, starting with 
+the estimate in year-of-expenditure (YOE) dollars 
+and followed by a range of potential outcomes 
+between confidence levels of 30 percent and 
+65 percent (“P30” and “P65”). The YOE estimate is 
+a critical part of the risk process. It is a stripped 
+and adjusted base estimate that starts from a 
+number that is free of risk and serves as the basis 
+for developing a risk range. Given outcomes are 
+uncertain at this time, the Authority recommends 
+a budget that corresponds to a probability level of 
+contingency that aligns with guidance from the 
+federal government, which is P65; however, the 
+Authority’s goal is to manage within the P50 level 
+for all projects (see FTA Oversight Procedure 40 – 
+Risk and Contingency Review). 
+Cost estimates are presented in the following 
+tables to align scope and costs for known projects 
+by segments. Table 5.0 shows the capital projects 
+and related support costs forecasted to complete 
+the work on the 119-mile Central Valley Segment, 
+and Table 5.0.1 displays the cost forecast for the 
+171-mile EOS connecting Merced, Fresno, and 
+Bakersfield, including stations, power, and trainsets. 
+Cost and Schedule 
+Risk for Current 
+Construction Packages
+In the 2022 Business Plan, we reported a list of 13 
+major commercial issues that previously stifled 
+progress in our construction packages (CPs). Since 
+then, all those issues have been resolved except for 
+Cross Creek, which is in arbitration. 
+The 2023 PUR recognized progress to date and 
+risks ahead and reset the contingencies. Since then, 
+we have continued to resolve design changes to 
+get further refinement of the scope of work to 
+be completed in the Central Valley. The following 
+change orders are the largest design-related 
+commercial change orders resolved in 2023, and 
+were reported at Board meetings:
+ 
+■CP 1 Church Avenue: $132.7 million 
+ 
+■CP 2-3 Tied Arch: $24.1 million
+ 
+■CP 2-3 Conejo Viaduct: $65 million (total of two 
+change orders)
+ 
+■CP 2-3 Tule River Viaduct: $133 million (total of 
+three change orders)
+--- Page 115 ---
+93
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Resolving these large change orders has further 
+reduced risk. Two of the four issues came in under 
+the estimated budget (Church and Tied Arch), 
+and two came in over budget (Conejo and Tule). 
+The Conejo and Tule viaducts were discussed at 
+the November 2023 Authority Board of Directors 
+meeting. Design changes were needed due 
+to requirements set by BNSF Railroad after the 
+execution of the construction contract for a 5-foot 
+separation/maintenance offset between the 
+high-speed rail structural supports for the pergola 
+structure and the freight rail right-of-way, which 
+required a wider structure with longer, thicker 
+girders and stronger support structures. As design 
+was finalized and marginal cost of the change in 
+materials and labor costs calculated, the Authority 
+determined the contractor was not liable for the 
+any share of the cost because the change was 
+noticed after the contract bid. The cost of materials 
+and other related costs were more than what 
+was estimated in the 2023 PUR. Across these four 
+change orders, negotiated costs were a total of 
+$121 million above PUR estimates. 
+Ongoing Risks for the Current 
+Construction Packages
+While the project has seen significant 
+advancement in defining the scope through the 
+resolution of historic and more current issues, 
+there are still risks to cost and schedule, including 
+resolution of third-party requirements impeding 
+construction (e.g., Canal 9-22 in CP 4 or the cost 
+impact for the final revised baseline schedule on 
+CP 2-3), and other third-party risks related to the 
+completion of the small portion of remaining utility 
+designs. The full costs of the 2023 floods to certain 
+CP 2-3 job sites is also still being determined. 
+To address these risks, we deploy several risk 
+mitigation tools, such as the Authority's formal 
+Enterprise Risk Management program, strike 
+teams to focus on key issues, and maintenance 
+of contingency funds at the project and program 
+levels to offset increased costs. As of November 30, 
+2023, the Authority maintained a total contingency 
+balance of $1.3 billion specifically designated for 
+the three construction packages, with an additional 
+unallocated contingency of $410 million.
+Typically, a full cost analysis for ongoing 
+construction is performed once every two years, 
+and estimates were last updated 11 months ago 
+with the 2023 PUR. The Authority will continue to 
+work to deliver the civil construction work with 
+the contingencies established in the 2023 PUR. 
+While there is some added pressure from issues 
+such as the Conejo and Tule viaducts — especially 
+for CP 2-3 — and acknowledged ongoing risk, 
+the Authority will continue to be prudent as the 
+increasingly smaller set of open issues are resolved 
+with the contractors. If the Authority determines 
+mitigation efforts or contingency funds are 
+insufficient, we will communicate to our Board of 
+Directors and the California Legislature.
+--- Page 116 ---
+94
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+($ in Millions) 
+Scope Element 
+Estimate 
+YOE 
+P30 
+P50 
+P65 
+Expenditures
+Central Valley Segment 
+15,645 
+17,311 
+17,806 
+18,262 
+9,578
+Project Development Balance 
+127 
+127 
+127 
+127 
+127
+Merced Extension 
+2,817 
+3,326
+3,627
+3,896
+23
+Merced Extension ROW
+354
+454
+513
+565
+0
+Bakersfield Extension 
+1,993
+2,358
+2,574
+2,767
+14
+Bakersfield Extension ROW
+308
+395
+446
+492
+0
+Stations 
+875 
+1,044 
+1,147 
+1,237 
+11
+Track & Systems Balance  
+(Including CVS Second Track) 
+2,162 
+2,569 
+2,810 
+3,025 
+0
+Solar and Utility Interconnection 
+165 
+196 
+214 
+230 
+0
+Trainsets (6 total) 
+379 
+465 
+516 
+561 
+0
+Maintenance Facility and Driving 
+Simulator 
+273 
+342 
+382 
+418 
+0
+Program Wide Support and Contingency 
+Balance 
+1,123 
+1,249 
+1,336 
+1,396 
+365
+Phase 1 Transfer (Ph1) 
+0 
+0 
+0 
+0 
+0
+Subtotal Merced to Bakersfield: 
+26,222 
+29,833 
+31,497 
+32,976 
+10,118
+Project Development Balance (Ph1) 
+522 
+539 
+545 
+559 
+501
+Program Wide Support Balance (Ph1) 
+428 
+458 
+475 
+490 
+329
+Bookend 
+1,298 
+1,298 
+1,298 
+1,298 
+745
+Total
+28,470 
+32,127 
+33,815 
+35,323 
+11,693
+ 
+Note: Expenditures as of December 2023
+Northern California  
+Capital Cost Estimates 
+As reported in the 2023 PUR, since the release 
+of the 2022 Business Plan, the Authority has 
+achieved an ROD on the San Francisco to San José 
+environmental document and updated the capital 
+costs for that section. The cost changes in the 
+San Francisco to San José segment, as reflected in 
+the approved environmental document, include 
+increases in right-of-way acquisition costs for the 
+expanded footprints at Millbrae Station and at the 
+light maintenance facility at Brisbane. They also 
+include Caltrain corridor improvements necessary 
+to accommodate 110-mph maximum operating 
+speeds, and related increases in professional 
+services and contingencies. This section is still 
+at the 15 percent design level; once additional 
+funding is secured, the Authority will advance 
+to the design stage. As design is advanced, cost 
+optimizations (savings) are typically identified 
+through activities like value engineering. The cost 
+ranges represent the accuracy of the estimate as a 
+Class 4 estimate based on the Association for the 
+Advancement of Cost Engineering (AACE) cost 
+classification system as applied to projects that 
+have advanced to about the 15 percent design 
+level. 
+estimates for the work underway in Northern and 
+Southern California and the overall Phase I project. 
+--- Page 117 ---
+95
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Southern California  
+Capital Cost Estimates 
+The capital cost estimates for the Southern 
+California sections remain unchanged compared 
+to the 2023 PUR. The Bakersfield to Palmdale and 
+Burbank to Los Angeles project sections have 
+completed environmental clearance, and the cost 
+estimates for those sections were updated in the 
+2023 PUR consistent with the ROD approving 
+those final environmental documents. The cost 
+ranges for those sections represent the accuracy 
+of the estimate as a Class 4 estimate based on 
+the Association for the Advancement of Cost 
+Engineering (AACE) cost classification system as 
+applied to projects that have advanced to about 
+the 15 percent design level. 
+The two remaining project segments are getting 
+closer to completing the environmental phase, 
+with the Palmdale to Burbank project section 
+expected to be completed in early 2024 and 
+Los Angeles to Anaheim project section in 2025. 
+The cost estimates for those project sections are 
+more uncertain given that environmental analysis 
+is ongoing. The Authority typically updates the 
+cost estimates after the ROD because during 
+the environmental analysis, scope can change 
+significantly as the route alignment is determined, 
+conflicts and community concerns are identified, 
+and scope is added to mitigate for environmental 
+and community issues.
+Scope Element 
+Low 
+Base 
+High 
+Expenditures
+  Northern California 
+San Francisco to San José
+3,936 
+4,967 
+6,407 
+0
+San José to Gilroy 
+4,075 
+6,020 
+8,733 
+0
+Gilroy to Carlucci Road 
+10,316 
+13,627 
+16,762 
+0
+Central Valley Wye Balance 
+1,842 
+2,240 
+2,601 
+0
+Preliminary Design - Northern California 
+213 
+213 
+213 
+0
+Bookend Investments 
+798 
+798 
+798 
+707
+Total 
+21,180 
+27,865 
+35,514 
+707
+ 
+Note: Expenditures as of December 2023
+While costs will be further updated after the scope 
+is settled with the ROD, the Authority has been 
+transparent about cost considerations during the 
+environmental process. The 2023 PUR noted that 
+based on the draft environmental report, the cost 
+for the Palmdale to Burbank project section would 
+be around the top of the cost range. That 2022 
+draft environmental report estimated about $24 
+billion in base-year dollars, and that estimate does 
+not yet reflect value engineering considerations. 
+At the November 2023 Board meeting, the 
+Authority presented a Supplemental Alternatives 
+Analysis for the Los Angeles to Anaheim project 
+section. The new alternative presented was 
+estimated to cost about $6.7 billion, about 30 
+percent less than the $9.2 billion prior alternative 
+(both in base year dollars without value 
+engineering). Both of those cost estimates exceed 
+the current range listed below. Notably, when 
+the Authority updates the costs for those two 
+segments, the revised total is expected to result in 
+a base cost within the range identified in the 2023 
+PUR and summarized in Table 5.0.5 on page 91 
+for Phase 1.
+As environment clearance is achieved, and once 
+additional funding is secured, the Authority can 
+advance the design in each project segment. As 
+design is advanced, cost optimizations (savings) 
+are further identified through activities like value 
+engineering. 
+--- Page 118 ---
+96
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Scope Element 
+Low 
+Base 
+High 
+Expenditures
+  Southern California 
+Bakersfield to Palmdale 
+13,712 
+17,140 
+20,740 
+0
+Palmdale to Burbank 
+12,635 
+16,775 
+24,428 
+0
+Burbank to Los Angeles 
+2,201 
+2,935 
+3,405 
+0
+Los Angeles to Anaheim 
+2,478 
+2,918 
+3,352 
+0
+Preliminary Design - Southern California 
+382 
+382 
+382 
+0
+Bookend Investments 
+500 
+500 
+500 
+38
+Total 
+31,908 
+40,650 
+52,807 
+38
+Note: Expenditures as of December 2023
+Other Program-Wide  
+Capital Cost Estimates 
+required to implement the full 500-mile system, 
+including the remaining trainsets (66 total), 
+completing the heavy maintenance facility, solar 
+scope, and project-wide support costs. 
+The cost of acquiring the balance of trainsets 
+remains unchanged from the estimate presented 
+in the 2023 PUR. The heavy maintenance facility 
+balance cost estimate is lower than the 2022 
+Business Plan estimate, reflecting a scope shift 
+to make a higher initial investment in this facility 
+as part of the Merced to Bakersfield project (as 
+reported in the 2023 PUR). The solar generation 
+costs and the project development and program 
+management costs outside the Merced to 
+Bakersfield section remain unchanged from the 
+estimate presented in the 2023 PUR. 
+the full 500-mile system with all the cost updates 
+described in this section incorporated. The Merced 
+to Bakersfield capital cost estimate is presented as 
+a range representing the P30 (low), P50 (base), and 
+P65 (high) confidence levels, while the remaining 
+program capital cost estimates are presented as 
+ranges, with a base estimate and ranges based 
+on AACE guidance appropriate for their level of 
+design. 
+--- Page 119 ---
+97
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Scope Element 
+Low 
+Base 
+High 
+Expenditures
+  Program Wide 
+Project Development & Support 
+1,049 
+1,049 
+1,049 
+830
+Heavy Maintenance Facility Balance 
+248 
+275 
+301 
+0
+Trainsets Balance 
+4,161 
+4,643 
+5,084 
+0
+Solar Power Generation Balance 
+166 
+184 
+202 
+0
+Total 
+5,624 
+6,151 
+6,636 
+830
+Note: Expenditures as of December 2023
+Scope Element 
+Low 
+Base 
+High 
+Expenditures
+  Program Wide 
+Merced to Bakersfield 
+29,833 
+31,497 
+32,976 
+10,118
+Northern California 
+21,180 
+27,865 
+35,514 
+707
+Southern California 
+31,908 
+40,650 
+52,807 
+38
+Program Wide 
+5,624 
+6,151 
+6,636 
+830
+Total
+88,545 
+106,163 
+127,933 
+11,693
+Note: Expenditures as of December 2023
+--- Page 120 ---
+98
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Ridership and Revenue 
+The California Rail Ridership Model (CRRM) 
+is a state-of-the-art travel demand model 
+encompassing the entire state of California as well 
+as external travel links to reflect travel to and from 
+neighboring states. The new model was developed 
+by the Authority in collaboration with the Caltrans 
+Division of Rail and Mass Transportation to reflect 
+in more detail and with an updated database the 
+effects of an integrated high-speed rail network in 
+California, and to evaluate impacts on connecting 
+rail and transit services in the state. The CRRM 
+generates more robust estimates than the previous 
+Business Plan Model (BPM-V3) due to enhanced 
+access/egress from the core network and a new 
+technique known as the pivot process, in which 
+observed 2018 base year data is used to scale 
+future year forecasts.
+The developed forecasts in this Business Plan 
+are comprehensive in scope but approximate in 
+nature. The modeling output provides estimates 
+and numbers appropriate for the two study 
+levels evaluated: Valley to Valley (San Francisco 
+to Bakersfield) and Phase 1 (San Francisco to 
+Anaheim).
+The estimated ridership and revenue levels for 
+Valley to Valley and Phase 1 service, as shown in 
+5.1.3, illustrate substantial benefits to California 
+riders and the state economy. For more detail, see 
+the Ridership and Revenue Model, Ridership and 
+Revenue Forecasting, and Ridership and Revenue 
+Risk Analysis technical reports: California Rail 
+Ridership Model Documentation, Ridership 
+and Revenue Forecasting Report to the 2024 
+Business Plan, Ridership and Revenue Risk 
+Analysis Report for the 2024 Business Plan (ca.
+gov)
+Ridership Level  
+2030 
+2040 
+2050 
+High   
+12.5
+13.0
+13.3
+Medium  
+11.8
+12.2
+12.5
+Low  
+9.2
+9.6
+9.8
+Ridership Level  
+2030 
+2040 
+2050 
+High   
+1,043
+1,310
+1,633
+Medium  
+960
+1,206
+1,501
+Low  
+743
+934
+1,164
+Ridership Level  
+2030 
+2040 
+2050 
+High 
+29.8
+30.6
+31.4
+Medium 
+27.6
+28.4
+29.0
+Low 
+20.7
+21.3
+21.8
+Ridership Level  
+2030 
+2040 
+2050 
+High 
+3,094
+3,870
+4,820
+Medium 
+2,855
+3,576
+4,444
+Low 
+2,099
+2,621
+3,260
+--- Page 121 ---
+99
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+ 
+■Further development of the cost assumptions 
+for track access fees and station access fees in 
+the shared corridors.
+ 
+■Updated Authority bus-related costs reflecting 
+the streamlined service plan.
+Consistent with the 2020 Business Plan approach, 
+a Monte Carlo simulation was conducted to 
+understand the risks and uncertainties associated 
+with the forecasts. These are then applied to derive 
+a forecast O&M range of costs. The high- and low-
+cost forecasts presented reflect the results of these 
+Monte Carlo simulations. 
+The Monte Carlo process begins by identifying 
+a range of potential operating and maintenance 
+costs and revenue outcomes. These are used as 
+inputs into a probability model that selects at 
+random one value from cost and one value from 
+revenue and calculates the results. The model 
+conducts this calculation, selecting randomly each 
+time thousands of times to develop a random 
+distribution of results.
+Overall, O&M costs have increased when compared 
+to the 2020 Business Plan. First, the Silicon Valley to 
+Central Valley Line assumes a new service plan that 
+incorporates the Full Wye infrastructure build-out 
+and direct service from San Francisco to Merced. In 
+addition, the ETO’s review of previous assumptions 
+and the application of global experience also 
+resulted in baseline cost updates. 
+The information in Tables 5.2 and 5.2.1 
+summarizes the benefits achieved for key years 
+by each service implementation phase. For the 
+Silicon Valley and Full Phase 1 system, estimates are 
+provided for 2030, 2040, and 2050.
+These calculations are based on the inputs from 
+the ridership modelling for the 2024 Business Plan.
+Operations and 
+Maintenance Cost 
+Based upon the Early Train Operator’s (ETO) 
+review and experience, adjustments have been 
+made to the 2024 Business Plan Operations 
+and Maintenance (O&M) model assumptions 
+to incorporate the latest available data. Key 
+enhancements building on the previous 2020 
+technical report include: 
+ 
+■Reflection of the updated, optimized service 
+plan and the corresponding adjustment of 
+staffing for the services during Valley and  
+Phase 1. For more information on the service 
+plan, see the Service Planning Methodology 
+technical report at: 2024 Business Plan Service 
+Planning Methodology (ca.gov)
+ 
+■Consideration of the inflation-related cost 
+increases for the maintenance and operations 
+cost based on observed labor, energy, and other 
+price-related developments. 
+Greenhouse Gas Analysis   
+Ridership Level  
+2030 
+2040 
+2050 
+Medium
+  324,000
+312,000
+314,000
+Ridership Level  
+2030 
+2040 
+2050 
+Medium
+ 644,000
+611,000
+608,000
+--- Page 122 ---
+100
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Silicon Valley to Central Valley Results 
+O&M Cost Levels 
+2030 
+2040 
+2050 
+High 
+789
+965
+1,179
+Medium  
+721
+882
+1,077
+Low 
+693
+848
+1,036
+O&M Cost Levels 
+2030 
+2040 
+2050 
+High 
+1,617
+1,981
+2,420
+Medium 
+1,478
+1,811
+2,212
+Low 
+1,422
+1,742
+2,129
+Valley to Central Valley analysis. Consistent with 
+ridership and revenue, these results are shown for 
+2030, 2040, and 2050.
+O&M costs. These results are shown for 2030, 2040, 
+and 2050. 
+Our current operating cost estimates are lower 
+than previous estimates due certain changes in 
+the operations model, including a reduction in 
+the number of buses the Authority will use for 
+destinations beyond high-speed rail stations.   
+For more information on these changes, please see 
+our Operations and Maintenance Cost Model 
+Documentation technical report and our Service 
+Planning Methodology technical report for 
+details.
+Life Cycle Cost Estimates 
+The life cycle cost methodology used in 
+this Business Plan compiles all operations, 
+maintenance, rehabilitation, and replacement 
+expenditures the Authority will incur on initial 
+capital investments over 50 years for the Silicon 
+Valley to Central Valley and Phase 1 lines. The 
+costs summarized in Table 5.4 are specific 
+to rehabilitating and replacing initial capital 
+investments through 2060. Operations and 
+Maintenance costs are reported separately above. 
+This model methodology is similar to that used in 
+past business plans, which provides a “cash flow” 
+estimate of the funds required for rehabilitation 
+and replacement. It is important to note that 
+capital rehabilitation and replacement costs are 
+based upon component parts of the system, with 
+different longevity and costs. This creates some 
+variability in the amount of budget necessary in 
+any given year to address these rehabilitation and 
+replacement needs. These estimates have changed 
+since the 2020 Business Plan to account for the 
+changed number of trainsets and the higher price 
+level. 
+In addition, a Monte Carlo analysis was conducted 
+to evaluate a potential range of life cycle cost 
+forecasts. The Monte Carlo methodology employed 
+in 2020 also applies to this 2024 Business Plan 
+analysis. 
+For more detailed information on this analysis, 
+see the 50-Year Life Cycle Capital Cost Model 
+Documentation Technical Supporting Document 
+at: 2024 Business Plan Lifecycle Capital Cost 
+Model
+--- Page 123 ---
+101
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Net Operating Cash Flow   
+The estimates in Table 5.5, Table 5.5.1, and  
+that could be available from operations and could 
+be applied to future development costs or future 
+financing. Net operating cash flow after capital 
+replacement is determined by calculating the net 
+cash flow from operations (revenue less operations 
+and maintenance (O&M) costs). Revenues 
+include those generated from high-speed rail 
+passenger service (farebox revenue), and feeder 
+Cumulative Through 2060 (YOE$ in Millions)
+Life Cycle Cost Level 
+Cumulative 
+High 
+11,234 
+Medium  
+10,315
+Low 
+9,356
+and connecting bus service, as well as ancillary 
+revenues. Because full funding for the system has 
+not been identified, the phasing assumptions used 
+for developing the forecasts and estimates are for 
+illustrative purposes.
+For more information on this analysis, see the High, 
+Medium and Low Cash Flow Analysis Technical 
+Supporting Document at: 2024 - Business Plan 
+Technical Supporting Document - Cash Flow 
+Analysis
+Year  
+Year 1
+Year 2
+Year 3
+Year 4
+Year 5
+Total Revenue  
+1,119
+1,145
+3,399
+3,475
+3,554
+Less: O&M  
+(805)
+(821)
+(1,718)
+(1,754)
+(1,790)
+Net Cash Flow from Operations  
+314
+324
+1,680
+1,722
+1,764
+(YOE $ in Millions)    
+Year  
+Year 1
+Year 2
+Year 3
+Year 4
+Year 5
+Total Revenue  
+1,016
+1,039
+3,114
+3,184
+3,257
+Less: O&M  
+(735)
+(750)
+(1,571)
+(1,603)
+(1,636)
+Net Cash Flow from Operations  
+280
+289
+1,543
+1,581
+1,621
+Year  
+Year 1
+Year 2
+Year 3
+Year 4
+Year 5
+Total Revenue  
+775
+793
+2,274
+2,325
+2,378
+Less: O&M  
+(707)
+(722)
+(1,512)
+(1,543)
+(1,574)
+Net Cash Flow from Operations  
+68
+71
+763
+783
+803
+--- Page 124 ---
+102
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Breakeven Analysis 
+The Breakeven Analysis measures the likelihood 
+that farebox revenue is equal to or greater than 
+operations and maintenance costs in a given 
+operating year. A Monte Carlo analysis is used to 
+conduct this review. 
+of this Monte Carlo analysis for the reference year 
+2040. 
+Each table summarizes how often the model 
+predicted a certain value would occur. Each exhibit 
+shows the range of results over all runs. In 2020, 
+this analysis showed a 71 percent probability that 
+the Silicon Valley to Central Valley Line would cover 
+its operations and maintenance costs on the year it 
+opened (2031). That probability rose to 83 percent 
+by the Phase 1 opening year of 2033, and greater 
+than 99 percent by the 2040 horizon year. This 
+analysis included only farebox revenues and would 
+increase further if ancillary and other revenues 
+were considered. It is important to mention that 
+the revenue included ramp-up factors for the first 
+5 years, separated for Silicon Valley to Central Valley 
+and Phase 1. 
+Probability Distribution  
+Net Operating Cash Flow 
+10%  
+(71) 
+25%  
+46
+Median  
+204
+75%  
+386
+90%  
+580
+Chance of Profitability: 81.7%
+The 2024 Breakeven Analysis for Silicon Valley to 
+Central Valley and Phase 1 has been conducted 
+for a steady state operation (without ramp-up 
+assumptions) and will be reported for the reference 
+year 2040. Over the previous 2020 Business Plan, 
+the chance of profitability increases from 71.3 
+percent (for year 2031) to 81.7 percent for Silicon 
+Valley to Central valley. This is primarily caused 
+by the ramp-up factor used in the first 5 years in 
+the 2020 Business Plan. The breakeven probability 
+for Phase 1 for 2040 decreases slightly from 99.4 
+percent in the 2020 Business Plan to 98.4 percent 
+in the actual analysis. 
+It is important to note these assumptions are used 
+for forecasting and estimating purposes only. These 
+figures will continue to change as operating costs 
+are further refined, as ridership estimates change 
+and as the schedule for construction becomes 
+more certain for these lines.
+--- Page 125 ---
+103
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Central Valley Service 
+The Central Valley Service, guided by the Universal 
+Operator concept, is managed by the San Joaquin 
+Joint Powers Authority (SJJPA). This approach 
+integrates various transportation services — high-
+speed rail, San Joaquins (SJ), Altamont Corridor 
+Express (ACE), and intercity bus services — to 
+enhance efficiency and customer experience. 
+This section provides a preliminary overview of the 
+work on ridership and revenue projections for the 
+2024 Business Plan. Currently, all forecasts are in 
+progress, being developed in collaboration with 
+the various stakeholders involved in the Central 
+Valley Service. 
+Following the release of the 2023 Project Update 
+Report (PUR), immediate steps were taken to 
+further update the ridership modeling for the 
+Central Valley Service transportation network, 
+which consists of several interconnected 
+transportation modes. The work involved 
+collaboration with stakeholders, focusing on 
+aligning service plans, fare structures, and 
+connectivity assumptions. Additionally, the 
+California Rail Ridership Model (CRRM) underwent 
+a comprehensive recoding to incorporate updated 
+socioeconomic forecasts and additional elements 
+pivotal to understanding the Central Valley’s 
+complex transportation dynamics. This included a 
+more detailed modelling of the state’s air network, 
+auto network (including auto tolls), and the overall 
+transit network (encompassing transit fares).
+Probability Distribution  
+Net Operating Cash Flow 
+10%  
+413 
+25%  
+799
+Median  
+1,340
+75%  
+1,986
+90%  
+2,668
+Chance of Profitability: 98.4%
+The CRRM requires final validation of the 
+comprehensive consideration of planned 
+investments in California’s transportation system, 
+including investments aiming at improved 
+intermodal connectivity, and final alignment of 
+model assumptions with stakeholders to yield a 
+balanced and comprehensive understanding of 
+the future transportation network in California. 
+Our focus will converge on three critical areas. 
+First, ongoing discussions about service plans 
+and fare models necessitate deeper alignment to 
+ensure uniformity across all stakeholders. Second, 
+a meticulous examination and integration of 
+operational and maintenance cost drivers are 
+imperative to reconcile current cost projections 
+with real-world observations. Third, the CRRM 
+will undergo final calibration and assumption 
+updates to more accurately reflect the large 
+number of variables influencing California's future 
+transportation network.
+The Authority will provide refinements to these 
+outcomes in the 2025 Project Update Report (PUR). 
+These results will mirror the state of California’s 
+forthcoming investments and align with the 
+objectives set forth in the California State Rail Plan. 
+They promise to offer a comprehensive view of 
+the positive developments planned for the state’s 
+integrated transportation network.
+For the 2024 Business Plan, the 2023 PUR forecasts 
+will be used for the sake of continuity and 
+reference.
+--- Page 126 ---
+104
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+Ridership and Revenue 
+Ridership Level
+No Build
+Build
+Central Valley Service 
+3.9
+6.6
+Revenue Level
+No Build
+Build
+Central Valley Service 
+95
+156
+Greenhouse Gas Analysis 
+estimates for the Merced to Bakersfield operating 
+segment in 2030.
+(in Metric Tons of Carbon Dioxide Equivalent)  
+Ridership Level  
+2030 
+Medium
+92,000
+--- Page 127 ---
+105
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+CHAPTER 5: FORECASTS AND ESTIMATES 
+--- Page 128 ---
+106
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+Photo: Construction at Hanford-Viaduct
+--- Page 129 ---
+107
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+  
+APPENDICES
+--- Page 130 ---
+ APPENDICES
+108
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+Note from California High-Speed Rail Chief Counsel 
+ 
+DATE:   
+April 26, 2024 
+TO: 
+ 
+File 
+FROM:   
+Alicia Fowler, Chief Counsel 
+SUBJECT: 
+Review of final 2024 Business Plan and Appendix 
+As part of the process of following the statutory requirements for producing the Authority’s final 2024 
+Business Plan, I have reviewed the final 2024 Business Plan and Appendix, and I confirm that all elements 
+required pursuant to CA Public Utilities Code section 185033 and 185033.7 are included therein. 
+ 
+ 
+The Authority’s governing statutes are established in the California Public Utilities Code sections 185000  
+Appendix A. Statutory Requirements  
+for a Business Plan
+-185038; Section 185033 lays out the requirements for the Business Plan. In 2022, SB 198 added a new 
+Section 185033.7 to the Public Utilities Code to specify additional information in future Project Update 
+Reports and Business Plans. These new requirements are addressed in the second and third table in this 
+Appendix. 
+Section 185033 requirements for the Business Plan are as follows:
+185033 (a) The authority shall prepare, publish, adopt, and submit to the Legislature, not later than May 
+1, 2014, and every two years thereafter, a business plan. At least 60 days prior to the publication of the 
+plan, the authority shall publish a draft business plan for public review and comment. The draft plan shall 
+also be submitted to the Senate Committee on Transportation and Housing, the Assembly Committee 
+on Transportation, the Senate Committee on Budget and Fiscal Review, and the Assembly Committee on 
+Budget.
+(b) (1) The business plan shall include, but need not be limited to, all of the following elements:
+(A) A description of the type of service the authority is developing and the proposed chronology for the 
+construction of the statewide high-speed rail system, and the estimated capital costs for each segment or 
+combination of segments.
+(B) A forecast of the expected patronage, service levels, and operating and maintenance costs for the 
+Phase 1 corridor as identified in paragraph (2) of subdivision (b) of Section 2704.04 of the Streets and 
+Highways Code and by each segment or combination of segments for which a project level environmental  
+--- Page 131 ---
+ APPENDICES
+109
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+analysis is being prepared for Phase 1. The forecast shall assume a high, medium, and low level of 
+patronage and a realistic operating planning scenario for each level of service.
+(C) Alternative financial scenarios for different levels of service, based on the patronage forecast in 
+subparagraph (B), and the operating break-even points for each alternative. Each scenario shall assume 
+the terms of subparagraph (J) of paragraph (2) of subdivision (c) of Section 2704.08 of the Streets and 
+Highways Code.
+(D) The expected schedule for completing environmental review, and initiating and completing 
+construction for each segment or combination of segments of Phase 1.
+(E) An estimate and description of the total anticipated federal, state, local, and other funds the authority 
+intends to access to fund the construction and operation of the system, and the level of confidence for 
+obtaining each type of funding.
+(F) Any written agreements with public or private entities to fund components of the high-speed rail 
+system, including stations and terminals, and any impediments to the completion of the system.
+(G) Alternative public-private development strategies for the implementation of Phase 1.
+(H) A discussion of all reasonably foreseeable risks the project may encounter, including, but not limited to, 
+risks associated with the project’s finances, patronage, right-of-way acquisition, environmental clearances, 
+construction, equipment, and technology, and other risks associated with the project’s development. The 
+plan shall describe the authority’s strategies, processes, or other actions it intends to utilize to manage 
+those risks.
+(2) To the extent feasible, the business plan  
+should draw upon information and material developed according to other requirements, including, but 
+not limited to, the pre-appropriation review process and the pre-expenditure review process in the Safe, 
+Reliable High-Speed Passenger Train Bond Act for the 21st Century pursuant to Section 2704.08 of the 
+Streets and Highways Code. The authority shall hold at least one public hearing on the business plan 
+and shall adopt the plan at a regularly scheduled meeting. When adopting the plan, the authority shall 
+take into consideration comments from the public hearing and written comments that it receives in that 
+regard, and any hearings that the Legislature may hold prior to adoption of the plan.
+All of these requirements are addressed in this 2024 Business Plan. The following table describes where 
+each requirement is met.
+--- Page 132 ---
+ APPENDICES
+110
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+Public Utilities Code Section 185033 Requirements
+Response to  
+Requirements and 
+Location
+Page(s)
+The Authority shall prepare, publish, adopt, and submit to the 
+Legislature, not later than May 1, 2014, and every two years thereafter, a 
+business plan.
+This is the 2024 
+Business Plan. It was  
+adopted on April  
+11, 2024, and was  
+submitted to the  
+Legislature by  
+May 1, 2024
+At least 60 days prior to the publication of the plan, the Authority shall 
+publish a draft business plan for public review and comment.
+Public comment 
+period began February 
+9, 2024, and was 
+completed on  
+April 9, 2024
+The draft plan shall also be submitted to the Senate Committee 
+on Transportation and Housing, the Assembly Committee on 
+Transportation, the Senate Committee on Budget and Fiscal Review, 
+and the Assembly Committee on Budget.
+Assembly 
+Transportation 
+Committee hearing 
+held on March 
+11, 2024; Senate 
+Transportation 
+Committee hearing 
+held on March 12, 2024
+A description of the type of service the Authority is developing.
+Chapter 1
+Chapter 2
+Pg. 1, 15-49
+The proposed chronology for the construction of the statewide high- 
+speed rail system.
+Chapter 2
+Pg. 26-29, 34, 
+37
+The estimated capital costs for each segment or combination of 
+segments.
+Chapter 5
+Pg. 92-97
+A forecast of the expected patronage, service levels, and operating and 
+maintenance costs for the Phase 1 corridor as identified in paragraph (2) 
+of subdivision (b) of Section 2704.04 of the Streets and Highways Code 
+and by each segment or combination of segments for which a project 
+level environmental analysis is being prepared for Phase 1. The forecast 
+shall assume a high, medium, and low level of patronage and a realistic 
+operating planning scenario for each level of service.
+Chapter 1
+Chapter 5
+Ridership and Revenue 
+Forecasting
+Pg. 11-12,  
+98-104
+Alternative financial scenarios for different levels of service, based on 
+the patronage forecast in subparagraph (above), and the operating 
+breakeven points for each alternative. Each scenario shall assume the 
+terms of subparagraph (J) of paragraph (2) of subdivision (c) of Section 
+2704.08 of the Streets and Highways Code.
+Chapter 5
+Ridership and Revenue 
+Forecasting
+Pg. 98-104
+The expected schedule for completing environmental review, 
+and initiating and completing construction for each segment or 
+combination of segments of Phase 1.
+Executive Summary 
+Chapter 1
+Chapter 2
+Pg. XII, 2, 4-5, 
+28-29
+An estimate and description of the total anticipated federal, state, 
+local, and other funds the authority intends to access to fund the 
+construction and operation of the system, and the level of confidence 
+for obtaining each type of funding.
+Chapter 3
+Pg. 62-68
+--- Page 133 ---
+ APPENDICES
+111
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+Public Utilities Code Section 185033 Requirements
+Response to  
+Requirements and 
+Location
+Page(s)
+Any written agreements with public or private entities to fund 
+components of the high-speed rail system, including stations and 
+terminals, and any impediments to the completion of the system.
+Chapter 1 
+Chapter 2
+Chapter 3
+Chapter 4
+Pg. 1-3, 42-43, 
+47-49, 53, 
+58-59
+Alternative public-private development strategies for the 
+implementation of Phase 1.
+Chapter 3
+Pg. 68
+A discussion of all reasonably foreseeable risks the project may 
+encounter, including, but not limited to, risks associated with the 
+project’s finances, patronage, right-of-way acquisition, environmental 
+clearances, construction, equipment, and technology, and other risks 
+associated with the project’s development. The plan shall describe the 
+authority’s strategies, processes, or other actions it intends to utilize to 
+manage those risks.
+Chapter 4
+Pg. 73-87
+To the extent feasible, the business plan should draw upon information 
+and material developed according to other requirements, including, 
+but not limited to, the pre-appropriation review process and the pre- 
+expenditure review process in the Safe, Reliable High-Speed Passenger 
+Train Bond Act for the 21st Century pursuant to Section 2704.08 of the 
+Streets and Highways Code. 
+Chapter 3
+Pg. 51-70
+The Authority shall hold at least one public hearing on the business 
+plan and shall adopt the plan at a regularly scheduled meeting.
+Public Hearing on 
+February 29, 2024; 
+Meeting for adoption 
+on April 11, 2024
+When adopting the plan, the authority shall take into consideration 
+comments from the public hearing and written comments that it 
+receives in that regard, and any hearings that the Legislature may hold 
+prior to adoption of the plan.
+To be considered 
+by the Authority in 
+preparing final plan.
+--- Page 134 ---
+ APPENDICES
+112
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+Statutory Schedules Requirements (SB 198): Business Plan
+In 2022, SB 198 modified the requirements for the information that is to be included in the Business Plan. 
+SB 198 added a new Section 185033.7 to the Public Utilities Code, and this new section specified that a set 
+of delivery schedules be added to the Project Update Report and the Business Plan.
+As set forth in Section 185033.7 (b) (1), As part of the business plan that is due on or before May 1, 2024, 
+pursuant to Section 185033.5, the authority shall develop schedules related to the delivery of all of the 
+following tasks:
+ 
+■ Completion of the 119-mile dual track segment from Madera to Poplar Avenue, which means Avenue 
+19 in the County of Madera to one mile north of the Tulare-Kern County line southward to north of 
+Bakersfield, currently near Poplar Avenue.
+ 
+■ Completion of right-of-way, planning, and advance engineering for extensions to Merced and 
+Bakersfield.
+ 
+■Completion of an agreement or agreements between the state, the San Joaquin Joint Powers Authority, 
+the San Joaquin Regional Rail Commission, and the authority that details the role of each in planning, 
+constructing, and funding the connection in the City of Merced.
+ 
+■Completion of an agreement or agreements between the state, the San Joaquin Joint Powers Authority, 
+the San Joaquin Regional Rail Commission, and the authority covering the planning, funding, and 
+operation of the proposed high-speed rail services from Merced to Bakersfield and the authority and 
+approval for the San Joaquin Joint Powers Authority to contract for the operation of the high-speed rail 
+services.
+ 
+■Provision of an updated cost estimate with a stated probability level, or levels, of its ongoing contracts 
+and for the work it is funding and managing that is required to complete the merger to Bakersfield 
+segment extensions.
+ 
+■Completion of a funding plan that includes any additional federal funding awards for the Merced to 
+Bakers- field segment.
+(G) Additional milestones required for the completion of the Merced to Bakersfield segment and the full 
+Phase 1 System pursuant to subparagraphs (A) to (F), inclusive.
+(2) The delivery schedules developed pursuant to paragraph (1) shall be included and updated in each 
+subsequent business plan adopted pursuant to Section 185033 and project update report prepared 
+pursuant to Section 185033.5.”
+--- Page 135 ---
+ APPENDICES
+113
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+SB 198 Statutory Delivery Schedules Requirements
+Location
+Page
+(a) Completion of the 119-mile dual track segment from 
+Madera to Poplar Avenue, which means Avenue 19 in the 
+County of Madera to one mile north of the Tulare-Kern 
+County line southward to north of Bakersfield, currently 
+near Poplar Avenue.
+Executive Summary
+Chapter 1 
+Chapter 2
+Pg. XII, 5, 15-26
+(b) Completion of right-of-way, planning, and advance 
+engineering for extensions to Merced and Bakersfield.
+Chapter 2
+Pg. 19, 28-29
+(c) Completion of an agreement or agreements between 
+the state, the San Joaquin Joint Powers Authority, the San 
+Joaquin Regional Rail Commission, and the authority that 
+details the role of each in planning, constructing, and 
+funding the connection in the City of Merced.
+Chapter 2
+Pg. 30-32, 36-38
+(d) Completion of an agreement or agreements between 
+the state, the San Joaquin Joint Powers Authority, 
+the San Joaquin Regional Rail Commission, and the 
+authority covering the planning, funding, and operation 
+of the proposed high- speed rail services from Merced 
+to Bakersfield and the authority and approval for the 
+San Joaquin Joint Powers Authority to contract for the 
+operation of the high-speed rail services.
+Chapter 2
+Chapter 5
+Pg. 36-38, 103
+(e) Provision of an updated cost estimate with a stated 
+probability level, or levels, of its ongoing contracts and for 
+the work it is funding and managing that is required to 
+complete the Merced to Bakersfield segment extensions.
+Chapter 5
+Pg. 92-94
+(f) Completion of a funding plan that includes any 
+additional federal funding awards for the Merced to 
+Bakersfield segment.
+Chapter 3
+Pg. 54-64
+(g) Additional milestones required for the completion of 
+the Merced to Bakersfield segment and the full Phase 1 
+System pursuant to subparagraphs (A) to (F), inclusive.
+Chapter 1
+Chapter 2
+Pg. 4-5, 17-37 
+--- Page 136 ---
+ APPENDICES
+114
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+Statutory Cost/Funding Requirements (SB 198): Business Plan
+In 2022, SB 198 modified the requirements for the information that is to be included in the Business Plan. 
+SB 198 added a new Section 185033.7 to the Public Utilities Code; this new section specified that a set of 
+cost and funding requirements be added to the Project Update Report and the Business Plan. The required 
+information pursuant to 185033.7(c )(1)  includes:
+ 
+■Estimated and actual civil works costs of the Merced to Bakersfield segment.
+ 
+■Estimated and actual right-of-way, acquisitions, utilities, and other third-party agreement costs.
+ 
+■Estimates of contract costs, including contingencies to cover change orders.
+ 
+■Other costs, estimated and actual, including, but not limited to, rolling stock, interim use, and stations.
+ 
+■Costs reported in a manner than can be comparable across reports.
+ 
+■Updates on the authority’s progress on achieving project milestones, as established in the project 
+update report or the business plan adopted pursuant to Section 185033.
+ 
+■Funding commitments beyond the Merced to Bakersfield segment, and spending to meet those 
+commitments to date, including funding sources used to meet identified funding commitments.
+--- Page 137 ---
+ APPENDICES
+115
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+SB 198 Statutory Delivery Schedules Requirements
+Location
+Page
+(a) Estimated and actual civil works costs of the Merced to Bakersfield 
+segment.
+Chapter 5
+Pg.94
+(b) Estimated and actual right-of-way, acquisitions, utilities, and other
+third-party agreement costs.
+Chapter 5
+Pg. 92-94
+(c) Estimates of contract costs, including contingencies to cover change
+orders.
+Chapter 3
+Chapter 5
+Pg. 53
+Pg. 90-93
+(d) Other costs, estimated and actual, including, but not limited to, rolling 
+stock, interim use, and stations.
+Chapter 5
+Pg. 94
+(e) Costs reported in a manner than can be comparable across reports.
+Chapter 5
+Pg. 89-97
+(f) Updates on the authority’s progress on achieving project milestones, 
+as established in the project update report or the business plan adopted 
+pursuant to Section 185033.
+Chapter 1
+ Chapter 2
+Pg. XIV-XV, 1-12, 
+16-29, 34-37, 
+40-49
+(g) Funding commitments beyond the Merced to Bakersfield segment, 
+and spending to meet those commitments to date, including funding 
+sources used to meet identified funding commitments. 
+Chapter 3
+Pg. 66
+--- Page 138 ---
+ APPENDICES
+116
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+Appendix B: Letter from the Office of the 
+Inspector General - 2024 Business Plan 
+ 
+May 1, 2024 
+ 
+The Governor of California 
+President pro Tempore of the Senate 
+Speaker of the Assembly 
+State Capitol 
+Sacramento, California 
+ 
+Dear Governor and Legislative Leaders: 
+This letter summarizes a review conducted by the Office of the Inspector General, High-Speed 
+Rail (OIG-HSR) of the California High-Speed Rail Authority’s (Authority) May 2024 Business Plan 
+(business plan). In accordance with Public Utility Code 187038 (a), the OIG-HSR provides this 
+letter report summarizing its findings and recommendations regarding the Authority’s business 
+plan, which state law requires the Authority to publish on May 1 of every even numbered 
+calendar year. As described below, we reviewed a draft of the business plan and, during March 
+2024 legislative hearings, shared our initial concerns regarding certain weaknesses we observed 
+in the draft. Since that time, we have completed our review of the business plan and 
+determined that the Authority resolved many of our initial concerns but did not fully resolve 
+others. We also found additional areas in which the Authority’s annual reports could be 
+improved. Finally, based on additional information provided by the Authority in its business 
+plan and our review of the Authority’s underlying support, we highlight some critical aspects of 
+the Merced-to-Bakersfield segment, including the project schedule for completing the segment, 
+that require strategic focus from the Authority and state lawmakers.  
+ 
+The OIG-HSR Completed Reviews of the Authority’s Annual Reports and Shared Its Concerns 
+with the Authority and State Lawmakers 
+In 2023, following a process established in state law, the Legislature and Governor’s Office 
+appointed California’s first Inspector General for High-Speed Rail. The stated purpose of 
+establishing the OIG-HSR, which began its operations on September 1, 2023, is to better ensure 
+the success of the high-speed rail project (project) and meet the expectations of taxpayers by 
+ensuring that information state decisionmakers have about the project is accurate, current, and 
+impartial.  
+--- Page 139 ---
+ APPENDICES
+117
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+In January 2024, our office issued a letter summarizing our review of the Authority’s 2023 
+Project Update Report and began reviewing the Authority’s draft business plan. Based on these 
+reviews, we shared some initial concerns about the draft plan in meetings with the Authority 
+and in legislative hearings. In doing so, we highlighted the need for the Authority to do the 
+following:  
+• Publish a more detailed funding plan for the Merced-to-Bakersfield segment. 
+• Formally establish a policy on when it will update project costs. 
+• More clearly address each statutorily required reporting element. 
+• Better describe its progress in establishing needed operating agreements, as well as the 
+implementation of management controls designed to mitigate key project risks.   
+Through April 2024, we followed up on these and other concerns and continued reviewing the 
+business plan—including the revised version of the plan the Authority subsequently released—
+as well as the Authority’s underlying support. In the sections that follow, we describe the 
+concerns that the Authority addressed with revisions to its business plan, as well as those 
+concerns that were not fully resolved. We also highlight additional improvements the Authority 
+should make to its annual reports going forward and some critical areas in need of strategic 
+focus by the Authority and state lawmakers. 
+ 
+The Authority Resolved Many of the Concerns We Expressed Regarding Its Draft Business Plan  
+We are pleased to report that the Authority made progress in addressing the initial concerns 
+we raised regarding the draft business plan, some of which extend back to the Authority’s 2023 
+Project Update Report. Specifically, the Authority completed the following: 
+• On April 11, at the same meeting during which the Authority’s board approved the 
+revised business plan, the Authority proposed and its board adopted a policy outlining 
+the circumstances under which the Authority will update capital cost estimates for the 
+Merced-to-Bakersfield segment as well as the remainder of Phase 1. In implementing 
+our recommendation from the 2023 Project Update Report, the new policy sets 
+minimum criteria defining the circumstances under which stakeholders can expect to 
+see such cost updates in subsequent annual reports.  
+ 
+--- Page 140 ---
+118
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+ APPENDICES
+ 
+• The Authority made improvements to the revised business plan by including elements 
+that are required by state law but that were missing from the draft plan. Examples of 
+these now-present elements include the following: 
+o Specific costs related to the acquisition of right-of-way for the Merced and 
+Bakersfield extensions. 
+o Actual capital expenditures to date for various cost elements of the project. 
+o The Authority’s level of confidence for the prospective sources of funding it has 
+identified. 
+ 
+• The Authority worked proactively with our office to address concerns we raised about 
+the completeness and transparency of the draft business plan’s discussion of risks to the 
+project and actions the Authority is taking in response. As a result, the revised plan 
+includes a more complete discussion of the project’s top risks and gives stakeholders 
+valuable information about the status of the Authority’s efforts to respond. 
+ 
+• The Authority increased the precision of the revised business plan’s appendix, which 
+identifies the location of statutorily required information throughout the document. 
+ 
+Finally, the Authority took important steps in its revised business plan toward implementing the 
+second of our two Project Update Report recommendations—improving the usefulness of the 
+Merced-to-Bakersfield funding plan. Although we do not believe our recommendation is fully 
+implemented, which we explain in detail below, the business plan now includes a table 
+identifying federal grant funding opportunities for unfunded elements of the Merced-to-
+Bakersfield segment. The table also identifies the latest dates the Authority can secure that 
+funding and still complete the segment inside the schedule “envelope” of 2030-2033 that it 
+introduced in the 2023 Project Update Report. This improvement in the funding plan and the 
+other improvements to the revised business plan described above represent progress towards 
+increased clarity and transparency in the Authority’s report to state lawmakers and other 
+stakeholders. Even so, as we describe below and in the following sections, there still existed 
+areas for improvement in the funding plan and other parts of the Authority’s annual reports. 
+For example, following the adoption of the revised business plan on April 11, 2024, we 
+determined that several issues with the plan’s clarity and completeness remained. In response 
+to our ongoing concerns, the Authority made further revisions to the plan, which included the 
+following: 
+--- Page 141 ---
+119
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+ APPENDICES
+ 
+• Adding two statutorily required elements that the revised plan did not contain—right-of 
+way costs for the 119-mile Central Valley portion of the Merced-to-Bakersfield segment 
+and the expected schedule for completion of right-of way acquisition for the segment. 
+With respect to the latter, the Authority added text about its progress and planning for 
+right-of-way acquisition; because of the amount of detail in this new text, we were 
+unable to verify its accuracy. However, we noted that the newly provided date of right-
+of-way completion—fiscal year 2026-27— is less specific than and may or may not be 
+consistent with the acquisition completion dates for the extensions in the Authority’s 
+approved Merced-to-Bakersfield schedule, which are June and November 2026. 1 
+ 
+• Providing additional context about the planned Merced-to-Bakersfield operating 
+agreements to update stakeholders about the apparent lack of progress in that area 
+between the 2023 Project Update Report and the 2024 draft and revised business 
+plans.2  
+ 
+• Adding detail to its discussion of operations and maintenance cost estimates that 
+explains why, despite the described increase in overall costs, some of the business 
+plan’s estimates are lower than previous estimates. To provide additional clarification 
+for readers of the plan, we also note here that this newly added context applies 
+specifically to the Phase 1 cost estimates.   
+The Authority’s Funding Plan Needs Further Development   
+Although the Authority’s revised Merced-to-Bakersfield funding plan is an improvement on past 
+funding plans, it does not completely implement our recommendation and stops short of fully 
+informing project stakeholders on the likelihood of receiving federal grant funding in time to 
+keep the Merced-to-Bakersfield segment on schedule. In its revised business plan, the Authority 
+provided Table 3.3. That version of the table focused solely on approximately $7 billion in 
+ 
+1 We discuss the schedule for the segment in more detail in the final section of this letter.  
+2 The business plan’s discussion of this issue now indicates the agreements will be reached in 
+order to meet a “timeline for revenue service by [the Authority’s] 2030 to 2033 schedule 
+window.” However, Exhibit 2.7 still reflects a completion date of 2030 for the final operating 
+agreements. As such, there continues to be a degree of uncertainty about the most likely timing 
+of the agreements.  
+--- Page 142 ---
+120
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+ APPENDICES
+federal grant opportunities and did not provide a clear breakdown of the funding gap for the 
+segment. After we expressed concern with this focus, the Authority added the “Total Scope” 
+and “State Match” columns shown in Table 3.3 of the final business plan. Although they 
+represent an improvement in terms of the plan’s detail, we did not have time to validate the 
+newly provided totals or the Authority’s explanation of those totals. We will do so in our review 
+of subsequent annual reports. This improvement notwithstanding, we remain concerned with 
+the following aspects of the funding plan: 
+• The revised funding plan does not provide dates to keep the segment on the Authority’s 
+current schedule. The range of dates included in the funding plan spans from an optimal 
+date of securing funding of “now” to the last possible time at which to secure funding 
+and still complete the segment by 2033. This presentation does not tell stakeholders 
+when funding would need to be secured to have the segment completed by the end of 
+2030—the official completion date in the Authority’s project schedule. Although 
+providing the later date that would make 2033 achievable is of value, presenting 
+stakeholders with an ideal date of “now” is unrealistic and therefore unhelpful. A better 
+approach would be to provide stakeholders a range of dates that aligns with both ends 
+of the segment completion window. 
+ 
+• The revised funding plan lists federal grants that the Authority considers a best fit for 
+each unfunded component of the Merced-to-Bakersfield segment, but it does not 
+provide any further analysis of the relative prospects of securing those funds by the 
+dates listed. Table 3.2 of the business plan provides a description of, and the total 
+amount appropriated for, the federal grant programs in question. However, the plan 
+contains no further analysis of how much of that appropriated funding remains or how 
+much the Authority might reasonably expect to obtain from these sources. Indeed, 
+although the Authority separately states that its confidence level in continued federal 
+funding is high should the current federal administration continue past 2024, it is not 
+clear from the funding plan itself or any underlying support we have reviewed why the 
+Authority would have a high level of confidence in receiving the necessary funding from 
+the federal grants listed in Table 3.3, particularly in time to keep the Merced-to-
+Bakersfield segment on schedule.   
+ 
+The Authority and state lawmakers have acknowledged that achieving the vision of a revenue-
+generating initial operating run between Merced and Bakersfield that also links to conventional 
+rail lines to the Bay Area and Sacramento is critical to the ultimate success of the project. To 
+--- Page 143 ---
+121
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+ APPENDICES
+realize this vision, the Authority must establish and work towards a realistically achievable 
+project schedule; to accomplish that aim, in turn, the Authority and state lawmakers need a 
+realistically achievable funding plan. Viewing the revised funding plan in its totality, we are 
+concerned that the information provided by the Authority could give stakeholders more 
+comfort about the prospect of receiving federal funds in time to keep the Merced-to-
+Bakersfield segment on schedule than is warranted by the underlying conditions and analytical 
+support. Thus, although we acknowledge the progress the Authority has made, we conclude 
+that the revised funding plan stops short of fully implementing our recommendation because it 
+does not provide project stakeholders with sufficient clarity to make critical decisions.     
+ 
+Recommendations 
+ 
+To provide state lawmakers and other project stakeholders with the information they need to 
+make key decisions, the Authority should continue to refine its published funding plan and the 
+underlying analytical support for that funding plan to accomplish the following: 
+• For each unfunded component, provide a range of dates by which funding must be 
+identified and secured that aligns with both ends of the segment’s schedule envelope. 
+ 
+• Analyze the relative prospects of receiving federal funds from the named programs in 
+time to keep the Merced-to-Bakersfield segment on schedule and summarize this 
+analysis in its annual reports. 
+ 
+• Provide state lawmakers with clear information on whether and when additional funds, 
+beyond those that can be reasonably expected to be obtained from federal sources, 
+must be identified in order to keep the Merced-to-Bakersfield segment on schedule.    
+ 
+Authority Response   
+   
+The Authority agrees with the general recommendation to continue to refine information on 
+program funding, including the status and outlook for federal grant awards. The 2025 Project 
+Update Report will include further updates. Below, the Authority comments on each of the 
+specific three bullets: 
+--- Page 144 ---
+122
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+ APPENDICES
+• Exhibit 3.3 was added between the 2024 Draft Business Plan and the 2024 Revised 
+Business Plan as a result of discussions and a recommendation from the OIG that 
+requested target dates for securing funds to complete unfunded elements of the 
+Merced to Bakersfield segment. Consistent with the recommendation, the Revised Draft 
+2024 Business Plan included new narrative discussing the funding situation and the 
+introduction of Exhibit 3.3, which together provide a range of time for funding targets. 
+In addition, the Exhibit 3.3 provides a range of time for funding between an ideal 
+scenario to a critical date to maintain the schedule window. The Authority affirms that 
+now is ideal, which is supported by numerous letters from the California High-Speed Rail 
+Authority Peer Review Group since 2022 and that the three-year window is appropriate 
+at this point in time given there is nearly $7 billion in unfunded scope for the Merced to 
+Bakersfield project remaining. In addition, the Authority will be updating the schedule 
+for the Merced to Bakersfield project in the 2025 Project Update Report now that 
+significant federal funding was received, designs have advanced for the Merced and 
+Bakersfield Extensions, and the rail delivery strategy has been solidified. 
+      
+• The 2025 Project Update Report will include an update of any newly awarded federal 
+grants and assess the prospects for future grant awards. In terms of the relative 
+prospects of receiving federal funds from the named programs, the Authority has 
+confidence in all grants it applies for and believes it would be counterproductive to 
+produce a comparison showing by grant program where confidence is relatively higher 
+or relatively lower on a pending grant application. 
+ 
+• The Authority agrees with this recommendation to provide additional information on 
+when funds beyond federal funds may be needed to stay on schedule. However, we 
+note the uncertainty that comes with forecasting future federal grant awards. The 
+Authority has added a statement to Page 62 of the 2024 Final Business Plan to partially 
+address this issue by stating the desirability of stabilizing state funding in the 2025-26 
+session. 
+ 
+OIG-HSR Comment on Authority Response to Recommendations 
+The Authority appears to be focused on a particular word—ideal—that is not included in the 
+recommendation above. Indeed, because of the way the Authority has interpreted that word, 
+which originally appeared in our review of the 2023 Project Update Report, we felt the need to 
+be more specific in the recommendation resulting from our current review. As indicated above, 
+we believe the Authority should replace its unrealistic “now” narrative with an assessment of 
+when funding would have to be secured to keep the project on target for the beginning of its 
+--- Page 145 ---
+123
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+ APPENDICES
+ 
+project schedule window, which currently is the end of 2030. The Authority did not specifically 
+respond to this element of the recommendation.  
+Regarding the need for the Authority to analyze the relative prospects of receiving federal 
+funds from specific federal programs, our recommendation is clear that the details of this 
+analysis could be contained in within the underlying support for its annual reports and that 
+annual reports could then summarize the results of those efforts. As a means of establishing 
+realistic prospects for specific sources and timing of project funds, performing this type of 
+underlying analysis would not be counterproductive; rather, it is necessary. Therefore, we stand 
+by our recommendation that the Authority do so.  
+ 
+Our Review Identified Areas of the Business Plan Needing Additional Information to Ensure a 
+Balanced Picture for Stakeholders 
+In addition to the issues discussed above, we identified two areas of the business plan that, 
+although not factually inaccurate or incomplete from a statutory perspective, required 
+additional context to provide stakeholders with a complete and balanced understanding of 
+project conditions. Those two areas involve the Authority’s construction quality assurance 
+processes and the plan’s Phase 1 travel time comparison between high-speed trains and other 
+modes of travel. In response to our concerns, the Authority added new text to the revised 
+plan’s discussion of these areas, and in the case of the travel time comparison, ultimately 
+resolved our concern with an explanatory footnote.  
+First, the plan accurately describes positive feedback received from an independent review of 
+the Authority’s quality assurance and quality control processes. In doing so, the plan provides 
+the scores that the independent review assigned to a selection of completed project bridges 
+using a specified federal inspection standard. However, the draft business plan did not make 
+clear that, in addition to providing those scores, the independent reviewer also provided a 
+series of recommendations to address quality concerns that the reviewer identified in some of 
+the Authority’s processes and structures. As of the business plan’s adoption, the Authority had 
+not demonstrated its progress in implementing the review’s recommendations, and so we 
+could not determine the extent of any such progress. Changes to the revised business plan 
+better convey that the Authority’s construction quality efforts are ongoing and that its capacity 
+to implement the recommendations depends in part on additional state resources it has 
+requested. Nonetheless, the plan stops short of explaining where in those efforts the Authority 
+currently finds itself or the most pressing concerns it plans to address on the way to achieving 
+its quality goals.  
+--- Page 146 ---
+124
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+ APPENDICES
+Second, we had concerns about the appropriateness of the business plan’s travel time 
+comparison among different modes of transportation. We reviewed support the Authority 
+provided for the travel times between San Francisco and Los Angeles in Exhibit 0.0 and 
+determined that the reported high-speed rail travel time of 2 hours and 40 minutes represents 
+the travel time that the high-speed rail system is technically capable of achieving per the 
+Authority’s trip modeling. However, that published travel time is not representative of what 
+passengers are likely to experience.  
+According to a separate technical report that the Authority issued in support of the business 
+plan, the fastest high-speed rail travel time for a scheduled trip is 3 hours and 5 minutes—
+about half an hour longer than Exhibit 0.0 indicates. In contrast, the published travel times by 
+car, plane, and existing rail each had a basis in actual trips, such as typical car trip time 
+generated from Google Maps data and scheduled rail trips posted by Amtrak. Therefore, 
+although the exhibit’s overall message that high-speed rail will be more time-efficient than 
+certain other modes of travel is credible, the presentation had indicated time savings greater 
+than those likely to occur under an operational Phase 1. In response to this concern, the 
+Authority ultimately added a footnote to Exhibit 0.0 explaining that the travel time presented 
+for high-speed rail is its designed time and providing an estimate of the scheduled travel time 
+between San Francisco and Los Angeles. 
+     
+Recommendations 
+To ensure that its 2025 Progress Update Report provides state lawmakers and project 
+stakeholders with complete, balanced, and fairly presented information, the Authority should 
+provide information on the implementation status of recommendations stemming from the 
+independent review of its construction quality assurance and quality control processes. 
+Authority Response   
+The Authority agrees with the recommendation and will include the identified information in 
+the 2025 Project Update Report.   
+ 
+Some Critical Components of the Project Need Further Strategic Development by the 
+Authority and Continued Focus from Project Stakeholders 
+In its 2023 Project Update report, the Authority laid out what it characterized as “an aggressive 
+goal to initiate service” on the Merced-to-Bakersfield segment by the end of 2030, with a risk-
+based “schedule envelope” of 2033. In its 2024 business plan, the Authority retained this 
+--- Page 147 ---
+125
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+ APPENDICES
+ 
+schedule for the segment, along with estimated capital costs for completing it. In so doing, the 
+Authority also carried over ridership estimates for the broader Central Valley service of which 
+the segment will be part. For the following reasons, we believe the Authority needs to reassess 
+and provide stakeholders with updates to its Merced-to Bakersfield schedule, cost projections, 
+and ridership estimates: 
+• Recent developments to design and procurement activities raise risks to the feasibility 
+of completing the Merced-to-Bakersfield segment by 2030. 
+ 
+• Substantial delays to the construction of the segment would likely carry significant cost 
+impacts—calling into further question the prospects for securing sufficient funding for 
+completing the segment under such a scenario. 
+ 
+• Additional information, particularly revised estimates for Central Valley ridership, is 
+needed for stakeholders, and state policymakers in particular, to assess the financial 
+implications of operating the segment once completed.  
+ 
+Emerging Concerns About the Merced-to-Bakersfield Schedule 
+In our office’s review of the 2023 Project Update Report, conducted in late 2023 and published 
+in January 2024, we concluded that the Authority had a generally reasonable basis for its cost 
+and schedule estimates. However, we also noted that the Authority’s scheduling 
+documentation supporting the prospective components of its 2030 timeframe is subject to 
+more uncertainty than work already underway. Because these components, namely the Merced 
+and Bakersfield extensions’ civil construction, track and systems, and trainsets, are also logically 
+sequenced to be completed later in the 2030 timeframe than the civil work packages currently 
+in construction, any delays to those components carry more risk to the overall segment 
+schedule. Through an analysis of key schedule elements and with the benefit of the several 
+months that have transpired since our previous review, our updated conclusion is that although 
+there is no decisive evidence that the December 2030 operating date is not achievable, there is 
+increasing risk to the feasibility of that schedule.  
+One key area in which we identified emerging risks to the segment schedule relates to the 
+design of the segment extensions. Although the business plan notes that the extensions have 
+achieved 30 percent draft design, key work still needs to occur before design can progress 
+overall and allow for subsequent activities like construction. However, when reviewing detailed 
+--- Page 148 ---
+126
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+ APPENDICES
+schedule documentation for the design of the Merced extension, we found that the projected 
+dates for the key activity of completing designs for utility relocations have fallen behind the 
+original schedule by several months, from late 2024 to May 2025. The Authority does not yet 
+have an official timeframe from its contractor for reaching 100 percent completion of the 
+extension design, and although Authority staff described efforts to mitigate the utility delays by 
+accelerating other elements of the design, there is also risk of this key activity falling further 
+behind. 
+Utility relocation design is an important precursor to planning and construction activities that 
+follow. For example, although the Authority’s right-of-way acquisition plan indicates that it can 
+proceed with acquiring certain required properties in advance of completed design, identifying 
+and acquiring other property types will depend on having reliable information on how and 
+where needed utility relocations will take place. Notably, although the Authority’s current 
+master schedule for the Merced-to-Bakersfield extension shows that the Authority planned to 
+begin acquiring right-of-way for the extensions in August of 2023, the revised business plan 
+now indicates that the Authority will “commence [the] right-of-way process” on the extensions 
+sometime in the second half of 2024. Importantly, citing previous delays and cost overruns in 
+the ongoing Central Valley construction projects, Authority leadership has recently and publicly 
+committed to waiting to begin construction on the Merced and Bakersfield extensions until 
+right-of way acquisition and utility relocation have been completed. Although it represents a 
+responsible and measured approach given what the Authority cites as “lessons learned” from 
+previous construction contracts, this commitment to careful sequencing also underscores the 
+importance of detecting and mitigating schedule delays to early works like design and utility 
+relocation.  
+Additionally, our review indicates that some key procurements necessary for completing the 
+Merced-to-Bakersfield extension have experienced delays when compared to the schedule the 
+Authority had in place roughly one year ago. For example, a July 2023 presentation to the 
+Authority’s board included a planned release of a procurement for track and overhead systems 
+construction by the end of 2023. The revised business plan now identifies August 2025 as the 
+timeframe for releasing that procurement. The July 2023 presentation also identified the end of 
+that year as the target for releasing the Authority’s procurement for signaling, traction power, 
+and related systems; the business plan now indicates the procurement will go out at some 
+point in calendar year 2024. Several of these delays appear modest thus far, and the Authority’s 
+board approved releasing the request for proposals for the crucial trainsets procurement at its 
+recent April 11 meeting. Despite these mitigating factors, because the majority of these 
+--- Page 149 ---
+127
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+ APPENDICES
+contracting activities are still pending there remains a risk of further delays before the 
+Authority is prepared to release the procurements. Any such additional delays that do occur 
+could, in turn, be compounded by the need to extend bidding periods after a procurement has 
+been released—which the Authority recently did for the statement of qualifications related to 
+the track and overhead systems’ design. 
+Notably, the Authority’s revised funding plan itself casts doubt on the current feasibility of 
+commencing Merced-to-Bakersfield revenue operations by the end of 2030. As we discuss 
+above, the plan does not provide a date by which funding, if received, would facilitate a 2030 
+completion schedule. However, the dates the plan does provide for completion by 2033 are 
+noteworthy. For example, the plan indicates that roughly $3 billion in new federal funding for 
+civil construction to Merced would need to be committed by the first quarter of 2026 to allow 
+for a 2033 completion window. The Authority confirmed for us that each of these individual 
+scopes and dates is critical to meeting the 2033 timeline; as such, the plan raises questions 
+about how 2030 is possible given that the needed funding date for 2033 (three years later) is 
+less than two years from today.  
+Delays that push completion of construction past 2030 would carry significant cost implications. 
+Notwithstanding its contingencies, the Authority’s current capital cost estimates for the 
+Merced-to-Bakersfield segment are based on the 2030 completion date. Even under such a 
+schedule, the Authority’s cost estimate documentation for the Merced extension, for example, 
+attributes approximately $366 million of the $2.82 billion total cost for the extension’s design 
+and civil construction to the effects of inflation. Given inflation’s considerable anticipated 
+impact under the current schedule and its compounding effects on total cost, any substantial 
+delays to the completion of the segment’s construction would likely include significant cost 
+increases beyond the Authority’s current year-of-expenditure estimates. Because the identified 
+funding gap and associated strategy described in the business plan are based on the current 
+schedule, any such delays would therefore also affect the additional funds needed to be 
+secured.  
+These risks warrant intensive and ongoing attention to the current feasibility of the Merced-to-
+Bakersfield segment schedule and the individual risks associated with it. In conducting our 
+review of the business plan and the schedule contained therein, we did not attempt to verify 
+the specific causes of the schedule shifts discussed above or evaluate the Authority’s efforts to 
+prevent or mitigate them. We see a role in performing that work as our office becomes fully 
+staffed in the coming year. Similarly, nothing discussed above should be interpreted as a 
+conclusion by the OIG-HSR that 2030 is not possible or that it is not appropriate for the 
+--- Page 150 ---
+128
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+ APPENDICES
+Authority to have identified a schedule envelope for contingency purposes. However, our 
+review argues for vigilance by the Authority in both reevaluating its current schedule and 
+determining what can be done to meet it, including by seeking to mitigate any incremental 
+delays it has encountered thus far or that it expects may emerge in the future. In its final 
+revisions to the board-adopted business plan, the Authority acknowledged the need to perform 
+these analyses.  
+ 
+Need for Increased Clarity Regarding Merced-to-Bakersfield Operating Projections 
+The business plan is missing complete, updated information in another key area. In its draft 
+plan, the Authority republished ridership numbers from the 2023 Project Update Report but 
+indicated it would provide additional information about the service model and its likely 
+outcomes in the final published plan. However, the revised plan further delays the release of 
+this information to the 2025 Project Update Report.  
+The Authority explained to us that it, along with the other agencies involved in operating the 
+future service, is continuing the work of verifying data and did not want to prematurely include 
+updated ridership numbers in the business plan. According to the Authority, waiting until 2025 
+will provide more time to further analyze data and reach agreement on ridership, operations 
+and maintenance costs, and fares.  
+Notwithstanding the stated need for further analysis, greater certainty about the ridership and 
+revenue assumptions underlying the system is important for helping plan a successful Central 
+Valley operation, including by determining the likely financial scenario it will present. It is 
+reasonable that the Authority would want to reach consensus on the key elements of an 
+operating service and would seek to publish the most realistic ridership and cost information 
+possible. However, in addition to carrying forward previous ridership estimates, the adopted 
+business plan does not contain projected operations and maintenance costs for the Merced-to-
+Bakersfield segment or the Central Valley service model as a whole. As such, although the 
+plan’s financial analysis of the eventual Valley-to-Valley operation and full Phase 1 system 
+indicate those segments would likely be financially self-sustaining, the Central Valley discussion 
+leaves open the question of whether and how much public funding this initial service will need 
+to operate. Although state law does not specifically require the business plan to include that 
+information for this segment, we conclude that because no alternative model currently exists 
+for operating Merced-to-Bakersfield, such information would nonetheless be of use to 
+policymakers.  
+--- Page 151 ---
+129
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+ APPENDICES
+ 
+Recommendations 
+To provide stakeholders updated and necessary information on key strategic concerns related 
+to the completion and operation of the Merced-to-Bakersfield segment, the Authority should 
+take the following actions and publish the results in its 2025 Project Update Report: 
+• Review and, to the extent necessary, revise its schedule for completion and operation of 
+the segment.  
+• In so doing, review and revise the associated schedule envelope, identifying and 
+documenting opportunities to mitigate delays that have already occurred and prevent 
+future delays.  
+• Working with its partners for the Central Valley service, fulfill its commitment to refining 
+and publishing the results of its ridership model, along with the other information 
+necessary to provide the most reliable data possible about the likely need for operating 
+subsidies for the service. 
+ 
+Authority Response   
+The Authority agrees with the recommendation and has already begun the analysis and work 
+efforts to update its schedule for the Merced to Bakersfield project, including revised 
+completion dates and analysis of actual performance for impacts to the schedule envelope.  
+The results of which will be provided in the in the 2025 Project Update Report.  
+ 
+ Respectfully submitted, 
+ 
+Benjamin M. Belnap, CIA 
+Inspector General, High-Speed Rail 
+  
+--- Page 152 ---
+130
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+ APPENDICES
+Appendix C. PRG Letter 
+ 
+California High-Speed Rail Peer Review Group 
+ 
+                    Kome               William              Fredrick               Stacey               Bijan                Beverly               Lou 
+                    Ajisi                 Ibbs                    Jordan                  Mortensen        Sartipi               Scott                   Thompson 
+                                                                                                                       Chair 
+ 
+ 
+ 
+                                           
+                                                                                                       March 8, 2024 
+ 
+The Honorable Mike McGuire 
+Senate President Pro Tem 
+1021 O Street, Suite 8518 
+Sacramento, CA 95814 
+ 
+The Honorable Robert Rivas 
+Speaker of the Assembly 
+1021 O Street, Suite 8330 
+Sacramento, CA 95814 
+ 
+The Honorable Brian Jones 
+Senate Republican Leader 
+1021 O St. Suite 7640 
+Sacramento, CA 95814 
+ 
+The Honorable James Gallagher 
+Assembly Republican Leader 
+State Capitol Building 
+Room 4740 
+Sacramento, CA 95814 
+ 
+Dear Honorable Members: 
+ 
+The Peer Review Group is required to report to the Legislature on selected reports and 
+documents published by the California High-Speed Rail Authority.  In this letter we provide our 
+comments on the 2024 Draft Business Plan issued by the Authority on February 9, 2024. 
+Since inception in 2008, the Group has issued 19 letters and members have testified before 
+Legislative and Congressional committees 17 times.  All of our documents can be found on the 
+Group’s website at www.cahsrprg.com.  In our letter and testimony on the 2023 Project Update 
+Report (2023 PUR), we emphasized three themes: 1) project costs, schedules, and ridership 
+estimates are uncertain, and projections are subject to significant risk of deteriorating; 2) the 
+project is underfunded, and its financing is unstable, raising costs and making effective 
+management difficult if not impossible; 3) more legislative oversight is needed to promote better 
+fiscal and policy awareness of the critical issues that the future of the project poses.  There is 
+nothing in the 2024 Draft Business Plan to change the thrust of these themes. 
+--- Page 153 ---
+131
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+ APPENDICES
+ 
+ 
+Some of the uncertainties we discussed in the 2023 PUR have been clarified.  For example, the 
+$3.3 billion the Authority received from the Federal Railroad Administration plugged part of the 
+gap in funding needed for the proposed section from Merced to Bakersfield.  Another year of 
+work has brought the construction work, property acquisition and utility relocations in the 
+current 119-mile program closer to completion.  The experience the Authority has gained has led 
+it to propose new procurement strategies that are expected to ameliorate some of the problems 
+encountered in the first set of construction packages.  There has been progress, but 15 years after 
+project inception, the State is still at the beginning of an immense and technically challenging 
+megaproject impacting many common and often conflicting public and private interests.  The 
+experience and progress so far should be weighed against the manifest challenges ahead. 
+ASSESSMENT OF THE DRAFT 2024 BUSINESS PLAN 
+ 
+Project costs.  The table above is an estimate because the numbers for prior years are not on a 
+consistent basis.  It shows that project costs have risen in every Business Plan, with no clear end 
+in sight.  Overall project costs (P50 level) have grown by about 15 percent since the 2022 
+Business Plan.  This does not tell the entire story, however, as the costs of the Southern 
+California section have not materially changed in the six years since the 2018 Business Plan. 
+A second issue is that most of the project cost estimates are not based on actual bids but are 
+instead supported by various degrees of design completion, usually 30 percent or less.  This is 
+2018 BP
+2020 BP
+2022 BP
+2023 PUR 2024 BP
+NORTHERN CALIFORNIA
+San Francisco to San Jose
+2.1
+          
+2.1
+           
+1.7
+           
+5.0
+           
+5.0
+          
+San Jose to Carlucci Road
+13.5
+        
+14.2
+         
+19.6
+         
+19.6
+         
+19.6
+        
+Central Valley Wye balance
+2.4
+          
+2.5
+           
+2.2
+           
+2.2
+           
+2.2
+          
+Other (Design and bookends)
+1.0
+         
+1.0
+           
+1.0
+           
+1.0
+           
+1.0
+          
+     subtotal
+18.9
+        
+19.8
+         
+24.5
+         
+27.9
+         
+27.9
+        
+CENTRAL VALLEY
+Merced to Madera
+3.7
+           
+2.3
+           
+5.9
+           
+5.9
+          
+Madera to Poplar Ave.
+13.7
+        
+12.4
+         
+13.9
+         
+17.8
+         
+17.8
+        
+Poplar Ave to Bakersfield
+1.3
+           
+4.1
+           
+4.1
+          
+Other (Shops, Trainsets, etc)
+2.2
+          
+1.8
+           
+3.5
+           
+3.7
+           
+3.7
+          
+     subtotal
+15.9
+        
+17.8
+         
+21.0
+         
+31.5
+         
+31.5
+        
+SOUTHERN CALIFORNIA
+Bakersfield to Palmdale
+16.3
+        
+16.3
+         
+18.4
+         
+17.1
+         
+17.1
+        
+Palmdale to Burbank
+17.5
+        
+17.5
+         
+16.8
+         
+16.8
+         
+16.8
+        
+Burbank to Los Angeles
+1.5
+          
+1.5
+           
+2.9
+           
+2.9
+           
+2.9
+          
+Los Angeles to Anaheim
+3.6
+          
+3.6
+           
+2.9
+           
+2.9
+           
+2.9
+          
+Other (Design and bookends)
+0.4
+           
+0.9
+           
+0.9
+          
+     subtotal
+39.0
+        
+39.0
+         
+41.4
+         
+40.7
+         
+40.7
+        
+PROGRAM WIDE
+Program Wide 
+4.3
+          
+4.3
+           
+5.1
+           
+6.2
+           
+6.2
+          
+TOTAL
+78.1
+        
+81.0
+         
+92.1
+         
+106.2
+       
+106.2
+      
+Medium (P50) Estimates ($ billions)
+--- Page 154 ---
+132
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+ APPENDICES
+ 
+ 
+true both for the type of civil works (property acquisition, utility relocation and large viaducts) 
+that are not yet started but that the Authority has experience with and, more important, for major 
+elements (electrification, signaling, tunneling, and rolling stock) where there is no experience at 
+all.  For example, no bids have been received on the added civil works between Merced and 
+Madera (33 miles) and between Poplar Avenue and Bakersfield (19 miles), which will amount to 
+about $5.4 billion.  There are also no bids at all on most of the work outside the Central Valley 
+(323 miles), which is over 70 percent of the Phase I cost. 
+ 
+The current contract values for Construction Package One (CP 1), CP2/3, CP4 and the State 
+Road 99 relocation are 158 percent higher than the original award values, up from a 97 percent 
+increase a year ago.  The Phase I system cost (P50) level grew from $81 billion in the 2012 
+Business Plan to $92 billion in the 2022 Business Plan and to $106 billion in the Draft 2024 
+Business Plan.  This is a 31 percent increase from 2020 to 2024 (in YOE $), and a 15 percent 
+increase from 2022 to 2024.  While this does not differ greatly from experience with other 
+megaprojects, it does not lend much confidence to projections of future performance. 
+To be fair to current Authority management, CP1, CP2-3, and CP4 were early contracts awarded 
+in a hurry without adequate preparation and using a method of management (Design/Build) that 
+the Authority may not be using in future contracting.  With the benefit of experience and a 
+strengthened construction management team, the Authority has a better handle on project 
+sequencing (e.g. acquire the right-of-way before commencing construction) and on the 
+appropriate forms of contracting, so the extreme experience shown above may not recur.  With 
+this acknowledged, it will be some years before we can conclude that the Authority’s 
+construction problems on the project are under control. 
+Schedules.  The table above shows that the construction projects underway so far have 
+experienced delays of between 2 years 6 months and 6 years 9 months (a weighted average of 6 
+years 3 months).  Completion of the Merced to Bakersfield section is now scheduled between 
+2030 and 2033, but this assumes that future contracts will come closer to meeting projections 
+than past contracts have.  There is no longer a projected completion date for the full Phase I 
+system because there is no funding on which to base a credible schedule. 
+Original 
+Contract 
+Price
+Current 
+Contract 
+Amount
+Percent 
+Current 
+Overrun
+Award 
+Date
+Original 
+Completion 
+Date
+Current 
+Forecast 
+Completion 
+Date
+Completion 
+Delay
+$ billions
+$ billions
+%
+Mo-Yr
+Mo-Yr
+Mo-Yr
+Years/Mos
+CP 1
+32 Mi Madera to 
+Fresno
+1.023
+3.613
+253.2 Aug -13
+Mar-18
+Nov-26
+6/7
+CP 2-3
+65 Mi. Fresno to near 
+Kern co. Line
+1.365
+3.225
+136.3 June-15
+Aug-19
+May-26
+6/9
+CP 4
+22 Mi Near Kern Co. 
+Line to Poplar Ave
+0.444
+0.783
+76.4 Feb-16
+Jun-19
+Jan-24
+4/7
+SR-99* Relocate SR 99 in 
+Fresno
+0.23
+0.296
+28.7 Feb-13
+Jun-19
+Dec-21
+2/6
+Total
+3.062
+7.917
+158.6
+--- Page 155 ---
+133
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+ APPENDICES
+ 
+ 
+Ridership.  Demand forecasts have fallen.  The forecast ridership for 2040 in the 2009 Business 
+Plan was 41 million.  In the 2012 Business Plan it was 37 million, in the 2022 Business Plan it 
+was 38.6 million, and in the Draft 2024 Business Plan it is now foreseen as 28.4 million.  These 
+changes have come about partly because of a change in the model used to forecast ridership and 
+partly because of changes in the economic and demographic factors that generate ridership. 
+ 
+To put the projections in perspective, the Authority states (pg. 11) “When the project is extended 
+into northern California and Silicon Valley from the Central Valley, ridership is anticipated to 
+jump to more than 12 million riders annually, roughly the equivalent of the current Northeast 
+Corridor intercity service on the East Coast.  When operational between Los Angeles and San 
+Francisco, California’s high-speed rail service is projected to carry roughly 29 million riders, 
+almost 2.5 times the current ridership of the Northeast corridor intercity service.”  The 
+population served in the Northeast Corridor between Washington, DC and Boston is roughly 4 
+times that of San Francisco to Bakersfield and 60 percent greater than San Francisco to Anaheim, 
+and all the major eastern cities have well-developed mass transit systems and airline competition, 
+except for Washington, DC to Boston, is not dominant.  Though we acknowledge that the 
+operations in California between San Jose and Burbank will be at higher speed than in the 
+Northeast, we believe that questions about the accuracy of the models will remain until demand 
+is proven.  If these forecasts are not borne out in practice, the impact on the performance of the 
+Merced to Bakersfield operations and on San Francisco to Bakersfield could be significant.   
+Inflation.  The impact of inflation has been significant.  The values used are based on the best 
+available official sources, but necessarily require forecasts of events that are hard to predict.  In 
+particular, the estimates for the Southern California segments of the project, approximately 41 
+percent of the total cost of Phase I, have not materially changed since 2018.  Re-estimating them 
+will clearly add billions of dollars to the estimates of project cost.  
+The Memorandum of Understanding (MOU) of November 2020, among CalSTA, the 
+Authority and the San Joaquin Joint Powers Authority (SJJPA) was a necessary step, but little 
+has been done since to assign planning and funding responsibilities for construction in the 
+Merced and Madera stations.  The much more complex high-speed rail operating agreement 
+among CalSTA, the Authority and SJJPA has also not been concluded, which is a matter of 
+concern as the viability of the interim operation of the Central Valley service depends on the way 
+service is determined and costs are managed, computed, and assigned among the parties. The 
+Authority should foster intensive, ongoing consultations with SJJPA and the State to ensure the 
+best balance of costs and service concepts based on SJJPA’s operating expertise. 
+The terms of Proposition 1A prohibit the Authority from generating deficits, so all of its costs 
+must be covered by SJJPA, presumably through some form of cost-reimbursable lease.  If those 
+costs are higher than expected, as is likely to be the case for the operation and maintenance of 
+220 mph rolling stock and maintenance of the highly precise tracks capable of 220 mph service, 
+and if demand and revenue do not reach the levels projected (see discussion above), the initial 
+burden would fall on SJJPA.  SJJPA would certainly have to transfer that burden directly to 
+CalSTA and thus to the State budget.  The operations planning discussion on pages 35 and 36 
+--- Page 156 ---
+134
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+ APPENDICES
+ 
+ 
+lays out a conceptual path forward but is probably too slow given that the eventual outcome may 
+interact with near-term decisions. 
+LinkUS.  We note with dismay the news (pg. 46) that the LinkUS project has encountered a 
+“significant budget shortfall.”  LinkUS is intended to create a direct routing through Los Angeles 
+Union Station, and is one of the elements, along with electrification of Caltrain (to be finished in 
+2024), of greatest and most immediate benefit to local rail passenger services as well as high-
+speed services.  We urge the Authority, LA Metro, the State and the Legislature to work together 
+in remedying the shortfall before issuance of the 2025 PUR. 
+New federal money.  The total award target of $8 billion in new federal grant funding is 
+speculative because the total potential federal “pot” has many claimants.  While California did 
+recently receive an additional $3.3 billion in federal grants (and that is good news) and will 
+surely receive some of the remaining money, the outcome is unpredictable, especially year-to-
+year.  More important, we join the Authority in re-emphasizing the fact that this kind of 
+unreliable and fluctuating, year-to-year funding is not compatible with the stable and predictable 
+funding that the management of a large infrastructure project must have. 
+“Mind the gap.”  The unfunded gap between identified credible sources of funding, on the one 
+hand, and project costs on the other continues to grow.  In the early years of the project, the 
+Authority argued that state funds of $9 billion would be combined with federal, local and private 
+sources to finance the project in roughly one-third proportions.  The 2009 Business Plan even 
+argued that there would be no need for state funding beyond the $9 billion in Prop 1A funding.  
+Since then, the gap has grown with every Business Plan.  This is partly because potential private 
+investors have said that private involvement must await system completion and several years of 
+operation to demonstrate actual demand and operating costs.  More important, neither the federal 
+contribution nor state (or local) funding have kept pace with rising project costs. 
+The 2024 Draft Business Plan now shows that for the Merced to Bakersfield section the 
+unfunded gap (P65) could be up to $6.7 billion, including the recent $3.3 billion in federal 
+funding.  Most of this gap might be closed by winning the hoped-for $4.7 billion in added federal 
+funds and by assuming an average of $1.25 billion annually in Cap-and-Trade receipts rather 
+than the $1.0 billion as currently assumed.  Crucially, though, this also assumes that the 
+estimates for the remaining construction as well as for electrification, signaling, rolling stock and 
+stations will prove correct.  More important, the 2024 Draft Business Plan shows a Phase I 
+unfunded gap (P65) of $93 billion to $99 billion, again depending on success with meeting the 
+target for additional federal grants and receipts from Cap-and-Trade funding.   
+The dilemma.  The dilemma the project now poses is that, given the expected cost increases, 
+delays, and demand decreases for the Merced to Bakersfield segment, there are few who would 
+argue that completing a complex, high-speed section, by itself, at a cost of up to $35 billion, can 
+be justified.  Rather, it would make sense only in the context of a commitment to building the 
+complete Phase I system.  At the same time, completing the full Phase I system poses a growing 
+financial challenge for the State because the funding gap is already large, and costs have been 
+--- Page 157 ---
+135
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+ APPENDICES
+ 
+ 
+increasing faster than identifiable potential financing while forecast ridership has fallen. There is 
+no existing federal or state program that would fill this gap, either as to size or stability. 
+CONSIDERATIONS FOR THE LEGISLATURE 
+In our letter discussing the 2023 PUR we noted that the full Phase I system will cost at least three 
+times as much, will take 15-20 years longer, will not meet the trip times specified and will carry 
+only about 70 percent of the passengers – far short of the promises when Proposition 1A was 
+passed.  This has not changed in the 2024 Draft Business Plan.  Given that there will be many 
+large claims on the State’s budgets in the coming decades, we suggested that the Legislature 
+might want to commission an independent review of the economic and financial justification for 
+the project, including the ability to operate without subsidy as required by Proposition 1A, before 
+recommitting to the full Phase I system.  We continue to urge that this be done. 
+We also suggested that the Legislature might want to: 
+• Request that the selection and appointment of the Inspector General (OIG) be given high 
+priority.  We note with satisfaction that the IG has been appointed. 
+• Request the Authority to issue updated dashboard information in the format used for the 
+ARRA dashboards so that the cost and schedule experience of awarded contracts can be 
+easily evaluated and updated.  We fully share the IG’s concern (pg. 114) that project costs 
+and cost updates be published in a format that clearly identifies which costs have been 
+updated and uses a consistent and comparable basis for the numbers presented.  Current 
+presentations are complex and difficult to compare with earlier results.  We do note that the 
+Authority has recently re-started the dashboards in the simplified ARRA format.  We expect 
+that this approach will be continued in an appropriate form for all significant future contract 
+packages. We recommend that the dashboards be posted more prominently on the 
+Authority’s website rather than being listed under Legislative Affairs. 
+• Review the reports by the Authority on the award of all large new contracts (track and 
+systems, rolling stock, stations, and the Merced and Bakersfield extensions) showing the 
+contract value and expected completion time as compared with the 2024 Draft Business 
+Plan’s values.  No new contracts have been awarded since the 2023 PUR, but we continue to 
+make this suggestion because performance on the new contracts will be an important 
+precursor of future experience. 
+• As proposed by the Authority, limit (“phase”) contract awards outside the 119-mile Madera 
+to Poplar Avenue section in accord with actual availability of funding.  The planned 
+contracting approach of limited Notices to Proceed will be helpful in this respect though 
+there are some components, such as rolling stock, that are not amenable to partial contracts. 
+• Request development (by LAO or another appropriate agency) of an analysis with options 
+and tradeoffs available to the Legislature for how to fund the potential up to $7 billion gap 
+for completion of the Merced to Bakersfield section and the $93 to $99 billion gap between 
+this section and the remainder of the Phase I system.  It is critical that any funding 
+approach be fully funded and stable and predictable from year to year.  This has not 
+been done and is ever more important.  We cannot emphasize too strongly that lack of action 
+by the Legislature and Governor to identify an adequate and stable source of funding for the 
+--- Page 158 ---
+136
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+ APPENDICES
+ 
+ 
+project is increasing costs and hindering management’s control of the project.  The Authority 
+discusses this issue at several points (pages vii, xii, 49, 57 and 62).  The statement on page 
+49: “No megaproject that will take years to construct and is built to operate for decades can 
+be fully realized with its only ongoing funding source ending in 2030” is particularly 
+relevant.  We agree fully. 
+• Request the Authority to assess changes that could be made to reduce costs in the Merced to 
+Bakersfield section pending decision by the Legislature whether to authorize extension 
+outside the Central Valley.  An assessment would be useful because the State still has the 
+option to limit the project to a revised form of the Merced to Bakersfield section if funds run 
+short or if the evaluation of Phase I is unfavorable.  This has not been done.  If the Authority 
+awards contracts for rolling stock and for the electrification and signaling in the coming 
+year, it will no longer be relevant as the State will be committed much more firmly to the full, 
+high-speed Merced to Bakersfield service. 
+• Request the Authority to identify options for reorganizing the project into more manageable 
+parts.  For example, create a separate agency (or designate Caltrans) to award and manage 
+tunnel construction to meet specifications set by the authority.  This has not been done. 
+• Request the Authority to assess the current staffing and organizational structure of the 
+Authority to determine if the staffing level and organizational structure match future project 
+requirements, given possible changes in delivery systems, program schedule (including more 
+concurrency of projects), funding conditions and other circumstances.  The Authority has 
+made progress in this regard.  The Authority’s staffing may be adequate for near-term needs. 
+• Commission an independent study of the experience of the project and the lessons the State 
+should learn from this (and other recent mega-projects) that must be applied to future 
+megaprojects the State undertakes or supports.  This has not been done.  We continue to 
+argue that it could have an important impact on future projects. 
+ 
+We would like to add a request for the Legislature’s consideration.  Over the past five Business 
+Plans, the roles of the LAO and the Peer Review Group have converged.  LAO’s work has been 
+excellent and their conclusions closely parallel ours.  The Senate and Assembly transportation 
+staff are unusually experienced and competent, and we have consistently concurred with their 
+summary papers.  The creation of the OIG adds another voice to the discussion.  The Group has 
+attempted to cooperate closely with all of these, and we believe their work is of great value.   The 
+question is what, if any, value the Group can add to the work of these well-staffed and 
+professional agencies.  We would appreciate any guidance the Legislature may have.   
+Please let me know if the Group can provide further information or answer any questions you 
+may have. 
+Sincerely, 
+ 
+Louis S. Thompson 
+ 
+Louis S. Thompson 
+--- Page 159 ---
+137
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+ APPENDICES
+ 
+Chair, California High-Speed Rail Peer Review Group 
+ 
+ 
+cc: 
+Hon. Dave Cortesi, Chair, Senate Committee on Transportation 
+Hon. Roger W. Niello, Vice Chair, Senate Committee on Transportation 
+Hon. Lori Wilson, Chair, Assembly Transportation Committee 
+Hon. Vince Fong, Vice Chair, Assembly Transportation Committee 
+Toks Omishakin, Secretary, California State Transportation Agency 
+Gabriel Petek, State Legislative Analyst 
+Samuel Assefa, Director, Governor’s Office of Planning and Research  
+ 
+Tom Richards, Chairman, California High-Speed Rail Authority 
+Brian Kelly, Chief Executive Officer, California High-Speed Rail Authority 
+Members, California High-Speed Rail Peer Review Group 
+--- Page 160 ---
+138
+CALIFORNIA HIGH SPEED-RAIL AUTHORITY // 2024 BUSINESS PLAN 
+ APPENDICES
+Appendix D. Acronyms Table 
+Acronym
+Definition
+ARRA 
+American Recovery and Reinvestment Act
+ARTIC 
+Anaheim Regional Transportation Intermodal Center
+BART 
+Bay Area Rapid Transit
+BCP
+Budget change proposal 
+BIL
+Bipartisan Infrastructure Law 
+BNSF 
+BNSF Railway
+BPM-V3 
+Business Plan Model - Version 3
+CalSTA 
+California State Transportation Agency
+Caltrans 
+California Department of Transportation
+CBA 
+Community Benefits Agreement
+CEQA 
+California Environmental Quality Act
+CP 1 
+Construction Package 1
+CP 2-3 
+Construction Packages 2-3
+CP 4 
+Construction Package 4
+CRISI
+Consolidated Rail Infrastructure and Safety Improvements  
+CRRM
+California Rail Ridership Model
+DBE 
+Disadvantaged Business Enterprise
+DVBE 
+Disabled Veteran Business Enterprise
+EIR 
+Environmental Impact Report
+EIS 
+Environmental Impact Statement
+ETO 
+Early Train Operator
+FRA 
+Federal Railroad Administration
+GGRF 
+Greenhouse Gas Reduction Fund (a.k.a. Cap-and-Trade proceeds)
+GHG 
+Greenhouse Gas
+IIJA
+Infrastructure Investment and Jobs Act
+LAO 
+Legislative Analyst’s Office
+LinkUS 
+Link Union Station Project
+LOSSAN Corridor 
+Los Angeles–San Diego–San Luis Obispo Rail Corridor
+Metro 
+Los Angeles County Metropolitan Transportation Authority
+MOU 
+Memorandum of Understanding
+NOD
+Notice of Determination 
+NTP
+Notice to Proceed 
+OCS
+Overhead Contract System
+NEPA 
+National Environmental Policy Act
+PFAL 
+Project Finance Advisory, Ltd.
+PRG 
+Peer Review Group
+PTC 
+Positive Train Control
+--- Page 161 ---
+139
+2024 BUSINESS PLAN // CALIFORNIA HIGH-SPEED RAIL AUTHORITY 
+ APPENDICES
+Acronym
+Definition
+RAISE
+Rebuilding American Infrastructure with Sustainability and Equity
+RFQ
+Request for Qualifications
+ROD
+Record of Decision 
+ROW
+Right-of-Way
+SAA
+Supplemental Alternative Analysis 
+SCC 
+Standard Cost Category
+SJJPA
+San Joaquin Joint Powers Authority
+TIRCP 
+Transit and Intercity Rail Capital Program
+UIC 
+International Union of Railways
+UPRR 
+Union Pacific Railroad
+VMT 
+Vehicle Miles Traveled
+YOE 
+Year of Expenditure
+--- Page 162 ---
+140
+140 
+ 2024 BUSINESS PLAN
+California High-Speed Rail Authority 
+770 L Street, Suite 620, Sacramento, CA 95814 • (916) 324-1541 
+info@hsr.ca.gov • www.hsr.ca.gov • www.buildhsr.com   
+   

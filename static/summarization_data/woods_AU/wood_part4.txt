@@ -1,0 +1,4814 @@
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+24 
+6.2.1 Results summary – Marine mammals  
+The Rmax distance to the behavioural response threshold contour for marine mammals is 4.55 km 
+(Table 29).   
+The TTS and PTS effects on marine mammals are not a consideration this scenario, as discussed 
+above. 
+6.2.2 Results summary – Turtles  
+The Rmax distance to the behavioural response threshold contour for turtles is 0.48 km (Table 29).   
+6.2.3 Results summary – Fish 
+The greatest Rmax distance to the various threshold zone boundaries, when considering all fish type, is 
+as follows: 
+• 
+Recoverable injury -   0.36 km (Table 30) 
+• Temporary threshold shift (TTS) -   0.78 km (Table 31) 
+6.3 
+Scenario 2 – Vessel operations 
+pipelay operations scenario (pipelay vessel and support vessel operating) 
+As was the case for scenario 1b, threshold distances for PTS and TTS have not been presented on the 
+basis that these effects are unlikely to occur in a real-world situation. 
+Hearing group 
+Threshold criterion 
+Rmax (km) 
+R95% (km) 
+Marine mammals 
+120 dB re 1μPa 
+4.903 
+4.581 
+Turtles 
+166 dB re 1μPa 
+0.046 
+0.022 
+Turtles (increased response) 
+175 dB re 1μPa 
+<0.010 
+<0.010 
+Hearing group 
+Threshold criterion 
+Rmax (km) 
+R95% (km) 
+Fish: swim bladder involved 
+in hearing (primarily 
+pressure detection) 
+170 re 1μPa2.s 
+<0.010 
+<0.010 
+Hearing group 
+Threshold criterion 
+Rmax (km) 
+R95% (km) 
+Fish: swim bladder involved 
+in hearing (primarily 
+pressure detection) 
+156 re 1μPa2.s 
+0.097 
+0.063 
+6.3.1 Results summary – Marine mammals  
+The Rmax distance to the behavioural response threshold contour for marine mammals is 4.903 km 
+(Table 32).  .   
+The TTS and PTS effects on marine mammals are not a consideration this scenario, as discussed in 
+Section 6.2 above. 
+--- Page 353 ---
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+25 
+6.3.2 Results summary – Turtles  
+The Rmax distance to the behavioural response threshold contour for turtles is 0.046 km (Table 32).   
+6.3.3 Results summary – Fish 
+The greatest Rmax distance to the various threshold contours, when considering all fish types, is as 
+follows: 
+• 
+Recoverable injury -   less than 10 m (Table 33) 
+• 
+Temporary threshold shift (TTS) -   0.097km (Table 34) 
+7.0 
+SUMMARY 
+A study of underwater noise levels from the proposed Scarborough gas field development has been 
+carried out to determine the areas over which marine fauna could be impacted. The study has 
+considered three scenarios which represent the main noise generating activities associated with the 
+development.   
+Noise modelling has been carried out using dBSea software.  The model has taken into account 
+various data inputs including the noise sources and locations, bathymetry data, sound speed profile 
+data and seafloor properties.  Suitable noise propagation solvers have been configured for each 
+scenario.  
+There are no prescribed underwater noise criteria that apply to the project.  To assist with the 
+assessment of underwater noise impacts, reference has been made to noise level criteria from 
+widely used scientific studies and international guidelines. These impact criteria sources have been 
+nominated by the project marine ecologist. 
+The results of the noise modelling have been presented in the form of a distance from the various 
+noise sources to the predicted noise level contour representing the particular threshold of interest.    
+ 
+ 
+ 
+ 
+ 
+--- Page 354 ---
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+26 
+APPENDIX A GLOSSARY OF TERMINOLOGY 
+ 
+dB 
+Decibel 
+The unit of sound level. 
+Expressed as a logarithmic ratio of sound pressure P relative to a reference pressure  
+Frequency 
+The number of pressure fluctuation cycles per second of a sound wave.  Measured in 
+units of Hertz (Hz). 
+Hertz (Hz) 
+Hertz is the unit of frequency.  One hertz is one cycle per second.   
+One thousand hertz is a kilohertz (kHz). 
+Lp,pk 
+The peak instantaneous pressure level (un-weighted). 
+PTS 
+Permanent Threshold Shift (PTS) is the permanent loss of hearing caused by acoustic 
+trauma. PTS results in irreversible damage to the sensory hair cells of the ear. 
+R95 
+The distance defined by the radius of the circular area that is equivalent to 95% of 
+the total area encompassed by the threshold boundary contour. 
+Rmax 
+The maximum radial distance in any direction from the source to the threshold 
+contour boundary.  
+Lp,rms 
+Root Mean Square (RMS) is the equivalent continuous (time-averaged) sound level 
+commonly referred to as the average level (period matches the event duration). 
+SEL 
+Sound exposure level (SEL) is the total sound energy of an event, normalised to an 
+average sound level over one second. It is the time-integrated, sound-pressure- 
+squared level. SEL is typically used to compare transient sound events having 
+different time durations, pressure levels and temporal characteristics. 
+SELcum 
+The SELcum is the ‘cumulative’ sound energy of all events in a 24-hour period, 
+normalised to an average sound level over one second. 
+TTS 
+Temporary Threshold Shift (TTS) is the temporary loss of hearing caused by sound 
+exposure. The duration of TTS varies depending on the nature of the stimulus, but 
+there is generally recovery of full hearing over time. TTS in humans can be likened to 
+the ‘muffled’ effect on hearing after being exposed to high noise levels such as at a 
+concert. The effect eventually goes away, but the longer the exposure, the longer the 
+threshold shift lasts. Eventually, the TTS becomes permanent (PTS). 
+Underwater noise 
+A sound that is unwanted by, or distracting to, the receiver underwater. 
+ 
+ 
+--- Page 355 ---
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+27 
+APPENDIX B BIA OVERLAP WITH MODELLED AREAS 
+Species 
+BIA type 
+Scenario 1a 
+Scenario 1b 
+Scenario 2 
+Partial 
+Full 
+Partial 
+Full 
+Partial 
+Full 
+Pygmy Blue 
+Whale 
+Migration 
+9 
+8 
+8 
+8 
+8 
+8 
+ 
+Distribution 
+8 
+9 
+8 
+9 
+8 
+8 
+Humpback 
+Whale 
+Migration 
+8 
+8 
+8 
+8 
+8 
+9 
+Green Turtle 
+Internesting Buffer;Legendre Island 
+Huay Island 
+8 
+8 
+8 
+8 
+9 
+8 
+Internesting buffer; Dampier 
+Archipelago (islands to the west of the 
+Burrup Peninsula) 
+8 
+8 
+8 
+8 
+8 
+9 
+Flatback Turtle 
+Internesting buffer; Dixon Island 
+8 
+8 
+8 
+8 
+8 
+9 
+ 
+Internesting buffer; Intercourse Is 
+8 
+8 
+8 
+8 
+8 
+9 
+ 
+Internesting buffer; Dampier 
+Archipelago (islands to the west of the 
+Burrup Peninsula) 
+8 
+8 
+8 
+8 
+8 
+9 
+ 
+Internesting buffer; Legendre Is, Huay 
+Is 
+8 
+8 
+8 
+8 
+8 
+9 
+ 
+Internesting buffer; Delambre Is 
+8 
+8 
+8 
+8 
+8 
+9 
+Internesting buffer; West of Cape 
+Lambert 
+8 
+8 
+8 
+8 
+8 
+9 
+Hawksbill 
+Turtle 
+Internesting buffer; Rosemary Is 
+8 
+8 
+8 
+8 
+8 
+9 
+Internesting buffer; Dampier 
+Archipelago (islands to the west of the 
+Burrup Peninsula) 
+8 
+8 
+8 
+8 
+8 
+9 
+ 
+Internesting buffer; Delambre Is (and 
+other Dampier Archipelago Islands) 
+8 
+8 
+8 
+8 
+8 
+9 
+Loggerhead 
+Turtle 
+Internesting buffer; Rosemary Island 
+8 
+8 
+8 
+8 
+8 
+9 
+Internesting buffer; Cohen Island 
+8 
+8 
+8 
+8 
+8 
+9 
+ 
+ 
+ 
+--- Page 356 ---
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+28 
+APPENDIX C MARINE MAMMAL AUDITORY WEIGHTING FUNCTIONS 
+The following extract from the NOAA Technical Memorandum provides an industry referred explanation of 
+marine mammal auditory weighting functions. 
+ 
+ 
+--- Page 357 ---
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+29 
+ 
+ 
+ 
+ 
+--- Page 358 ---
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+30 
+APPENDIX D PROPAGATION SOLVERS 
+Underwater acoustic propagation is commonly described mathematically by a partial differential called the 
+“Helmholtz Wave Equation”.  The different solvers available in dBSea each employ various methods and 
+approximations to yield a solution to the wave equation, i.e. the propagation loss. The propagation loss is 
+used to make predictions of acoustic levels.  As such each solver has specific scenarios of applicability.  
+The 3D levels predicted by dBSea are interpolated from 2D slices. All the solvers in dBSea can calculate 
+propagation loss for range-dependent environments.  A range-dependant is an environmental where 
+parameters such as, bathymetry, sound speed and/or seabed geoacoustic properties, may vary in range 
+away from the source.  dBSea does not yet support elastic geoacoustic properties in the seabed. 
+Approximations can be made where necessary to best derive equivalent fluid parameters to represent elastic 
+seabed layers. 
+general the table follows a similar form to that presented in standard underwater acoustic textbooks17.   
+ 
+Shallow water 
+Deep water 
+Propagation Solver Type 
+Low Frequency 
+High Frequency 
+Low Frequency 
+High Frequency 
+Parabolic Equations 
+ 
+ 
+ 
+ 
+Normal Modes 
+ 
+ 
+ 
+ 
+Rays 
+ 
+ 
+ 
+ 
+Symbol Key:  
+ 
+Applicable solver type, fit for purpose and widely used and numerically benchmarked 
+ 
+Applicable solver type, however there may be limitation due to excessive computation 
+time or accuracy 
+ 
+None applicable  
+Shallow water and deep water environments are distinguished by the extent that acoustic waves interact 
+with the seabed. Acoustic wave interact significantly with the seabed in shallow water environments. Typical 
+transition water depths are 50 m – 100 m.  Similarly, the cross over between high and low frequencies is not 
+a precisely defined and is also dependent on the water depth. Typical cross over frequencies would be 
+between 100 – 500 Hz, this frequency can be estimated using the equation below, 
+݂௖௥௢௦௦௢௩௘௥ൌͳͲ כ ܿ௪
+ܪ 
+Where cw is the water column wave speed and H is the thickness of the duct or water column. 
+The dBSea solvers have been validated and benchmarked against accepted analytical solutions.  Information 
+on the benchmarking results can be found on dBSea’s website18.  A description of the three main 
+                                                           
+17 Etter, P. C. (2013). Underwater Acoustic Modelling and Simulation. CRC Press. 
+18 http://www.dbsea.co.uk/validation/ 
+--- Page 359 ---
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+31 
+propagation solvers is presented below. Refer to textbooks like Jensen et al. (2011)19 for further detailed 
+information numerical implementations and description of each solver type.  
+D1 
+dBSeaModes 
+dBSeaModes is a propagation solver is finite difference implementation of a normal mode algorithm.  The 
+solver can be used in range-dependent scenarios where there is variation in bathymetry, sound speed and/or 
+seabed geoacoustic properties in range away from the source.  Range dependent calculations are based on 
+the outward propagating adiabatic approximation.  The adiabatic method is not applicable to scenarios 
+where significant range-dependant variations in parameters occur. Care must be taken in applying 
+dBSeaModes to range-dependent environments. 
+D2 
+dBSeaPE 
+dBSea’s parabolic equation solver (dBSeaPE) is a finite difference implementation of the parabolic equation 
+method.  Parabolic equation methods are the preferred low frequency solvers for range-dependent 
+scenarios and have been used extensively in research and commercial applications for underwater 
+propagation modelling. The solver can incorporate range-dependent environmental parameters in 
+bathymetry, sound speed and seabed geoacoustic properties into the propagation loss predictions. 
+The algorithm is implemented by calculating an initial starting sound field, which is source depth dependent, 
+and is stepped out in range from the source using the PE method. dBSeaPE will use the dBSeaModes solver 
+to generate the starting field. If the modal solver fails to converge to a results Greene’s starter is used.  If the 
+modal starter fails, the software will prompt with a message 'PE solver used analytical starter', which 
+indicates that the software is using an analytical starter (i.e. Greene’s starter) for the specified frequencies 
+and slice numbers.  
+D3 
+dBSeaRay 
+Ray tracing methods are family of numerical solvers that use a frequency approximation to reduce the 
+Helmholtz equation to a form that can be solved numerically.  The ray solver forms a solution by tracing rays 
+from the source out into the sound field. A large number of rays leave the source covering a range of angles, 
+and the sound level at each point in the receiving field is calculated by combining the components from each 
+individual ray.  
+When multiple seafloor layers are present, rays are not split and traced into the seafloor. A complex 
+reflection coefficient is calculated which is representative of the underlying layers, and this coefficient is 
+applied to the ray at the point of seafloor reflection. 
+dBSeaRay is used for time domain calculations. Instead of returning a transmission loss at each point in the 
+slice, a list of ray arrivals is returned (with separate entries for each frequency). These arrivals lists can be 
+used to calculate the effective time series at each point in the slice, which is then used to calculate peak, peak 
+to peak, and frequency band SEL levels. 
+ 
+ 
+                                                           
+19 Jensen, F. B., Kuperman, W. A., Porter, M. B., & Schmidt, H. (2011). Computational ocean acoustics. Springer Science & 
+Business Media. 
+ 
+--- Page 360 ---
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+32 
+APPENDIX E WATER COLUMN SOUND SPEED PROPERTIES 
+Due to the sparse environmental data in deep oceans, a single representative sound speed profile 
+(SSP) has been applied for the entire area considered in the modelling. The average SSP was 
+calculated from temperature and salinity data for Scarborough field, as provided by Woodside.  No 
+data was provided for depths below 1000m so a constant sound profile was been assumed below 
+this depth, as directed by Advisian.  The resultant SSP is shown in Figure 6 (full depth profile) and 
+The yearly average SPP profile in Figure 6 shows no significant surface duct or deep sound channel 
+for the depths considered.  It is noted that these SSP characteristics may be more pronounced at 
+particular times of year, however seasonal SPP data for the areas was not provided for this 
+assessment. 
+ 
+--- Page 361 ---
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+33 
+ 
+ 
+ 
+ 
+ 
+--- Page 362 ---
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+34 
+APPENDIX F SEA BED PROPERTIES 
+--- Page 363 ---
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+35 
+ 
+--- Page 364 ---
+ 
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+36 
+APPENDIX G PREDICTED UNDERWATER NOISE CONTOURS 
+--- Page 365 ---
+ 
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+37 
+G1 
+Scenario 1a 
+ 
+--- Page 366 ---
+ 
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+38 
+ 
+--- Page 367 ---
+ 
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+39 
+ 
+ 
+--- Page 368 ---
+ 
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+40 
+G2 
+Scenario 1b 
+  
+--- Page 369 ---
+ 
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+41 
+ 
+  
+--- Page 370 ---
+ 
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+42 
+G3 
+Scenario 2 
+  
+--- Page 371 ---
+ 
+ 
+Rp 001 20181331 - Scarborough Gas Field  - Underwater Noise Report.docx 
+43 
+  
+--- Page 372 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by 
+any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+Appendix F  
+Scarborough Gas Development Cooling Water Discharge Modelling Study  
+ 
+--- Page 373 ---
+ 
+ 
+www.rpsgroup.com/mst 
+ 
+ 
+WOODSIDE SCARBOROUGH PROJECT – COOLING 
+WATER DISCHARGE MODELLING 
+Report 
+MAW0764J
+Woodside Scarborough 
+Project – Cooling Water 
+Discharge Modelling
+Rev 2
+17 April 2019
+--- Page 374 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page ii 
+Document status 
+Version Purpose of document 
+Authored by 
+Reviewed by 
+Approved by 
+Review 
+date 
+Rev A 
+Internal review 
+B. Gómez 
+J. Wynen-Gaugg 
+M. Watt 
+D. Wright 
+D. Wright 
+07/03/2019 
+Rev 0 
+Client review 
+B. Gómez 
+J. Wynen-Gaugg 
+M. Watt 
+D. Wright 
+D. Wright 
+08/03/2019 
+Rev 1 
+Client review 
+B. Gómez 
+J. Wynen-Gaugg 
+M. Watt 
+D. Wright 
+D. Wright 
+22/03/2019 
+Rev 2 
+Client review 
+M. Watt 
+D. Wright 
+D. Wright 
+17/04/2019 
+ 
+Approval for issue 
+David Wright 
+ 
+17 April 2019 
+ 
+This report was prepared by RPS Australia West Pty Ltd (‘RPS’) within the terms of its engagement and in direct response to a 
+scope of services. This report is strictly limited to the purpose and the facts and matters stated in it and does not apply directly or 
+indirectly and must not be used for any other application, purpose, use or matter. In preparing the report, RPS may have relied upon 
+information provided to it at the time by other parties. RPS accepts no responsibility as to the accuracy or completeness of 
+information provided by those parties at the time of preparing the report. The report does not take into account any changes in 
+information that may have occurred since the publication of the report. If the information relied upon is subsequently determined to 
+be false, inaccurate or incomplete then it is possible that the observations and conclusions expressed in the report may have 
+changed. RPS does not warrant the contents of this report and shall not assume any responsibility or liability for loss whatsoever to 
+any third party caused by, related to or arising out of any use or reliance on the report howsoever. No part of this report, its 
+attachments or appendices may be reproduced by any process without the written consent of RPS. All enquiries should be directed 
+to RPS. 
+ 
+Prepared by: 
+Prepared for: 
+RPS 
+David Wright 
+Manager - Perth 
+Paul Nichols 
+Marine Sciences Manager (APAC) 
+Level 2, 27-31 Troode Street 
+West Perth WA 6005 
+600 Murray Street 
+West Perth WA 6005 
+ 
+ 
+ 
+ 
+--- Page 375 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page iii 
+Contents 
+EXECUTIVE SUMMARY .............................................................................................................................20 
+Near-Field Modelling ...................................................................................................................................20 
+Far-Field Modelling ......................................................................................................................................22 
+Key Observations ........................................................................................................................................22 
+1 
+INTRODUCTION ........................................................................................................................... 1 
+1.1 
+Background ................................................................................................................................... 1 
+1.2 
+Modelling Scope ............................................................................................................................ 4 
+2 
+MODELLING METHODS .............................................................................................................. 5 
+2.1 
+Near-Field Modelling ..................................................................................................................... 5 
+2.1.1 
+Overview ....................................................................................................................................... 5 
+2.1.2 
+Description of Near-Field Model: Updated Merge......................................................................... 5 
+2.1.3 
+Setup of Near-Field Model ............................................................................................................ 6 
+2.2 
+Far-Field Modelling .....................................................................................................................10 
+2.2.1 
+Overview .....................................................................................................................................10 
+2.2.2 
+Description of Far-Field Model: MUDMAP ..................................................................................10 
+2.2.3 
+Stochastic Modelling ...................................................................................................................11 
+2.2.4 
+Setup of Far-Field Model .............................................................................................................11 
+2.2.5 
+Regional Ocean Currents ............................................................................................................13 
+3 
+MODELLING RESULTS .............................................................................................................21 
+3.1 
+Near-Field Modelling ...................................................................................................................21 
+3.1.1 
+Overview .....................................................................................................................................21 
+3.1.2 
+Results – Tables .........................................................................................................................23 
+3.1.3 
+Results – Figures ........................................................................................................................49 
+3.2 
+Far-Field Modelling ...................................................................................................................122 
+3.2.1 
+Overview ...................................................................................................................................122 
+3.2.2 
+Interpretation of Percentile Dilution Contours ...........................................................................122 
+3.2.3 
+General Observations ...............................................................................................................123 
+3.2.4 
+Seasonal Analysis .....................................................................................................................125 
+3.2.5 
+Annualised Analysis ..................................................................................................................166 
+4 
+CONCLUSIONS ........................................................................................................................182 
+Near-Field Modelling .................................................................................................................................182 
+Far-Field Modelling ....................................................................................................................................183 
+Key Observations ......................................................................................................................................183 
+5 
+REFERENCES ..........................................................................................................................184 
+ 
+ 
+--- Page 376 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page iv 
+Location of the proposed FPU used as the release site for the CW dispersion modelling 
+assessment.................................................................................................................................................... 2 
+Summary of CW discharge characteristics. ............................................................................... 7 
+Constituent of interest within the CW discharges and criteria for analysis of exposure. ........... 8 
+Average temperature and salinity levels adjacent to the proposed FPU location. ..................... 9 
+Adopted ambient current conditions adjacent to the proposed FPU location. .........................10 
+Summary of far-field CW discharge modelling assumptions. ...................................................12 
+Predicted plume characteristics at the end of the near-field mixing zone for the 0 m 
+depth (surface) discharge for each season and current speed. ..................................................................23 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the summer season. Note from Table 3.1 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 2.7, 6.4 and 8.8, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................23 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the transitional season. Note from Table 3.1 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 2.7, 6.3 and 9.0, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................24 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the winter season. Note from Table 3.1 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 2.7, 6.4 and 9.1, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................24 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the annual period. Note from Table 3.1 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 2.7, 6.4 and 9.0, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................25 
+Predicted plume characteristics at the end of the near-field mixing zone for the 10 m 
+depth (surface) discharge for each season and current speed. ..................................................................26 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the summer season. Note from Table 3.6 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 8.2, 15.8 and 32.4, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................26 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the transitional season. Note from Table 3.6 that dilutions at the 5th, 50th and 95th percentile 
+--- Page 377 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page v 
+current speeds were 8.3, 16.8 and 35.6, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................27 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the winter season. Note from Table 3.6 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 8.2, 16.4 and 37.1, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................27 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the annual period. Note from Table 3.6 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 8.1, 16.5 and 35.7, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................28 
+depth (surface) discharge for each season and current speed. ..................................................................29 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the summer season. Note from Table 3.11 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 19.1, 49.1 and 104.1, respectively. Dilution rates highlighted in red indicate 
+that suitable dilution is not achieved during the near-field stage. ................................................................29 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the transitional season. Note from Table 3.11 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 19.1, 54.4 and 122.5, respectively. Dilution rates highlighted in red indicate 
+that suitable dilution is not achieved during the near-field stage. ................................................................30 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the winter season. Note from Table 3.11 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 19.0, 53.1 and 123.2, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................30 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the annual period. Note from Table 3.11 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 18.8, 52.2 and 117.9, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................31 
+depth (surface) discharge for each season and current speed. ..................................................................32 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the summer season. Note from Table 3.16 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 1.2, 1.4 and 1.5, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................32 
+--- Page 378 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page vi 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the transitional season. Note from Table 3.16 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 1.2, 1.4 and 1.4, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................33 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the winter season. Note from Table 3.16 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 1.2, 1.4 and 1.4, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................33 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the annual period. Note from Table 3.16 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 1.2, 1.4 and 1.5, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................34 
+depth (surface) discharge for each season and current speed. ..................................................................35 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the summer season. Note from Table 3.21 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 6.4, 12.1 and 27.7, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................35 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the transitional season. Note from Table 3.21 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 6.5, 13.6 and 32.3, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................36 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the winter season. Note from Table 3.21 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 6.5, 13.3 and 34.6, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................36 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the annual period. Note from Table 3.21 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 6.6, 13.0 and 32.3, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................37 
+depth (surface) discharge for each season and current speed. ..................................................................38 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the summer season. Note from Table 3.26 that dilutions at the 5th, 50th and 95th percentile 
+--- Page 379 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page vii 
+current speeds were 24.6, 69.2 and 196.6, respectively. Dilution rates highlighted in red indicate 
+that suitable dilution is not achieved during the near-field stage. ................................................................38 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the transitional season. Note from Table 3.26 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 25.4, 80.6 and 229.7, respectively. Dilution rates highlighted in red indicate 
+that suitable dilution is not achieved during the near-field stage. ................................................................39 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the winter season. Note from Table 3.26 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 25.3, 77.5 and 228.3, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................39 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the annual period. Note from Table 3.26 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 24.8, 76.8 and 224.0, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................40 
+depth (surface) discharge for each season and current speed. ..................................................................41 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the summer season. Note from Table 3.31 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 1.3, 1.5 and 1.7, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................41 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the transitional season. Note from Table 3.31 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 1.3, 1.5 and 1.7, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................42 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the winter season. Note from Table 3.31 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 1.3, 1.5 and 1.7, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................42 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the annual period. Note from Table 3.31 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 1.3, 1.5 and 1.7, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................43 
+depth (surface) discharge for each season and current speed. ..................................................................44 
+--- Page 380 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page viii 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the summer season. Note from Table 3.36 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 6.3, 10.9 and 27.3, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................44 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the transitional season. Note from Table 3.36 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 6.3, 11.8 and 27.5, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................45 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the winter season. Note from Table 3.36 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 6.2, 11.6 and 28.9, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................45 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the annual period. Note from Table 3.36 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 6.2, 11.5 and 27.3, respectively. Dilution rates highlighted in red indicate that suitable 
+dilution is not achieved during the near-field stage. ....................................................................................46 
+depth (surface) discharge for each season and current speed. ..................................................................47 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the summer season. Note from Table 3.41 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 22.7, 53.9 and 155.6, respectively. Dilution rates highlighted in red indicate 
+that suitable dilution is not achieved during the near-field stage. ................................................................47 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the transitional season. Note from Table 3.41 that dilutions at the 5th, 50th and 95th percentile 
+current speeds were 23.0, 63.6 and 187.1, respectively. Dilution rates highlighted in red indicate 
+that suitable dilution is not achieved during the near-field stage. ................................................................48 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the winter season. Note from Table 3.41 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 22.5, 60.9 and 195.6, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................48 
+near-field stage, the required concentration and temperature threshold, and the number of dilutions 
+for the annual period. Note from Table 3.41 that dilutions at the 5th, 50th and 95th percentile current 
+speeds were 22.9, 59.2 and 185.7, respectively. Dilution rates highlighted in red indicate that 
+suitable dilution is not achieved during the near-field stage. .......................................................................49 
+--- Page 381 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page ix 
+levels. 
+123 
+in each season for Case C1 (0 m depth discharge at 165,600 m3/d flow rate). ........................................126 
+in each season for Case C3 (30 m depth discharge at 165,600 m3/d flow rate). ......................................126 
+in each season for Case C4 (0 m depth discharge at 64,800 m3/d flow rate). ..........................................126 
+in each season for Case C6 (30 m depth discharge at 64,800 m3/d flow rate). ........................................127 
+season for Case C1 (0 m depth discharge at 165,600 m3/d flow rate). ....................................................128 
+season for Case C3 (30 m depth discharge at 165,600 m3/d flow rate). ..................................................128 
+season for Case C4 (0 m depth discharge at 64,800 m3/d flow rate). ......................................................129 
+season for Case C6 (30 m depth discharge at 64,800 m3/d flow rate). ....................................................129 
+discharge at 165,600 m3/d flow rate). ........................................................................................................130 
+discharge at 165,600 m3/d flow rate). ........................................................................................................130 
+discharge at 64,800 m3/d flow rate). ..........................................................................................................131 
+discharge at 64,800 m3/d flow rate). ..........................................................................................................131 
+season for Case C1 (0 m depth discharge at 165,600 m3/d flow rate). ....................................................132 
+season for Case C3 (30 m depth discharge at 165,600 m3/d flow rate). ..................................................132 
+season for Case C4 (0 m depth discharge at 64,800 m3/d flow rate). ......................................................132 
+season for Case C6 (30 m depth discharge at 64,800 m3/d flow rate). ....................................................132 
+in each season for Case C1 (0 m depth discharge at 165,600 m3/d flow rate). ........................................133 
+in each season for Case C3 (30 m depth discharge at 165,600 m3/d flow rate). ......................................133 
+--- Page 382 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page x 
+in each season for Case C4 (0 m depth discharge at 64,800 m3/d flow rate). ..........................................134 
+in each season for Case C6 (30 m depth discharge at 64,800 m3/d flow rate). ........................................134 
+discharge location for Case C1 (0 m depth discharge at 165,600 m3/d flow rate). ...................................167 
+discharge location for Case C3 (30 m depth discharge at 165,600 m3/d flow rate). .................................167 
+discharge location for Case C4 (0 m depth discharge at 64,800 m3/d flow rate). .....................................167 
+discharge location for Case C6 (30 m depth discharge at 64,800 m3/d flow rate). ...................................167 
+dilution for Case C1 (0 m depth discharge at 165,600 m3/d flow rate). .....................................................168 
+dilution for Case C3 (30 m depth discharge at 165,600 m3/d flow rate). ...................................................168 
+dilution for Case C4 (0 m depth discharge at 64,800 m3/d flow rate). .......................................................168 
+dilution for Case C6 (30 m depth discharge at 64,800 m3/d flow rate). .....................................................168 
+at 165,600 m3/d flow rate). ........................................................................................................................169 
+discharge at 165,600 m3/d flow rate). ........................................................................................................169 
+at 64,800 m3/d flow rate). ..........................................................................................................................169 
+discharge at 64,800 m3/d flow rate). ..........................................................................................................169 
+plume-ambient ΔT for Case C1 (0 m depth discharge at 165,600 m3/d flow rate). ..................................170 
+plume-ambient ΔT for Case C3 (30 m depth discharge at 165,600 m3/d flow rate). ................................170 
+plume-ambient ΔT for Case C4 (0 m depth discharge at 64,800 m3/d flow rate)......................................170 
+plume-ambient ΔT for Case C6 (30 m depth discharge at 64,800 m3/d flow rate). ..................................170 
+ 
+ 
+--- Page 383 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xi 
+Australia. 3 
+near to the proposed FPU location. The colour key shows the current magnitude, the compass 
+direction provides the direction towards which the current is flowing, and the size of the wedge 
+gives the percentage of the record. .............................................................................................................14 
+locations available for tidal comparisons (red labelled dots). The top panel shows the full domain in 
+context with the continental land mass, while the bottom panel shows a zoomed subset near the 
+discharge locations. Higher-resolution areas are indicated by the denser mesh zones. ............................17 
+variations at ten locations in the tidal model domain for January 2005. .....................................................18 
+phases (bottom) at all stations in the HYDROMAP model domain. The red line indicates a 1:1 
+correlation between the modelled and observed data. ...............................................................................19 
+database near to the proposed FPU location. The colour key shows the current magnitude, the 
+compass direction provides the direction towards which the current is flowing, and the size of the 
+wedge gives the percentage of the record. .................................................................................................20 
+currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................50 
+currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................51 
+currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................52 
+currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................53 
+with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left column), 10 m 
+(Case C2; middle column) and 30 m (Case C3; right column). ...................................................................54 
+with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left column), 10 m 
+(Case C2; middle column) and 30 m (Case C3; right column). ...................................................................55 
+--- Page 384 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xii 
+currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................56 
+currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................57 
+currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................58 
+currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................59 
+with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left column), 10 m 
+(Case C2; middle column) and 30 m (Case C3; right column). ...................................................................60 
+currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................61 
+currents with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................62 
+currents with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................63 
+currents with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................64 
+currents with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................65 
+currents with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................66 
+currents with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................67 
+currents with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................68 
+--- Page 385 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xiii 
+currents with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................69 
+currents with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................70 
+currents with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................71 
+with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left column), 10 m 
+(Case C2; middle column) and 30 m (Case C3; right column). ...................................................................72 
+currents with a discharge flow rate of 64,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................73 
+currents with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................74 
+currents with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................75 
+currents with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................76 
+currents with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................77 
+currents with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................78 
+currents with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................79 
+currents with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................80 
+currents with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................81 
+--- Page 386 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xiv 
+currents with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................82 
+currents with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................83 
+with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left column), 10 m 
+(Case C2; middle column) and 30 m (Case C3; right column). ...................................................................84 
+currents with a discharge flow rate of 82,800 m3/d at discharge depths of 0 m (Case C1; left 
+column), 10 m (Case C2; middle column) and 30 m (Case C3; right column). ...........................................85 
+currents with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; 
+middle column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. ..........................86 
+currents with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; 
+middle column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. ..........................87 
+currents with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; 
+middle column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. ..........................88 
+currents with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; 
+middle column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. ..........................89 
+currents with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; 
+middle column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. ..........................90 
+currents with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; 
+middle column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. ..........................91 
+currents with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; 
+middle column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. ..........................92 
+currents with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; 
+middle column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. ..........................93 
+currents with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; 
+middle column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. ..........................94 
+--- Page 387 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xv 
+currents with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; 
+middle column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. ..........................95 
+with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; middle 
+column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. .....................................96 
+currents with discharge flow rates of 64,800 m3/d (Case C4; left column), 82,800 m3/d (Case C7; 
+middle column) and 165,600 m3/d (Case C1; right column) at a discharge depth of 0 m. ..........................97 
+currents with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; 
+middle column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. ........................98 
+currents with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; 
+middle column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. ........................99 
+currents with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; 
+middle column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. ......................100 
+currents with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; 
+middle column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. ......................101 
+currents with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; 
+middle column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. ......................102 
+currents with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; 
+middle column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. ......................103 
+currents with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; 
+middle column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. ......................104 
+currents with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; 
+middle column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. ......................105 
+currents with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; 
+middle column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. ......................106 
+currents with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; 
+middle column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. ......................107 
+--- Page 388 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xvi 
+with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; middle 
+column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. .................................108 
+currents with discharge flow rates of 64,800 m3/d (Case C5; left column), 82,800 m3/d (Case C8; 
+middle column) and 165,600 m3/d (Case C2; right column) at a discharge depth of 10 m. ......................109 
+currents with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; 
+middle column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. ......................110 
+currents with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; 
+middle column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. ......................111 
+currents with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; 
+middle column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. ......................112 
+currents with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; 
+middle column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. ......................113 
+currents with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; 
+middle column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. ......................114 
+currents with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; 
+middle column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. ......................115 
+currents with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; 
+middle column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. ......................116 
+currents with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; 
+middle column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. ......................117 
+currents with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; 
+middle column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. ......................118 
+currents with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; 
+middle column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. ......................119 
+with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; middle 
+column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. .................................120 
+--- Page 389 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xvii 
+currents with discharge flow rates of 64,800 m3/d (Case C6; left column), 82,800 m3/d (Case C9; 
+middle column) and 165,600 m3/d (Case C3; right column) at a discharge depth of 30 m. ......................121 
+2013 to 09:00 on 26th October 2013, for Case C1 (0 m depth discharge at 165,600 m3/d flow rate). ......124 
+C1 (0 m depth discharge at 165,600 m3/d flow rate). ................................................................................135 
+C1 (0 m depth discharge at 165,600 m3/d flow rate). ................................................................................136 
+Case C1 (0 m depth discharge at 165,600 m3/d flow rate). ......................................................................137 
+Case C1 (0 m depth discharge at 165,600 m3/d flow rate). ......................................................................138 
+C1 (0 m depth discharge at 165,600 m3/d flow rate). ................................................................................139 
+C1 (0 m depth discharge at 165,600 m3/d flow rate). ................................................................................140 
+C3 (30 m depth discharge at 165,600 m3/d flow rate). ..............................................................................141 
+C3 (30 m depth discharge at 165,600 m3/d flow rate). ..............................................................................142 
+Case C3 (30 m depth discharge at 165,600 m3/d flow rate). ....................................................................143 
+Case C3 (30 m depth discharge at 165,600 m3/d flow rate). ....................................................................144 
+C3 (30 m depth discharge at 165,600 m3/d flow rate). ..............................................................................145 
+C3 (30 m depth discharge at 165,600 m3/d flow rate). ..............................................................................146 
+C4 (0 m depth discharge at 64,800 m3/d flow rate). ..................................................................................147 
+C4 (0 m depth discharge at 64,800 m3/d flow rate). ..................................................................................148 
+Case C4 (0 m depth discharge at 64,800 m3/d flow rate). ........................................................................149 
+Case C4 (0 m depth discharge at 64,800 m3/d flow rate). ........................................................................150 
+--- Page 390 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xviii 
+C4 (0 m depth discharge at 64,800 m3/d flow rate). ..................................................................................151 
+C4 (0 m depth discharge at 64,800 m3/d flow rate). ..................................................................................152 
+C6 (30 m depth discharge at 64,800 m3/d flow rate). ................................................................................153 
+C6 (30 m depth discharge at 64,800 m3/d flow rate). ................................................................................154 
+Case C6 (30 m depth discharge at 64,800 m3/d flow rate). ......................................................................155 
+Case C6 (30 m depth discharge at 64,800 m3/d flow rate). ......................................................................156 
+C6 (30 m depth discharge at 64,800 m3/d flow rate). ................................................................................157 
+C6 (30 m depth discharge at 64,800 m3/d flow rate). ................................................................................158 
+for Case C1 (0 m depth discharge at 165,600 m3/d flow rate). .................................................................159 
+conditions for Case C3 (30 m depth discharge at 165,600 m3/d flow rate). ..............................................160 
+Predicted maximum plume-ambient ΔT at the 99th percentile under transitional 
+conditions for Case C3 (30 m depth discharge at 165,600 m3/d flow rate). ..............................................161 
+Predicted maximum plume-ambient ΔT at the 99th percentile under winter conditions 
+for Case C3 (30 m depth discharge at 165,600 m3/d flow rate). ...............................................................162 
+Predicted maximum plume-ambient ΔT at the 99th percentile under summer 
+conditions for Case C6 (30 m depth discharge at 64,800 m3/d flow rate). ................................................163 
+Predicted maximum plume-ambient ΔT at the 99th percentile under transitional 
+conditions for Case C6 (30 m depth discharge at 64,800 m3/d flow rate). ................................................164 
+Predicted maximum plume-ambient ΔT at the 99th percentile under winter conditions 
+for Case C6 (30 m depth discharge at 64,800 m3/d flow rate). .................................................................165 
+Predicted annualised minimum dilutions at the 95th percentile for Case C1 (0 m 
+depth discharge at 165,600 m3/d flow rate). ..............................................................................................171 
+Predicted annualised minimum dilutions at the 99th percentile for Case C1 (0 m 
+depth discharge at 165,600 m3/d flow rate). ..............................................................................................172 
+Predicted annualised minimum dilutions at the 95th percentile for Case C3 (30 m 
+depth discharge at 165,600 m3/d flow rate). ..............................................................................................173 
+Predicted annualised minimum dilutions at the 99th percentile for Case C3 (30 m 
+depth discharge at 165,600 m3/d flow rate). ..............................................................................................174 
+--- Page 391 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xix 
+Predicted annualised minimum dilutions at the 95th percentile for Case C4 (0 m 
+depth discharge at 64,800 m3/d flow rate). ................................................................................................175 
+Predicted annualised minimum dilutions at the 99th percentile for Case C4 (0 m 
+depth discharge at 64,800 m3/d flow rate). ................................................................................................176 
+Predicted annualised minimum dilutions at the 95th percentile for Case C6 (30 m 
+depth discharge at 64,800 m3/d flow rate). ................................................................................................177 
+Predicted annualised minimum dilutions at the 99th percentile for Case C6 (30 m 
+depth discharge at 64,800 m3/d flow rate). ................................................................................................178 
+Predicted annualised maximum plume-ambient ΔT at the 99th percentile for Case 
+C1 (0 m depth discharge at 165,600 m3/d flow rate). ................................................................................179 
+Predicted annualised maximum plume-ambient ΔT at the 99th percentile for Case 
+C3 (30 m depth discharge at 165,600 m3/d flow rate). ..............................................................................180 
+Predicted annualised maximum plume-ambient ΔT at the 99th percentile for Case 
+C6 (30 m depth discharge at 64,800 m3/d flow rate). ................................................................................181 
+ 
+--- Page 392 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xx 
+EXECUTIVE SUMMARY 
+RPS was commissioned by Advisian Pty Ltd (Advisian), on behalf of Woodside Energy Ltd (Woodside), to 
+undertake a marine dispersion modelling study of proposed water discharges from the Scarborough 
+Project’s Floating Production Unit (FPU). 
+The Scarborough gas resource, located in Commonwealth waters approximately 375 km off the Burrup 
+Peninsula, forms part of the Greater Scarborough gas fields, comprising the Scarborough, North 
+Scarborough, Thebe and Jupiter gas fields. 
+As Operator of the Greater Scarborough gas fields, Woodside is proposing to develop the gas resource 
+through new offshore facilities. These will be connected to the mainland through an approximately 430 km 
+trunkline. 
+The Scarborough Project will involve the processing of hydrocarbons which will result in the production of 
+cooling water (CW). 
+The principal aim of the study was to quantify the likely extents of the near-field and far-field mixing zones 
+based on the required dilution levels for chlorine in the cooling water (CW) discharge and temperature 
+differential between the discharge and the ambient receiving water. This will indicate whether 
+concentrations of this contaminant and the temperature of the plume are still likely to be above stated 
+threshold levels at the limits of the mixing zones (i.e. are not predicted to be diluted below the relevant 
+threshold). 
+To accurately determine the dilution of the CW discharge and the total potential area of influence, the effect 
+of near-field mixing needs to be considered first, followed by an investigation of the far-field mixing 
+performance. Different modelling approaches are required for calculating near-field and far-field dilutions 
+due to the differing hydrodynamic scales. 
+To assess the rate of mixing of the chlorine in the CW stream from the FPU, dispersion modelling was 
+carried out for flow rates of 165,600 m3/d (45 °C), 64,800 m3/d (57 °C) and 82,800 m3/d (60 °C) at discharge 
+depths of 0 m, 10 m and 30 m below the water surface. 
+The potential area that may be influenced by the CW discharge stream was assessed for three distinct 
+seasons: (i) summer (December to February); (ii) the transitional periods (March and September to 
+November); and (iii) winter (April to August). An annualised aggregation of outcomes was also assembled. 
+The main findings of the study are as follows: 
+Near-Field Modelling 
+• 
+The results show that due to the momentum of the discharge a turbulent mixing zone is created in the 
+immediate vicinity of the discharge point, which is 0 m (Cases C1, C4 and C7), 10 m (Cases C2, C5 
+and C8) and 30 m (Cases C3, C6 and C9) below the water surface. The surface discharges are shown 
+to increase the extent of the turbulent mixing zone. Following this initial mixing, the positively-buoyant 
+plumes are predicted to rise in the water column. 
+• 
+For Cases C1, C4 and C7 (0 m depth discharge), the plume is predicted to plunge up to 14 m below 
+the sea surface, with the highest flow rate yielding the greatest plunge depth due to the vertical 
+orientation of the discharges. For the discharges at depths of 10 m and 30 m, the plumes are predicted 
+--- Page 393 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xxi 
+to plunge up to 25 m and 43 m below the sea surface, respectively, with the highest flow rate yielding 
+the greatest plunge depths. 
+• 
+Increased ambient current strengths are shown to increase the horizontal distance travelled by the 
+plume from the discharge point. 
+• 
+For a discharge at a 165,600 m3/d flow rate, the maximum horizontal distance travelled by the plume 
+under annualised average current speeds is predicted for a discharge at 30 m depth as 75.0 m. The 
+dilution level for this case is predicted as 1:52. 
+• 
+For a discharge at a 64,800 m3/d flow rate, the maximum horizontal distance travelled by the plume 
+under annualised average current speeds is predicted for a discharge at 30 m depth as 69.7 m. The 
+dilution level for this case is predicted as 1:77. 
+• 
+For a discharge at an 82,800 m3/d flow rate, the maximum horizontal distance travelled by the plume 
+under annualised average current speeds is predicted for a discharge at 30 m depth as 59.8 m. The 
+dilution level for this case is predicted as 1:59. 
+• 
+For a discharge at 0 m depth, the maximum horizontal distance travelled by the plume under 
+annualised average current speeds is predicted for a 165,600 m3/d flow rate discharge as 5.7 m. The 
+dilution level for this case is predicted as 1:6. 
+• 
+For a discharge at 10 m depth, the maximum horizontal distance travelled by the plume under 
+annualised average current speeds is predicted for a 165,600 m3/d flow rate discharge as 11.1 m. The 
+dilution level for this case is predicted as 1:17. 
+• 
+For a discharge at 30 m depth, the maximum horizontal distance travelled by the plume under 
+annualised average current speeds is predicted for a 165,600 m3/d flow rate discharge as 24.5 m. The 
+dilution level for this case is predicted as 1:52. 
+• 
+For each combination of discharge flow rate and depth, the primary factor influencing dilution of the 
+plume is the strength of the ambient current. Weak currents allow the plume to plunge further and reach 
+the surface (or trapping depth, at which the predictions of dispersion are halted due to the plume reaching 
+equilibrium with the ambient receiving water) closer to the discharge point, which slows the rate of 
+dilution. 
+• 
+The predictions of dilution rely on the persistence of current speed and direction over time and do not 
+account for any build-up of plume concentrations due to slack currents or current reversals. 
+• 
+The results for each combination of discharge flow rate and depth indicate that the chlorine constituent 
+of the CW discharge is not expected to reach the required levels of dilution in the near field mixing 
+zone. 
+• 
+The temperature differential between the plume and the ambient water meets the required criterion in 
+all conditions for Cases C2, C3, C6 and C9, and in the stronger-current simulations for Cases C1, C5 
+and C8. For Cases C4 and C7, however, compliance with the temperature differential criterion is not 
+achieved. 
+• 
+Some failures to reach the required threshold concentration and temperature are attributable to the 
+plume rapidly breaking the surface. 
+--- Page 394 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xxii 
+Far-Field Modelling 
+• 
+For Cases C1 and C3, dilution to reach threshold concentration is achieved for chlorine within an area 
+of influence extending up to 1.79 km and 2.47 km, respectively, at the 99th percentile. For Cases C4 
+and C6, the maximum spatial extents of the relevant dilution contour are up to 0.62 km and 0.63 km, 
+respectively, at the 99th percentile. 
+• 
+For Cases C1 and C3, the areas of exposure defined by the relevant dilution contour are predicted to 
+reach maximums of 4.59 km2 and 6.56 km2, respectively, at the 99th percentile. For Cases C4 and C6, 
+the corresponding maximum areas of exposure are up to 0.40 km2 and 0.68 km2, respectively, at the 
+99th percentile. 
+• 
+Maximum depths reached by. the discharges are predicted as 8 m, 38 m, 6 m and 38 m for Cases C1, 
+C3, C4 and C6, respectively. 
+• 
+Because the 3 °C plume-ambient temperature differential requirement is forecast to be met within a 
+distance of 115 m at the 99th percentile in any case, the limiting factor for the plume’s area of influence 
+will be defined by its chlorine constituent rather than its temperature. 
+Key Observations 
+• 
+Due to the similarity in typical magnitude of the hindcast currents throughout the depth range of 
+discharges under consideration, predicted outcomes are broadly similar. 
+• 
+The greater variability in surface-layer currents may promote the highest levels of mixing and dilution. 
+• 
+Because the discharge will be initially positively buoyant, it will rise in the water column and may 
+resurface in the vicinity of the discharge point prior to acclimation with ambient receiving water 
+conditions. This outcome is particularly likely for the surface discharge. 
+• 
+Outcomes show that below-threshold chlorine concentrations are achieved closer to the discharge 
+point for a flow rate of 64,800 m3/d than for a higher flow rate of 165,600 m3/d. This is attributable to 
+the fact that initial peak chlorine concentrations in the water column are lower in the former case, which 
+reduces the average concentrations likely to be recorded in each model grid cell during episodes of 
+recirculation and pooling. 
+ 
+--- Page 395 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 1 
+1 
+INTRODUCTION 
+1.1 
+Background 
+RPS was commissioned by Advisian Pty Ltd (Advisian), on behalf of Woodside Energy Ltd (Woodside), to 
+undertake a marine dispersion modelling study of proposed water discharges from the Scarborough 
+Project’s Floating Production Unit (FPU). 
+The Scarborough gas resource, located in Commonwealth waters approximately 375 km off the Burrup 
+Peninsula, forms part of the Greater Scarborough gas fields, comprising the Scarborough, North 
+Scarborough, Thebe and Jupiter gas fields. 
+As Operator of the Greater Scarborough gas fields, Woodside is proposing to develop the gas resource 
+through new offshore facilities. These will be connected to the mainland through an approximately 430 km 
+trunkline. 
+The Scarborough Project will involve the processing of hydrocarbons which will result in the production of 
+cooling water (CW). 
+The principal aim of the study was to quantify the likely extents of the near-field and far-field mixing zones 
+based on the required dilution levels for chlorine in the cooling water (CW) discharge and temperature 
+differential between the discharge and the ambient receiving water. This will indicate whether 
+concentrations of this contaminant and the temperature of the plume are still likely to be above stated 
+threshold levels at the limits of the mixing zones (i.e. are not predicted to be diluted below the relevant 
+threshold). 
+To accurately determine the dilution of the CW discharge and the total potential area of influence, the effect 
+of near-field mixing needs to be considered first, followed by an investigation of the far-field mixing 
+performance. Different modelling approaches are required for calculating near-field and far-field dilutions 
+due to the differing hydrodynamic scales. 
+To assess the rate of mixing of the chlorine in the CW stream from the FPU (location shown in Table 1.1), 
+dispersion modelling was carried out for flow rates of 165,600 m3/d (45 °C), 64,800 m3/d (57 °C) and 
+82,800 m3/d (60 °C) at discharge depths of 0 m, 10 m and 30 m below the water surface. 
+The potential area that may be influenced by the CW discharge stream was assessed for three distinct 
+seasons: (i) summer (December to February); (ii) the transitional periods (March and September to 
+November); and (iii) winter (April to August). An annualised aggregation of outcomes was also assembled. 
+All CW discharge characteristics used as input to the modelling are specified in the Model Input Form for 
+this study (Advisian, 2018). 
+ 
+ 
+--- Page 396 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 2 
+Location of the proposed FPU used as the release site for the CW dispersion modelling 
+assessment. 
+Release Site 
+Latitude (°S) 
+Longitude (°E) 
+Water Depth (m) 
+FPU 
+19° 53' 54.715" 
+113° 14' 19.561" 
+930 
+ 
+--- Page 397 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 3 
+ 
+Location of the proposed Scarborough trunkline and FPU on the North West Shelf of Australia.
+--- Page 398 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 4 
+1.2 
+Modelling Scope 
+The physical mixing of the CW plume was first investigated for the near-field mixing zone. The limits of the 
+near-field mixing zone are defined by the area where the levels of mixing and dilution are controlled by the 
+plume’s initial jet momentum and the buoyancy flux, resulting from density differences between the plume 
+and the receiving water. When the plume encounters a boundary such as the water surface, near-field 
+mixing is complete. At this point, the plume is considered to enter the far-field mixing zone. 
+The scope of the modelling included the following components: 
+• 
+Collation of a suitable three-dimensional, spatially-varying current data set surrounding the FPU 
+location for a ten-year (2006-2015) hindcast period. The current data set included the combined 
+influence of drift and tidal currents and was suitably long as to be indicative of interannual variability in 
+ocean currents. The current data set was validated against metocean data collected in the 
+Scarborough Project area. 
+• 
+Derivation of statistical distributions for the current speed and directions for use in the near-field 
+modelling. Analyses included percentile distributions and development of current roses. This analysis 
+was important to ensure that current data samples applied in the dispersion model were statistically 
+representative. 
+• 
+Collation of seasonally-varying vertical water density profiles at the FPU location for use as input to 
+the dispersion models. 
+• 
+Near-field modelling conducted for each unique discharge to assess the initial mixing of the discharge 
+due to turbulence and subsequent entrainment of ambient water. This modelling was conducted at 
+high spatial and temporal resolution (scales of metres and seconds, respectively). 
+• 
+Outcomes from the near-field modelling included estimates of the width, shape and orientation of the 
+plumes, and resulting contaminant concentrations and dilutions, for each discharge at a range of 
+incident current speeds. 
+• 
+Establishment of a far-field dispersion model to repeatedly assess discharge scenarios under different 
+sample conditions, with each sample represented by a unique time-sequence of current flow, chosen 
+at random from the time series of current data. 
+• 
+Analysis of the results of all simulations to quantify, by return frequency, the potential extent and shape 
+of the mixing zone. 
+--- Page 399 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 5 
+2 
+MODELLING METHODS 
+2.1 
+Near-Field Modelling 
+2.1.1 Overview 
+Numerical modelling was applied to quantify the area of influence of CW water discharges, in terms of the 
+distribution of the maximum contaminant concentrations that might occur with distance from the source 
+given defined discharge configurations, source concentrations, and the distribution of the metocean 
+conditions affecting the discharge location. 
+The dispersion of the CW discharge will depend, initially, on the geometry and hydrodynamics of the 
+discharges themselves, where the induced momentum and buoyancy effects dominate over background 
+processes. This region is generally referred to as the near-field zone and is characterised by variations over 
+short time and space scales. As the discharges mix with the ambient waters, the momentum and buoyancy 
+signatures are eroded, and the background – or ambient – processes become dominant. 
+The shape and orientation of the discharged water plumes, and hence the distribution and dilution rate of 
+the plume, will vary significantly with natural variation in prevailing water currents. Therefore, to best 
+calculate the likely outcomes of the discharges, it is necessary to simulate discharge under a statistically 
+representative range of current speeds representative of the FPU location. 
+2.1.2 Description of Near-Field Model: Updated Merge 
+The near-field mixing and dispersion of the water discharge was simulated using the Updated Merge (UM3) 
+flow model. The UM3 model is a three-dimensional Lagrangian steady-state plume trajectory model 
+designed for simulating single and multiple-port submerged discharges in a range of configurations, 
+available within the Visual Plumes modelling package provided by the United States Environmental 
+Protection Agency (Frick et al., 2003). The UM3 model was selected because it has been extensively tested 
+for various discharges and found to predict observed dilutions more accurately (Roberts & Tian, 2004) than 
+other near-field models (i.e. RSB and CORMIX). 
+In the UM3 model, the equations for conservation of mass, momentum, and energy are solved at each time 
+step, giving the dilution along the plume trajectory. To determine the change of each term, UM3 follows the 
+shear (or Taylor) entrainment hypothesis and the projected-area-entrainment (PAE) hypothesis, which 
+quantifies forced entrainment in the presence of a background ocean current. The flows begin as round 
+buoyant jets and can merge to a plane buoyant jet (Carvalho et al., 2002). Model output consists of plume 
+characteristics including centreline dilution, rise-rate, width, centreline height and plume diameter. Dilution 
+is reported as the “effective dilution”, the ratio of the initial concentration to the concentration of the plume 
+at a given point, following Baumgartner et al. (1994). 
+The near-field zone ends where the discharged plume reaches a physical boundary or assumes the same 
+density as the ambient water. 
+the idealised representation of the discharge phases. 
+ 
+ 
+--- Page 400 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 6 
+ 
+Conceptual diagram showing the general behaviour of positively buoyant discharge. 
+ 
+2.1.3 Setup of Near-Field Model 
+2.1.3.1 Discharge Characteristics 
+The CW discharge characteristics for Cases C1 to C9 are summarised in Table 2.1. 
+Cases C1 to C3 were assumed to occur at depths of 0 m below mean sea level (BMSL), 10 m BMSL and 
+30 m BMSL, respectively. The flow was assumed to occur through a single outlet of 1.4 m diameter at a 
+rate of 165,600 m3/d and have a salinity and temperature of 35 parts per thousand (ppt) and 45 °C, 
+respectively. 
+Cases C4 to C6 were assumed to occur at depths of 0 m, 10 m and 30 m BMSL, respectively. The flow 
+was assumed to occur through a single outlet of 1.4 m diameter at a rate of 64,800 m3/d and have a salinity 
+and temperature of 35 parts per thousand (ppt) and 57 °C, respectively. 
+Cases C7 to C9 were assumed to occur at depths of 0 m, 10 m and 30 m BMSL, respectively. The flow 
+was assumed to occur through a single outlet of 1.4 m diameter at a rate of 82,800 m3/d and have a salinity 
+and temperature of 35 parts per thousand (ppt) and 60 °C, respectively. 
+Concentrations of the constituent of interest (chlorine) within the discharges are described in Table 2.2, 
+along with the required dilution factor to reach the defined threshold concentration (Advisian, 2018). 
+ 
+--- Page 401 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 7 
+Summary of CW discharge characteristics. 
+Parameter 
+Case C1 
+Case C2 
+Case C3 
+Case C4 
+Case C5 
+Case C6 
+Case C7 
+Case C8 
+Case C9 
+Flow rate (m3/d) 
+165,600 
+64,800 
+82,800 
+Outlet pipe 
+internal 
+diameter (m) 
+[in] 
+1.4 [55] 
+Outlet pipe 
+orientation 
+Vertical (downwards) 
+Depth of pipe 
+below sea 
+surface (m) 
+0 
+10 
+30 
+0 
+10 
+30 
+0 
+10 
+30 
+Discharge 
+salinity (ppt) 
+35 
+Discharge 
+temperature 
+(°C) 
+45 °C 
+57 °C 
+60 °C 
+ 
+--- Page 402 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 8 
+Constituent of interest within the CW discharges and criteria for analysis of exposure. 
+Constituent/Property 
+Source Concentration or 
+Temperature 
+Threshold Concentration 
+or Temperature 
+Required Dilution Factor 
+Chlorine 
+1,000 ppb 
+5 ppb 
+200 
+Temperature 
+45-60 °C 
+3 °C above ambient 
+- 
+ 
+2.1.3.2 Ambient Environmental Conditions 
+Inputs of ambient environmental conditions to the UM3 model included a vertical profile of temperature and 
+salinity, along with constant current speeds and general direction. The temperature and salinity profiles are 
+required to accurately account for the buoyancy of the diluting plume, while the current speeds control the 
+intensity of initial mixing and the deflection of the CW plume. These inputs are described in the following 
+sections. 
+2.1.3.2.1 Ambient Temperature and Salinity 
+Temperature and salinity data applied to the near-field modelling was sourced from the World Ocean Atlas 
+2013 (WOA13) database produced by the National Oceanographic Data Centre (National Oceanic and 
+Atmospheric Administration, NOAA) and its co-located World Data Center for Oceanography (Levitus et 
+al., 2013). 
+50 m. This data can be considered representative of seasonal conditions at the FPU location. 
+The seasonal temperature profiles exhibit a reasonably consistent reduction in temperature with increasing 
+depth. Salinity levels are generally more consistent and exhibit a vertically well-mixed water body (34.7-
+34.8 practical salinity unit, PSU), irrespective of season or depth. 
+ 
+ 
+--- Page 403 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 9 
+Average temperature and salinity levels adjacent to the proposed FPU location. 
+Season 
+Depth (m) 
+Temperature (°C) 
+Salinity (PSU) 
+Summer 
+0 
+27.8 
+34.7 
+20 
+27.3 
+34.8 
+50 
+26.2 
+34.8 
+Transitional 
+0 
+26.0 
+34.7 
+20 
+25.7 
+34.7 
+50 
+25.1 
+34.7 
+Winter 
+0 
+26.4 
+34.7 
+20 
+26.3 
+34.7 
+50 
+26.2 
+34.7 
+Annualised 
+0 
+26.6 
+34.7 
+20 
+26.3 
+34.7 
+50 
+25.8 
+34.7 
+ 
+2.1.3.2.2 Ambient Current 
+Ocean current data was sourced from a 10-year hindcast data set of combined large-scale ocean (BRAN) 
+and tidal currents. The data was statistically analysed to determine the 5th, 50th and 95th percentile current 
+speeds. These statistical current speeds can be considered representative of seasonal conditions at the 
+FPU location. 
+near-field model as forcing for each discharge case: 
+• 
+5th percentile current speed: weak currents, low dilution and slow advection. 
+• 
+50th percentile (median) current speed: average currents, moderate dilution and advection. 
+• 
+95th percentile current speed: strong currents, high dilution and rapid advection to nearby areas. 
+The 5th, 50th and 95th percentile values are referenced as weak, medium and strong current speeds, 
+respectively. 
+ 
+ 
+--- Page 404 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 10 
+Adopted ambient current conditions adjacent to the proposed FPU location. 
+Season 
+Depth (m) 
+5th Percentile 
+(Weak) Current 
+Speed (m/s) 
+50th Percentile 
+(Medium) Current 
+Speed (m/s) 
+95th Percentile 
+(Strong) Current 
+Speed (m/s) 
+Summer 
+2.5 
+0.041 
+0.158 
+0.326 
+22.7 
+0.049 
+0.154 
+0.312 
+56.7 
+0.044 
+0.138 
+0.267 
+Transitional 
+2.5 
+0.045 
+0.177 
+0.375 
+22.7 
+0.045 
+0.173 
+0.369 
+56.7 
+0.043 
+0.157 
+0.322 
+Winter 
+2.5 
+0.044 
+0.172 
+0.395 
+22.7 
+0.043 
+0.166 
+0.375 
+56.7 
+0.039 
+0.156 
+0.341 
+Annualised 
+2.5 
+0.043 
+0.170 
+0.374 
+22.7 
+0.045 
+0.164 
+0.361 
+56.7 
+0.042 
+0.151 
+0.320 
+ 
+2.2 
+Far-Field Modelling 
+2.2.1 Overview 
+The far-field modelling expands on the near-field work by allowing the time-varying nature of currents to be 
+included, and the potential for recirculation of the plume back to the discharge location to be assessed. In 
+this case, concentrations near the discharge point can be increased due to the discharge plume mixing with 
+the remnant plume from an earlier time. This may be a potential source of episodic increases in pollutant 
+concentrations in the receiving waters. 
+2.2.2 Description of Far-Field Model: MUDMAP 
+The mixing and dispersion of the discharges was predicted using the three-dimensional discharge and 
+plume behaviour model, MUDMAP (Koh & Chang, 1973; Khondaker, 2000). 
+The far-field calculation (passive dispersion stage) employs a particle-based, random walk procedure. Any 
+chemicals/constituents within the discharge stream are represented by a sample of Lagrangian particles. 
+These particles are moved in three dimensions over each subsequent time step according to the prevailing 
+local current data as well as horizontal and vertical mixing coefficients. 
+MUDMAP treats the Lagrangian particles as conservative tracers (i.e. they are not removed over time to 
+account for chemical interactions, decay or precipitation). Predicted concentrations will therefore be 
+conservative overestimates where these processes actually do occur. Each particle represents a proportion 
+of the discharge, by mass, and particles are released at a given rate to represent the rate of the discharge 
+(mass per unit time). Concentrations of constituents are predicted over time by counting the number of 
+particles that occur within a given depth level and grid square and converting this value to mass per unit 
+volume. 
+--- Page 405 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 11 
+The system has been extensively validated and applied for discharge operations in Australian waters (e.g. 
+Burns et al., 1999; King & McAllister, 1997, 1998). 
+2.2.3 Stochastic Modelling 
+A stochastic modelling procedure was applied in the far-field modelling to sample a representative set of 
+conditions that could affect the distribution of constituents. This approach involves multiple (25) simulations 
+of a given discharge scenario and season, with each simulation being carried out under a randomly-
+selected period of currents. This methodology ensures that the calculated movement and fate of each 
+discharge is representative of the range of prevailing currents at the discharge location. Once the stochastic 
+modelling is complete, all simulations are statistically analysed to develop the distribution of outcomes 
+based on time and event. 
+2.2.4 Setup of Far-Field Model 
+2.2.4.1 Discharge Characteristics 
+The MUDMAP model simulated the discharge into a time-varying current field with the initial dilution set by 
+the near-field results described in Section 2.1. 
+Four CW discharge scenarios were modelled as a continuous discharge using 25 simulations for each 
+season. Once the simulations were complete, they were reported on a seasonal basis: (i) summer 
+(December to February); (ii) transitional (March and September to November) and (iii) winter (April to 
+August). The CW discharge characteristics for the selected cases (C1, C3, C4 and C6) are summarised in 
+ 
+ 
+--- Page 406 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 12 
+Summary of far-field CW discharge modelling assumptions. 
+Parameter 
+Case C1 
+Case C3 
+Case C4 
+Case C6 
+Hindcast modelling 
+period 
+2006-2015 
+Seasons 
+Summer (December to February) 
+Transitional (March and September to November) 
+Winter (April to August) 
+Annual 
+Flow rate (m3/d) 
+165,600 
+64,800 
+Discharge depth (m) 
+0 
+30 
+0 
+30 
+Discharge salinity 
+(ppt) 
+35 
+Discharge 
+temperature (°C) 
+45 °C 
+57 °C 
+Number of 
+simulations 
+75 (25 per season) 
+Simulated discharge 
+type 
+Continuous 
+Simulated discharge 
+period (days) 
+5 
+ 
+2.2.4.2 Mixing Parameters 
+The horizontal and vertical dispersion coefficients represent the mixing and diffusion caused by turbulence, 
+both of which are sub-grid-scale processes. Both coefficients are expressed in units of rate of area change 
+per second (m2/s). Increasing the horizontal dispersion coefficient will increase the horizontal spread of the 
+discharge plume and decrease the centreline concentrations faster. Increasing the vertical dispersion 
+coefficient spreads the discharge across the vertical layers (or depths) faster. 
+Spatially constant, conservative dispersion coefficients of 0.15 m2/s and 0.00005 m2/s were used to control 
+the spreading of the CW plume in the horizontal and vertical directions, respectively. Each of the mixing 
+parameters was selected following extensive sensitivity testing to recreate the plume characteristics 
+predicted by the near-field modelling. It would be expected that the in-situ mixing dynamics would be greater 
+under average and high energy conditions by a factor of 10 (King & McAllister, 1997, 1998) and thus the 
+far-field model results are designed to produce a worst-case result for concentration extents. 
+2.2.4.3 Grid Configuration 
+MUDMAP uses a three-dimensional grid to represent the geographic region under study (water depth and 
+bathymetric profiles). Due to the rapid mixing and small-scale effect of the effluent discharge, it was 
+necessary to use a fine grid with a resolution of 40 m x 40 m to track the movement and fate of the discharge 
+plume. The extent of the grid region measured approximately 40 km (longitude or x-axis) by 40 km (latitude 
+or y-axis), which was subdivided horizontally into 1,000 x 1,000 cells. The vertical resolution was set to 2 m. 
+--- Page 407 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 13 
+2.2.5 Regional Ocean Currents 
+2.2.5.1 Background 
+The area of interest for this study is typified by strong tidal flows over the shallower regions, particularly 
+along the inshore region of the North West Shelf and among the island groups stretching from the Dampier 
+Archipelago to the North West Cape. However, the offshore regions with water depths exceeding 100-
+200 m experience significant large-scale drift currents. These drift currents can be relatively strong (1-2 
+knots) and complex, manifesting as a series of eddies, meandering currents and connecting flows. These 
+offshore drift currents also tend to persist longer (days to weeks) than tidal current flows (hours between 
+reversals) and thus will have greater influence upon the net trajectory of slicks over time scales exceeding 
+a few hours. 
+Wind shear on the water surface also generates local-scale currents that can persist for extended periods 
+(hours to days) and result in long trajectories. Hence, the current-induced transport of pollutants can be 
+variably affected by combinations of tidal, wind-induced and density-induced drift currents. Depending on 
+their local influence, it is critical to consider all these potential advective mechanisms to rigorously 
+understand patterns of potential transport from a given discharge location. 
+To appropriately allow for temporal and spatial variation in the current field, dispersion modelling requires 
+the current speed and direction over a spatial grid covering the potential migration of pollutants. As 
+measured current data is not available for simultaneous periods over a network of locations covering the 
+wide area of this study, the analysis relied upon hindcasts of the circulation generated by numerical 
+modelling. Estimates of the net currents were derived by combining predictions of the drift currents, 
+available from mesoscale ocean models, with estimates of the tidal currents generated by an RPS model 
+set up for the study area. 
+2.2.5.2 Mesoscale Circulation Model 
+Representation of the drift currents that affect the area were available from the output of the BRAN (Bluelink 
+ReANalysis; Oke et al., 2008, 2009; Schiller et al., 2008) ocean model, which is sponsored by the Australian 
+Government through the Commonwealth Bureau of Meteorology (BoM), Royal Australian Navy, and 
+Commonwealth Scientific and Industrial Research Organisation (CSIRO). BRAN is a data-assimilative, 
+three-dimensional ocean model that has been run as a hindcast for many periods and is now used for 
+ocean forecasting (Schiller et al., 2008). 
+The BRAN predictions for drift currents are produced at a horizontal spatial resolution of approximately 0.1° 
+over the region, at a frequency of once per day, averaged over the 24-hour period. Hence, the BRAN model 
+data provides estimates of mesoscale circulation with horizontal resolution suitable to resolve eddies of a 
+few tens of kilometres’ diameter, as well as connecting stream currents of similar spatial scale. Drift currents 
+that are represented over the inner shelf waters in the BRAN data are principally attributable to wind induced 
+drift. 
+There are several versions of the BRAN database available. The latest BRAN simulation spans the period 
+of January 1994 to August 2016. From this database, time series of current speed and direction were 
+extracted for all points in the model domain for the years 2006-2015 (inclusive). The data was assumed to 
+be a suitably representative sample of the current conditions over the study area for future years. 
+--- Page 408 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 14 
+to the FPU location. Note that the convention for defining current direction is the direction towards which 
+the current flows. 
+The data shows that current speeds and directions vary between seasons. In general, during transitional 
+months (March and September to November) currents have the strongest average speed (0.22 m/s with a 
+maximum of 0.56 m/s) and tend to flow south-east. During winter (April to August), current flow conditions 
+are more variable, with lower average speed (0.21 m/s with a maximum of 0.53 m/s). During summer 
+(December to February), the current flow occurs in a predominantly south/south-westerly direction with the 
+lowest average speed (0.20 m/s with a maximum of 0.46 m/s). 
+ 
+ 
+Seasonal current distribution (2006-2015, inclusive) derived from the BRAN database 
+near to the proposed FPU location. The colour key shows the current magnitude, the 
+compass direction provides the direction towards which the current is flowing, and the 
+size of the wedge gives the percentage of the record. 
+ 
+2.2.5.3 Tidal Circulation Model 
+As the BRAN model does not include tidal forcing, and because the data is only available at a daily 
+frequency, a tidal model was developed for the study region using RPS’ three-dimensional hydrodynamic 
+model, HYDROMAP. 
+The model formulations and output (current speed, direction and sea level) of this model have been 
+validated through field measurements around the world for more than 25 years (Isaji & Spaulding, 1984, 
+1986; Isaji et al., 2001; Zigic et al., 2003). HYDROMAP current data has also been widely used as input to 
+forecasts and hindcasts of oil spill migrations in Australian waters. This modelling system forms part of the 
+National Marine Oil Spill Contingency Plan for the Australian Maritime Safety Authority (AMSA, 2002). 
+HYDROMAP simulates the flow of ocean currents within a model region due to forcing by astronomical 
+tides, wind stress and bottom friction. The model employs a sophisticated dynamically nested-gridding 
+strategy, supporting up to six levels of spatial resolution within a single domain. This allows for higher 
+--- Page 409 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 15 
+resolution of currents within areas of greater bathymetric and coastline complexity, or of particular interest 
+to a study. 
+The numerical solution methodology of HYDROMAP follows that of Davies (1977a, 1977b) with further 
+developments for model efficiency by Owen (1980) and Gordon (1982). A more detailed presentation of the 
+model can be found in Isaji & Spaulding (1984). 
+A HYDROMAP model was established over a domain that extended approximately 3,300 km east-west by 
+3,100 km north-south over the eastern Indian Ocean. The grid extends beyond Eucla in the south and 
+beyond Bathurst Island in the north (Figure 2.3). 
+Four layers of sub-gridding were applied to provide variable resolution throughout the domain. The 
+resolution at the primary level was 15 km. The finer levels were defined by subdividing these cells into 4, 
+16 and 64 cells, resulting in resolutions of 7.5 km, 3.75 km and 1.88 km. The finer grids were allocated in 
+a step-wise fashion to areas where higher resolution of circulation patterns was required to resolve flows 
+through channels, around shorelines or over more complex bathymetry. Approximately 98,600 cells were 
+used to define the region. 
+Bathymetric data used to define the three-dimensional shape of the study domain was extracted from the 
+CMAP electronic chart database and supplemented where necessary with manual digitisation of chart data 
+supplied by the Australian Hydrographic Office. Depths in the domain ranged from shallow intertidal areas 
+through to approximately 7,200 m. 
+Ocean boundary data for the HYDROMAP model was obtained from the TOPEX/Poseidon global tidal 
+database (TPXO7.2) of satellite-measured altimetry data, which provided estimates of tidal amplitudes and 
+phases for the eight dominant tidal constituents (designated as K2, S2, M2, N2, K1, P1, O1 and Q1) at a 
+horizontal scale of approximately 0.25°. Using the tidal data, sea surface heights are firstly calculated along 
+the open boundaries at each time step in the model. 
+The TOPEX/Poseidon satellite data is produced, and quality controlled by the US National Atmospheric 
+and Space Agency (NASA). The satellites, equipped with two highly accurate altimeters capable of taking 
+sea level measurements accurate to less than ±5 cm, measured oceanic surface elevations (and the 
+resultant tides) for over 13 years (1992-2005). In total, these satellites carried out more than 62,000 orbits 
+of the planet. The TOPEX/Poseidon tidal data has been widely used amongst the oceanographic 
+community, being the subject of more than 2,100 research publications (e.g. Andersen, 1995; Ludicone et 
+al., 1998; Matsumoto et al., 2000; Kostianoy et al., 2003; Yaremchuk & Tangdong, 2004; Qiu & Chen, 
+2010). As such, the TOPEX/Poseidon tidal data is considered suitably accurate for this study. 
+For the purpose of verification of the tidal predictions, the model output was compared against independent 
+predictions of tides using the XTide database (Flater, 1998). The XTide database contains harmonic tidal 
+constituents derived from measured water level data at locations around the world. Of more than 40 tidal 
+stations within the HYDROMAP model domain, ten were used for comparison. 
+Water level time series for these locations are shown in Figure 2.4 for a one-month period (January 2005). 
+All comparisons show that the model produces a very good match to the known tidal behaviour for a wide 
+range of tidal amplitudes and clearly represents the varying diurnal and semi-diurnal nature of the tidal 
+signal. 
+The model skill was further evaluated through a comparison of the predicted and observed tidal 
+constituents, derived from an analysis of model-predicted time-series at each location. A scatter plot of the 
+observed and modelled amplitude (top) and phase (bottom) of the five dominant tidal constituents (S2, M2, 
+--- Page 410 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 16 
+N2, K1 and O1) is presented in Figure 2.5. The red line on each plot shows the 1:1 line, which would indicate 
+a perfect match between the modelled and observed data. Note that the data is generally closely aligned 
+to the 1:1 line demonstrating the high quality of the model performance. 
+closest to the FPU location. Note that the convention for defining current direction is the direction towards 
+which the current flows. 
+The current data indicates cyclical tidal flow directions along a northeast-southwest axis, with maximum 
+speeds of around 0.09 m/s. 
+ 
+ 
+--- Page 411 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 17 
+ 
+Hydrodynamic model grid (grey wire mesh) used to generate the tidal currents, 
+showing locations available for tidal comparisons (red labelled dots). The top panel 
+shows the full domain in context with the continental land mass, while the bottom panel 
+shows a zoomed subset near the discharge locations. Higher-resolution areas are 
+indicated by the denser mesh zones. 
+ 
+ 
+--- Page 412 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 18 
+ 
+Comparisons between the predicted (blue line) and observed (red line) surface 
+elevation variations at ten locations in the tidal model domain for January 2005. 
+ 
+--- Page 413 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 19 
+ 
+Comparisons between modelled and observed tidal constituent amplitudes (top) and 
+phases (bottom) at all stations in the HYDROMAP model domain. The red line indicates 
+a 1:1 correlation between the modelled and observed data. 
+ 
+ 
+--- Page 414 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 20 
+ 
+Seasonal current distribution (2006-2015, inclusive) derived from the HYDROMAP 
+database near to the proposed FPU location. The colour key shows the current 
+magnitude, the compass direction provides the direction towards which the current is 
+flowing, and the size of the wedge gives the percentage of the record. 
+ 
+--- Page 415 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 21 
+3 
+MODELLING RESULTS 
+3.1 
+Near-Field Modelling 
+3.1.1 Overview 
+In the following sections, information for each of the modelled discharge cases is presented first in a table 
+summarising the predicted plume characteristics in the near-field mixing zone under varying current 
+speeds, and then in further tables summarising the concentrations of chlorine at the end of the near-field 
+mixing zone, the concentration threshold, and the amount of dilution for each season and for the annual 
+period. Any dilution rates indicated in red show that suitable dilution is not achieved during the near-field 
+stage for at least one current-speed case. 
+dilution and temperature of the plume under varying discharge rates (165,600 m3/day, 64,800 m3/day and 
+82,800 m3/day), depths (0 m, 10 m and 30 m), seasonal conditions (summer, transitional, winter and annual) 
+and current speeds (weak, medium and strong). The figures show the predicted horizontal distances travelled 
+by the plume before the trapping depth is reached (i.e. before the plume becomes neutrally buoyant). 
+In each figure, the plots have been arranged to: (i) demonstrate the variation in predicted outcomes for the 
+same discharge at different depths under identical current conditions (Sections 3.1.3.1, 3.1.3.2 and 3.1.3.3); 
+and (ii) demonstrate the variation in predicted outcomes for different discharges at the same depth under 
+identical current conditions (Sections 3.1.3.4, 3.1.3.5 and 3.1.3.6). 
+The results show that due to the momentum of the discharge a turbulent mixing zone is created in the 
+immediate vicinity of the discharge point, which is 0 m (Cases C1, C4 and C7), 10 m (Cases C2, C5 and 
+C8) and 30 m (Cases C3, C6 and C9) below the water surface. The surface discharges are shown to 
+increase the extent of the turbulent mixing zone. Following this initial mixing, the positively-buoyant plumes 
+are predicted to rise in the water column. For the surface discharges, the plume is predicted to plunge up 
+to 14 m below the sea surface depending on flow rate and season. For the discharges at depths of 10 m 
+and 30 m, the plumes are predicted to plunge up to 25 m and 43 m below the sea surface, respectively, 
+depending on flow rate and season. Increased ambient current strengths are shown to increase the 
+horizontal distance travelled by the plume from the discharge point. 
+The plume characteristics data for each of the discharge flow rates, depths, seasonal conditions and current 
+speeds show that the plume will reach a maximum horizontal distance of between <1 m and 81 m before 
+surfacing, in the case of the surface discharges, or reaching the trapping depth, in the case of the subsea 
+discharges. 
+The diameter of the plume at the end of the near-field zone ranged from <1 m to 17 m. Increases in current 
+speed serve to restrict the diameter of the plume. 
+For most combinations of season, flow rate and discharge depth, the primary factor influencing dilution of the 
+plume is the strength of the ambient current. Weak currents allow the plume to plunge further and reach the 
+trapping depth closer to the discharge point, which slows the rate of dilution. Note that predictions of dilution 
+rely on the persistence of current speed and direction over time and do not account for any build-up of plume 
+concentrations due to slack currents or current reversals. 
+The results for each of the discharge flow rates, depths, seasonal conditions and current speeds indicate that 
+the chlorine constituent of the CW discharge is not expected to reach the required levels of dilution in the near 
+--- Page 416 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 22 
+field mixing zone. The temperature differential between the plume and the ambient water meets the required 
+criterion in all conditions for Cases C2, C3, C6 and C9, and in the stronger-current simulations for Cases C1, 
+C5 and C8. For Cases C4 and C7, however, compliance with the temperature differential criterion is not 
+achieved. Some failures to reach the required threshold concentration and temperature are attributable to the 
+plume rapidly breaking the surface. 
+ 
+ 
+--- Page 417 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 23 
+3.1.2 Results – Tables 
+3.1.2.1 Discharge Case C1: Flow Rate of 165,600 m3/day at 0 m Depth (Surface) 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the 0 m 
+depth (surface) discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+15.2 [6.9] 
+34.02 
+6.33 
+1.4 
+2.7 
+0.5 
+Medium (0.16) 
+7.6 [1.9] 
+30.44 
+2.64 
+2.8 
+6.4 
+5.6 
+Strong (0.33) 
+8.4 [3.9] 
+29.72 
+1.95 
+2.3 
+8.8 
+10.3 
+Transitional 
+Weak (0.05) 
+14.4 [6.6] 
+33.07 
+3.16 
+1.3 
+2.7 
+0.5 
+Medium (0.18) 
+7.5 [2.0] 
+28.97 
+2.96 
+2.7 
+6.3 
+5.7 
+Strong (0.38) 
+8.0 [3.7] 
+28.09 
+2.12 
+2.2 
+9.0 
+10.7 
+Winter 
+Weak (0.04) 
+14.7 [6.7] 
+33.28 
+6.97 
+1.3 
+2.7 
+0.5 
+Medium (0.17) 
+7.6 [1.9] 
+29.27 
+2.87 
+2.8 
+6.4 
+5.7 
+Strong (0.40) 
+7.9 [3.8] 
+28.40 
+2.03 
+2.2 
+9.1 
+11.1 
+Annual 
+Weak (0.04) 
+14.8 [6.7] 
+33.39 
+6.88 
+1.3 
+2.7 
+0.5 
+Medium (0.17) 
+7.6 [1.8] 
+29.43 
+2.83 
+2.8 
+6.4 
+5.7 
+Strong (0.37) 
+8.0 [3.8] 
+28.61 
+2.04 
+2.2 
+9.0 
+10.8 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the summer season. Note from Table 3.1 that dilutions at the 
+5th, 50th and 95th percentile current speeds were 2.7, 6.4 and 8.8, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+2.7x Dilution 
+6.4x Dilution 
+8.8x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+370.4 
+156.3 
+113.6 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+6.33 
+6.24 
+1.95 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 418 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 24 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the transitional season. Note from Table 3.1 that dilutions at 
+the 5th, 50th and 95th percentile current speeds were 2.7, 6.3 and 9.0, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+2.7x Dilution 
+6.3x Dilution 
+9.0x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+370.4 
+158.7 
+111.1 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+3.16 
+2.96 
+2.12 
+3° above 
+ambient 
+- 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the winter season. Note from Table 3.1 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 2.7, 6.4 and 9.1, respectively. Dilution rates 
+highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+2.7x Dilution 
+6.4x Dilution 
+9.1x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+370.4 
+156.3 
+109.9 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+6.97 
+2.87 
+2.03 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 419 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 25 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the annual period. Note from Table 3.1 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 2.7, 6.4 and 9.0, respectively. Dilution rates 
+highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+2.7x Dilution 
+6.4x Dilution 
+9.0x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+370.4 
+156.3 
+111.1 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+6.88 
+2.83 
+2.04 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 420 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 26 
+3.1.2.2 Discharge Case C2: Flow Rate of 165,600 m3/day at 10 m Depth 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the 10 m 
+depth (surface) discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+7.5 [0.3] 
+29.73 
+1.93 
+4.3 
+8.2 
+2.2 
+Medium (0.16) 
+12.3 [3.5] 
+28.72 
+0.95 
+6.7 
+15.8 
+10.6 
+Strong (0.33) 
+15.4 [7.1] 
+28.13 
+0.44 
+9.0 
+32.4 
+26.7 
+Transitional 
+Weak (0.05) 
+7.4 [0.1] 
+28.16 
+2.16 
+4.3 
+8.3 
+2.3 
+Medium (0.18) 
+12.6 [3.8] 
+26.98 
+1.01 
+6.8 
+16.8 
+11.4 
+Strong (0.38) 
+15.2 [7.1] 
+26.35 
+0.45 
+9.6 
+35.6 
+30.5 
+Winter 
+Weak (0.04) 
+7.4 [0.2] 
+28.52 
+2.12 
+4.2 
+8.2 
+2.3 
+Medium (0.17) 
+12.4 [3.8] 
+27.38 
+1.01 
+6.7 
+16.4 
+11.1 
+Strong (0.40) 
+15.1 [7.2] 
+26.72 
+0.43 
+9.9 
+37.1 
+32.8 
+Annual 
+Weak (0.04) 
+7.3 [0.3] 
+28.72 
+2.12 
+4.2 
+8.1 
+2.2 
+Medium (0.17) 
+12.5 [3.7] 
+27.56 
+0.99 
+6.8 
+16.5 
+11.1 
+Strong (0.37) 
+15.2 [7.2] 
+26.93 
+0.44 
+9.6 
+35.7 
+30.8 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the summer season. Note from Table 3.6 that dilutions at the 
+5th, 50th and 95th percentile current speeds were 8.2, 15.8 and 32.4, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+8.2x Dilution 
+15.8x Dilution 
+32.4x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+122.0 
+60.3 
+30.9 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+1.93 
+0.95 
+0.44 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 421 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 27 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the transitional season. Note from Table 3.6 that dilutions at 
+the 5th, 50th and 95th percentile current speeds were 8.3, 16.8 and 35.6, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+8.3x Dilution 
+16.8x Dilution 
+35.6x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+120.5 
+59.5 
+28.1 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+2.16 
+1.01 
+0.45 
+3° above 
+ambient 
+- 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the winter season. Note from Table 3.6 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 8.2, 16.4 and 37.1, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+8.2x Dilution 
+16.4x Dilution 
+37.1x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+121.9 
+60.9 
+26.9 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+2.12 
+1.01 
+0.43 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 422 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 28 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the annual period. Note from Table 3.6 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 8.1, 16.5 and 35.7, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+8.1x Dilution 
+16.5x Dilution 
+35.7x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+123.5 
+60.6 
+28.0 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+2.12 
+0.99 
+0.44 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 423 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 29 
+3.1.2.3 Discharge Case C3: Flow Rate of 165,600 m3/day at 30 m Depth 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the 30 m 
+depth (surface) discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+12.7 [0.3] 
+28.35 
+0.55 
+9.8 
+19.1 
+4.4 
+Medium (0.16) 
+24.6 [9.2] 
+27.74 
+0.11 
+17.5 
+49.1 
+23.2 
+Strong (0.33) 
+28.0 [16.9] 
+27.45 
+0.00 
+27.3 
+104.1 
+63.1 
+Transitional 
+Weak (0.05) 
+12.5 [0.6] 
+26.67 
+0.67 
+9.8 
+19.1 
+4.6 
+Medium (0.18) 
+25.1 [10.1] 
+25.97 
+0.14 
+18.5 
+54.4 
+25.5 
+Strong (0.38) 
+28.4 [16.6] 
+25.68 
+0.00 
+31.9 
+122.5 
+76.7 
+Winter 
+Weak (0.04) 
+12.5 [0.7] 
+27.05 
+0.65 
+9.8 
+19.0 
+4.5 
+Medium (0.17) 
+25.0 [9.8] 
+26.36 
+0.13 
+18.3 
+53.1 
+24.9 
+Strong (0.40) 
+27.8 [17.2] 
+26.06 
+0.00 
+31.9 
+123.2 
+80.7 
+Annual 
+Weak (0.04) 
+12.4 [0.8] 
+27.24 
+0.64 
+9.7 
+18.8 
+4.4 
+Medium (0.17) 
+24.9 [9.8] 
+26.56 
+0.13 
+18.1 
+52.2 
+24.5 
+Strong (0.37) 
+27.9 [17.1] 
+26.26 
+0.00 
+30.7 
+117.9 
+75.0 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the summer season. Note from Table 3.11 that dilutions at the 
+5th, 50th and 95th percentile current speeds were 19.1, 49.1 and 104.1, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+19.1x Dilution 
+49.1x Dilution 
+104.1x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+52.4 
+20.4 
+9.6 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+0.55 
+0.11 
+0.00 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 424 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 30 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the transitional season. Note from Table 3.11 that dilutions at 
+the 5th, 50th and 95th percentile current speeds were 19.1, 54.4 and 122.5, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+19.1x Dilution 
+54.4x Dilution 
+122.5x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+52.4 
+18.4 
+8.2 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+0.67 
+0.14 
+0.00 
+3° above 
+ambient 
+- 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the winter season. Note from Table 3.11 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 19.0, 53.1 and 123.2, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+19.0x Dilution 
+53.1x Dilution 
+123.2x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+52.6 
+18.8 
+8.1 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+0.65 
+0.13 
+0.00 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 425 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 31 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the annual period. Note from Table 3.11 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 18.8, 52.2 and 117.9, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+18.8x Dilution 
+52.2x Dilution 
+117.9x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+53.2 
+19.2 
+8.5 
+5 
+200 
+Δ Temperature 
+(°C) 
+45 
+0.64 
+0.13 
+0.00 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 426 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 32 
+3.1.2.4 Discharge Case C4: Flow Rate of 64,800 m3/day at 0 m Depth (Surface) 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the 0 m 
+depth (surface) discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+6.5 [0.9] 
+51.43 
+23.63 
+1.0 
+1.2 
+<0.1 
+Medium (0.16) 
+3.7 [0.9] 
+48.64 
+20.84 
+1.0 
+1.4 
+0.1 
+Strong (0.33) 
+2.7 [0.7] 
+47.58 
+19.78 
+1.0 
+1.5 
+0.2 
+Transitional 
+Weak (0.05) 
+6.3 [0.9] 
+51.18 
+25.15 
+1.0 
+1.2 
+<0.1 
+Medium (0.18) 
+3.5 [0.8] 
+48.08 
+22.08 
+1.0 
+1.4 
+0.1 
+Strong (0.38) 
+2.5 [0.7] 
+47.42 
+21.42 
+1.0 
+1.4 
+0.1 
+Winter 
+Weak (0.04) 
+6.4 [0.9] 
+51.24 
+24.84 
+1.0 
+1.2 
+<0.1 
+Medium (0.17) 
+3.6 [0.9] 
+48.21 
+21.81 
+1.0 
+1.4 
+0.1 
+Strong (0.40) 
+2.4 [0.7] 
+47.62 
+21.22 
+1.0 
+1.4 
+0.1 
+Annual 
+Weak (0.04) 
+6.4 [0.9] 
+51.28 
+24.68 
+1.0 
+1.2 
+<0.1 
+Medium (0.17) 
+3.6 [0.9] 
+48.27 
+21.67 
+1.0 
+1.4 
+0.1 
+Strong (0.37) 
+2.5 [0.7] 
+47.55 
+20.95 
+1.0 
+1.4 
+0.1 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the summer season. Note from Table 3.16 that dilutions at the 
+5th, 50th and 95th percentile current speeds were 1.2, 1.4 and 1.5, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+1.2x Dilution 
+1.4x Dilution 
+1.5x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+833.3 
+714.3 
+666.7 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+23.63 
+20.84 
+19.78 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 427 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 33 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the transitional season. Note from Table 3.16 that dilutions at 
+the 5th, 50th and 95th percentile current speeds were 1.2, 1.4 and 1.4, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+1.2x Dilution 
+1.4x Dilution 
+1.4x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+833.3 
+714.3 
+714.3 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+25.15 
+22.08 
+21.42 
+3° above 
+ambient 
+- 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the winter season. Note from Table 3.16 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 1.2, 1.4 and 1.4, respectively. Dilution rates 
+highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+1.2x Dilution 
+1.4x Dilution 
+1.4x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+833.3 
+714.3 
+714.3 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+25.15 
+22.08 
+21.42 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 428 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 34 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the annual period. Note from Table 3.16 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 1.2, 1.4 and 1.5, respectively. Dilution rates 
+highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+1.2x Dilution 
+1.4x Dilution 
+1.5x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+833.3 
+714.3 
+714.3 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+24.68 
+21.67 
+20.95 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 429 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 35 
+3.1.2.5  Discharge Case C5: Flow Rate of 64,800 m3/day at 10 m Depth 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the 10 m 
+depth (surface) discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+3.8 [0.1] 
+32.22 
+4.42 
+3.3 
+6.4 
+0.7 
+Medium (0.16) 
+6.3 [1.5] 
+30.11 
+2.31 
+5.5 
+12.1 
+3.9 
+Strong (0.33) 
+8.8 [4.0] 
+28.75 
+0.99 
+8.0 
+27.7 
+11.0 
+Transitional 
+Weak (0.05) 
+3.8 [<0.1] 
+30.66 
+4.66 
+3.4 
+6.5 
+0.7 
+Medium (0.18) 
+6.7 [1.8] 
+28.19 
+2.19 
+5.8 
+13.6 
+4.3 
+Strong (0.38) 
+9.0 [4.2] 
+26.86 
+0.90 
+8.9 
+32.3 
+14.9 
+Winter 
+Weak (0.04) 
+3.8 [0.1] 
+31.01 
+4.61 
+3.4 
+6.5 
+0.7 
+Medium (0.17) 
+6.6 [1.7] 
+28.61 
+2.21 
+5.8 
+13.3 
+4.3 
+Strong (0.40) 
+9.1 [4.3] 
+27.18 
+0.82 
+9.4 
+34.6 
+14.9 
+Annual 
+Weak (0.04) 
+3.8 [0.1] 
+31.19 
+4.59 
+3.3 
+6.5 
+0.7 
+Medium (0.17) 
+6.5 [1.7] 
+28.85 
+2.25 
+5.7 
+13.0 
+4.2 
+Strong (0.37) 
+9.0 [4.2] 
+27.44 
+0.88 
+8.9 
+32.3 
+13.5 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the summer season. Note from Table 3.21 that dilutions at the 
+5th, 50th and 95th percentile current speeds were 6.4, 12.1 and 27.7, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+6.4x Dilution 
+12.1x Dilution 
+27.7x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+156.3 
+82.6 
+36.1 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+4.42 
+2.31 
+0.99 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 430 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 36 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the transitional season. Note from Table 3.21 that dilutions at 
+the 5th, 50th and 95th percentile current speeds were 6.5, 13.6 and 32.3, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+6.5x Dilution 
+13.6x Dilution 
+32.3x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+153.8 
+73.5 
+30.9 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+4.66 
+2.19 
+0.90 
+3° above 
+ambient 
+- 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the winter season. Note from Table 3.21 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 6.5, 13.3 and 34.6, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+6.5x Dilution 
+13.3x Dilution 
+34.6x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+153.8 
+75.2 
+28.9 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+4.61 
+2.21 
+0.82 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 431 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 37 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the annual period. Note from Table 3.21 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 6.6, 13.0 and 32.3, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+6.6x Dilution 
+13.0x Dilution 
+32.3x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+151.5 
+76.9 
+31.0 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+4.59 
+2.25 
+0.88 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 432 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 38 
+3.1.2.6 Discharge Case C6: Flow Rate of 64,800 m3/day at 30 m Depth 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the 30 m 
+depth (surface) discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+8.9 [0.5] 
+28.72 
+0.92 
+12.7 
+24.6 
+2.8 
+Medium (0.16) 
+18.1 [6.7] 
+27.92 
+0.22 
+25.0 
+69.2 
+16.2 
+Strong (0.33) 
+24.0 [11.9] 
+27.57 
+0.00 
+51.5 
+196.6 
+57.1 
+Transitional 
+Weak (0.05) 
+9.0 [0.3] 
+26.98 
+0.98 
+13.0 
+25.4 
+3.1 
+Medium (0.18) 
+19.2 [7.8] 
+26.10 
+0.22 
+27.1 
+80.6 
+18.9 
+Strong (0.38) 
+24.3 [12.1] 
+25.78 
+0.00 
+59.6 
+229.7 
+70.9 
+Winter 
+Weak (0.04) 
+9.0 [0.2] 
+27.36 
+0.96 
+13.0 
+25.3 
+3.0 
+Medium (0.17) 
+18.9 [7.5] 
+26.51 
+0.23 
+26.5 
+77.5 
+18.1 
+Strong (0.40) 
+23.6 [12.8] 
+26.16 
+0.00 
+59.1 
+228.3 
+73.4 
+Annual 
+Weak (0.04) 
+8.9 [0.6] 
+27.58 
+0.98 
+12.7 
+24.8 
+2.9 
+Medium (0.17) 
+18.9 [7.3] 
+26.71 
+0.22 
+26.5 
+76.8 
+18.0 
+Strong (0.37) 
+24.0 [12.3] 
+26.37 
+0.00 
+58.2 
+224.0 
+69.7 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the summer season. Note from Table 3.26 that dilutions at the 
+5th, 50th and 95th percentile current speeds were 24.6, 69.2 and 196.6, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+24.6x Dilution 
+69.2x Dilution 
+196.6x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+40.7 
+14.5 
+5.1 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+0.92 
+0.22 
+0.00 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 433 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 39 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the transitional season. Note from Table 3.26 that dilutions at 
+the 5th, 50th and 95th percentile current speeds were 25.4, 80.6 and 229.7, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+25.4x Dilution 
+80.6x Dilution 
+229.7x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+39.4 
+12.4 
+4.4 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+0.98 
+0.22 
+0.00 
+3° above 
+ambient 
+- 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the winter season. Note from Table 3.26 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 25.3, 77.5 and 228.3, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+25.3x Dilution 
+77.5x Dilution 
+228.3x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+39.5 
+12.9 
+4.4 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+0.96 
+0.23 
+0.00 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 434 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 40 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the annual period. Note from Table 3.26 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 24.8, 76.8 and 224.0, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+24.8x Dilution 
+76.8x Dilution 
+224.0x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+40.3 
+13.0 
+4.5 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+0.98 
+0.22 
+0.00 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 435 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 41 
+3.1.2.7 Discharge Case C7: Flow Rate of 82,800 m3/day at 0 m Depth (Surface) 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the 0 m 
+depth (surface) discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+7.5 [1.3] 
+52.22 
+24.42 
+1.0 
+1.3 
+<0.1 
+Medium (0.16) 
+4.4 [1.2] 
+49.01 
+21.21 
+1.0 
+1.5 
+0.2 
+Strong (0.33) 
+3.2 [1.0] 
+46.97 
+19.17 
+1.0 
+1.7 
+0.3 
+Transitional 
+Weak (0.05) 
+7.2 [1.3] 
+51.92 
+25.92 
+1.0 
+1.3 
+<0.1 
+Medium (0.18) 
+4.1 [1.2] 
+48.24 
+22.24 
+1.0 
+1.5 
+0.2 
+Strong (0.38) 
+3.0 [0.1] 
+46.45 
+20.45 
+1.0 
+1.7 
+0.3 
+Winter 
+Weak (0.04) 
+7.3 [1.3] 
+51.99 
+25.59 
+1.0 
+1.3 
+<0.1 
+Medium (0.17) 
+4.2 [1.2] 
+48.43 
+22.03 
+1.0 
+1.5 
+0.2 
+Strong (0.40) 
+2.9 [0.9] 
+46.55 
+20.15 
+1.0 
+1.7 
+0.3 
+Annual 
+Weak (0.04) 
+7.4 [1.3] 
+52.03 
+25.43 
+1.0 
+1.3 
+<0.1 
+Medium (0.17) 
+4.2 [1.2] 
+48.51 
+21.91 
+1.0 
+1.5 
+0.2 
+Strong (0.37) 
+3.0 [1.0] 
+46.58 
+19.98 
+1.0 
+1.7 
+0.3 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the summer season. Note from Table 3.31 that dilutions at the 
+5th, 50th and 95th percentile current speeds were 1.3, 1.5 and 1.7, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+1.3x Dilution 
+1.5x Dilution 
+1.7x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+769.2 
+666.7 
+588.2 
+5 
+200 
+Δ Temperature 
+(°C) 
+60 
+24.42 
+21.21 
+19.17 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 436 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 42 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the transitional season. Note from Table 3.31 that dilutions at 
+the 5th, 50th and 95th percentile current speeds were 1.3, 1.5 and 1.7, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+1.3x Dilution 
+1.5x Dilution 
+1.7x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+769.2 
+666.7 
+588.2 
+5 
+200 
+Δ Temperature 
+(°C) 
+57 
+25.92 
+22.24 
+20.45 
+3° above 
+ambient 
+- 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the winter season. Note from Table 3.31 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 1.3, 1.5 and 1.7, respectively. Dilution rates 
+highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+1.3x Dilution 
+1.5x Dilution 
+1.7x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+769.2 
+666.7 
+588.2 
+5 
+200 
+Δ Temperature 
+(°C) 
+60 
+25.59 
+22.03 
+20.15 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 437 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 43 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the annual period. Note from Table 3.31 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 1.3, 1.5 and 1.7, respectively. Dilution rates 
+highlighted in red indicate that suitable dilution is not achieved during the near-field 
+stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+1.3x Dilution 
+1.5x Dilution 
+1.7x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+769.2 
+666.7 
+588.2 
+5 
+200 
+Δ Temperature 
+(°C) 
+60 
+25.43 
+21.91 
+19.98 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 438 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 44 
+3.1.2.8 Discharge Case C8: Flow Rate of 82,800 m3/day at 10 m Depth 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the 10 m 
+depth (surface) discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+4.1 [<0.1] 
+32.77 
+4.97 
+3.3 
+6.3 
+0.7 
+Medium (0.16) 
+6.3 [1.3] 
+30.65 
+2.85 
+5.1 
+10.9 
+3.7 
+Strong (0.33) 
+9.1 [3.9] 
+29.04 
+1.28 
+7.1 
+27.3 
+10.2 
+Transitional 
+Weak (0.05) 
+4.1 [0.1] 
+31.30 
+5.30 
+3.2 
+6.3 
+0.7 
+Medium (0.18) 
+6.7 [1.6] 
+28.76 
+2.76 
+5.3 
+11.8 
+4.2 
+Strong (0.38) 
+9.3 [4.2] 
+27.13 
+1.17 
+7.8 
+27.5 
+12.4 
+Winter 
+Weak (0.04) 
+4.1 [0.1] 
+31.65 
+5.25 
+3.2 
+6.2 
+0.7 
+Medium (0.17) 
+6.6 [1.6] 
+29.20 
+2.80 
+5.2 
+11.6 
+4.1 
+Strong (0.40) 
+9.3 [4.4] 
+27.45 
+1.09 
+8.0 
+28.9 
+13.4 
+Annual 
+Weak (0.04) 
+4.1 [0.1] 
+31.84 
+5.24 
+3.2 
+6.2 
+0.7 
+Medium (0.17) 
+6.5 [1.5] 
+29.41 
+2.81 
+5.2 
+11.5 
+4.0 
+Strong (0.37) 
+9.3 [4.3] 
+27.71 
+1.15 
+7.7 
+27.3 
+12.3 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the summer season. Note from Table 3.36 that dilutions at the 
+5th, 50th and 95th percentile current speeds were 6.3, 10.9 and 27.3, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+6.3x Dilution 
+10.9x Dilution 
+27.3x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+158.7 
+91.7 
+36.6 
+5 
+200 
+Δ Temperature 
+(°C) 
+60 
+4.97 
+2.85 
+1.28 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 439 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 45 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the transitional season. Note from Table 3.36 that dilutions at 
+the 5th, 50th and 95th percentile current speeds were 6.3, 11.8 and 27.5, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+6.3x Dilution 
+11.8x Dilution 
+27.5x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+158.7 
+84.7 
+36.4 
+5 
+200 
+Δ Temperature 
+(°C) 
+60 
+5.30 
+2.76 
+1.17 
+3° above 
+ambient 
+- 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the winter season. Note from Table 3.36 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 6.2, 11.6 and 28.9, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+6.2x Dilution 
+11.6x Dilution 
+28.9x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+161.3 
+86.2 
+34.6 
+5 
+200 
+Δ Temperature 
+(°C) 
+60 
+5.25 
+2.80 
+1.09 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 440 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 46 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the annual period. Note from Table 3.36 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 6.2, 11.5 and 27.3, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+6.2x Dilution 
+11.5x Dilution 
+27.3x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+161.3 
+86.9 
+36.6 
+5 
+200 
+Δ Temperature 
+(°C) 
+60 
+5.24 
+2.81 
+1.15 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 441 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 47 
+3.1.2.9 Discharge Case C9: Flow Rate of 82,800 m3/day at 30 m Depth 
+ 
+Predicted plume characteristics at the end of the near-field mixing zone for the 30 m 
+depth (surface) discharge for each season and current speed. 
+Season 
+Surface 
+Current 
+Speed (m/s) 
+Plume 
+Diameter (m) 
+at Depth [m] 
+Plume 
+Temperature 
+(°C) 
+Plume-
+Ambient 
+Temperature 
+Difference 
+(°C) 
+Plume Dilution (1:x) 
+Maximum 
+Horizontal 
+Distance (m) 
+Minimum 
+Average 
+Summer 
+Weak (0.04) 
+9.1 [0.1] 
+28.94 
+1.14 
+11.7 
+22.7 
+2.6 
+Medium (0.16) 
+17.0 [5.7] 
+28.10 
+0.38 
+21.4 
+53.9 
+14.1 
+Strong (0.33) 
+24.0 [11.7] 
+27.63 
+0.05 
+41.6 
+155.6 
+47.2 
+Transitional 
+Weak (0.05) 
+9.1 [0.1] 
+27.22 
+1.22 
+11.9 
+23.0 
+2.8 
+Medium (0.18) 
+18.4 [6.7] 
+26.25 
+0.35 
+23.3 
+63.6 
+16.6 
+Strong (0.38) 
+24.7 [11.9] 
+25.83 
+0.04 
+49.1 
+187.1 
+60.1 
+Winter 
+Weak (0.04) 
+9.0 [0.5] 
+27.63 
+1.23 
+11.6 
+22.5 
+2.7 
+Medium (0.17) 
+18.0 [6.4] 
+26.67 
+0.36 
+22.8 
+60.9 
+16.0 
+Strong (0.40) 
+24.6 [12.1] 
+26.21 
+0.03 
+51.1 
+195.6 
+65.0 
+Annual 
+Weak (0.04) 
+9.1 [0.1] 
+27.80 
+1.20 
+11.8 
+22.9 
+2.7 
+Medium (0.17) 
+17.8 [6.4] 
+26.88 
+0.37 
+22.4 
+59.2 
+15.5 
+Strong (0.37) 
+24.6 [11.2] 
+26.41 
+0.03 
+48.7 
+185.7 
+59.8 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the summer season. Note from Table 3.41 that dilutions at the 
+5th, 50th and 95th percentile current speeds were 22.7, 53.9 and 155.6, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+22.7x Dilution 
+53.9x Dilution 
+155.6x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+44.1 
+18.6 
+6.4 
+5 
+200 
+Δ Temperature 
+(°C) 
+60 
+1.14 
+0.38 
+0.05 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 442 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 48 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the transitional season. Note from Table 3.41 that dilutions at 
+the 5th, 50th and 95th percentile current speeds were 23.0, 63.6 and 187.1, respectively. 
+Dilution rates highlighted in red indicate that suitable dilution is not achieved during 
+the near-field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+23.0x Dilution 
+63.6x Dilution 
+187.1x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+43.5 
+15.7 
+5.3 
+5 
+200 
+Δ Temperature 
+(°C) 
+60 
+1.22 
+0.35 
+0.04 
+3° above 
+ambient 
+- 
+ 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the winter season. Note from Table 3.41 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 22.5, 60.9 and 195.6, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+22.5x Dilution 
+60.9x Dilution 
+195.6x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+44.4 
+16.4 
+5.1 
+5 
+200 
+Δ Temperature 
+(°C) 
+60 
+1.23 
+0.36 
+0.03 
+3° above 
+ambient 
+- 
+ 
+ 
+--- Page 443 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 49 
+Concentration of chlorine and plume-ambient temperature difference at the end of the 
+near-field stage, the required concentration and temperature threshold, and the 
+number of dilutions for the annual period. Note from Table 3.41 that dilutions at the 5th, 
+50th and 95th percentile current speeds were 22.9, 59.2 and 185.7, respectively. Dilution 
+rates highlighted in red indicate that suitable dilution is not achieved during the near-
+field stage. 
+Contaminant 
+Source 
+Concentration 
+or Temperature 
+End of Near-Field Concentration or ΔT 
+Threshold 
+Concentration 
+or Temperature 
+Required 
+Dilution Factor 
+5th %ile 
+50th %ile 
+95th %ile 
+22.9x Dilution 
+59.2x Dilution 
+185.7x Dilution 
+Chlorine in 
+Water (ppb) 
+1,000 
+43.7 
+16.9 
+5.4 
+5 
+200 
+Δ Temperature 
+(°C) 
+60 
+1.20 
+0.37 
+0.03 
+3° above 
+ambient 
+- 
+ 
+3.1.3 Results – Figures 
+ 
+--- Page 444 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 50 
+3.1.3.1 Discharge Flow Rate of 165,600 m3/day at Varying Depths 
+3.1.3.1.1 Annualised 
+ 
+ 
+Near-field average dilution and temperature results for constant medium annualised currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left column), 10 m (Case C2; middle 
+column) and 30 m (Case C3; right column). 
+ 
+--- Page 445 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 51 
+ 
+ 
+Near-field average dilution and temperature results for constant weak annualised currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left column), 10 m (Case C2; middle 
+column) and 30 m (Case C3; right column). 
+ 
+--- Page 446 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 52 
+ 
+ 
+Near-field average dilution and temperature results for constant strong annualised currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left column), 10 m (Case C2; middle 
+column) and 30 m (Case C3; right column). 
+ 
+--- Page 447 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 53 
+3.1.3.1.2 Summer 
+ 
+ 
+Near-field average dilution and temperature results for constant medium summer currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left column), 10 m (Case C2; middle 
+column) and 30 m (Case C3; right column). 
+ 
+--- Page 448 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 54 
+ 
+ 
+Near-field average dilution and temperature results for constant weak summer currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left column), 10 m (Case C2; middle column) 
+and 30 m (Case C3; right column). 
+ 
+--- Page 449 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 55 
+ 
+ 
+Near-field average dilution and temperature results for constant strong summer currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left column), 10 m (Case C2; middle column) 
+and 30 m (Case C3; right column). 
+ 
+--- Page 450 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 56 
+3.1.3.1.3 Transitional 
+ 
+ 
+Near-field average dilution and temperature results for constant medium transitional currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left column), 10 m (Case C2; middle 
+column) and 30 m (Case C3; right column). 
+ 
+--- Page 451 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Cooling Water Discharge Modelling  |  Rev 2  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 57 
+ 
+ 
+Near-field average dilution and temperature results for constant weak transitional currents with a discharge flow rate of 165,600 m3/d at discharge depths of 0 m (Case C1; left column), 10 m (Case C2; middle 
+column) and 30 m (Case C3; right column). 
+ 
+--- Page 452 ---

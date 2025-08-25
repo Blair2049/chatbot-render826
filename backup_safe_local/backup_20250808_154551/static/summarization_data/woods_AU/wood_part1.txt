@@ -1,0 +1,3456 @@
+--- Page 4 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+Table of Contents 
+Executive Summary ........................................................................................................................... vi 
+1 
+Introduction ........................................................................................................................... 8 
+1.1 
+Background .............................................................................................................. 8 
+1.2 
+Scope of Work ......................................................................................................... 8 
+2 
+Method of Assessment ...................................................................................................... 9 
+2.1 
+Review of Existing Literature .............................................................................. 9 
+2.2 
+Report Layout .......................................................................................................... 9 
+3 
+Deepwater Habitat ............................................................................................................ 10 
+3.1 
+Background ............................................................................................................ 10 
+3.1.1 
+Seabed Characteristics ..................................................................................... 11 
+3.1.2 
+Benthic Communities ........................................................................................ 12 
+3.1.3 
+Hydrocarbon Seep-Associated Benthic Communities ......................... 12 
+3.2 
+Survey Methods .................................................................................................... 12 
+3.2.1 
+Camera Study (Benthic Communities) ....................................................... 14 
+3.2.2 
+Infauna Study ....................................................................................................... 14 
+3.3 
+Results ...................................................................................................................... 14 
+3.3.1 
+Benthic Communities ........................................................................................ 14 
+3.3.2 
+Infauna ................................................................................................................... 15 
+3.4 
+Discussion ............................................................................................................... 15 
+3.5 
+Summary ................................................................................................................. 17 
+4 
+Continental Slope............................................................................................................... 19 
+4.1 
+Background ............................................................................................................ 19 
+4.2 
+Survey Methods .................................................................................................... 20 
+4.2.1 
+SKM (2006) survey ............................................................................................. 20 
+--- Page 5 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+4.2.2 
+Ocean Affinity (2018) survey .......................................................................... 21 
+4.3 
+Results ...................................................................................................................... 21 
+4.3.1 
+Infauna ................................................................................................................... 21 
+4.3.2 
+Epifauna ................................................................................................................. 21 
+4.3.3 
+ROV (SKM 2006) ................................................................................................. 23 
+4.3.4 
+ROV (Ocean Affinity 2018) .............................................................................. 26 
+4.4 
+Discussion ............................................................................................................... 32 
+4.5 
+Summary ................................................................................................................. 32 
+5 
+Continental Shelf ................................................................................................................ 33 
+5.1 
+Background ............................................................................................................ 33 
+5.2 
+Survey Method ...................................................................................................... 33 
+5.3 
+Results ...................................................................................................................... 33 
+5.3.1 
+Xeres Well Head ................................................................................................. 33 
+5.3.2 
+Pluto Frond Mats ................................................................................................ 34 
+5.1 
+Discussion ............................................................................................................... 34 
+6 
+Conclusions .......................................................................................................................... 38 
+7 
+References ............................................................................................................................ 39 
+ 
+--- Page 6 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+1039-1045m) ......................................................................................................................................................................... 25 
+ .................................................................................................................................................................................................... 27 
+Slope ........................................................................................................................................................................................ 31 
+ 
+ 
+ 
+--- Page 7 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+Executive Summary 
+The Scarborough gas resource is located approximately 375 km west-north-west off the Burrup 
+Peninsula and is part of the Greater Scarborough gas fields which are estimated to hold 9.2 Tcf (2C, 
+100%) of dry gas.  Woodside is proposing to develop the Scarborough gas resource through new 
+offshore facilities connected by an approximately 430 km pipeline onshore. The proposal is to 
+initially develop the Scarborough gas field with wells, tied back to a semi-submersible floating 
+production unit (FPU) moored in 900 m of water close to the Scarborough field. This report has 
+been developed in support of environmental approvals associated with the Scarborough Project.  
+This report is a summary of relevant information on benthic habitats from the offshore slope and 
+deeper development area and is based on survey work previously completed in the permit area 
+(>950 m water depth), on the escarpment of the continental shelf (300-950m water depth) and on 
+the shelf (<300 m water depth). The data used in the assessment is based on video recordings and 
+still images collected from ROV footage obtained during industry operations at a range of 
+locations from the offshore project area as well as project specific surveys for the Scarborough 
+Development. 
+Regional and site specific studies reviewed indicate that seabed material along the proposed 
+trunkline alignment (and around the gas field) is predominantly flat and featureless and comprises 
+thick, unconsolidated fine grained sands. The sediments support soft sediment benthic 
+communities dominated by infauna (including molluscs, crustaceans and worms) and isolated 
+larger fauna (free swimming cnidarian, demersal fish and benthic crustaceans).  
+Sedimentary infauna associated with soft unconsolidated sediments of the general area is 
+widespread and well represented throughout the North West Shelf (NWS) region. In the context of 
+the broader extent of habitats across the region, benthic habitat along the proposed trunkline 
+corridor and within the Scarborough field consists primarily of soft unconsolidated sediments and 
+is considered to be of relatively low environmental sensitivity. 
+Benthic communities of filter feeders generally live in areas that have strong currents and hard 
+substratum and are closely associated with substrate type, with areas of hard substrate typically 
+supporting more diverse epibenthic communities.  The only natural habitat within the offshore 
+permit area and trunkline corridor that is not classified as soft sediment is the pinnacle field that 
+lies in about 300m water depth, on the continental slope. The pinnacle field covers an area that is 
+less than 3 km2 in size and at its closest point is more than 350m away from the proposed 
+trunkline. Furthermore,  the pinnacles are isolated forms and do not constitute continuous reef. It 
+remains unclear what the rock pinnacles are constructed from, however the structures provide 
+habitat for a diverse range of epifaunal and demersal species that commonly occur elsewhere in 
+the NWS.  
+Interestingly, the habitats containing the greatest biodiversity in these offshore environments are 
+the habitats formed by colonising invertebrates on oil and gas subsea infrastructure including the 
+well heads and pipelines.  These habitats and the species present on these structures in the NWS of 
+Western Australia have been recently subject to detailed quantitative and qualitative assessment 
+--- Page 8 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+(McLean et al. (2018), McLean et al. (2017), Bond et al (2018)). These habitats not only have 
+structural complexity but also create habitat for a large diversity of fish species that commonly 
+occur elsewhere in the NWS but do not occur over soft unconsolidated sediments.   
+ 
+--- Page 9 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+Introduction 
+1.1 
+Background 
+The Scarborough gas resource is located approximately 375 km west-north-west off the Burrup 
+Peninsula and is part of the Greater Scarborough gas fields which are estimated to hold 9.2 Tcf (2C, 
+100%) of dry gas.  Woodside is proposing to develop the Scarborough gas resource through new 
+offshore facilities connected by an approximately 430 km pipeline onshore. The proposal is to 
+initially develop the Scarborough gas field with wells, tied back to a semi-submersible floating 
+production unit (FPU) moored in 900 m of water close to the Scarborough field.  
+WEL engaged Advisian to undertake an offshore marine habitat assessment to further the 
+understanding of the environmental conditions of permit area WA-1-R. Findings from the marine 
+studies will support the Scarborough Project environmental approvals. 
+The report is a summary of relevant information on benthic habitats from the offshore slope and 
+deeper development area and is based on survey work previously completed in the permit area 
+(>950 m water depth), on the escarpment of the continental shelf (300-950m water depth) and on 
+the shelf (<300 m water depth). 
+1.2 
+Scope of Work 
+The objectives of the offshore marine habitat assessment were: 
+ 
+To provide sufficiently detailed background information to enable the existing benthic habitat 
+to be adequately described, particularly for benthic species and habitats of conservation 
+significance, and 
+ 
+To assess and interpret the available benthic habitat data which will be used to inform 
+environmental approvals documentation for the Scarborough Development. 
+ 
+ 
+--- Page 10 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+2 
+Method of Assessment 
+2.1 
+Review of Existing Literature 
+The offshore marine habitat assessment was undertaken by reviewing relevant literature from the 
+areas of interest.  This includes use of site specific environmental survey data that were 
+commissioned to investigate the environmental conditions at both the Scarborough and Pluto field 
+developments. Additional information was sourced from geophysical investigations, ROV surveys 
+and sub-sea infrastructure inspections in the areas of interest. 
+An environmental characterisation report based on seasonal marine surveys was undertaken within 
+Permit Area WA-1-R by ERM (2013).  The surveys were completed in November 2012 (wet season) 
+and July/August 2013 (dry season) and included sampling of water, sediment, plankton and 
+infauna communities. Characterisation of seabed habitat was undertaken using multibeam. 
+The offshore marine environmental survey for the Pluto LNG development (SKM 2006) was also 
+reviewed as the trunkline alignment from Scarborough will follow a similar route as that taken by 
+the Pluto gas trunkline.  The Pluto survey included infauna and epifauna sampling, sediment 
+sampling for particle size analysis and sediment chemistry, ROV / video investigations of benthic 
+habitats and anecdotal recordings of seabirds, cetaceans and other marine mammals, sea turtles 
+and other reptiles.  Detailed AUV and ROV survey data for Pluto were also reviewed as part of a 
+comprehensive geophysical and geotechnical survey of the Pluto field (Geoconsult 2005). 
+The historical marine survey work was supplemented by a series of more recent marine surveys, 
+including geophysical and ROV surveys that filmed the proposed trunkline route through the 
+Scarborough field.  These include the ROV survey of the export pipeline route (Ocean Affinity, July 
+2018) along a section of the continental slope between Scarborough and Pluto. 
+2.2 
+Report Layout 
+For the purpose of this report, the offshore marine habitat assessment has been divided into three 
+sections according to water depth. These include describing habitats in the: 
+ 
+Deeper Water (>950m depth), which includes the seabed where the Scarborough gas field is 
+located; 
+ 
+Continental Slope (300-950m water depth), which includes the section of seabed between the 
+Scarborough gas field and the Pluto tieback; 
+ 
+Continental Shelf (<300m water depth), which covers the seabed around the Pluto platform  
+For the purpose of this report, survey scopes that involved water quality, plankton and other 
+surveys of the open water environment are not included in this report.  
+ 
+--- Page 11 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+3 
+Deepwater Habitat 
+Much of the following section has been adapted from the Scarborough marine studies completed 
+by ERM in 2013. 
+3.1 
+Background 
+The Scarborough Development is located on the Exmouth Plateau, within the North-west Marine 
+Bioregion (Figure 3-1), as defined by DoE’s framework for coordinating conservation and 
+sustainable management (DoE 2013). The region comprises Commonwealth waters from the 
+Western Australian/ Northern Territory border to Kalbarri, south of Shark Bay and covers 1.07 
+million square kilometres (km2) of tropical and sub-tropical waters (DEWHA 2008). The Exmouth 
+Plateau is located within the region’s Northwest Province, which covers an area of 178,651 km2 and 
+is situated entirely on the continental slope (DEWHA 2008). The water depths of the North-west 
+Province predominantly range between 1,000 m and 3,000 m reaching a maximum depth of 5,170 
+m. 
+ 
+The Exmouth Plateau, a deepwater plateau adjacent to the continental slope, is a dominant 
+geomorphic feature of the region Figure 3-2. The Montebello Trough along the south-east edge of 
+--- Page 12 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+the plateau drains into the Cape Range Canyon, while the northern portion of the plateau 
+comprises the Dampier Ridge and Swan Canyon. The Exmouth Plateau peaks at approximately 
+1,000 m deep with a narrow, steep southern slope and a wider, less steep northern slope. WA-1-R 
+is located in the north-central section of the Exmouth Plateau in water depths of approximately 
+900 m to 970 m. 
+ 
+3.1.1 
+Seabed Characteristics 
+The region comprises bio-clastic, calcareous and organogenic sediments deposited from relatively 
+slow and uniform sedimentation rates (Carrigy and Fairbridge 1954 in Baker et al. 2008 and Jones 
+1971 in Baker et al. 2008). 
+Sediments vary from sands and gravels on the shelf, to muds on the slope and abyssal plain/deep 
+ocean floor (Baker et al. 2008). Calcium carbonate deposits are located on the inner shelf, middle 
+shelf and outer shelf/ slope. The Exmouth Plateau is characterised by a thick Triassic sequence 
+overlain by a Jurassic, Cretaceous and Cainozoic sediment sequence; and fine-grained carbonate 
+ooze (Fugro 2010).  
+Sediment transport at WA-1-R on the outer shelf/ slope of the Exmouth Plateau is influenced by a 
+combination of slope processes and large ocean currents. 
+The seafloor is generally flat and uniform with water depths ranging from 900 m to 970 m, with a 
+gradual increase from the north/north-west to the south/ south-east of the area (Figure 2.4; Fugro 
+2010). To the south-west of WA-1-R, craters (up to 400 m across and depth of up to 10 m) and 
+--- Page 13 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+smaller pockmarks (metres to tens of metres across) have been identified through geophysical 
+surveys (Fugro 2010). The seafloor exhibits gradients less than 1 degree (°) but extends to 
+approximately 15 ° on the edge of craters (Fugro 2010). These crater and pockmark formations in 
+WA-1-R may be associated with hydrocarbon seeps as well associated authigenic carbonate 
+formations (Fugro 2010), and were a particular focus of the studies completed by ERM. 
+3.1.2 
+Benthic Communities 
+Studies completed within the region indicate that benthic composition in deepwater habitats is 
+generally lower in abundance than shallow water habitats (DEWHA 2008, Brewer et al. 2007). Gage 
+(1996) reported that the density of benthic fauna tends to be lower in deepwater sediments (>200 
+m) than in shallower coastal sediments, but the diversity of communities may be similar. 
+Information exists on the benthic communities of the Exmouth Plateau, although macrofaunal 
+species diversity has been shown to be positively correlated to sediment diversity (Etter & Grassle, 
+1992). The mostly fine sediment environment of the Exmouth Plateau is expected to support 
+scavengers, benthic filter feeders and epifauna, particularly at the intersection with the continental 
+margin (Brewer et al. 2007). This soft bottom habitat is also likely to support patchy distributions of 
+mobile epibenthos, such as sea cucumbers, ophiuroids, echinoderms, polychaetes and sea-pens 
+(DEWHA 2008). 
+3.1.3 
+Hydrocarbon Seep-Associated Benthic Communities 
+Hydrocarbon seeps are the seeping of gaseous or liquid hydrocarbons (including oil and methane) 
+to the surface of the seabed from fractures and fissures in the underlying rock, resulting in possible 
+hydrocarbons and other chemicals in the water column (DEWHA 2008). It is possible that these 
+formations may host thiotrophic (sulphur based metabolism) or methanotrophic (methane based 
+metabolism) benthic communities and chemosymbiotic benthic fauna reliant on methane-oxidising 
+bacteria, which usually aggregate in the form of mats over the seafloor (Barry et al. 1996). 
+These naturally occurring seeps are known to be present in the region, with an estimated 3,300 
+tonnes seepage of hydrocarbons annually (Fandry et al. 2006). Active hydrocarbon seeps have not 
+been identified in WA-1-R. However, geophysical surveys conducted in 2010 identified crater and 
+pockmark formations in WA-1-R, which may be associated with current or historic hydrocarbon 
+seeps as well associated authigenic carbonate formations (Fugro 2010). 
+3.2 
+Survey Methods 
+The ERM marine investigation included sampling at 15 sampling sites as shown Figure 3-3 to: 
+ 
+provide a broad characterisation of the habitats within WA-1-R; 
+ 
+achieve spatial coverage across WA-1-R; and 
+ 
+provide a representative selection of the various topographic features and corresponding 
+benthic habitats (i.e. crater/pockmark versus non-crater areas). 
+--- Page 14 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+--- Page 15 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+3.2.1 
+Camera Study (Benthic Communities) 
+At each site, the camera was lowered to the seafloor of each sampling station. The vessel then 
+drifted as slowly as possible across the station target area, capturing video footage. Video footage 
+was collected for approximately 15 minutes at each of the three stations (45 minutes of footage 
+per sampling site), with footage reviewed in real time. Video footage was acquired at all sites with 
+the exception of Site 15 Stations 2 and 3 (due to bad weather). 
+Additionally, approximately 25 still images were captured opportunistically at each station sampled 
+(75 images per sampling site). A total of 1,120 images were collected. 
+3.2.2 
+Infauna Study 
+Seafloor sediment was collected for physico-chemical analyses and identification of infauna. 
+Sampling was undertaken using a box corer of the following dimensions: 0.49 x 0.52 x 0.55 m 
+(length x width x height). The box corer was lowered to the seafloor for collection and recovered to 
+the deck for inspection. The sample was split into quarters whereby one quarter was used for 
+physicochemical subsamples and the other full quarters were sieved through a 0.5 mm mesh sieve. 
+3.3 
+Results 
+3.3.1 
+Benthic Communities 
+A total of 865 still images were quantitatively assessed by the South Australian Research and 
+Development Institute (SARDI).  A review of the benthic camera study recordings indicated a soft 
+sediment seafloor across the area surveyed. 
+The quantitative assessment identified a total of 79 benthic taxa, consisting of the following phyla: 
+echinoderms (28%), arthropods (24%), chordates (20%), cnidarians (19%), molluscs (4%) and 
+poriferans (3%). In addition, there were 2% of taxa that appeared to be large protists (kingdom 
+Chromista). Organisms were identified to the lowest recognisable taxonomic unit including species 
+(5), genus (12), family (13), order (18), class (26), phylum (3) and kingdom (2). 
+The five species identified comprised a crab (Eplumula cf. australiensis;), sea urchin (Phormosoma 
+cf. placenta), skate (Insentiraja subtilispinosa) and two fish species (Bathypterois cf guentheri and 
+Bathysaurus ferox). Overall, a total of 605 individuals (including 54 unidentifiable organisms) were 
+counted, dominated by arthropods (54.70%), followed by echinoderms (16.36%), cnidarians 
+(10.41%), unidentified organisms (8.94%), chordates (7.44%), molluscs (0.99%), poriferans (0.83%) 
+and the kingdom Chromista (0.33%).  
+The most abundant species were two shrimp species, of the genus Nematocarcinus. The next most 
+abundant species were the gorgonian coral Metallogorgia sp. 1 (35 individuals) and the basket star 
+Gorgonocephalid sp. 1 (29 individuals).  Motile taxa such as shrimp, sea cucumbers and fish 
+dominated the benthic fauna, comprising 75% of the species richness and 87% of the species. 
+--- Page 16 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+Sessile taxa such as sea pens, corals, sponges, anemones and stalked crinoids made up the 
+remainder of the contribution to overall species richness and abundance (25% and 13%, 
+respectively). 
+The ERM (2013) study also noted bioturbation of the seabed in many of the images although most 
+traces could not be confidently assigned to contributing taxa.  Those that could be identified were 
+considered potentially representative of echinoderms as well as biotic groups not identified in the 
+still imagery such as foraminiferans, echiurans and annelids.  
+Bivalve shell debris was also recorded at several sites and was believed to be comprised of at least 
+two species of the Vesicomyidae family.  Aggregations of lithodid crabs were present in one 
+occurrence of shell debris within one station.  Small-scale bacterial mats that appear similar typical 
+of Beggiatoa sp. were observed in a few of these bivalve shell debris occurrences. Shell debris and 
+bacterial mats had mean percentage covers of 3.8% and 0.4%, respectively, across all the sites. For 
+sites located in areas of coalescing seafloor craters, shell debris and bacterial mats had mean 
+percentage covers of 6.3% and 0.7%, respectively. 
+3.3.2 
+Infauna 
+A total of 281 individuals and 43 different species were identified from the seven sediment samples 
+collected from Sites 5, 8, and 14.  
+Of the 43-species identified, 33 were identified to family level, with the remainder identified to 
+higher taxonomic levels. Crustaceans and polychaete worms were the dominant taxonomic groups, 
+accounting for 89% and 86% of the individuals and species richness, respectively. The majority of 
+crustaceans identified belonged to the Leptocheliidae and Apseudoidae families. The majority of 
+polychaetes identified belonged to the Pilargidae family. Holothureans, molluscs, sponges, 
+sipunculids and octocorals were recorded in relatively low abundances. The average density of 
+infauna was estimated to be 214.1/m2 (±43.3). 
+3.4 
+Discussion 
+No organisms identified to species level for the studies were listed as Threatened or Migratory 
+under the EPBC Act according to the Species Profile and Threats (SPRAT) database (ERM 2013). 
+Benthic camera and sediment results indicated that the seafloor around the Scarborough 
+Development is characterised by sparse marine life dominated by motile organisms. Such motile 
+organisms included shrimp, sea cucumbers, demersal fish and small, burrowing worms and 
+crustaceans (Figure 3-4, Figure 3-5 and Figure 3-6).  Although these images were obtained from 
+the original Pluto survey (Geoconsult 2005) and are closer to the Pluto slope, they are 
+representative images of the deepwater habitat present at ~1,000m depth.  The observed 
+dominance by motile taxa is typical of deepwater soft substrates (DEWHA 2008), with sessile taxa 
+more common on harder substrates (Ramirez-Llodra et al. 2010). Overall, observations made are 
+representative of tropical deepwater soft sediment habitats reported in the region (BHP Billiton 
+2004; Woodside 2005; Woodside 2006; Brewer et al. 2007; RPS 2011; Apache 2013; Woodside 
+2013). 
+--- Page 17 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- Page 18 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+The majority of the 15 taxa that were identified to species or genus level in the benthic camera 
+study are distributed worldwide. It is thought that offshore deepwater habitats of the NWS tend to 
+support widespread Indo-pacific species, retaining extensive genetic connections over large 
+distances (Heyward et al. 2006). 
+Four taxa were classified as Indo-pacific species, namely the carrier crab Eplumula cf. australiensis 
+(typically in waters off southern Australia, New Zealand and New Caledonia (Poore 2004)), the 
+velvet skate Insentiraja subtilispinosa (only in waters off north-west Australia and the Western 
+Central Pacific (Last and Stevens 2009, Froese and Pauly 2011)), the halosaur fish Aldrovandia sp. 1 
+(previously recorded in the North West Province (Sorokin and Brock 2013)) and the tribute 
+spiderfish Bathypterois cf. guentheri (Indo- West Pacific to the north east Indian Ocean and 
+southern Japan (Froese and Pauly 2011)).  
+The demersal fish observed potentially reflects the community near the Exmouth Plateau. The 
+upper and middle parts of the continental slope in the North-west Province have a high number of 
+demersal fish species with high endemism (DEWHA 2008). This is especially so in the area between 
+the North West Cape and the Montebello Trough (along the south-east edge of the plateau, Figure 
+2.1), which supports over 508 fish species of which 76 are endemic. It is noted that the demersal 
+fish species identified for the benthic camera study did not correlate with the ichthyoplankton 
+species identified in the zooplankton samples. This is attributed to the large depths at WA-1-R and 
+general lack of vertical mixing between the surface and deeper layers (Sundby 1996). 
+The dominant types of epifauna were arthropods and echinoderms (especially shrimp and sea 
+cucumbers, respectively), while the dominant infauna groups were crustaceans and polychaetes. 
+Benthic community composition was generally similar across sampling sites. There was not a 
+strong correlation between bathymetric features and sessile or motile organisms. However, 
+bathymetric features may have played a role in the abundance of certain organisms. The majority 
+of sites where soft coral was identified were found outside of the coalescing seafloor crater areas. 
+More than double the number of sea fans was identified in noncrater areas as opposed to 
+coalescing seafloor craters. 
+The ERM (2013) study also noted that potential indicators of historic or localised ephemeral 
+hydrocarbon seep activity were the most noticeable exception to a uniform benthic composition 
+across WA-1-R. These indicators were in the form of bivalve shell debris and bacterial mats and 
+they were only identified across the sites in the seafloor crater areas, where hydrocarbon seeps 
+were considered to be potentially present (Fugro 2010). The shell debris and bacterial mats had 
+low mean percentage covers of 6.3 % and 0.7 %, respectively, across the seafloor crater sites. The 
+shell debris is considered to comprise at least two species of the Vesicomyidae family, which are 
+common components of communities of sulphide-rich reducing environments such as 
+hydrocarbon seeps (Krylova and Sahling 2010). 
+3.5 
+Summary 
+The low energy, soft bottom seafloor around the Scarborough Offshore Project Area supports 
+sparse marine fauna as reported for the Exmouth Plateau. Sediments are calcareous, fine-grained 
+--- Page 19 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+and low in nutrients. Benthic communities are dominated by motile organisms, including shrimp, 
+sea cucumbers, demersal fish and small, burrowing worms and crustaceans. No threatened 
+species/ecological communities or migratory species were identified in the studies (as defined 
+under the EPBC Act). 
+ 
+ 
+--- Page 20 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+4 
+Continental Slope 
+Much of the following section has been adapted from the offshore marine environmental survey 
+for the Pluto LNG development (SKM 2006) and supporting investigations such as the Pluto 
+AUV/ROV survey conducted by Geoconsult (2005) and most recently by the ROV survey completed 
+by the Ocean Affinity (2018). 
+4.1 
+Background 
+The Pluto field is located on the continental slope of the NWS, where the slope is at its narrowest. 
+Assessment of geophysical and ROV data confirmed that the Pluto field is traversed by several 
+canyon systems as shown in Figure 4-1. The work area was located more than 200 km NW of 
+Dampier off the NW coast of Australia and covered approximately 311 km2 in water depths ranging 
+from approximately 160m to 1220m. 
+ 
+The Geoconsult (2005) report divides the Continental Slope into three sub-divisions, namely: 
+ 
+Dendritic channel areas 
+ 
+Channel areas 
+ 
+Continental slope areas (between channels) 
+A total of six major and nine minor dendritic channel areas were recorded that are up to 200m 
+deep and with gradients of 1:1. Major channels were well spaced through the site: in 300m to 
+750m water depth: between 500m to 1500m wide and up to 5km in length. The minor channels are 
+prevalent in the southern half of the site: in 320m to 550m water depths: 500m to 900m wide and 
+Continental Shelf 
+Continental Slope 
+Abyssal Plain 
+--- Page 21 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+up to 2.4km in length. They are formed by the gradual erosion of the Continental Slope as 
+numerous small, localised slumps, which trigger turbidity currents.  It is suspected that dendritic 
+channel areas act as a focus for seafloor currents. Sediments expected to comprise very soft sandy 
+clay/silt. 
+Six major and nine minor complete channels were identified.  Ten channels discharge sediment 
+into the deeper water with the remaining minor channels discharging varying amounts of sediment 
+on to the Continental Slope. Generally, they are between 15m and 300m wide, 5m to 150m deep 
+with sidewall gradients of 1:1. The channels and their dendritic roots gradually erode the upper 
+slope and transfer sediment to deeper water. Sediment is transported as local slumps and 
+sediment flows and also as more extensive turbidity currents, which erode channel sidewalls and 
+floors. Layered sediments in the base of channels document deposition following sediment flows. 
+Plunge pools up to 230m wide and 20m deep have been observed. Channel sidewalls are 
+susceptible to slumping and erosion. 
+The presence of sand in the channels has been confirmed by drop cores. Within the channel base 
+current driven bedforms or erosive “back stepping” of bedding planes was observed. ROV stills 
+show current driven bedforms and rounded cobble sized clasts and sediment clumps in the 
+channel base. Channels are not only developed by seafloor currents but have in the past been 
+conduits for large scale turbidity currents. Present day sedimentary processes are observed to be 
+significant, with active seafloor currents. 
+The Continental Slope Area (between channels) undulates and deepens from the SE to the NW 
+over a series of linear and steep scarps from water depths of ~250m to 1100m. 
+4.2 
+Survey Methods 
+4.2.1 
+SKM (2006) survey 
+The sampling programme was designed to collect representative biota across the outer shelf and 
+slope habitats, to characterise species and habitat composition along a depth gradient down the 
+slope (150 m, 200 m, 400 m, 600 m, 800 m and 1000 m). Sampling was conducted along two depth 
+gradient transects, one transect orientate directly down a canyon system (referred to as canyon 
+transect) and the second transect orientated down the continental slope outside of the canyon 
+systems (referred to as slope transect). 
+The bathymetry of the canyon systems transecting the Pluto field include some very steep 
+gradients, which suggests that the canyon systems could potentially contain some exposed hard 
+substrate or cliff like structures. Surveys for the Vincent and Enfield fields, located near North West 
+Cape, discovered rich and diverse epifaunal communities located on several rock outcroppings in 
+350–600 m water depth (Heyward and Rees 2001a and b; Heyward et al. 2001a and 2001b). In the 
+absence of targeted geotechnical and geophysical data, the sampling strategy was focused on the 
+seabed with the steepest gradients in the canyon systems. A total of twenty-eight sled tows were 
+successfully completed by SKM (2006) across depths between 150 m and 800 m. 
+--- Page 22 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+Over 40 hours of video of the seabed were collected by the ROV from depths ranging between 250 
+and 1050 m. While the majority of the seabed was composed of soft sediments, extensive video 
+recording was collected of the steep cliffs located just below 1000 m and isolated pinnacles in the 
+300 m depth range. 
+4.2.2 
+Ocean Affinity (2018) survey 
+The purpose of this operation was to use a KD31 ROV to visually inspect points of interest (POI) 
+along the base case route slope region that were identified during the geophysical survey and to 
+revisit POI1 that was previously surveyed during the SKM (2006) ROV survey. The POI locations 
+were identified following review of side scan sonar (SSS) and multi bean echo sounder (MBE) data 
+collected during autonomous underwater vehicle (AUV) surveys as shown in Table 4-1.   
+POI 
+Easting 
+Northing 
+Depth (m) 
+1 
+310308 
+7798411 
+303 
+2 
+308721 
+7799862 
+454 
+3 
+309089 
+7800880 
+490 
+4 
+309498 
+7800578 
+422 
+5 
+309736 
+7800316 
+390 
+6 
+310145 
+7802325 
+450 
+7 
+311170.0 
+7796744 
+259 
+4.3 
+Results 
+4.3.1 
+Infauna 
+The infauna of the continental slope, (as based on data collected from the Pluto field) was very 
+sparse with a maximum density of 167 individuals/m2 from a sample collected in 400 m. Infauna 
+was generally more abundant in sites located in shallow water, although this trend with depth was 
+somewhat obscured because three samples contained no infauna, both samples from 800 m and 
+one sample from 1000 m. A total of 47 individuals, representing 32 nominal species, were collected 
+from the 12 samples. The fauna was dominated by polychaetes, which comprised 79% of the fauna 
+by abundance and 75% of the fauna by species richness. Some crustaceans, sipunculids and 
+nemerteans were also recorded but no molluscs or echinoderms were collected in any of the box 
+core samples. 
+4.3.2 
+Epifauna 
+The sled catches varied between depths but were consistent across the two transects across the 
+continental slope, inside and outside the canyon system.  
+--- Page 23 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+Approximately 1200 specimens were collected from 25 sled shots. Cnidarians, mostly free-living 
+deep water solitarily corals, were the most abundant phyla, followed by malacostracan crustaceans, 
+mostly decapods, bony fish, and sponges. Together, these groups accounted for 70% of the fauna 
+by abundance. 
+The fauna was most abundant along the 200 m contour but this was largely a result of the 
+distribution of the free-living deep water, solitarily corals. Seventy percent of the corals collected 
+occurred in samples collected from the 200 m sites. Crustaceans were most abundant at 400 m. 
+Commercial fishing for crustaceans (scampi, prawns) is concentrated between 200–400 m. Fish 
+were most abundant in shallower water, particularly near the shelf break at 200 m depth. Sponges 
+were most abundant in the deeper stations (600 m and 800 m). Ascidians were common in 150 m 
+where one unidentified species was particularly abundant. 
+The Western Australian Museum (WAM) has identified the sponges, fish, molluscs, echinoderms, 
+cnidarians and most of the crustaceans and made comparisons with existing deepwater collections. 
+Five species of sponges, 45 species of fishes, 54 species of molluscs, 25 species of cnidarians, 34 
+species of echinoderms, and 50 species of crustaceans have been identified. 
+The WAM findings can be summarised as follows:  
+ 
+Of the five species of sponges collected in the study, three belonged to the Class 
+Demospongiae, which are shallow water sponges found at depths of 150 m or 200 m and two 
+species belong to the Class Hexactinellida (glass sponges), which are deepwater species found 
+at 600 m and 800 m. The glass sponges have a glass stalk holding the cup shaped sponge. The 
+stalk is often covered in a cnidarian. No live sponges were collected from tows at 400 m. 
+ 
+The fish species collected are typical of the area and depths with most of the taxa being 
+deepwater representatives with tropical distribution.  
+ 
+The echinoderm species belonged mainly to three classes, namely Asteroidea (seastars), 
+Ophiuroidea (brittlestars) and Echinoidea (urchins), with only one species representing the 
+class Holothuroidea (sea cucumbers). A number of animals could be identified to species level, 
+with some of the identified species not previously recorded and many were not previously 
+recorded in the area. Curiously, when compared to other recent sampling off the north west 
+peninsula, several Asteriod genera found in similar water depths were absent in the Pluto 
+samples. The Asteroid Sidonaster waney have not previously been recorded within Australian 
+waters. Of the eleven Asteroid genera found, only 4 species could be identified to species level. 
+ 
+The cnidarian species belonged mainly to the Family Nephtheidae and to a lesser extent the 
+Family Alcyoniidae and Nephtheidae. Of the 41 cnidarian specimens, three specimens were 
+black coral. 
+ 
+The majority of the 50 crustacean species identified belonged to the Order Decapoda (48 
+decapods and two barnacles, Order Pedunculata). Most of the genera collected have been 
+recorded previously from the deeper waters of Western Australia and all species were collected 
+at depths typical for the species or genus. The material is mainly tropical with strong Indo- 
+West Pacific affinities, particularly with the fauna of the Indo-Malayan sub-province, the area 
+defined by the Indo-Malayan Archipelago, Australia and New Guinea to Japan. At the generic 
+--- Page 24 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+level, the collection is comparable with material from similar depths in eastern Australian 
+waters. The collection contains the first Australian records of Raninoides hendersoni Chopra, 
+1933 (Raninidae), Mursia armata de Haan, 1834 (Calappidae), Polycheles coccifer Galil, 2000 
+(Polychelidae), and Eumunida (Eumunida) pacifica Gordon, 1930 (Chyrostylidae). These species 
+have known distributions in the Indo-Malayan sub-province of the Indo-west Pacific province. 
+One species previously recorded in Australia from the east coast is recorded for the first time, 
+Conchoecetes artificiosus (Dromiidae). A further two species, Agonida ? eminens and A. ? incerta 
+(Galatheidae), are possible new records for WA but confirmation of their identifications is 
+required. The specimens of the portunid crab Charybdis (Charybdis) rufodactylus represent the 
+first record of the species outside of Queensland, Australia. The galitheid genus Munidopsis is 
+also reported for first time from WA. 
+ 
+Most of the 45 mollusc species had been previously recorded from western and northern 
+Australian waters (WAM, January 2006), although some of the specimens in the collection 
+belong to species that have been rarely collected for example, Amoria diamantina. Most 
+molluscs occurred in depths of between 150 and 600 m. They represent 27 families, of which 
+four are cephalopods, three are bivalves and the remaining 47 species are gastropods. The 
+gastropods represented in this collection are mainly carnivores as would be expected from 
+depths low in and below the photic zone. The broken shell of the sundial shell, Discotectonica 
+acutissima, appears to be the first record for this species in Western Australian waters (WAM, 
+January 2006). Of the cephalopods, those specimens identified as probably belonging to the 
+genus Mastigoteuthis are the most noteworthy, being new to the collections of the Western 
+Australian Museum. The actual depth at which the squids of the genera Histioteuthis and 
+Mastigoteuthis were collected is doubtful as they swim in the water column, not on the 
+substrate, and so must have been taken as the dredge was descending or ascending (Slack-
+Smith 2006). 
+4.3.3 
+ROV (SKM 2006) 
+The ROV recording was collected during December 2005 from five areas between 250 m and 1050 
+m depth (Figure 4-2). The soft sediments supported a very sparse coverage of epifauna overall but 
+small areas supporting a higher density of epifaunal were also observed. The diversity of epifauna 
+was far more limited overall than the diversity of fauna collected by the sled. Many tracks and 
+marks were observed on the seabed through all depths but the fauna responsible for these tracks 
+or living just below the sediment surface could not be identified. Only demersal species could be 
+identified. The seafloor below about 800 m supported a similar fauna to that observed in shallow 
+depths with mostly shrimps, batfish and holothurians observed. Glass sponges were noted to occur 
+at high densities, particularly along the 750 m depth contour with an estimated density of 0.2 
+individuals/m2. 
+--- Page 25 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+The majority of the substrate consisted of soft sediments, which were green, grey in colour below 
+about 400 m and a light brown in shallower depths. Box core samples found the sediments to be 
+silt below about 400 m and fine sand above this depth. Seabed gradients varied from flat to 
+gradients in excess of 80°. Preliminary results from the geotechnical and geophysical survey of the 
+Pluto field indicate that the seabed of the Pluto field is devoid of hard substrate except for two 
+areas of seabed (M. Bowler [Woodside] 2006 pers. comm., January) which are particularly 
+noteworthy. 
+Sea Cliffs 
+Preliminary results of the geotechnical and geophysical studies (completed during the Geoconsult 
+2006 survey), which commenced at the same time as the offshore environmental survey, indicate 
+that the continental slope at the Pluto field is largely devoid of hard substrate exposed above the 
+sedimentary seafloor. The main area of exposed hard substrate occurs in about 1000 m depth 
+where the continental slope meets the abyssal plain (Figure 4-3).  
+--- Page 26 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+1045m) 
+The bottom of the rocky cliffs is situated in about 1050 m water depths with an almost vertical wall 
+extending 20 m up to about 1030 m at the surveyed location. The rock appears to be sedimentary 
+with clear bands or layers occurring in the rock profile.  No epifauna was observed on the exposed 
+rock. Where the seabed gradients are less steep, sediments accumulate and large anemones and 
+batfish were observed. However, both the abundance and diversity of epifauna was limited in these 
+rock areas, compared to the sedimentary seabed located above and below this area of rock cliffs. 
+The size of the areas were not stated but were limited in size. 
+From about 1030 m to 880 m, rock and mud stone outcrops occur, interspersed with large areas of 
+soft sediment which in places supported large numbers of glass sponges. Observations of the 
+ROV’s manipulator arm indicated that the mudstone was very soft, disintegrating very easily. The 
+mudstone was quite flat in areas with limited vertical relief and the sediment build up on the 
+exposed rock and mudstone minimal, which suggests that sediment movement down the slope is 
+very limited and/or strong currents sweep away exposed sediments. 
+Rock Pinnacles 
+The only other exposed hard substrate known to occur in the Pluto field is a series of rock 
+pinnacles located about 300 m water depth (Figure 4-4). Results from the geotechnical studies 
+indicate that there are a number of these pinnacles present in a confined area along the 300 m 
+depth contour. They are also described as “coral heads” as they up to 2.5 m in height and 6 m in 
+diameter which often occur in over 10m deep scour depressions (Geoconsult 2005). 
+The pinnacles contain a very low percentage cover of live soft coral with only a few live specimens 
+of soft coral observed growing on top of the pinnacles. 
+--- Page 27 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+4.3.4 
+ROV (Ocean Affinity 2018) 
+A total of seven POIs were surveyed using ROV in July 2018 by Ocean Affinity.  POIs 3, 4 and 5 
+were mostly flat, sandy seabed, whereas PO1 encountered some of the  pinnacles previously 
+described. 
+The original SKM (2006) survey incorrectly identified the the rock pinnacle structures as biogenic in 
+origin having been  created by the deep-water coral Lophelia (SKM 2005).  The subsequent ROV 
+survey, completed by Ocean Affinity (July 2018), collected much higher resolution imagery of the 
+rock pinnacle field which were sent to Professor Murray Roberts (University of Edinburgh) for 
+expert assessment.  It was confirmed that the yellow corals which were originally identified as 
+Lophelia were “at first glance Dendrophyllia cornigera (well known in the Mediterranean Sea), but 
+perhaps more likely a Leptosammia species (same family: Dendrophylliidae)”.  It was also confirmed 
+that there was no evidence of Lophelia sp. in the imagery that was reviewed (M. Roberts, pers. 
+comm). 
+ 
+--- Page 28 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+The pinnacles also provide structure for a diversity of fauna including fish and invertebrates. Many 
+tens of fish were observed gathered around these pinnacles, most probably belonging to either the 
+Glaucosomidae or Pricanthidae families.  Crinoids, hydroids and ophiuroids were also common.  
+Other species visible on the mounds include anemones, soft corals, small crustacean like shrimp 
+and some larger brachyurans, possibly Cyrtomaia suhmii (Figure 4-7). 
+ 
+--- Page 29 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+--- Page 30 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+Examples of the soft seabed from POI 3, 4 and 5 are shown in Figure 4-9. 
+ 
+--- Page 31 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+The POI 2 was mostly soft sandy seabed, with one of the images capturing a solitary dory (Family 
+Zeidae) close to the seabed (Figure 4-10).  POI 6 was similar, with very little epifauna visible on the 
+seabed.  Species such as that shown in Figure 4-11 were uncommon.  
+ 
+ 
+All points of interest including the pinnacle field located at POI1 are shown in Figure 4-12. The ROV 
+footage confirms that that the seabed along the trunkline alignment is entirely soft sediment 
+benthos and that the pinnacles at their closest point are more than 350m away from the proposed 
+trunkline alignment. 
+ 
+--- Page 32 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- Page 33 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4.4 
+Discussion 
+The greatest proportion of images analysed from around the Pluto field survey consist of soft 
+sediments supporting a typically sparse deep-water fauna. The fauna was typical of the fauna 
+expected on the North-West Shelf (NWS) and slope. A total of 231 epifaunal species and 32 
+infaunal species were identified during the SKM (2006) survey. 
+The infauna of the Pluto field was sparse but highly diverse (given the limited number of 
+individuals collected). While a number of epifaunal species had not been recorded previously in 
+Australia, Western Australia or the NWS region, this is attributed to the limited number of previous 
+studies of the continental slope rather than the rarity of the fauna (SKM 2006). 
+Despite the limited distance between the Pluto and the Vincent and Enfield fields, the proportion 
+of epibenthic species common to both fields was low. The distribution of fauna across the Pluto 
+field differs to the patterns observed by AIMS during their recent studies around the Vincent and 
+Enfield fields, where the fauna was patchily distributed and more strongly related to substrate type 
+(rock outcrops versus soft sediments) than depth. The diversity of epifauna at Pluto was also lower 
+than was observed in the AIMS studies off the North West Cape but this is largely attributable to 
+the lack of rock outcrops in shallow water in the Pluto field. 
+While the majority of the Pluto field seabed was comprised of soft sediments, geotechnical data 
+indicated the presence of a pinnacle field located in about 300 m depth. The pinnacle field covers 
+an area  that is less than 3km2 and consist of solitary outcrops rather than continuous reef. It 
+remains unclear what the rock pinnacles are constructed from, however the structures provide 
+habitat for a diverse suite of epifaunal and demersal species, including fish that are not usually 
+found on the soft sediments.  
+4.5 
+Summary 
+The fauna observed was consistent with what would be expected to be found at the surveyed 
+depths on the North West Shelf. The distribution of fauna across the Pluto field differs to the 
+patterns observed by AIMS (Heyward and Rees 2001a and 2001b; Heyward et al. 2001 and 2001b) 
+during historical studies around the Vincent and Enfield fields, off North West Cape. AIMS 
+observed that the fauna was patchily distributed and more strongly related to substrate type (rock 
+outcrops versus soft sediments) than depth. At Vincent and Enfield, the highest diversity of fauna 
+was found on exposed rock outcrops. Preliminary geotechnical and geophysical data suggests that 
+hard substrate is limited in the Pluto field. ROV recordings also indicate that the hard substrate 
+located around 1000 m does not support a rich epifaunal community. The depth of water and 
+sediment movement over the near vertical walls of the hard substrate may be the factors limiting 
+the development of a rich epifaunal community (SKM 2006). 
+Despite the lack of similarities between the fauna in the collections made at Vincent-Enfield and 
+the historical survey at the Pluto field, which are separated by less than 300 km, the Western 
+Australian Museum researchers indicated that the species recorded from the Pluto field are 
+representative of the area and collection depths with most species having been collected 
+previously. 
+ 
+--- Page 34 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+5 
+Continental Shelf 
+5.1 
+Background 
+The assessment of the offshore habitats that occur on the continental shelf (<300m water depth), 
+have been based on ROV footage collected as part of subsea facility inspections around the Pluto 
+field within Permit Area WA-34-L and WA-48-L.  Whilst the Pluto platform itself is located within 
+WA-48-L, in 83m water depth, much of the subsea infrastructure including pipelines and wellheads 
+are in WA-34-L in ~190m water depth.  The seabed composition through these areas has been 
+previously described as being predominantly flat and featureless and comprises thick, 
+unconsolidated fine grained sands. The sediments support soft sediment benthic communities 
+dominated by infauna (including molluscs, crustaceans and worms) and isolated larger fauna (free 
+swimming cnidarian, demersal fish and benthic crustaceans). 
+5.2 
+Survey Method 
+A total of 56 ROV video records from several subsea inspections were used as a basis for 
+assessment. These included a review of footage from the following locations: 
+ 
+Xeres-1A Well Head, (depth ~190m) 
+ 
+Pluto Frond Mats (2015-2017), (depth ~170m) 
+5.3 
+Results 
+5.3.1 
+Xeres Well Head 
+The footage from the wellhead confirms that the seabed is comprised of soft unconsolidated 
+sediments, possibly fine sand silts (Figure 5-1).  The well head structure provides hard substrate for 
+the colonisation by a range of invertebrates such as barnacles, hydroids and anemones.  The 
+structure in turn provides habitat for a range of fish species, as shown in Figure 5-1. 
+ 
+--- Page 35 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+5.3.2 
+Pluto Frond Mats 
+The footage from the annual surveys of the Pluto frond mats also confirms that the seabed 
+surrounding the pipeline is comprised of soft unconsolidated sediments that is mainly fine sand 
+(Figure 5-4, Figure 5-5, Figure 5-5).   
+ 
+ 
+5.1 
+Discussion 
+Epifauna was observed to be most abundant on the continental shelf (150–200 m) and the 
+abundance of the fauna appeared to be inversely associated with depth, with distinct differences in 
+the fauna on the Shelf and slope (SKM 2006). However additional analysis of the proposed 
+trunkline route shows the pipelines and wellheads offer significant areas of hard bottom habitat in 
+a region that is characterised by soft unconsolidated sediments.  Figure 5-3 provides a snapshot of 
+images from the ROV locations surveyed relative to the trunkline alignment.   Due to the uniform 
+nature of the seabed across much of this area of shelf (as also confirmed by regional 
+geomorphological mapping, refer to IMCRA 4.0), the ROV locations are considered representative 
+of the larger project area and have been used to confirm that the trunkline route over the entire 
+section of seabed is likely to be dominated by sand and other sediment types. 
+It is the pipeline itself that provides hard substrate for the establishment of a habitat that supports 
+a diversity of species that includes invertebrates and fish.  The images within Figure 5-4 and Figure 
+5-5 show how cover by species can also vary. The most common forms present include barnacles, 
+sea whips (Octocorals), anemones, hydroids and to a lesser extent sponges and crinoids.  The type 
+and number of fish present is also highly variable and also depends on the relative position of the 
+pipeline above the seabed. Partially buried pipelines do not appear to provide the same habitat 
+complexity and opportunity that suspended or resting pipelines provide (McLean et al. 2017).   
+Fish assemblages and colonising invertebrate habitats on these artificial hard substrates also vary 
+with depth and age.  Generally speaking, the structures that are located in shallower water (<135m) 
+had a greater diversity of fish compared to habitats at 350m depth where the number of fish 
+species and abundance declined markedly (McLean et al. 2018).  The study by Bond (et al. 2018) 
+also confirmed that compared to adjacent natural seabed habitats, pipeline fish fauna were 
+characterised by higher relative abundance and biomass of commercially important species. 
+--- Page 36 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- Page 37 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- Page 38 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- Page 39 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+6 
+Conclusions 
+Regional studies and the site specific studies reviewed indicate that seabed material along the 
+proposed pipeline alignment (and around the gas field) is predominantly flat and featureless and 
+comprises thick, unconsolidated fine grained sands. The sediments support soft sediment benthic 
+communities dominated by infauna (including molluscs, crustaceans and worms) and isolated 
+larger fauna (free swimming cnidarian, demersal fish and benthic crustaceans).  
+Sedimentary infauna associated with soft unconsolidated sediments of the general area is 
+widespread and well represented along the continental shelf and upper slopes in the NWS region 
+(Woodside 2004; SKM, 2007; Brewer et al., 2007; RPS, 2011). Consequently, in the context of the 
+contiguous extent of habitats across the region, benthic habitat along the proposed pipeline 
+alignment consists primarily of soft unconsolidated sediments and is considered to be of relatively 
+low environmental sensitivity. 
+Benthic communities of filter feeders generally live in areas that have strong currents and hard 
+substratum (CALM, 2005) and are closely associated with substrate type, with areas of hard 
+substrate typically supporting more diverse epibenthic communities (Heyward et al., 2001).  The 
+only natural habitat that is not classified as soft sediment is the pinnacle field that lies in about 
+300m water depth, on the continental slope. The pinnacle field covers an area less than 3km2 but 
+the pinnacles are isolated forms and do not constitute continuous reef. It remains unclear what the 
+pinnacles are constructed from, however the structures provide habitat for a diverse suite of 
+epifaunal and demersal species that commonly occur elsewhere in the NWS. 
+Recent research has also confirmed that habitats containing the greatest biodiversity in these 
+offshore environments are the habitats formed by colonising invertebrates on oil and gas subsea 
+infrastructure including the well heads and pipelines.  These habitats and the species present on 
+these structures in the NWS of Western Australia have been subject to detailed assessment by 
+McLean et al. (2018), Bond et al. (2018) and McLean et al. (2017). These habitats not only have 
+structural complexity but also create habitat for a large diversity of fish species that commonly 
+occur elsewhere in the NWS but do not occur over soft unconsolidated sediments.   
+ 
+ 
+--- Page 40 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+7 
+References 
+Apache (2013). Coniston Novara Phase 2 Drilling EP Summary, Perth, Australia. 
+Baker C, Potter A, Tran M, and Heap AD (2008). Geomorphology and Sedimentology of the 
+Northwest Marine Region of Australia, Geoscience Australia, Record 2008/07, Geoscience Australia, 
+Canberra. 220pp. 
+Barry JP, Greene HG, Orange DL, Baxter CH, Robison BH, Kochevar RE Nybakken JW, Reed DL and 
+McHugh CM (1996). Biologic and Geologic Characteristics of Cold Seeps in Monterey Bay, California, 
+Deepwater Research I, vol. 43, no. 11-12, pp. 1739-1762. 
+BHP Billiton 2004, Stybarrow Development Draft EIS, Perth, Australia. 
+Bond, T., Partridge, J.C, Taylor, M.D., Langlois, T.J., Malseed, B.E., Smith, L.D., and McLean, D.L. 
+(2018). Fish associated with a subsea pipeline and adjacent seafloor of the North West Shelf of 
+Western Australia. Marine Environmental Research 141:53-65. 
+Brewer, D., Lyne, V., Skewes, T., Rothlisberg, P., 2007. Trophic systems of the North-west Marine 
+Region. CSIRO Marine and Atmospheric Research, Cleveland. 
+Department of Environment, Water, Heritage and the Arts (2008). North-west Marine Bioregional 
+Plan: Bioregional Profile, Commonwealth Government, Canberra, Australia. 
+ERM (2013). Scarborough Marine Studies. Environmental Characterisation Report. Reference 
+0177357.  Esso Australia Pty Ltd. 
+Fandry C, Revill A, Wenzkier K, McAlpine A, Aptse A, Masini R and Hillman K (2006). Contaminants 
+of the North West Shelf: Sources, Impacts, Pathways, and Effects, North West Shelf Joint 
+Environmental Management Study, Technical Report No. 13, CSIRO Marine and Atmospheric 
+Research.Froese and Pauly 2011. 
+Fugro (2010). Report on the Activity 2a Deepwater Field Development Geophysical AUV Survey, 
+North West shelf, Australia, Volume 1, Report for ExxonMobil, Perth, Australia. 
+Gage, J (2001) Deep-sea benthic community and environmental impact assessment at the Atlantic 
+frontier. Continental Shelf Research 21:957-986. 
+Geoconsult (2005).  Pluto AUV Survey 2005 Volume 1 of 18 Part 1 Summary of Results. 
+Heyward, A and Rees, M (2001a), Enfield/Laverda ROV-Based Deepwater Benthos Survey. Draft 
+Report to Woodside Energy Limited. AIMS, April, 2001, pp 17. 
+Heyward, A and Rees, M (2001b), Initial Seabed Biodiversity Survey in WA-271-P: general 
+conclusions and recommendations. Draft Report to Woodside Energy Limited. AIMS, September, 
+2001, pp 10. 
+--- Page 41 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+Heyward, A, Rees, M and Wolff, C 2001a, Vincent-Enfield-Laverda Final Report On Initial Deepwater 
+Benthos Sampling Survey. Draft Report to Woodside Energy Limited. AIMS, June, 2001, pp 27. 
+Heyward, A, Rees, M, Wolff, C and Smith, L 2001b, Exploration of biodiversity-data report on 
+benthic habitats and biological collections from an initial benthic survey conducted in the region of 
+WA-271-P. Draft Report to Woodside Energy Limited. AIMS, September, 2001, pp 50. 
+Heyward A, Revill A, Sherwood C. (2006). Review of Research and Data Relevant to Marine 
+Environmental Management of Australia’s North West Shelf, North West Shelf Joint Environmental 
+Management Study, Technical Report No. 1, CSIRO and Department of Environment. 
+Krylova EM and Sahling H. (2010). Vesicomyidae (Bivalvia): Current Taxonomy and Distribution, 
+PLoS ONE, vol. 5, iss. 4. 
+McLean, D.L., Partridge, J.C., Bond, Y., Birt, M.J., Bornt, K.R. Langlois, T.J. (2017). Using industry ROV 
+videos to assess fish associations with subsea pipelines. Continental Shelf Research 141:76-97. 
+McLean, D.L., Taylor, M.D., Partridge, J.C., Gibbons, B., Langlois, T.J., Malseed, B.E., Smith, L.D., Bond, 
+T. (2018). Fish and habitats on wellhead infrastructure on the north west shelf of Western Australia. 
+Continental Shelf Research 164:10-27 
+Last P.R and Stevens J.D (2009). Sharks and Rays of Australia, CSIRO Publishing. 
+Poore G.C.B (2004). Marine Decapod Crustacea of Southern Australia: A guide to Identification, 
+CSIRO Publishing. 
+Ramirez-Llodra E, Brandt A, Danovaro R, De Mol B, Escobar E, German CR, Levin LA, Martinez 
+Arbizu P, Menot L, Buhl-Mortensen P, Narayanaswamy BE, Smith CR, Tittensor DP, Tyler PA, 
+Vanreusel A, and Vecchione M (2010).  Deep, Diverse and Definitely Different: Unique Attributes of 
+the World’s Largest Ecosystem, Biogeosciences, vol. 7, pp. 2851–2899 
+RPS. 2011. Sediment quality surveys March-April 2011, Greater Western Flank Marine 
+Environmental Baseline Studies, RPS Planning and Environment Pty Ltd, Perth, WA. A study 
+commissioned by Woodside Energy Ltd. 
+Sinclair Knight Merz (SKM), 2007. Northwest Shelf Cumulative Environmental Impact Study – 
+Offshore Marine Cumulative Assessment. Report prepared for Woodside Energy Pty Ltd by Sinclair 
+Knight Merz, Perth, WA. 
+Slack-Smith, S (2006). Molluscs in Report on the Processing and identification of deep water marine 
+specimens from Pluto field. Report to SKM/Woodside Energy Limited. Staff of Aquatic 
+ZoologyDepartment, Western Australian Museum, January, 2006, pp 25. 
+Sorokin S and Brock E (2013). Identification and Quantification of Deepwater Epibenthos and 
+Bioturbation Traces From the Carnarvon Basin, North West Shelf, Western Australia, South Australian 
+Research and Development Institute (Aquatic Sciences), Adelaide. 
+--- Page 42 ---
+ 
+ 
+ 
+Woodside Scarborough 
+Offshore Benthic Marine Habitat Assessment 
+ 
+ 
+ 
+ 
+Sundby S. (1997). Turbulence and ichthyoplankton: influence on vertical distributions and encounter 
+rate, Scientia Marina, Lectures on Plankton and Turbulence, number 61, 159-176. 
+Woodside Energy Limited (2005). The Vincent Development Draft Environmental Impact Statement, 
+Perth, Australia. 
+Woodside Energy Limited (2006). Pluto LNG Development: Draft Public Environment Report/Public 
+Environment Review, Perth, Australia. 
+Woodside Energy Limited (2011). Browse LNG Development Draft Upstream Environmental Impact 
+Statement, Perth, Australia. 
+Woodside Energy Limited (2013).  Goodwyn Alpha (GWA) Facility Operations Environment Plan 
+Summary, Perth, Australia. 
+Woodside Energy Limited (2014). Browse FLNG Development Draft Environmental Impact 
+Statement. 
+ 
+--- Page 43 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by 
+any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+Appendix B 
+Dampier Archipelago Commonwealth waters Marine Benthic Habitat Survey  
+--- Page 44 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic Habitat Survey 
+18 January 2019 
+Commonwealth Waters Marine Benthic Habitat Survey
+18 January 2019
+Level 4, 600 Murray St 
+West Perth WA 6005 
+Australia 
+ 
+ 
+401012-02612-EN-REP-0001 
+www.advisian.com 
+--- Page 46 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+ 
+Table of Contents 
+Executive Summary ............................................................................................................................ v 
+1 
+Introduction ........................................................................................................................... 1 
+1.1 
+Project Background ............................................................................................... 1 
+1.2 
+Scope of Work ......................................................................................................... 1 
+1.3 
+Survey Location ....................................................................................................... 1 
+1.4 
+Previous Knowledge .............................................................................................. 2 
+2 
+Methods .................................................................................................................................. 3 
+2.1 
+Survey Design .......................................................................................................... 3 
+2.2 
+Field Survey .............................................................................................................. 3 
+2.3 
+Benthic Habitat Characterisation ...................................................................... 5 
+3 
+Results ...................................................................................................................................... 8 
+3.1 
+Benthic Habitat ....................................................................................................... 8 
+4 
+Discussions and Conclusions ......................................................................................... 14 
+5 
+References ............................................................................................................................ 15 
+ 
+ 
+ 
+--- Page 47 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+ 
+Marine Park............................................................................................................................................................................... 2 
+Dampier Marine Park ............................................................................................................................................................ 3 
+ground and Dampier Marine Park, December 2018 ................................................................................................ 4 
+located ........................................................................................................................................................................................ 8 
+ 
+ 
+ 
+ 
+--- Page 48 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+ 
+Executive Summary 
+The Scarborough gas resource is located approximately 375 km west-north-west off the Burrup 
+Peninsula and is part of the Greater Scarborough gas fields which are estimated to hold 9.2 Tcf (2C, 
+100%) of dry gas. Woodside is proposing to develop the Scarborough gas resource through new 
+offshore facilities connected by an approximately 430 km pipeline onshore. The proposal is to initially 
+develop the Scarborough gas field with wells, tied back to a semi-submersible floating production 
+unit (FPU) moored in 900 m of water close to the Scarborough field. This report has been developed 
+in support of environmental approvals associated with the Scarborough Project.  
+As part of the trunkline installation, Woodside is assessing the feasibility of using backfill material 
+from a potential borrow ground that has been identified in Commonwealth Waters. The potential 
+borrow ground is located adjacent to the north-western extent of the habitat protection zone of the 
+Dampier Marine Park. A benthic habitat survey of the potential borrow ground and surrounding 
+areas within the Dampier Marine Park was commissioned (this study) to support the environmental 
+impact assessment of the intended activities. 
+Surveys of marine benthic habitat of the potential borrow ground and nearby areas within the 
+Dampier Marine Park were undertaken between 18th and 20th December 2018. This report presents 
+the methodology and results from the survey. 
+Bare sandy substrate dominated most of the locations where towed/drop camera transects were 
+conducted. Where biota was observed, it typically consisted of invertebrates such as anemones and 
+crinoids at densities no greater than 10% and typically less than 5% cover. Of the 24 survey locations 
+within the potential borrow ground, sparse invertebrate cover was observed at only two locations. 
+Of the 51 survey locations within the habitat protection zone of the Dampier Marine Park, sparse 
+invertebrate cover was observed at 12 locations. 
+ 
+--- Page 49 ---
+ 
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+Introduction 
+1.1 
+Project Background 
+Woodside is assessing the feasibility of using backfill material from a potential borrow ground in 
+Commonwealth Waters. The potential borrow ground is adjacent to the north western extent of the 
+Dampier Marine Park (DMP). The area of the DMP that is adjacent to the potential borrow ground is 
+an International Union for Conservation of Nature (IUCN) Protected Area. It has been attributed 
+Category IV status, which has the primary objective to maintain, conserve and restore species and 
+habitats. An understanding of benthic communities at and surrounding the potential borrow ground 
+is required to help inform the impact assessment for the intended activities associated with using 
+the potential borrow ground. 
+This report presents the methodology and reports the findings of the benthic habitat survey that 
+was undertaken in December 2018 at the potential borrow ground and adjacent areas within the 
+DMP. 
+1.2 
+Scope of Work 
+The primary aim of the Commonwealth Waters survey was to gather information to support an 
+environmental impact assessment of using the proposed borrow ground. The survey was completed 
+to acquire qualitative data on species present, and to report on the presence of sensitive benthic 
+biota or habitat near the proposed borrow ground and the adjacent DMP. 
+1.3 
+Survey Location 
+The potential borrow ground is located directly north of the western extent of the DMP, about 9 km 
+north of the north-western extent of Legendre Island, outside the Dampier Archipelago (Figure 1-1). 
+--- Page 50 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+Park 
+1.4 
+Previous Knowledge 
+The Marine Park was proclaimed in December 2013, though has been known as Dampier Marine 
+Park since October 2017. DMP is significant because, as a whole, it provides protection for offshore 
+shelf habitats adjacent to the Dampier Archipelago, the area between Dampier and Port Hedland 
+and a seafloor rich with sponges (DNP, 2018). The habitat protection zone adjacent to the potential 
+borrow ground is allocated Category IV Protection as it provides important habitat for benthic 
+communities in the region. Previous knowledge of the benthic habitats and communities of the 
+survey location includes a study by the CSIRO (Pitcher et al 2016), which covered an extensive area 
+of the west Pilbara describing benthic habitats and categorizing the assemblages’ present. The 
+survey location appears to be on the outer fringes of the CSIRO study. Bathymetric information was 
+limited to nautical charts of the region. 
+ 
+--- Page 51 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+2 
+Methods 
+2.1 
+Survey Design 
+To optimise the field campaign, survey locations for video and still images were positioned to target 
+the potential borrow ground and surrounding area (Figure 2-1). A 5km buffer was applied to the 
+potential borrow ground to define the survey area in the Dampier Marine Park.  
+Existing historical data was not available to assist with directing survey effort. To maximise spatial 
+coverage over this area in the available timeframe, a 1 km grid survey pattern was applied. Locations 
+within the potential borrow ground and locations in the DMP closest to the potential borrow ground, 
+were prioritised. 
+ 
+Dampier Marine Park 
+2.2 
+Field Survey  
+The field survey was undertaken onboard the vessel Kaelani, operated by Bhagwan Marine, between 
+16th and 20th December 2018. A total of 24 transects were completed within the potential borrow 
+ground and a further 51 transects were completed within the DMP during the survey. Transects 
+varied in length from 30 m to about 230 m, though were typically around 100 m (Figure 2-2). The 
+planned survey locations at the southern extent of the DMP were unable to be surveyed due to time 
+constraints. Habitat data was obtained using a towed/drop camera array including digital recordings 
+of high resolution still photographs and high definition video footage. When possible, real-time 
+--- Page 52 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+standard definition footage was observed by an attending marine scientist on the vessel. Preliminary 
+qualitative habitat information was recorded into log sheets for subsequent review. Information 
+recorded to the log sheet for each transect included: 
+ 
+transect number (identifier) 
+ 
+time of transect data collection (start/end) and observed changes of habitat 
+ 
+dominant benthic habitat (substrate type and biota density) 
+ 
+approximate depth (as measured by the vessel echo sounder) 
+ 
+general comments relating to each transect. 
+Spatial positioning data was acquired using a Garmin GPSMap 62 and a Holux RCV-3000 located 
+onboard the vessel. Two units were used for redundancy. The global positioning system (GPS) units 
+recorded a tracklog for each day of operation and were time-synchronised with the laptops and 
+cameras used to record habitat data. 
+At each survey location the camera array started recording on the deck of the vessel, where 
+information about the transect and location was recorded before the array was deployed. Once the 
+camera array reached the seabed, the vessel was allowed to drift for two to three minutes, depending 
+on the rate of drift. When real-time viewing was available and more complex habitat was observed, 
+or bathymetry was more variable, the transect/drift was allowed to proceed for a longer period but 
+capped at around five minutes for operational efficacy. The typical drift speed was between 0.5 and 
+1.7 knots according to the vessel chart plotter.  
+ 
+ground and Dampier Marine Park, December 2018  
+--- Page 53 ---
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+2.3 
+Benthic Habitat Characterisation 
+High level habitat classes were derived from a benthic habitat map of the Dampier Archipelago by 
+MScience (2018). These classes were refined based on habitats and biota observed during the survey 
+(Table 2-1). The video footage and still imagery was reviewed after the field survey was complete, to 
+confirm habitat classifications and to refine spatial data where necessary by improving time logs of 
+habitat boundaries and transect start/end points. Where habitat boundaries or changes in epibenthic 
+density were different to the initial logs, the elapsed time in the video was applied to determine the 
+time and relative spatial position for the particular attribute and a new revision of the log was created. 
+Habitat information was georeferenced by relating the times recorded on the log sheets with the 
+position logged by the GPS onboard the vessel. Position information was logged by the Holux GPS 
+each second. For each spatial position received, the relative habitat information was attributed to 
+create habitat point data of the areas surveyed. 
+Habitat point data was imported into ArcMap geographical information systems platform to create 
+Esri shape files and to be displayed with other relevant spatial data for presentation in this report. 
+Habitat Class 
+Definition  
+Coral 
+Hard coral communities dominate and were present in ≥10% cover. Some 
+minor biota may be present (i.e. ascidians, bryozoans and sponges); 
+however, they are secondary in density and ecological function. No coral 
+was observed along any of the survey transects. 
+Algae 
+Macroalgae were the dominant biota (≥10% cover) over a consolidated 
+hard substrate that may contain sparse (≤10%) secondary biota (i.e. solitary 
+corals or seagrasses). No macroalgae or seagrass was observed along any 
+of the survey transects. 
+Invertebrates 
+Sessile and mobile benthic invertebrate biota (including crinoids, ascidians, 
+hydroids and sponges) were present (≥3%) on sandy substrate with little or 
+no other biota. Both sessile and mobile invertebrates were observed along 
+survey transects. Example images are supplied in Figure 2-3. 
+Bare Sediment 
+Substrate is predominantly bare sand. Biota is very sparse (≤10% cover of 
+macroalgae or coral and ≤3% invertebrates) or entirely absent. Bare 
+sediment was the dominant habitat class in the survey transects. Example 
+images are supplied in Figure 2-4. 
+--- Page 54 ---
+ 
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- Page 55 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- Page 56 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+3 
+Results 
+3.1 
+Benthic Habitat 
+At the proposed borrow ground bare sandy substrate dominated areas where towed/drop camera 
+transects were conducted. Where biota was observed, it typically consisted of invertebrates such as 
+anemones and crinoids at densities no greater than 10%. Of the 24 survey locations, invertebrates 
+were observed at only two (Figure 3-2 and Figure 3-3). Most transects were conducted in depths 
+between 40 m and 42 m. Four transects were conducted in water depths between 37 and 40 m.  
+Like the potential borrow ground, bare sandy substrate dominated areas where towed/drop camera 
+transects were conducted in the Dampier Marine Park. Where biota was observed, it typically 
+consisted of invertebrates such as anemones and crinoids at densities no greater than 10%. Of the 
+51 survey locations, sparse invertebrate cover (3–10%) was observed at 12 of them (Figure 3-4, 
+ranging from 31 m to 43 m. No particular association between habitat and depth is evident based 
+on this data.  
+ 
+located 
+ 
+--- Page 57 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+--- Page 58 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+--- Page 59 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+--- Page 60 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+--- Page 61 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+ 
+--- Page 62 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+ 
+4 
+Discussions and Conclusions 
+Towed video and drop camera survey of both the potential borrow ground and the DMP directly 
+adjacent to the borrow ground confirm that the seabed and its benthic composition are relatively 
+uniform in structure and composition. Both locations are dominated by bare substrate with large 
+areas of seabed that are apparently largely devoid of any epibenthic species. Where epibenthos is 
+present, the percentage cover of species is comparatively low (in the order of 5%), with no transects 
+recording greater than 10% coverage in the species present.  
+Common species present were alcyonaceans (mainly solitary soft corals), pennatulaceans (sea pens), 
+crinoids (feather stars), asteroids (sea stars), anemones and hydroids. No benthic primary producer 
+habitat in the form of hard corals, macroalgae or seagrass was recorded or observed along any of 
+the survey transects. 
+The benthic habitat observed during this survey appears to be consistent with a broad scale 
+characterisation of the Pilbara seabed undertaken by UWA and CSIRO (Pitcher et al 2016), which 
+categorises this area as “Assemblage 2” and describes it as “typically bare seabed interspersed with 
+moderately high cover of whips (0– 95.6%), median gorgonians (0–12.4%) and median sponges (0–
+73.4%), some cover of algae (0 25%), and low cover of alcyonarians (0–2.2%), corals (0–6.8%), coral 
+reef (0–5.4%), bioturbation (0– 13.4%) and halimeda (0–0.8%), and ~no cover of seagrass”.  
+The similarity between benthic habitats observed within the potential borrow ground and habitat 
+protection zone of the DMP during this survey, and those described above as Assemblage 2, 
+indicates that the area surveyed is well represented in the regional context as opposed to more 
+spatially discrete habitat features such as submerged coral reefs (Delambre Reef) and shoals (Tessa 
+Shoals). 
+ 
+ 
+--- Page 63 ---
+ 
+ 
+Woodside Energy Ltd 
+Dampier Archipelago 
+Commonwealth Waters Marine Benthic 
+Habitat Survey 
+ 
+ 
+5 
+References 
+DNP (Director of National Parks), 2018. North-west Marine Parks Network Management Plan 2018, 
+Director of National Parks, Canberra. 
+MScience, 2018. Marine Habitat Mapping: Dampier and Cape Lambert 2017. Unpublished report 
+MSA264R01 to Rio Tinto, Perth Western Australia, pp13.  
+Pitcher, C.R., Miller, M., Morello, E., Fry, G., Strzelecki, J., McLeod, I., Slawinski, D., Ellis, N., Thomson, 
+D., Bearham, D., Keesing, J., Donovan, A., Mortimer, N. Babcock, R., Fromont, J, Gomez, O., Hosie, A., 
+Hara, A., Moore, G., Morrison, S., Kirkendale, L., Whisson, C., Richards, Z., Bryce, M., Marsh, L., 
+Naughton, K., O’Loughlin, M., O’Hara, T., Boddington, D., Huisman, J. (2016) Environmental Pressures: 
+Regional Biodiversity — Pilbara Seabed Biodiversity Mapping & Characterisation. Final report, CSIRO 
+Oceans & Atmosphere, Published Brisbane, March 2016, 62 pages. 
+--- Page 64 ---
+Scarborough – Offshore Project Proposal 
+ 
+This document is protected by copyright. No part of this document may be reproduced, adapted, transmitted, or stored in any form by 
+any process (electronic or otherwise) without the specific written consent of Woodside. All rights are reserved.  
+Controlled Ref No:  SA0006AF0000002 
+Revision: 5 
+DCP No: 1100144791 
+ 
+Uncontrolled when printed. Refer to electronic version for most up to date information. 
+ 
+Appendix C 
+Montebello Marine Park Benthic Habitat Survey  
+ 
+--- Page 65 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Montebello Marine Park 
+Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+18 April 2019 
+ROV Analysis of the Scarborough Pipeline Route
+18 April 2019
+Level 4, 600 Murray St 
+West Perth WA 6005
+Australia 
+ 
+ 
+401012-02698 – REVO 
+www.advisian.com 
+--- Page 67 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+ 
+Table of Contents 
+Executive Summary ........................................................................................................................... viii 
+1 
+Introduction ............................................................................................................................ 11 
+1.1 
+Project Background ............................................................................................... 11 
+1.2 
+Environmental Setting of the Proposed Trunkline Route ...................... 12 
+1.2.1 
+Natural Values of the Montebello AMP .................................................... 13 
+1.2.2 
+Environmental Values of the Ancient Coastline at 125 m Depth 
+Contour (KEF) ....................................................................................................... 14 
+1.3 
+Objectives .................................................................................................................. 14 
+2 
+Methods ................................................................................................................................... 15 
+2.1 
+Survey Areas ............................................................................................................. 15 
+2.2 
+Remotely Operated Vehicle (ROV) Surveys ................................................. 20 
+2.3 
+Video Analysis ......................................................................................................... 20 
+2.3.1 
+Technical Memos (Neptune) .......................................................................... 20 
+2.3.2 
+Benthic Habitat Analysis .................................................................................. 20 
+2.4 
+Transect and Habitat Mapping ......................................................................... 21 
+3 
+Results ....................................................................................................................................... 22 
+3.1 
+Area 1 .......................................................................................................................... 22 
+3.1.1 
+Area 1a ................................................................................................................... 22 
+3.1.2 
+Area 1b ................................................................................................................... 26 
+3.1.3 
+Area 1c ................................................................................................................... 30 
+3.2 
+Area 2 .......................................................................................................................... 35 
+3.2.1 
+Area 2a ................................................................................................................... 35 
+3.2.2 
+Area 2b ................................................................................................................... 40 
+--- Page 68 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+3.2.3 
+Area 2c ................................................................................................................... 44 
+3.3 
+Area 3 .......................................................................................................................... 48 
+3.3.1 
+Area 3a ................................................................................................................... 48 
+3.3.2 
+Area 3b ................................................................................................................... 53 
+3.3.3 
+Area 3c ................................................................................................................... 57 
+3.4 
+Area 4 .......................................................................................................................... 61 
+3.4.1 
+Area 4a ................................................................................................................... 61 
+3.4.2 
+Area 4b ................................................................................................................... 66 
+3.4.3 
+Area 4c ................................................................................................................... 70 
+3.5 
+Area 5 .......................................................................................................................... 75 
+3.5.1 
+Area 5a ................................................................................................................... 75 
+4 
+Summary and Discussion .................................................................................................. 79 
+4.1 
+Area 1 .......................................................................................................................... 79 
+4.2 
+Area 2 .......................................................................................................................... 80 
+4.3 
+Area 3 .......................................................................................................................... 80 
+4.4 
+Area 4 .......................................................................................................................... 81 
+4.5 
+Area 5 .......................................................................................................................... 82 
+4.6 
+Previous Benthic Surveys .................................................................................... 83 
+5 
+References ............................................................................................................................... 85 
+ 
+--- Page 69 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+ 
+2019)......................................................................................................................................................................................... 11 
+--- Page 70 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+--- Page 71 ---
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+Appendix List 
+ Transect Memos (Neptune) 
+Additional Images Area 1 
+Additional Images Area 2 
+Additional Images Area 3 
+Additional Images Area 4 
+Additional Images Area 5 
+--- Page 72 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+Executive Summary    
+The Scarborough gas resource is located approximately 375 km west-north-west off the Burrup 
+Peninsula and is part of the Greater Scarborough gas fields. Woodside is proposing to develop the 
+Scarborough gas resource through new offshore facilities connected by an approximately 430 km 
+pipeline onshore. The proposal is to initially develop the Scarborough gas field with wells, tied back 
+to a semi-submersible floating production unit (FPU) moored in 900 m of water close to the 
+Scarborough field. This report has been developed in support of environmental approvals 
+associated with the Scarborough Project.  
+This report provides the results of ROV surveys which were undertaken for the Scarborough project 
+to characterise benthic habitat along the proposed trunkline route within the Montebello 
+Australian Marine Park (AMP). 
+The objectives of this study were to: 
+ 
+Confirm the environmental characteristics (physical and biological attributes) of the seabed 
+along the pipeline route, including identification and qualitative descriptions of seabed 
+habitat types and their general distribution; 
+ 
+Provide spatial and habitat representation of the area of the Montebello AMP that the 
+trunkline traverses; and 
+ 
+Provide benthic habitat data at Key Ecological Features (KEFs) including the ancient 
+coastline at the 125m depth contour KEF and potential turtle foraging habitat on hard 
+substrate in the AMP where the trunkline overlaps. 
+Five areas within the Montebello AMP were surveyed, with three Remote Operated Vehicle (ROV) 
+video transects undertaken within each area, except for Area 5 where only one transect was 
+completed. The benthic habitat and epibenthic organisms within each area of the Montebello AMP 
+were characterised through the assessment of the high definition (HD) video collected. Benthic 
+habitat was described and classified in accordance with the CATAMI Classification Scheme for 
+Scoring Marine Biota and Substrata in Underwater Imagery. Area 1, which was by far the deepest 
+location, and which had one transect within the KEF, was most different with a much lower cover of 
+benthic organisms than Areas 2 to 5. Areas 2 to 5 were quite similar in depth and in nature, with 
+some small differences in the density and occurrence of benthic organisms and also in substrate 
+type (e.g. variants of soft sediment bedforms and cover of biologenic gavel). A summary of 
+findings for each area is provided below along with a discussion of the ROV results in relation to 
+the published values for the Montebello AMP and 125m Depth Contour KEF.  
+Area 1 Summary 
+Area 1 was selected to assess the benthic habitat in the vicinity of the ancient coastline 125 m 
+depth contour KEF and to provide spatial coverage of the AMP. One transect in Area 1 was located 
+within the KEF (Transect 1A) and was 0.8 km from the eastern edge and 1.36 km from the north-
+western edge of the KEF. The most northern tip of this transect was located 0.45 km from the 
+--- Page 73 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+northern edge of the Montebello AMP and the south-western tip was 1.238 km from the western 
+edge of the Montebello AMP. The depth at the midpoint of the transects surveyed in this area 
+ranged from 103.2 m to 126.4 m. Benthic habitat was typically bare sand with various bedforms. 
+Some areas of seafloor were covered in a light bacterial mat and others were seen to have a cover 
+of biologenic gravel. No moderate or high relief features or areas of consolidated hard substrate 
+were present. Benthic organisms (sponges and soft corals) typically occurred as single or in very 
+low density aggregations. Mobile organisms including fish and echinoderms were also present on 
+occasion.  
+The environmental values of the KEF refer to potential areas of hard substrate or rocky 
+escarpments which may provide enhanced biodiversity or biologically important habitat in areas 
+otherwise dominated by soft sediments. However, no potential features of the KEF described above 
+were observed in any of the transects surveyed in Area 1.  
+Area 2 to 5 
+Areas 2 to 5 were selected to provide spatial coverage of the AMP, investigate areas of potentially 
+high rugosity, areas that may include ancient coastline and areas of potential turtle foraging 
+habitat. The depths in areas 2 to 5 were very similar with the midpoints depth of transects ranging 
+from approximately 70 m to 78 m. The benthic habitats present along all transects in Areas 2 to 5 
+were very similar to each other. The seafloor in each area was relatively flat and sandy with a light 
+to high cover of unconsolidated biologenic gravel and/or organic material. Small undulations of 
+the seafloor were seen at times, as was scouring which typically occurred around large benthic 
+organisms or aggregations of organisms. No significant high relief habitat features, or obvious 
+areas of consolidated hard substrate, were observed in Areas 2 to 5. Benthic epifauna was present 
+over the length of each transect, occurring in patches which varied from low (~5%) to high (~80%) 
+density. Area 5 tended to have lower cover of organisms than areas 2 to 4. Benthic fauna in all of 
+these areas comprised a diverse array of sponges and soft corals with varying forms, sizes and 
+colours. Hydroids were also apparent. Mobile fauna including echinoderms (sea stars, feather stars) 
+and Holothurians (sea cucumbers) and fish were common along most of the transects. Fish were 
+especially abundant amongst the patches of sponges and corals. Bioturbation of the seafloor was 
+common over the entire transect length and usually occurred in the form of thin trails, small 
+mounds or craters. 
+For many transects a higher cover of benthic organisms was often seen in areas with higher 
+amounts of biologenic gravel, however, benthic organisms were in no way limited to these areas, 
+also being common in areas with fine sediment with little or no biologenic gravel. While at times 
+the occurrence of benthic organisms could be loosely related to areas of high rugosity seen on 
+detailed bathymetric mapping, this was not always apparent.  
+The high biodiversity of sessile and mobile organisms seen at depths of around 70 m – 78 m in 
+Areas 2 to 5 of the Montebello AMO was in accordance with the natural values of the Montebello 
+AMP in that the area surveyed ‘includes diverse benthic and pelagic fish communities’. These areas 
+are all likely to provide foraging habitat for mobile (and potentially threatened) fauna such as 
+marine turtles and other fish fauna that feed on soft bodied benthic organisms such as sponges 
+and soft corals. 
+--- Page 74 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+The benthic habitat descriptions in the current study are generally in alignment with the findings of 
+previous (recent and historical) benthic habitat surveys undertaken in the Montebello AMP. These 
+studies have also reported the typical benthic habitat in the AMP as low relief sandy seafloor (with 
+various bedforms such as ripples and ridges) with occasional areas of rubble (often increasing at 
+more inshore sites). Dominant benthic organisms recorded for the AMP (noted to vary in diversity 
+and density between sites) typically include a wide variety of sponges, soft corals and crinoids.  
+ 
+ 
+--- Page 75 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+1 
+Introduction 
+1.1 
+Project Background 
+The Scarborough gas resource is located approximately 375 km west-north-west off the Burrup 
+Peninsula and is part of the Greater Scarborough gas fields which are estimated to hold 9.2 Tcf (2C, 
+100%) of dry gas. Woodside is proposing to develop the Scarborough gas resource through new 
+offshore facilities connected by an approximately 430 km pipeline onshore. The proposal is to 
+initially develop the Scarborough gas field with wells, tied back to a semi-submersible floating 
+production unit (FPU) moored in 900 m of water close to the Scarborough field. This report has 
+been developed in support of environmental approvals associated with the Scarborough Project.  
+Activities undertaken as a part of the Scarborough Project will include seabed preparation and 
+trunkline installation activities, which will result in localised seabed disturbance and ongoing 
+physical presence of the trunkline for the life of the project. The proposed pipeline is 
+approximately 32 inch in diameter and the disturbance corridor is estimated at less than 30 m. The 
+Scarborough trunkline is proposed to traverse through the northern section of the Montebello 
+Australian Marine Park (AMP) as shown in Figure 1-1. This report provides the results of ROV 
+surveys which were undertaken for the Scarborough Project to characterise benthic habitat along 
+the proposed trunkline route within the Montebello AMP.  
+ 
+--- Page 76 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+1.2 
+Environmental Setting of the Proposed Trunkline Route 
+The Scarborough Project occurs in Commonwealth waters off the northwest coast of Western 
+Australia (WA) within the North-west Marine Region (NWMR) (Integrated Marine and Coastal 
+Regionalisation of Australia (IMCRA) 4.0). The target fields occur within the Northern Carnarvon 
+Basin on the Exmouth Plateau, and are about 380 km offshore from Dampier, in water depths of 
+approximately 900 - 970 m, with the proposed trunkline ultimately crossing into State waters along 
+the same alignment as the Pluto Gas Export Pipeline (Figure 1-2). 
+ 
+A number of studies and reviews of the Exmouth Plateau and North West Shelf have been 
+compiled and/or undertaken to provide an understanding of the physical, biological and socio-
+economic environmental conditions within the Project Area. The majority of these have been made 
+available in the public domain. The environmental values of the Montebello AMP and the ancient 
+coastline KEF have been described in Sections 1.2.1 and 1.2.2 of this report.  
+The Trunkline Project Area extends from the State-Commonwealth boundary on the inner 
+continental shelf, onto the continental slope where it traverses the continental slope westwards to 
+the Offshore Project Area on the Exmouth Plateau. The eastern half of the Trunkline Project Area is 
+adjacent to the existing Pluto trunkline. The inner continental shelf is the area from the coast to 
+--- Page 77 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+about 30 m water depth, and the middle continental shelf is the area between 30 m and 120 m 
+water depth. At about 120 m depth, a terrace (start of the outer shelf) of gradients of between 5° 
+and 20° represents a paleo-shoreline and marks an important divide between the continental shelf 
+and continental slope (SKM, 2006). Sediments along the Trunkline Project Area are expected to be 
+dominated by sand as is typical of the continental slope in the Northwest Transition bioregion 
+(DEWHA, 2008a).  
+1.2.1 
+Natural Values of the Montebello AMP 
+Location 
+The Montebello Marine Park is located offshore of Barrow Island and 80 km west of Dampier 
+extending from the Western Australian state water boundary and is adjacent to the Western 
+Australian Barrow Island and Montebello Islands Marine Parks. The Marine Park covers an area of 
+3413 km² and water depths from less than 15 m to 150 m. The Marine Park was proclaimed under 
+the EPBC Act on 14 December 2013 and renamed Montebello Marine Park on 9 October 2017 
+(Director of National Parks, 2018). 
+Statement of Significance 
+The Montebello AMP is significant because it contains habitats, species and ecological 
+communities associated with the Northwest Shelf Province. It includes one KEF: the ancient 
+coastline at the 125-m depth contour (valued as a unique seafloor feature with ecological 
+properties of regional significance) (environmental values of the KEF are provided in Section 1.2.2).  
+The Marine Park provides connectivity between deeper waters of the shelf and slope, and the 
+adjacent Barrow Island and Montebello Islands Marine Parks. A prominent seafloor feature in the 
+Marine Park is Trial Rocks consisting of two close coral reefs. The reefs are emergent at low tide 
+(Director of National Parks, 2018). 
+Natural Values 
+The values of the Montebello AMP are outlined in the North-west Marine Parks Network 
+Management Plan 2018 (Director of National Parks, 2018). The Marine Park includes examples of 
+ecosystems representative of the Northwest Shelf Province, which is a dynamic environment 
+influenced by strong tides, cyclonic storms, long-period swells and internal tides. The bioregion 
+includes diverse benthic and pelagic fish communities, and ancient coastline thought to be an 
+important seafloor feature and migratory pathway for humpback whales. A KEF of the Marine Park 
+is the ancient coastline at the 125-m depth contour where rocky escarpments are thought to 
+provide biologically important habitat in areas otherwise dominated by soft sediments (Director of 
+National Parks, 2018). 
+The Marine Park supports a range of species including species listed as threatened, migratory, 
+marine or cetacean under the EPBC Act 1999. Biologically important areas within the Marine Park 
+include breeding habitat for seabirds, internesting, foraging, mating, and nesting habitat for marine 
+turtles, a migratory pathway for humpback whales and foraging habitat for whale sharks (Director 
+of National Parks, 2018). 
+--- Page 78 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+1.2.2 
+Environmental Values of the Ancient Coastline at 125 m Depth 
+Contour (KEF) 
+The shelf of the North-west Marine Region contains several terraces and steps which reflect 
+changes in sea level that occurred over the last 100 000 years. The most prominent of these 
+features occurs as an escarpment along the North West Shelf and Sahul Shelf at a depth of 125 m. 
+The ancient coastline at 125 m depth contour is defined as a KEF as it is a unique seafloor feature 
+with ecological properties of regional significance. The spatial boundary of this KEF, as defined in 
+the Conservation Values Atlas, is defined by depth range 115-135 m in the Northwest Shelf 
+Province and Northwest Shelf Transition provincial bioregions as defined in the Integrated Marine 
+and Coastal Regionalisation of Australia (IMCRA v 4.0) (DSEWPaC, 2012). The boundary of the KEF 
+in the study area is shown in Figure 2-1. 
+Environmental Values 
+The ‘environmental values’ of the ‘ancient coastline at 125 m depth contour’ KEF are described in 
+the Marine Bioregional Plan for the North-west Marine Region (DSEWPaC, 2012). The ancient 
+submerged coastline provides areas of hard substrate and therefore may provide sites for higher 
+diversity and enhanced species richness relative to surrounding areas of predominantly soft 
+sediment. Little is known about the fauna associated with the hard substrate of the escarpment, 
+likely to include sponges, corals, crinoids, molluscs, echinoderms and other benthic invertebrates 
+representative of hard substrate fauna in the North West Shelf bioregion (DSEWPaC, 2012).  
+The escarpment may also facilitate increased availability of nutrients off the Pilbara by interacting 
+with internal waves and enhancing vertical mixing of water layers. Enhanced productivity 
+associated with the sessile communities and increased nutrient availability may attract larger 
+marine life such as whale sharks and large pelagic fish (DEWHA, 2008).  
+1.3 
+Objectives 
+The objectives of the current study were to: 
+ 
+Characterise benthic habitat along the proposed trunkline route in the Montebello AMP;  
+ 
+Confirm the environmental characteristics (physical and biological attributes) of the seabed 
+along the pipeline route, including identification and qualitative descriptions of seabed 
+habitat types and their general distribution; 
+ 
+Provide spatial and habitat representation of the area of the Montebello AMP that the 
+trunkline traverses; and 
+ 
+Provide benthic habitat data at environmental sensitive locations including the ancient 
+coastline at the 125m depth contour Key Ecological Feature (KEF) and potential turtle 
+foraging habitat on hard substrate in the AMP where the trunkline overlaps. 
+--- Page 79 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+2 
+Methods 
+Habitat characterisation was undertaken using a remotely operated underwater vehicle (ROV) to 
+capture seabed imagery (video/stills) along pre-defined survey locations. Imagery was then used to 
+describe the physical habitats and the presence/absence of benthic communities within the vicinity 
+of the trunkline route in the section that traverses the Montebello AMP.  
+The survey was focused along the proposed trunkline route where it deviates from the existing 
+Pluto pipeline route (located in the eastern area of the multi-use zone of the park). Survey sites 
+reflected the potential variation in habitat, as determined by the geophysical data (e.g. bathymetry 
+and interpreted seabed substrates) and general representativeness of the main seabed 
+characteristics of the multi-use zone of the park, that the proposed trunkline route will traverse. 
+2.1 
+Survey Areas 
+Seafloor imagery was collected by Neptune, within five survey areas, which were sized 
+approximately 4 km x 250 m, inside the Montebello AMP. The survey areas selected provide spatial 
+coverage and representative habitat of the Montebello AMP. The locations of survey areas and 
+transects, along with transect depths are provided in Table 2-1 and Figure 2-1. Figure 2-1 also 
+provides the location of the ancient coastline 125 m depth contour KEF. 
+The five survey areas were selected for the following reasons: 
+ 
+Survey areas 1: Was selected to assess benthic habitat in the vicinity of the ancient 
+coastline 125 m depth contour KEF and to provide spatial coverage of the AMP (Figure 2-1 
+and Figure 2-2).  
+ 
+Survey areas 2 to 5: Were selected to provide spatial coverage of the AMP, identify any 
+outcropping / subcropping in rugose areas of seafloor (as seen on bathymetry) and assess 
+the benthic habitat in areas which could provide potential turtle foraging habitat (Figure 
+2-1, Figure 2-3, Figure 2-4, Figure 2-5 and Figure 2-6).  
+The approximate distance between all adjacent transects from each other is shown in Table 2-2. 
+Within each survey area, there were three proposed sampling locations (Figure 2-1). At each 
+location an ~500 m transect of trunkline was attempted to be surveyed. Transects were to provide 
+a snake like path deviating from the proposed pipeline route by approximately 100 m each side of 
+the pipeline and were to follow the pipeline route in a parallel direction (rather than running 
+perpendicular). A kilometre buffer was allowed around each survey location, for flexibility given 
+weather conditions etc. A minimum distance of 200 m between transects was to be maintained. 
+Due to strong currents and the ROV tether management it was not possible to run the transect 
+across the proposed pipeline route in Area 5 and the transect locations 5B and 5C were unable to 
+be surveyed. Table 2-1 provides details for all transects.  
+ 
+--- Page 80 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+Survey 
+Area 
+ 
+Sampling 
+Location 
+ 
+Position GDA94  
+Zone 50 (Midpoint) 
+Potential 
+Seafloor 
+Features 
+Actual 
+Midpoint  
+Depth (m) 
+Latitude 
+Longitude 
+Survey Area 
+1 
+1A 
+318462.69 
+7787004.58 
+125m contour KEF 
+-126.4 
+1B 
+319281.801 
+7785309.82 
+125m contour KEF 
+-110.2 
+1C 
+320006.8476 
+7783542.972 
+125m contour KEF 
+-103.2 
+Survey Area 
+2 
+2A 
+328859.16 
+7781967.15 
+Outcrop/subcrop 
+-70.6 
+2B 
+330692.8515 
+7781974.137 
+Outcrop/sand 
+-74.4 
+2C 
+332650.32 
+7781636.45 
+Outcrop/sand 
+-74 
+Survey Area 
+3 
+3A 
+336633.23 
+7781316.65 
+Outcrop/subcrop 
+-73.8 
+3B 
+338590.04 
+7781516.29 
+Sand 
+-72.5 
+3C 
+341540.88 
+7781917.17 
+Outcrop/subcrop 
+-71.6 
+Survey Area 
+4 
+4A 
+342526.27 
+7782010.53 
+Sand 
+-75.3 
+4B 
+344543.13 
+7782286.02 
+Sand/subcrop 
+-74.5 
+4C 
+346553.46 
+7782136.72 
+Subcrop/outcrop 
+-78.2 
+Survey Area 
+5 
+5A 
+361146.91 
+7778773.61 
+Sand 
+-74.6 
+5B 
+Not surveyed 
+Sand 
+NA 
+5C 
+Not surveyed 
+Sand 
+NA 
+Transects 
+Distance  
+1A TO 1B  
+1.85 km 
+1B TO 1C 
+1.88 km 
+1C TO 2A 
+1.88 km 
+2A TO 2B  
+1.88 km 
+2B TO 2C  
+1.88 km 
+2C TO 3A  
+3.98 km 
+3A TO 3B 
+1.88 km 
+3B TO 3C 
+2.89 km 
+3C TO 4A  
+0.98 km 
+4A TO 4B  
+2.06 km 
+4B TO 4C 
+1.96 km 
+4C TO 5A 
+15 km 
+--- Page 81 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+ 
+--- Page 82 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+ 
+ 
+--- Page 83 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+ 
+--- Page 84 ---
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+2.2 
+Remotely Operated Vehicle (ROV) Surveys 
+ROV surveys were undertaken by Neptune at each of the survey locations provided in Table 2-1 
+and shown in Figure 2-1. HD video was collected from a standardised height of approximately 1 m 
+to 2 m. The camera was angled where possible to capture both the seabed and forward facing 
+perspective of the general seascape. Depth and geospatial data of the ROV location was recorded 
+at all sites. The depth and location of the midpoint of each transect is provided in Table 2-1. 
+2.3 
+Video Analysis 
+2.3.1 
+Technical Memos (Neptune) 
+Following the collection of the ROV video data, Neptune prepared a short technical memo for each 
+transect which included the survey date, time, area of operations, location, brief seabed 
+description, conclusions and recommendations and any issues encountered. All technical memos 
+were reviewed and are provided in Appendix A.  
+2.3.2 
+Benthic Habitat Analysis 
+Prior to assessment of the benthic habitat, potential differences in seafloor bathymetry / rugosity 
+were identified along each of the transect routes and five points of interest were selected for each. 
+On video analysis, still images from each of these locations were captured.  
+--- Page 85 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+High definition (HD) video data was viewed using VLC Media Player and the benthic habitat and 
+sessile organisms present were classified in accordance with the CATAMI Classification Scheme for 
+Scoring Marine Biota and Substrata in Underwater Imagery (http://CATAMI.github.io/) (Althaus et 
+al. 2014). Data specifically collected and reported for each transect included: 
+ 
+Substrate Type 
+ 
+Bedform 
+ 
+Relief 
+ 
+Bioturbation 
+ 
+Bacterial mats 
+ 
+Flora  
+ 
+Fauna 
+HD video assessment showed that the seafloor along all transects was low profile and no moderate 
+or high profile features were present within any transect. For all transects surveyed, the seafloor 
+habitat was found to be very similar along the entire transect length, or consisted of a mosaic of 
+benthic habitat types / variations in habitat type which changed continually at small scales 
+(typically a couple of m’s) but represented the transect as a whole (e.g. area of bare sandy 
+substrate, to area of sponges/corals on sandy substrate, back to bare substrate, or continually 
+changing percentage cover of sponges and corals). For these reasons, and the qualitative nature of 
+the assessment, an overall habitat classification was applied to each transect.  
+Still images of the various states of benthic habitat and the sessile benthic organisms seen along 
+each transect were also taken from the HD video. Some of these were georeferenced and are 
+overlaid on the transect maps. The report Appendices also include a greater number of images 
+from each transect which are provided to demonstrate the small scale variability within a single 
+general habitat type.    
+2.4 
+Transect and Habitat Mapping 
+Transects were created as line shapefiles from ROV derived X, Y point data. High resolution (2 m) 
+bathymetry data was then used to generate the underlying raster surface as well as 2 m contour 
+line data. All data was projected in GDA MGA Zone 50 coordinate system and processed in 
+ArcMAP 10.4. 
+As the benthic habitat along each individual transect was generally the same and consisted of 
+often very small scale (every few meters) and continual changes in substrate (e.g. sand ripple type) 
+or the cover of benthic organisms (i.e. changes in density of benthic organisms), georeferenced 
+‘habitat types’ were not defined along the length of each transect. Each transect was mapped with 
+detailed seafloor bathymetry and these transect maps were overlaid with georeferenced images of 
+the benthic habitat along the transect.   
+--- Page 86 ---
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+3 
+Results 
+3.1 
+Area 1  
+Three transects (of varying length) were surveyed in Area 1 and are described in more detail below. 
+The depth at the midpoint of these transects ranged from 103.2 m to 126.4 m. One transect in Area 
+1 (Transect 1a) was located within the KEF; located 0.8 km from the eastern edge and 1.36 km from 
+the north-western edge of the KEF. The most northern tip of this transect was located 0.45 km from 
+the northern edge of the Montebello AMP and the south-western tip was 1.238 km from the 
+western edge of the Montebello AMP. While some representative images of each transect are 
+provided in the Sections below, Appendix B provides additional images of the benthic habitat and 
+organisms seen along each transect in Area 1.  
+3.1.1 
+Area 1a 
+Notes provided by Neptune for Area 1a included: 
+
+The ROV transect crossed the pipeline route at E318445, N7786967 (time stamp 13:49:11).
+
+The ROV was on bottom at 13:49 and off bottom at 14:03.
+
+The seabed comprised a flat fine sandy seabed, with small isolated sand waves. There was
+a sparse benthic sand-dwelling habitat. Ripples had an organic/algae covering, particularly
+in the troughs. Isolated corals also occurred on the sand.
+
+No significant high relief habitat features were observed.
+
+Due to strong currents and the ROV tether management it was not possible to run the
+transect more along the proposed pipeline route.
+Analysis of video data by Advisian was undertaken and the following additional notes regarding 
+benthic habitat in Area 1a are provided:  
+
+The entire seafloor along the transect in Area 1a consisted of a low relief, flat and fine
+sandy seabed with bedforms alternating between small 2D and 3D ripples (< 10 cm) and
+some areas which had no ripples.
+
+No significant, or other, moderate or high relief features, or areas of hard substrate, were
+present. The transect ran almost entirely along the 126 m depth contour (Figure 3-2).
+
+Transect 1a was entirely located within the boundary of the ancient coastline KEF (refer to
+substrate with high biodiversity) were noted here, and the transect was comprised fully of
+soft sediment habitat.
+--- Page 87 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+The seabed was generally bare sand (with very occasional benthic epifauna) and much of 
+the transect area was noted to have a light covering of organic matter. This is very likely to 
+be a bacterial mat considering the water depth and lack of light penetration in this location 
+(refer to Figure 3-2 and Appendix B for images). 
+ 
+No benthic flora (i.e. macroalgae or seagrass) was present in Area 1a. 
+ 
+Benthic epifauna were present, although were quite uncommon. They generally occurred 
+as single individuals (i.e. not in aggregations / clusters). Benthic epifauna included 
+echinoderms (e.g. brittle stars and feather stars), sponges (erect simple, erect laminar, erect 
+branching and cup like forms) and cnidarians (whip corals and quill corals (seapens) (refer 
+to Table 3-1 for additional detail and CATAMI classification codes).  
+ 
+The percentage cover of benthic organisms (within the entire video frame) in Area 1a 
+ranged from 0% to ~5% (excluding any cover of biologenic gravel) over the entire transect 
+length. No obvious bathymetric features could be seen on the transect maps or 
+corresponded with the occurrence of different substrate types (e.g. sand ripples / flat sand 
+/ steps) or scattered benthic organisms. The benthic organisms recorded occurred on all 
+different substrate types/bedforms. 
+ 
+Occasional bioturbation of the seabed in the form of light trails, small mounds and craters 
+was seen over the entire transect indicating the presence of various mobile fauna living on 
+top of and within the seabed.   
+ 
+Mobile fauna were seen on occasion but were also uncommon. They included small bony 
+fishes (often quickly moving out of the field of view of the ROV) and jellies. Both types of 
+fauna were unidentified. 
+ 
+Due to currents affecting the stability of the ROV, along with a high level of suspended 
+material in the water at times, visibility of the seabed was compromised in places. 
+However, these less visible areas are very likely to be similar to the seafloor which could be 
+seen based on the overall transect assessment.   
+A summary of the general benthic habitat characteristics, flora and fauna seen along the transect in 
+Area 1a is provided in Table 3-1. This table also provides the CATAMI Species Codes for each 
+seafloor feature and taxa that were identified.  
+The benthic habitat in the location where the transect crossed the pipeline route (as per the time 
+stamp provided by Neptune) is shown in Figure 3-1 and consists of rippled bare sand.  
+A map showing the location of the transect in Area 1a in relation to seafloor bathymetry and the 
+KEF, along with some georeferenced representative images of benthic habitat in this area, is 
+provided in Figure 3-2. No correlation between the seafloor bathymetry / rugosity as evident on 
+the transect map and the occurrence of benthic organisms was apparent for Transect 1a.   
+Additional seafloor images and images of some of the isolated benthic fauna recorded in Area 1a 
+are provided in Appendix B.  
+--- Page 88 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+Habitat 
+Features 
+Description 
+CATAMI  
+Species 
+Code(s) 
+Occurrence 
+Substrate Type 
+Unconsolidated (soft): Sand/mud (<2mm) 
+82001005 
+Entire Transect 
+Bedform 
+2D ripples (<10 cm height) 
+3D ripples (<10 cm height) 
+82002003 
+82002007 
+Alternating 2D and 
+3D ripples over 
+transect 
+Relief 
+Flat 
+82003001 
+Entire Transect 
+Bioturbation 
+Bioturbation: Crawling traces: Thin trail 
+Bioturbation: Dwelling traces: Small mound 
+Bioturbation: Dwelling traces: Crater cone 
+81005001 
+81001003 
+81001012 
+Occasional 
+sightings over 
+entire transect 
+Bacterial mats 
+Bacterial mat 
+80000000 
+Around ½ transect 
+Flora  
+Nil 
+NA 
+NA 
+Fauna 
+Echinoderms: Ophiuroids: Brittle / snake stars 
+Echinoderms: Feather stars 
+ 
+Sponges: Erect simple 
+Sponges: Erect laminar 
+Sponges: Erect branching 
+Sponges: Cup like 
+Corals: Black & Octocorals: Whip 
+Corals: Black & Octocorals: Quill (seapen) 
+Jellies 
+Fishes: Bony fishes 
+25160901 
+25000000 
+10000916 
+10000913 
+10000915 
+10000909 
+11168917 
+11168918 
+80600903 
+37990083 
+Occasional 
+sightings over the 
+entire transect 
+length – most 
+organisms occurred 
+in isolation 
+--- Page 89 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+ 
+--- Page 90 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+3.1.2 
+Area 1b 
+Notes provided by Neptune for Area 1b included: 
+ 
+The ROV crossed the proposed pipeline route at E 319248, N 7785254 at approximately 
+17:44:15.   
+ 
+The ROV was on bottom at 17:43 and off bottom at 17:48. 
+ 
+The seabed comprised a typically flat fine sandy seabed with ripples and larger sand waves. 
+There was sparse benthic sand-dwelling habitat. Sand ripples had an organic/algae 
+covering particularly in the troughs. The small sand wave crests (probably less than 0.5 m 
+high) were cleaner and could be seen to prograde over the sediments burying isolated 
+benthic fauna which typically occurred as soft corals and sponges.  
+ 
+No significant high relief habitat features were observed.  
+ 
+Due to strong currents and the ROV tether management it was not possible to run the 
+transect more along the proposed pipeline route. 
+Analysis of video data by Advisian was undertaken and the following additional notes regarding 
+benthic habitat in Area 1b are provided:  
+ 
+The seafloor along the transect in Area 1b was similar to that observed in Area 1a and was 
+also similar along the entire transect length.  
+ 
+Where the transect crossed the proposed pipeline route (as per the time stamp provided 
+by Neptune), a flat sandy seafloor with 3D ripples was present (see image in Figure 3-3). 
+ 
+Benthic habitat typically consisted of a low relief sandy seabed, with bedforms alternating 
+between small 2D and 3D ripples and areas of flat sand. A series of small ‘steps’ / rises in 
+the sand occurred over the entire length of the transect and these were generally <50 cm 
+high. These ‘steps’ were identified as ‘sand wave crests’ by Neptune. Towards the end of 
+the transect the small 2D and 3D sand ripples became slightly less common and the 
+seafloor had a slightly flatter form. This area of flatter sand is not considered to be a 
+separate habitat type, nor can it been identified on the transect map showing detailed 
+bathymetry. Images of the variable types of sandy seafloor along Transect 1b are provided 
+in Figure 3-4 and Appendix B. 
+ 
+No significant, or other, moderate or high relief features, or areas of consolidated hard 
+substrate, were present in Area 1b. However, some small areas of scattered biologenic 
+rubble (perhaps shell, coral or small gravel) were noted along the transects length (see 
+detailed bathymetry.  
+ 
+Area 1b was located near to, but not within, the area mapped as the KEF (ancient coastline 
+125 m depth contour). The transect traversed an area of seabed which had a depth of 
+--- Page 91 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+around 108 m to 113 m (refer to Figure 3-4). No potential features of the KEF (i.e. hard 
+substrate with high biodiversity) were seen here.  
+ 
+Some areas of sand were bare while others were covered in a light bacterial mat. This 
+covering occurred over the entire transect however was more prevalent in the troughs of 
+ripples and the base of each of the sand ‘steps’. It was also common towards the end of 
+the transect where sand ripples were less common.  
+ 
+No benthic flora (i.e. macroalgae or seagrass) was present in Area 1b.  
+ 
+Benthic epifauna were present, although were relatively uncommon and most often 
+occurred as single organisms. Fauna included echinoderms (e.g. feather stars and sea 
+cucumbers), cnidaria (e.g. seapens), soft corals and sponges (various erect forms). Some 
+organisms were partially buried under the sand and could not be identified (refer to Table 
+3-2 for additional detail and CATAMI classification codes).  
+ 
+The percentage cover of benthic organisms (within the entire video frame) in Area 1b 
+ranged from 0% to ~10% (excluding cover of biologenic gravel) over the entire transect 
+length. As for Transect 1a, no obvious bathymetric features were seen on the transect 
+maps or corresponded with the occurrence of different substrate types (e.g. sand ripples / 
+flat sand / steps) or these scattered benthic organisms. These organisms occurred on all 
+different substrate ‘types’. 
+ 
+Small bony fishes were seen on occasion, usually quickly moving out of the field of view of 
+the ROV but were not identified for this assessment.  
+ 
+Bioturbation of the seafloor in the form of small mounds, craters and thin trails was seen 
+along the entire length of the transect indicating the presence of mobile organisms living 
+on and within the seabed.  
+A summary of the habitat characteristics, flora and fauna recorded in Area 1b is provided in Table 
+3-2. This table also provides the CATAMI Species Codes for each seafloor feature and taxa 
+identified. 
+The benthic habitat in the location where the transect crossed the pipeline route (as per the time 
+stamp provided by Neptune) is shown in Figure 3-3 and consists of 3D rippled sand with a small 
+amount of biologenic gravel.  
+A map showing the location of the transect in Area 1b in relation to bathymetry and the KEF, along 
+with some georeferenced representative images of benthic habitat, is provided in Figure 3-4. No 
+correlation between the seafloor bathymetry / rugosity and occurrence of benthic organisms could 
+be seen for Transect 1b. Less sand ripples were apparent in the north-eastern deeper portion of 
+the transect but this could not be seen on the mapping. 
+Additional images of benthic habitat and organisms present are provided in Appendix B. 
+--- Page 92 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+  
+Habitat 
+Features 
+Description 
+CATAMI  
+Species Code 
+Occurrence 
+Substrate Type 
+Unconsolidated (soft): Sand/mud (<2mm) 
+82001005 
+Entire Transect 
+Bedform 
+2D ripples (<10 cm height) 
+3D ripples (<10 cm height) 
+82002003 
+82002007 
+Alternating 2D and 
+3D ripples over 
+transect 
+Relief 
+Flat (with some small sand steps <50 cm) 
+82003001 
+Entire Transect 
+Bioturbation 
+Bioturbation: Crawling traces: Thin trail 
+Bioturbation: Dwelling traces: Small mound 
+Bioturbation: Dwelling traces: Crater cone 
+81005001 
+81001003 
+81001012 
+Occasional over 
+entire transect 
+Bacterial mats 
+Bacterial mat 
+80000000 
+Around ½ transect 
+Flora  
+Nil 
+NA 
+NA 
+Fauna 
+Echinoderms: Feather stars 
+Echinoderms: Sea cucumbers 
+ 
+Sponges: Erect simple 
+Sponges: Erect laminar 
+Sponges: Erect branching 
+Sponges: Cup like 
+Corals: Black & Octocorals: Quill (seapen) 
+Corals (unidentified soft corals) 
+Fishes: Bony fishes 
+25000000 
+25400901 
+10000916 
+10000913 
+10000915 
+10000909 
+11168918 
+11168000 
+37990083 
+Occasional 
+sightings over the 
+entire transect 
+length – most 
+organisms occurred 
+in isolation 
+--- Page 93 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+ 
+--- Page 94 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+3.1.3 
+Area 1c 
+Notes provided by Neptune for Area 1c included: 
+ 
+The ROV crossed the proposed pipeline route at E320057, N7783523 at approximately 
+18:41:46.   
+ 
+The ROV was on bottom at 18:34 and off bottom at 18:49. 
+ 
+The south western margin of the track showed the seabed was flat comprising sand and 
+larger gravel to small boulder sized carbonate debris which may be a localised hardpan 
+formed from biological activity or sub-outcropping calcarenite.   
+ 
+In the vicinity of the pipeline route the seabed was typically flat and had ripples associated 
+with it. These typically had an organic/algae covering particularly in the troughs. Isolated 
+soft corals also occurred. 
+ 
+The seabed comprised a flat sandy seabed which had a sparse benthic habitat.  
+ 
+No significant habitat features were observed.  
+ 
+Due to strong currents and the ROV tether management it was not possible to run the 
+transect more along the proposed pipeline route. 
+Analysis of video data by Advisian was undertaken and the following additional notes regarding 
+benthic habitat in this location are provided:  
+ 
+The entire seafloor along the transect in Area 1c was flat and the bedforms alternated 
+continually between flat bare sand to flat sand with small ripples (of both 2D and 3D 
+forms) as for Area 1a and 1b. Some areas of seafloor had a higher cover of biologenic 
+rubble (of unidentified origin) while others were bare (see Figure 3-6 and Appendix 2). 
+ 
+In the vicinity of the pipeline route (as identified by the timestamp provided by Neptune), 
+the seafloor was sandy with small ripples and occasional epifauna (see Figure 3-5). 
+ 
+No moderate or high relief features or areas of consolidated hard substrate were present 
+along the transect in Area 1c. However, some areas of biologenic rubble (perhaps shell, 
+coral or small gravel but unidentifiable) were noted on the seafloor. However, the location 
+of these areas could not be determined on the transect map with detailed bathymetry.   
+ 
+Area 1c was located near to, but not within, the area mapped as the KEF (ancient coastline 
+125 m depth contour). The transect traversed an area of seabed which had a depth of 
+around 95 to 100 m depth (see Figure 3-6). No potential features of the KEF (i.e. hard 
+substrate with high biodiversity) were seen in Area 1c. 
+--- Page 95 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+Some areas of sand were bare while others were covered in a light bacterial mat. The 
+bacterial mat was more prevalent in the troughs of ripples. This occurred over the length 
+of the transect. 
+ 
+Benthic epifauna were present on occasion and included echinoderms (e.g.  feather stars 
+and sea stars), cnidaria (e.g. seapens), soft corals (various forms) and sponges (various 
+forms). Some organisms were buried under the sand and could not be identified (further 
+detail and CATAMI classifications are provided in Table 3-3).  
+ 
+The percentage cover of benthic organisms (within the entire video frame) in Area 1c 
+ranged from 0% to ~ 15% and was typically greater in areas that had a higher cover of 
+biologenic gravel. However, no obvious bathymetric features seen on the transect map 
+corresponded with the occurrence of different substrate types (e.g. sand ripples / flat 
+sand), areas with higher cover biologenic gravel or these scattered benthic organisms.  
+ 
+Bioturbation of the seafloor in the form of small mounds, craters and thin trails was seen 
+over the transect length, evidence of mobile organisms living within and on the seafloor. 
+ 
+Sightings of mobile fauna were uncommon but included echinoderms (sea stars and sea 
+cucumbers) and various small bony fishes (unidentified and usually quickly moving out of 
+the field of view of the ROV).  
+A summary of the habitat characteristics, flora and fauna seen in Area 1c is provided in Table 3-3. 
+This table also provides the CATAMI Species Codes for each seafloor feature and taxa identified.  
+The benthic habitat in the location of the pipeline crossing in Area 1c (as per the time stamp 
+provided by Neptune) is shown in Figure 3-5 and includes a rippled sandy seabed with a low (<5%) 
+cover of benthic organisms and some biologenic gravel. 
+A map showing the location of the transect in Area 1c in relation to bathymetry and the KEF, along 
+with georeferenced representative images of benthic habitat is provided in Figure 3-6. No obvious 
+correlation between the seafloor bathymetry / rugosity and occurrence of different habitat types or 
+cover of benthic organisms could be seen for Transect 1c when looking at the transect map. 
+However, video analysis noted that benthic cover was typically greater in areas which had a higher 
+cover of biologenic gravel.   
+Additional images of the seafloor and benthic organisms in Area 1c are provided in Appendix B.  
+--- Page 96 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+  
+Habitat 
+Features 
+Description 
+CATAMI  
+Species Code 
+Occurrence 
+Substrate Type 
+Unconsolidated (soft): Sand/mud (<2mm) 
+82001005 
+Entire Transect  
+Bedform 
+2D ripples (<10 cm height) 
+3D ripples (<10 cm height) 
+82002003 
+82002007 
+Alternating 
+between flat, 
+2D and 3D 
+ripples over 
+transect 
+Relief 
+Flat 
+82003001 
+Entire Transect 
+Bioturbation 
+Bioturbation: Crawling traces: Thin trail 
+Bioturbation: Dwelling traces: Small mound 
+Bioturbation: Dwelling traces: Crater cone  
+81005001 
+81001003 
+81001012 
+Occasional over 
+entire transect 
+Bacterial mats 
+Bacterial mat 
+80000000 
+Around ½ 
+transect 
+Flora  
+Nil 
+NA 
+NA 
+Fauna 
+Echinoderms: Feather stars 
+Echinoderms: Feather stars - Unstalked crinoids 
+Echinoderms: Sea stars  
+Echinoderms: Sea cucumbers 
+ 
+Sponges: Erect simple 
+Sponges: Erect laminar 
+Sponges: Erect branching 
+Sponges: Cup like 
+25000000 
+25001902 
+25102000 
+25400901 
+10000916 
+10000913 
+10000915 
+10000909 
+Occasional 
+sightings over 
+the entire 
+transect length 
+– most 
+organisms 
+occurred in 
+isolation 
+ 
+--- Page 97 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+Habitat 
+Features 
+Description 
+CATAMI  
+Species Code 
+Occurrence 
+Sponges: Crusts: Creeping / ramose 
+Sponges: Massive forms – simple 
+Corals: Black & Octocorals: Quill (seapen) 
+Corals (unidentified soft corals) 
+Corals: Fleshy: Arborescent  
+Corals: Non-fleshy: Bushy  
+Fishes: Bony fishes 
+10000917 
+10000904 
+11168918 
+11168000 
+11168911 
+11168908 
+37990083 
+--- Page 98 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+ 
+--- Page 99 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+3.2 
+Area 2  
+Three transects (of varying length) were surveyed in Area 2 and are described in more detail below. 
+The depth at the midpoint of each of these transects ranged from 70.6 m to 74.4 m. While some 
+representative images of each transect are provided in the Sections below, Appendix C provides 
+additional images of benthic habitat and organisms seen along each transect in Area 2. 
+3.2.1 
+Area 2a 
+Notes provided by Neptune for Area 2a included: 
+ 
+The ROV crossed the proposed pipeline route at E328839, N7781947 at approximately 
+06:48:04.   
+ 
+The ROV was on bottom at 06:34 and off bottom at 06:59. 
+ 
+The seabed was flat and comprised sand with subordinate bioclastic gravel. Benthic fauna 
+included prolific soft corals, including large gorgonians and sponges. 
+ 
+The seabed comprised a flat and predominantly sandy seabed which had considerable 
+benthic habitat in the form of soft corals and sponges.  
+ 
+No significant high relief habitat features were observed. 
+Analysis of video data by Advisian was undertaken and the following additional notes regarding 
+benthic habitat in this location are provided:  
+ 
+The seafloor along Transect 2a was relatively flat and sandy with a light to high cover of 
+biologenic gravel and/or organic material over its entire length. Some areas were relatively 
+bare while others had a low (~5%) to high (~75%) density of benthic organisms. This 
+benthic cover changed continually (within meters) over the transects length. Small 
+undulations of the seabed were seen at times but no other bedforms such as sand ripples 
+or sand waves were apparent (images are provided in Figure 3-8 and in Appendix C). 
+ 
+The seafloor in the vicinity of the pipeline crossing (as per the timestamp provided by 
+Neptune) was flat and sandy with a cover of ~30% of sponges and corals. This habitat 
+types was similar to the rest of the transect (Figure 3-7). 
+ 
+Bioturbation of the seafloor in the form of small cones, craters, burrows, small and large 
+trails was apparent, evidence of mobile organisms living within and on the seabed.  
+ 
+No significant high relief habitat features, or areas of consolidated hard substrate, were 
+observed. The entire transect occurred in water depths ranging from around 72 m to 74 m 
+(refer to Figure 3-8). 
+--- Page 100 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+Benthic epifauna were present along almost the entire transect, occurring in patches which 
+varied from low (~5%) to high (~75%) density, and which changed continuously. High 
+density aggregations were often found in areas which had a high cover of biologenic 
+gravel, but were not limited to these areas, also being found where the sediment appeared 
+to be quite fine and where no biologenic gravel was obvious. This benthic fauna comprised 
+a diverse array of sponges and soft corals with varying forms, sizes and colours (refer to 
+length. Further details of taxa present and CATAMI codes are provided in Table 3-4.  
+ 
+Fish fauna diversity was quite high, and varying sizes of fish were seen amongst the 
+aggregations of corals and sponges and over bare sandy seafloor. Identification of fish 
+fauna was not undertaken as part of this assessment.  
+A summary of the habitat characteristics, flora and fauna seen along the transect in Area 2a is 
+provided in Table 3-4. This table also provides the CATAMI Species Codes for each seafloor feature 
+and taxa that could be identified.  
+The benthic habitat in the location of the pipeline crossing in Area 2a (as per timestamp provided 
+by Neptune) is shown in Figure 3-7. This area was flat and sandy with many sponges and corals 
+present (~30% cover).   
+A map showing the location of the transect in Area 2a in relation to depth contours and detailed 
+bathymetry, along with georeferenced representative images of benthic habitat is provided in 
+bathymetry / rugosity on the map which could be clearly differentiated by looking at the transect 
+map, with a higher cover of organisms occurring in areas which appeared to be highly rugose and 
+also in areas not as rugose. Similarly, areas with low cover of organisms occurred in more rugose 
+and less rugose areas.  Video analysis showed that sponges and corals occurred in low to high 
+density along most of the transect length and occurred in varying density in areas of bare soft 
+sediment and also those areas with higher levels of biologenic gravel.  
+Benthic habitat in the location of the pipeline crossing in Area 2a (as per the time stamp provided 
+by Neptune) is shown in Figure 3-7. Additional images of the benthic habitat and fauna in Area 2a 
+are provided in Appendix C.  
+--- Page 101 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+ 
+Habitat 
+Features 
+Description 
+CATAMI  
+Species Code 
+Occurrence 
+Substrate Type 
+Unconsolidated (soft): Sand/mud (<2mm) 
+Unconsolidated (soft): Pebble / gravel: 
+Biologenic 
+82001005 
+82001007 
+ 
+Entire Transect  
+Entire Transect 
+ 
+Bedform 
+Bioturbated 
+82002005 
+Entire transect 
+Relief 
+Flat 
+82003001 
+Entire Transect 
+Bioturbation 
+Bioturbation: Crawling traces: Thin trail 
+Bioturbation: Dwelling traces: Small mound 
+Bioturbation: Dwelling traces: Crater cone 
+Bioturbation: Dwelling traces: Single burrow 
+81005001 
+81001003 
+81001012 
+81001006 
+Occasional over 
+entire transect 
+Bacterial mats 
+Nil 
+NA 
+NA 
+Flora  
+Nil 
+NA 
+NA 
+Fauna 
+Echinoderms: Feather stars 
+Echinoderms: Sea stars  
+Echinoderms: Sea cucumbers 
+ 
+Sponges: Erect simple 
+Sponges: Erect laminar 
+Sponges: Erect branching 
+Sponges: Cup like 
+Sponges: Cup-likes: Cups 
+Sponges: Cups: Cup / goblet  
+25000000 
+25102000 
+25400901 
+10000916 
+10000913 
+10000915 
+10000909 
+10000910 
+10000919 
+Sponges and corals 
+of high diversity 
+were common and 
+scattered over 
+most of the 
+seafloor in transect 
+Area 2a. Patches of 
+benthic epifauna 
+changed 
+--- Page 102 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+ 
+ 
+Habitat 
+Features 
+Description 
+CATAMI  
+Species Code 
+Occurrence 
+Sponges: Cup-likes: Tubes and chimneys  
+Sponges: Crusts: Creeping / ramose 
+Sponges: Massive forms – simple 
+Sponges: Massive forms: Cryptic   
+Corals: Black & Octocorals: Quill (seapen) 
+Corals (unidentified soft corals) 
+Corals: Fleshy: Arborescent  
+Corals: Non-fleshy: Bushy 
+Corals:  Fern-frond: Complex   
+Corals: Black & Octocorals: Fan (2D)  
+Corals: Black & Octocorals: Whip  
+Cnidaria: Hydroids 
+Fishes: Bony fishes 
+10000911 
+10000917 
+10000904 
+10000908 
+11168918 
+11168000 
+11168911 
+11168908 
+11168915 
+11168912 
+11168917 
+11001000 
+37990083 
+continuously from 
+low to high density. 
+ 
+ 
+--- Page 103 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+ 
+--- Page 104 ---
+ 
+ 
+ 
+ 
+Woodside Energy Ltd 
+Montebello Marine Park Benthic Habitat Survey 
+ROV Analysis of the Scarborough Pipeline Route 
+             
+ 
+ 
+3.2.2 
+Area 2b 
+Notes provided by Neptune for Area 2b included: 
+ 
+The ROV crossed the proposed pipeline route in the vicinity of E330686, N7781970 at 
+approximately 07:38:39.   
+ 
+The ROV was on bottom at 07:29 and off bottom at 07:47. 
+ 
+The seabed was flat and comprised sand with subordinate bioclastic gravel.  Benthic fauna 
+included soft corals, including large gorgonians and sponges. 
+ 
+The seabed comprised a flat predominantly sandy seabed with considerable benthic 
+habitat in the form of soft corals and sponges.  
+ 
+No significant high relief habitat features were observed. 
+Analysis of video data by Advisian was undertaken and the following additional notes regarding 
+benthic habitat in this location are provided:  
+ 
+The seafloor along Transect 2b was very similar to 2a. The seafloor was relatively flat and 
+sandy with a light to high cover of biologenic gravel and/or organic material over its entire 
+length. Some areas were relatively bare while others had a low (~5%) to high (~75%) 
+density cover of benthic organisms. The cover of benthic organisms changed continually 
+over the transect length. Small undulations of the seabed and some more pronounced 
+scouring around larger sponges / soft corals was seen at times but no other formal 
+bedforms such as sand ripples or sand waves were apparent. Images are provided in Figure 
+3-10 and Appendix C.  
+ 
+The seafloor in the vicinity of the pipeline crossing was flat and sandy with many sponges 
+and soft corals present (~50% cover). This habitat was similar to the rest of the transect 
+(see Figure 3-9). 
+ 
+Bioturbation of the seafloor in the form of small cones, craters, burrows, small and large 
+trails was apparent providing evidence of mobile organisms within and on the seafloor.  
+ 
+No significant moderate or high relief habitat features, or areas of consolidated hard 
+substrate, were observed. Biologenic gravel was present and quite common. The transect 
+occurred in water depths ranging from around 74 m to 76 m (refer to Figure 3-10) 
+ 
+Benthic epifauna were present along almost the entire transect, occurring in aggregations 
+which varied continually from low (~5%) to high (~75%) density. As for Transect 2a, high 
+density aggregations were often found in areas which had a high cover of biologenic 
+gravel, but were in no way limited to these areas, with dense aggregations also found in 
+areas with less or no biologenic gravel and soft sediment.   
+--- Page 105 ---

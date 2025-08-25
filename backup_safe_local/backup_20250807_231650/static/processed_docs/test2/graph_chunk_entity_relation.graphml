@@ -1,0 +1,3498 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d5" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d4" for="edge" attr.name="description" attr.type="string" />
+  <key id="d3" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d2" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="&quot;项目备忘录&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"关于项目的关键活动和更新的正式记录。"</data>
+      <data key="d2">chunk-1b61feb638f6042fc844bffea4762fec</data>
+    </node>
+    <node id="&quot;会员制零售&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"以会员身份加入方可进行购物的零售模式，通常提供独特的折扣和促销。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;ACCESS FOR UNDERSERVED MARKETS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"为被服务不足的市场提供接入，提升了数字包容性。"</data>
+      <data key="d2">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </node>
+    <node id="&quot;PERFORMANCE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"平台在性能方面展示出令人印象深刻的交易处理能力。"</data>
+      <data key="d2">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </node>
+    <node id="&quot;DORADO DEVELOPMENT OFFSHORE PROJECT PROPOSAL&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"一个涉及海上石油开发的提案，由Santos运营，并接受公众评论。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;地方社区&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"受项目影响并能参与决策的当地居民和团体。"</data>
+      <data key="d2">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </node>
+    <node id="&quot;PHASE 2 SUCCESS METRICS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Phase 2的成功指标，包括Beta测试、安保审计、性能基准和用户反馈的整合。"</data>
+      <data key="d2">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </node>
+    <node id="&quot;个人&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"参与风险管理活动的个人，可能在决策或执行相关措施中发挥作用。"</data>
+      <data key="d2">chunk-6f3d784e7c35a058fe6f73a35bc625d5</data>
+    </node>
+    <node id="&quot;家居改善&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"专注于提升家庭环境与功能的产品和服务领域。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;CARBON-NEUTRAL OPERATIONS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"实施的碳中和操作措施，突显了对环境可持续性的承诺。"</data>
+      <data key="d2">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </node>
+    <node id="&quot;COVERAGE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"平台的全球覆盖范围支持超过150个国家的用户。"</data>
+      <data key="d2">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </node>
+    <node id="&quot;NATIONAL OFFSHORE PETROLEUM SAFETY AND ENVIRONMENTAL MANAGEMENT AUTHORITY (NOPSEMA)&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责监督海上石油安全和环境管理的国家机构。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;行业协会&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"代表特定行业利益的组织，通常在政策倡导和行业标准制定中发挥作用。"</data>
+      <data key="d2">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </node>
+    <node id="&quot;BETA TESTING&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Beta测试是Phase 2成功的一个重要环节，确保产品在大规模推出前经过验证。"</data>
+      <data key="d2">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </node>
+    <node id="&quot;USER BASE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"公司拥有5000万活跃用户。"</data>
+      <data key="d2">chunk-761bb9f7f94c880d79a2a07faa413225</data>
+    </node>
+    <node id="&quot;零售业&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"商业活动领域，涉及商品和服务的销售给最终消费者。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;FOUNDATION&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一个负责项目发起和规划的组织，涉及利益相关者对齐、技术选择和法规评估。"</data>
+      <data key="d2">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </node>
+    <node id="&quot;LANGUAGES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"平台支持的语言种类超过25种，满足多样化的用户需求。"</data>
+      <data key="d2">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </node>
+    <node id="&quot;PUBLIC COMMENTS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"公众对此次开发提案的反馈，用于评估该项目的潜在影响。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;生态环境&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"与项目开发相关的自然生态系统及其保护需求。"</data>
+      <data key="d2">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </node>
+    <node id="&quot;SECURITY AUDIT&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"安全审计确保项目符合安全标准，是Phase 2成功的必要条件。"</data>
+      <data key="d2">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </node>
+    <node id="&quot;项目&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一个项目涵盖了发起、规划、利益相关者对齐、技术选择和法规评估的各个方面。"&lt;SEP&gt;"与风险管理相关的具体项目，有助于识别、评估和控制风险。"</data>
+      <data key="d2">chunk-e6a6deffc6559fbf9f621627a349c35e&lt;SEP&gt;chunk-6f3d784e7c35a058fe6f73a35bc625d5</data>
+    </node>
+    <node id="&quot;零售合作&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"不同零售商之间的合作，以实现市场份额的扩大和利润的增加。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;Q1 2024发起和规划项目&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"在2024年第一季度进行的项目，包括利益相关者的对齐、技术选择和法规评估。"</data>
+      <data key="d2">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </node>
+    <node id="&quot;JPMORGAN CHASE &amp; CO.&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家提供银行服务和金融基础设施的公司。"</data>
+      <data key="d2">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </node>
+    <node id="&quot;CONSULTATION SUMMARY&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"总结了在公众评论期间未提出反对意见的情况，Santos对反馈做出了回应。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;咨询会议&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"利益相关者就项目进展和生态影响进行的正式讨论会议。"</data>
+      <data key="d2">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </node>
+    <node id="&quot;PERFORMANCE BENCHMARKS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"性能基准测试评估产品在不同负载下的表现，是Phase 2成功的关键指标。"</data>
+      <data key="d2">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </node>
+    <node id="&quot;组织&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"涉及风险管理的各种组织或机构，负责实施风险管理策略与计划。"</data>
+      <data key="d2">chunk-6f3d784e7c35a058fe6f73a35bc625d5</data>
+    </node>
+    <node id="&quot;市场伙伴关系&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"企业之间建立的基于共同目标的合作关系。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;利益相关者&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"涉及所有项目活动的参与者，确保所有方面的意见和需求得到满足。"</data>
+      <data key="d2">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </node>
+    <node id="&quot;GOLDMAN SACHS GROUP&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家投资银行和资本市场公司。"</data>
+      <data key="d2">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </node>
+    <node id="&quot;AWS&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"AWS是一家提供云计算服务的公司，参与系统性能监测和优化。"&lt;SEP&gt;"Amazon Web Services (AWS), a cloud infrastructure provider addressing scalability challenges."&lt;SEP&gt;"一家云计算服务提供商，参与项目启动会议，定义项目章程和初步范围。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-cba09d57ff8275745c258f9de65d2c98&lt;SEP&gt;chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;环境影响评估&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"对项目潜在环境影响开展的系统评估，通常涉及多个利益相关者的参与。"</data>
+      <data key="d2">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </node>
+    <node id="&quot;USER FEEDBACK&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"用户反馈收集了用户对于产品的意见和建议，以推动进一步改善，是Phase 2成功的重要部分。"</data>
+      <data key="d2">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </node>
+    <node id="&quot;ANNUAL REVENUE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"公司的年度收入为25亿美元。"</data>
+      <data key="d2">chunk-761bb9f7f94c880d79a2a07faa413225</data>
+    </node>
+    <node id="&quot;产品与服务&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"零售企业为消费者提供的各类商品和服务。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;技术选择&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"选择适合项目需求的技术，以支持项目的顺利进行。"</data>
+      <data key="d2">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </node>
+    <node id="&quot;VISA INC.&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家提供支付网络和交易处理的公司。"</data>
+      <data key="d2">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </node>
+    <node id="&quot;CISCO&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Cisco, a provider of security solutions to manage security vulnerabilities."&lt;SEP&gt;"一家网络解决方案公司，提供网络硬件和软件产品。"&lt;SEP&gt;"思科公司，全球领先的网络和安全解决方案提供商。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50&lt;SEP&gt;chunk-97573e3b5e50dc3464b2030ac93dd312&lt;SEP&gt;chunk-cba09d57ff8275745c258f9de65d2c98</data>
+    </node>
+    <node id="&quot;公众咨询&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"为收集公众意见而举办的活动，允许各方表达看法和关注。"</data>
+      <data key="d2">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </node>
+    <node id="&quot;资金延迟问题的缓解&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"JPMorgan Chase 和 Goldman Sachs 合作缓解资金延迟问题。"</data>
+      <data key="d2">chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </node>
+    <node id="&quot;GDPR COMPLIANCE AND DATA PRIVACY&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"EDPB的主要职责是确保GDPR合规性和保护数据隐私。"</data>
+      <data key="d2">chunk-f08b676ecabc0c1981fe1140a7ce9f4f</data>
+    </node>
+    <node id="&quot;市场策略&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"企业为吸引和满足消费者需求而制定的计划和行动方案。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;法规评估&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"对相关法律法规进行评估，以确保项目在法规框架下运作。"</data>
+      <data key="d2">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </node>
+    <node id="&quot;MASTERCARD INCORPORATED&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家提供全球支付技术解决方案的公司。"</data>
+      <data key="d2">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </node>
+    <node id="&quot;TECHNICAL RISKS IN SYSTEM INTEGRATION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"A focus on various technical risks related to system integration, scalability challenges, and security vulnerabilities, and how these are being mitigated by various companies."</data>
+      <data key="d2">chunk-cba09d57ff8275745c258f9de65d2c98</data>
+    </node>
+    <node id="&quot;PLATFORM MVP&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"平台的最低可行产品（MVP）按计划完成。"</data>
+      <data key="d2">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </node>
+    <node id="&quot;成本超支的控制&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Microsoft 的项目管理用于控制成本超支。"</data>
+      <data key="d2">chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </node>
+    <node id="&quot;RISK MANAGEMENT&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"风险管理相关的活动或计划，通常涉及评估和应对潜在风险。"</data>
+      <data key="d2">chunk-6f3d784e7c35a058fe6f73a35bc625d5</data>
+    </node>
+    <node id="&quot;竞争力提升&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"通过市场合作和创新，不断增强在市场中的影响力和销量。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;利益相关者对齐&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"确保所有相关利益相关者在项目的各个阶段保持一致，以促进顺利合作。"</data>
+      <data key="d2">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </node>
+    <node id="&quot;银行服务和金融基础设施&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"金融合作伙伴提供的服务，包括银行服务和金融基础设施。"</data>
+      <data key="d2">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </node>
+    <node id="&quot;SYSTEM INTEGRATION COMPLEXITY&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"The technical risk associated with the complexity of system integration that requires expertise to manage."</data>
+      <data key="d2">chunk-cba09d57ff8275745c258f9de65d2c98</data>
+    </node>
+    <node id="&quot;核心功能测试&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"对核心功能进行了测试和验证。"</data>
+      <data key="d2">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </node>
+    <node id="&quot;收入预测的验证&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Visa 和 Mastercard 提供市场数据以验证收入预测。"</data>
+      <data key="d2">chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </node>
+    <node id="&quot;地理位置&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"特定的地理区域可能影响风险管理的实施与评估，如自然灾害等风险因素。"</data>
+      <data key="d2">chunk-6f3d784e7c35a058fe6f73a35bc625d5</data>
+    </node>
+    <node id="&quot;CONSUMER REPORTS EXECUTIVE DIRECTOR&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"消费者报告的执行董事，负责领导消费者报告的社区顾问委员会。"</data>
+      <data key="d2">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </node>
+    <node id="&quot;CONSUMER REPORTS&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一个专注于产品质量和安全的消费者权益倡导组织。"&lt;SEP&gt;"消费者报告，一个分析竞争的机构，提供市场和产品评价。"&lt;SEP&gt;"消费者报告，是提供产品评测与消费者导向服务的组织。"</data>
+      <data key="d2">chunk-56fe17249b2b45eca7038bbc20f52c33&lt;SEP&gt;chunk-97573e3b5e50dc3464b2030ac93dd312&lt;SEP&gt;chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </node>
+    <node id="&quot;投资银行和资本市场&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"金融合作伙伴提供的服务，涉及投资银行和资本市场。"</data>
+      <data key="d2">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </node>
+    <node id="&quot;SCALABILITY CHALLENGES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"The technical risk pertaining to challenges in scalability that necessitates a robust cloud infrastructure."</data>
+      <data key="d2">chunk-cba09d57ff8275745c258f9de65d2c98</data>
+    </node>
+    <node id="&quot;初始合作伙伴关系&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"建立了初始合作伙伴关系。"</data>
+      <data key="d2">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </node>
+    <node id="&quot;FUNDING DELAYS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"资金延迟是与融资相关的风险，已由JPMorgan Chase和Goldman Sachs缓解。"</data>
+      <data key="d2">chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </node>
+    <node id="&quot;CUSTOMER SATISFACTION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"顾客满意度为95%的正面评分。"</data>
+      <data key="d2">chunk-761bb9f7f94c880d79a2a07faa413225</data>
+    </node>
+    <node id="&quot;COMMUNITY ADVISORY COUNCIL&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"社区顾问委员会，负责讨论与消费者权益相关的重要事务，并提供建议。"</data>
+      <data key="d2">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </node>
+    <node id="&quot;ELECTRONIC FRONTIER FOUNDATION&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"专注于互联网自由和公民自由的组织。"&lt;SEP&gt;"电子前沿基金会，监控客户采纳情况及数字权利。"</data>
+      <data key="d2">chunk-56fe17249b2b45eca7038bbc20f52c33&lt;SEP&gt;chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </node>
+    <node id="&quot;支付网络和交易处理&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"金融合作伙伴提供的服务，涵盖支付网络和交易处理。"</data>
+      <data key="d2">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </node>
+    <node id="&quot;SECURITY VULNERABILITIES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"The technical risk related to security vulnerabilities that need to be managed effectively."</data>
+      <data key="d2">chunk-cba09d57ff8275745c258f9de65d2c98</data>
+    </node>
+    <node id="&quot;监管合规&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"实现了监管合规。"</data>
+      <data key="d2">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </node>
+    <node id="&quot;COST OVERRUNS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"成本超支是一个风险，由Microsoft的项目管理进行控制。"</data>
+      <data key="d2">chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </node>
+    <node id="&quot;CONSUMER PROTECTION AND ANTITRUST COMPLIANCE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"FTC的职能涉及保护消费者和确保反垄断合规。"</data>
+      <data key="d2">chunk-f08b676ecabc0c1981fe1140a7ce9f4f</data>
+    </node>
+    <node id="&quot;全渠道零售&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"整合线上线下购物体验，以满足顾客多样化需求的零售模式。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;COMMUNITY STAKEHOLDERS&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一个指代涉及社会和经济利益的各类组织及个人的广义概念。"</data>
+      <data key="d2">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </node>
+    <node id="&quot;全球支付技术解决方案&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"金融合作伙伴提供的服务，涉及全球支付技术解决方案。"</data>
+      <data key="d2">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </node>
+    <node id="&quot;MICROSOFT&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Microsoft 是一家全球知名的技术公司，负责项目管理以控制成本超支。"&lt;SEP&gt;"Microsoft是一家全球知名的软件公司，参与系统性能监测和优化。"&lt;SEP&gt;"一家科技公司，参与项目启动会议，提供技术支持。"</data>
+      <data key="d2">chunk-db547804bc208bc132bc0b6ac7276e7c&lt;SEP&gt;chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;PHASE 1&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"项目的第一阶段，涉及MVP的完成和核心功能的测试。"</data>
+      <data key="d2">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </node>
+    <node id="&quot;REVENUE PROJECTIONS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"收入预测是通过Visa和Mastercard提供的市场数据进行验证的。"</data>
+      <data key="d2">chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </node>
+    <node id="&quot;MARKET SHARE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"公司在全球电子商务市场的市场份额为15%。"</data>
+      <data key="d2">chunk-761bb9f7f94c880d79a2a07faa413225</data>
+    </node>
+    <node id="&quot;供应链整合&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"在企业之间通过合作优化和提升物流和配送效率的过程。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;产品质量和安全倡导&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Consumer Reports发起的活动，旨在提升产品的质量与安全性。"</data>
+      <data key="d2">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </node>
+    <node id="&quot;项目治理&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目治理相关的活动和安排。"</data>
+      <data key="d2">chunk-84371e5cd39d673f5d7a8a5a029e3953</data>
+    </node>
+    <node id="&quot;INTEL&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Intel是一家半导体制造公司，参与系统性能监测和优化。"&lt;SEP&gt;"一家全球领先的半导体制造商，设计并制造处理器和其他相关产品。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50&lt;SEP&gt;chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;成功指标&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"成功指标包括平台的MVP完成、核心功能的测试、合作伙伴的建立以及合规性。"</data>
+      <data key="d2">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </node>
+    <node id="&quot;部门生态保护与自然资源部（DBCA）&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责生物多样性、生态保护和自然资源的部门，保护海洋和沿海生态系统。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;功能增强&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"涉及提升产品或服务功能的措施。"</data>
+      <data key="d2">chunk-101e1d884539fe1bcd408772987c595a</data>
+    </node>
+    <node id="&quot;商业道德和客户服务标准&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Better Business Bureau推动的活动，致力于提升企业的道德标准与客户服务质量。"</data>
+      <data key="d2">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </node>
+    <node id="&quot;BETA TESTING AND VALIDATION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"测试阶段，进行产品的测试和验证，确保其功能和性能的合规性。"</data>
+      <data key="d2">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </node>
+    <node id="&quot;TARGET&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Target是一家美国零售商，参与市场扩展策略。"&lt;SEP&gt;"一家美国大型零售连锁店，销售多种商品。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50&lt;SEP&gt;chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;平台的最低可行产品（MVP）&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"平台的最低可行产品在第一阶段按计划完成。"</data>
+      <data key="d2">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </node>
+    <node id="&quot;塑料污染倡导组织&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"专注于减少塑料污染影响的组织。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;SECURITIES AND EXCHANGE COMMISSION (SEC)&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责金融监管和报告的联邦机构。"</data>
+      <data key="d2">chunk-f08b676ecabc0c1981fe1140a7ce9f4f</data>
+    </node>
+    <node id="&quot;市场合作伙伴&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与电子商务平台进行业务往来的企业及组织。"&lt;SEP&gt;"企业之间的零售合作和供应链整合，推动营销和销售的相互协作。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98&lt;SEP&gt;chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;隐私和数字权利保护&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Digital Rights Foundation发起的倡导行动，目标是保护个人隐私和数字权利。"</data>
+      <data key="d2">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </node>
+    <node id="&quot;PERFORMANCE OPTIMIZATION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"在测试过程中进行性能优化，以提高系统的效率和响应速度。"</data>
+      <data key="d2">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </node>
+    <node id="&quot;COSTCO&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Costco是一家会员制仓储俱乐部，参与市场扩展策略。"&lt;SEP&gt;"一家会员制的仓储俱乐部，提供多种商品与服务。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50&lt;SEP&gt;chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;核心功能&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"平台的核心功能，经过测试与验证。"</data>
+      <data key="d2">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </node>
+    <node id="&quot;当地渔民&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"与海洋生态系统互动并依赖渔业资源的社区成员。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;成功标准&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"本标准定义项目成功的标准和条件，包括实现目标、满足利益相关者期望等。"&lt;SEP&gt;"项目的成功将通过财务业绩和对全球商业、数字包容、经济增长的积极影响来衡量。"</data>
+      <data key="d2">chunk-e28061df5534f8f226478731d91aa349&lt;SEP&gt;chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;HOME DEPOT INC.&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家专注于家居改善和DIY市场的零售公司。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;互联网自由和公民自由&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Electronic Frontier Foundation进行的活动，旨在捍卫互联网自由及公民的基本自由权利。"</data>
+      <data key="d2">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </node>
+    <node id="&quot;SECURITY AUDITING&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"对系统进行安全审计，检测潜在的安全漏洞和风险。"</data>
+      <data key="d2">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </node>
+    <node id="&quot;所有利益相关者的年度审查与规划&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"年度审查与规划会议包括所有参与者，对过去一年的表现进行评估，并规划未来的战略。"</data>
+      <data key="d2">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;合作伙伴关系&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"与初始合作伙伴的建立关系。"</data>
+      <data key="d2">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </node>
+    <node id="&quot;海洋污染避免倡议&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"关于减少海洋塑料污染及其生态影响的倡议。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;合同&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目中各方签订的合同或协议，详细描述了责任和义务。"</data>
+      <data key="d2">chunk-1b61feb638f6042fc844bffea4762fec</data>
+    </node>
+    <node id="&quot;COSTCO WHOLESALE&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家以会员制为基础的零售公司，提供多种商品和服务。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;AMAZON WEB SERVICES (AWS)&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"云基础设施提供商和战略合作伙伴。"</data>
+      <data key="d2">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </node>
+    <node id="&quot;USER ACCEPTANCE TESTING&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"最终用户参与的测试，以确认系统功能是否符合用户的需求和期望。"</data>
+      <data key="d2">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </node>
+    <node id="&quot;系统性能监测&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"针对系统进行性能监测和优化的活动，参与者包括AWS、Microsoft、Oracle和Intel。"</data>
+      <data key="d2">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;GOLDMAN SACHS&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Goldman Sachs 是一家全球性的投资银行和金融服务公司，参与资金延迟的缓解。"&lt;SEP&gt;"一家全球投资银行和金融服务公司，专注于投资管理和证券。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50&lt;SEP&gt;chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </node>
+    <node id="&quot;参与海洋生态保护活动&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"各方参与海洋生态保护工作，减少塑料对海洋的影响。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;预算计划&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目分配资源和资金的计划。"</data>
+      <data key="d2">chunk-1b61feb638f6042fc844bffea4762fec</data>
+    </node>
+    <node id="&quot;国际供应链管理&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"涉及全球范围内的商品采购、运输和存储的管理活动。"</data>
+      <data key="d2">chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;STRIPE INC.&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"付款处理和金融技术合作伙伴。"</data>
+      <data key="d2">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </node>
+    <node id="&quot;Q3 2024&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"一个时间节点，标志着在2024年第三季度进行的各项测试活动。"</data>
+      <data key="d2">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </node>
+    <node id="&quot;市场扩展&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"旨在制定国际市场进入策略的活动，参与者包括FedEx、Walmart、Target和Costco。"</data>
+      <data key="d2">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;HOME DEPOT&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"美国最大的家居改善零售商，销售建材、家装及园艺商品。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;恢复海洋生态计划&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"旨在恢复受塑料污染影响的海洋生态的计划。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;合规与法规遵循&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"确保电子商务平台遵循相关法律和规章制度的活动。"</data>
+      <data key="d2">chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;EUROPEAN DATA PROTECTION BOARD (EDPB)&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责GDPR合规和数据隐私的欧盟机构。"</data>
+      <data key="d2">chunk-f08b676ecabc0c1981fe1140a7ce9f4f</data>
+    </node>
+    <node id="&quot;FEDEX CORPORATION&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"全球物流和运输合作伙伴。"</data>
+      <data key="d2">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </node>
+    <node id="&quot;TESTING&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"整个测试过程，包括多个阶段如验证、优化和审计。"</data>
+      <data key="d2">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </node>
+    <node id="&quot;性能监测&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"参与者对系统性能进行监测和优化，包括提供系统性能指标。"</data>
+      <data key="d2">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;ADOBE&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家软件公司，以其创意软件和数字媒体解决方案而闻名。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;关于降低海洋塑料污染的政策会议&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"讨论降低海洋塑料污染影响和制定相关政策的会议。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;TELECOMMUNICATIONS REGULATIONS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"FCC负责制定电信相关的法规。"</data>
+      <data key="d2">chunk-f08b676ecabc0c1981fe1140a7ce9f4f</data>
+    </node>
+    <node id="&quot;消费者&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"使用电子商务平台进行购物的个人或团体。"&lt;SEP&gt;"零售商提供产品和服务的最终用户或购买者。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98&lt;SEP&gt;chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;PHASE 3 SUCCESS METRICS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"评估项目成功的指标，包括生产部署成功、收入目标达成、市场扩展启动和利益相关者满意度维持。"</data>
+      <data key="d2">chunk-e62250158ce2defe2fc3abc5250b270c</data>
+    </node>
+    <node id="&quot;MICROSOFT CORPORATION&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"企业软件和Azure云服务提供商。"</data>
+      <data key="d2">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </node>
+    <node id="&quot;PERFORMANCE TESTING&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"针对系统性能进行测试，以确保满足预期的效率和响应速度。"</data>
+      <data key="d2">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </node>
+    <node id="&quot;市场扩展策略&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"制定国际市场进入策略的活动，参与者包括FedEx、Walmart、Target和Costco。"</data>
+      <data key="d2">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;FUNDING AGREEMENT SIGNING (APRIL 5, 2024)&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与会者包括摩根大通、 Goldman Sachs、Visa 和 Mastercard，目的是签署资金协议。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;国际海洋保护组织&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"致力于全球海洋保护和可持续开发的国际性组织。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;项目时间线&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目的预算、进度和其他相关日程的概述。"</data>
+      <data key="d2">chunk-1b61feb638f6042fc844bffea4762fec</data>
+    </node>
+    <node id="&quot;网络基础设施&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"用于支持网络连接和通信的基本设施和服务。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;PRODUCTION DEPLOYMENT&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"产品部署，包括了达到市场发布的所有准备工作。"&lt;SEP&gt;"生产部署成功，作为项目成功的关键指标之一。"&lt;SEP&gt;"生产部署，所有利益相关者参与到在线平台的正式推出。"</data>
+      <data key="d2">chunk-e62250158ce2defe2fc3abc5250b270c&lt;SEP&gt;chunk-543c279e807aa913a815a7d9d712ed7f&lt;SEP&gt;chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </node>
+    <node id="&quot;项目赞助商&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目的主要赞助商，涵盖多个领域的技术和服务。"&lt;SEP&gt;"项目的主要赞助商，涵盖多个领域的技术和服务，包括云基础设施、支付处理、物流和企业软件。"</data>
+      <data key="d2">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </node>
+    <node id="&quot;SYSTEM FUNCTIONALITY TESTING&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"对系统功能进行测试，验证其是否按照设计要求正常运行。"</data>
+      <data key="d2">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </node>
+    <node id="&quot;年度绩效报告&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"在年度审查与规划中，提供过去一年各参与者的绩效报告。"</data>
+      <data key="d2">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;PARTNERSHIP NEGOTIATIONS (APRIL 20, 2024)&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与会者包括沃尔玛、Target、Costco 和 Home Depot，目的是达成战略合作协议。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;环保志愿者团队&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"由志愿者组成的团队，致力于海洋环境保护的活动。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;市场扩张&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"描述了一项涉及市场扩张的计划，可能与不同利益相关者的互动有关。"</data>
+      <data key="d2">chunk-101e1d884539fe1bcd408772987c595a</data>
+    </node>
+    <node id="&quot;数据分析工具&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"帮助电子商务企业分析市场趋势和消费者行为的软件工具。"</data>
+      <data key="d2">chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;REVENUE TARGETS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"收入目标达成，体现项目在财务方面的成功。"</data>
+      <data key="d2">chunk-e62250158ce2defe2fc3abc5250b270c</data>
+    </node>
+    <node id="&quot;云基础设施提供商&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Amazon Web Services (AWS)作为项目的云基础设施提供商，提供技术支持。"</data>
+      <data key="d2">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </node>
+    <node id="&quot;全球电子商务平台项目&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"一个全球电子商务解决方案的综合合作项目，旨在提供高水平的安全性、合规性和用户体验。"</data>
+      <data key="d2">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;未来路线图&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"在年度审查与规划中，讨论未来的发展方向和计划。"</data>
+      <data key="d2">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;TECHNOLOGY PROCUREMENT (MAY 15, 2024)&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与会者包括IBM、英特尔、思科和Adobe，目的是采购技术和获得许可证合同。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;社区海洋清理活动&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"社区组织的活动，目标是清理海洋塑料垃圾，提升公众意识。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;安全解决方案&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"旨在保护数据和网络免受未授权访问和攻击的技术和策略。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;MARKET EXPANSION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"市场扩展启动，标志着项目的成长与发展。"</data>
+      <data key="d2">chunk-e62250158ce2defe2fc3abc5250b270c</data>
+    </node>
+    <node id="&quot;支付处理合作伙伴&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Stripe Inc.作为项目的支付处理和金融技术合作伙伴。"</data>
+      <data key="d2">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </node>
+    <node id="&quot;技术领导者&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"在电子商务项目中发挥重要作用的科技公司和创新者。"</data>
+      <data key="d2">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;DEVELOPMENT ENVIRONMENT SETUP&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"开发环境设置，所有开发合作伙伴参与。交付物包括开发基础设施和工具。"</data>
+      <data key="d2">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </node>
+    <node id="&quot;PROJECT PLANNING PHASE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"这是一个涉及多个组织参与的项目规划阶段，包含资金协议签署、合作伙伴谈判和技术采购等活动。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;海洋生物学家&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"专注于海洋生物研究的科学家，提供关于海洋生态的数据和研究。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;全球市场&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"各国消费者和供应商之间进行交易的市场环境。"&lt;SEP&gt;"电子商务平台旨在服务全球用户，促进全球市场的商业活动。"</data>
+      <data key="d2">chunk-3c1b0ef351d07194870d137613a15e2e&lt;SEP&gt;chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;STAKEHOLDER SATISFACTION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"利益相关者满意度维持，确保项目各方面的协调及成功。"</data>
+      <data key="d2">chunk-e62250158ce2defe2fc3abc5250b270c</data>
+    </node>
+    <node id="&quot;全球物流合作伙伴&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"FedEx Corporation作为项目的全球物流和运输合作伙伴。"</data>
+      <data key="d2">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </node>
+    <node id="&quot;金融机构&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"支持电子商务平台的资金和财务运营，参与项目的投资和融资。"</data>
+      <data key="d2">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;PAYMENT SYSTEM INTEGRATION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"支付系统集成，参与者包括Stripe, Visa, Mastercard, JPMorgan Chase。交付物为集成的支付处理系统。"</data>
+      <data key="d2">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </node>
+    <node id="&quot;FUNDING AGREEMENT&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"涉及资金结构和投资条款的协议签署，参加的组织包括摩根大通、Goldman Sachs、Visa和Mastercard。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;海洋生态系统保护计划&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"旨在保护和恢复海洋生态系统的长期计划。"</data>
+      <data key="d2">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </node>
+    <node id="&quot;PARTNERSHIP NEGOTIATION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与多个商业零售商进行战略合作伙伴关系的谈判，参加的组织包括沃尔玛、Target、Costco和Home Depot。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;GOOGLE&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家搜索引擎和技术公司，参与技术栈选择会议，做出技术架构决策。"&lt;SEP&gt;"参与核心平台开发的技术公司，提供技术资源和解决方案。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </node>
+    <node id="&quot;企业软件和云服务提供商&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Microsoft Corporation作为项目的企业软件和Azure云服务提供商。"</data>
+      <data key="d2">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </node>
+    <node id="&quot;风险评估&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"识别和评估项目可能面临的风险的过程。"</data>
+      <data key="d2">chunk-1b61feb638f6042fc844bffea4762fec</data>
+    </node>
+    <node id="&quot;监管机构&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责监督和确保电子商务平台遵守法律法规的机构。"&lt;SEP&gt;"负责监管合规性以确保项目符合相关法规和标准。"</data>
+      <data key="d2">chunk-3615e542ee31cbb3646925fbcce45f21&lt;SEP&gt;chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;性能调优&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"调整系统配置以提高运行效率和性能的过程。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;GOOGLE SENIOR VICE PRESIDENT OF ENGINEERING&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责技术顾问委员会的领导。"</data>
+      <data key="d2">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;全球电子商务平台&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"该项目旨在开发一个综合性的全球电子商务平台，整合多个市场、支付系统和物流网络，以服务全球客户。"</data>
+      <data key="d2">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </node>
+    <node id="&quot;技术提供商&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"提供技术解决方案和服务以支持电子商务平台功能的公司。"</data>
+      <data key="d2">chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;TECHNICAL ADVISORY BOARD&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"一个技术顾问委员会，由多家知名科技公司的技术领导组成。"</data>
+      <data key="d2">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;CORE PLATFORM DEVELOPMENT&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"开发核心平台的过程，涉及技术设计和实现。"&lt;SEP&gt;"核心平台开发，参与者包括Google, Meta, Apple, Oracle。交付物为具有基本功能的MVP平台。"</data>
+      <data key="d2">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec&lt;SEP&gt;chunk-93ea0bf89196da59a1e7badc694bf166</data>
+    </node>
+    <node id="&quot;利益相关者管理&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"在项目中进行有效沟通与协调，以管理所有利益相关者的期望和需求。"</data>
+      <data key="d2">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;STRIPE&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家在线支付处理平台，参与项目启动会议，提供项目支持。"&lt;SEP&gt;"在线支付处理公司，参与支付系统集成。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </node>
+    <node id="&quot;TECHNOLOGY PROCUREMENT EVENT&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"技术采购会议，参加的主要组织包括IBM、英特尔、思科和Adobe，意在达成技术供应合同。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;多语言支持&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"该项目将支持多种语言，以满足全球客户的需求。"</data>
+      <data key="d2">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </node>
+    <node id="&quot;在线支付系统&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"支持电子商务交易的金融系统，以确保付款的安全和便捷。"</data>
+      <data key="d2">chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;META&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家大型社交媒体和科技公司，技术领导参与技术顾问委员会。"&lt;SEP&gt;"一家社交网络公司，参与技术栈选择会议，提供平台支持。"&lt;SEP&gt;"社交媒体和技术公司，参与核心平台开发。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec&lt;SEP&gt;chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;PARTNERSHIP ESTABLISHMENT&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"建立合作伙伴关系，以促进项目的共同发展和资源共享。"</data>
+      <data key="d2">chunk-93ea0bf89196da59a1e7badc694bf166</data>
+    </node>
+    <node id="&quot;风险缓解&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"制定相关策略以降低项目实施中的潜在风险。"</data>
+      <data key="d2">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;VISA&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Visa 是全球领先的数字支付技术公司，负责验证收入预测的市场数据。"&lt;SEP&gt;"一家全球支付技术公司，提供电子支付服务。"&lt;SEP&gt;"全球知名的支付技术公司，参与支付系统集成。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50&lt;SEP&gt;chunk-db547804bc208bc132bc0b6ac7276e7c&lt;SEP&gt;chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </node>
+    <node id="&quot;FINANCIAL STRUCTURE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"确定资金结构的活动，涉及资金协议的讨论与制定。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;多种货币支持&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"该项目将支持多种货币，以确保不同地区客户的便捷支付。"</data>
+      <data key="d2">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </node>
+    <node id="&quot;机器学习&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"一种人工智能的子集，通过数据分析和模式识别使计算机系统能够自行学习。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;APPLE&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家知名的科技公司，为技术顾问委员会提供技术领导。"&lt;SEP&gt;"一家科技公司，参与技术栈选择会议，参与技术架构的决策。"&lt;SEP&gt;"著名的消费电子和软件公司，参与核心平台开发。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec&lt;SEP&gt;chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;INFRASTRUCTURE SETUP&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"基础设施设置以支持项目的运营和服务。"</data>
+      <data key="d2">chunk-93ea0bf89196da59a1e7badc694bf166</data>
+    </node>
+    <node id="&quot;安全标准&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"确保电子商务平台维护最高安全标准，以保护用户和交易。"</data>
+      <data key="d2">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;MASTERCARD&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Mastercard 是一家全球支付技术公司，负责验证收入预测的市场数据。"&lt;SEP&gt;"一家全球支付解决方案公司，处理支付交易。"&lt;SEP&gt;"全球支付技术公司，参与支付系统集成。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50&lt;SEP&gt;chunk-db547804bc208bc132bc0b6ac7276e7c&lt;SEP&gt;chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </node>
+    <node id="&quot;INVESTMENT TERMS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"确定投资条款的重要活动，涉及与金融方的合作和协议。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;区域合规要求&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"该项目将整合各地区的合规要求，以确保法律法规的遵循。"</data>
+      <data key="d2">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </node>
+    <node id="&quot;全球电子商务平台开发项目&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"一个旨在开发全球电子商务平台的项目。"</data>
+      <data key="d2">chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;ORACLE&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Oracle, known for its expertise in system integration and database management."&lt;SEP&gt;"Oracle是一家提供数据库软件和云服务的公司，参与系统性能监测和优化。"&lt;SEP&gt;"一家数据库软件公司，参与技术栈选择会议，支持技术架构决策。"&lt;SEP&gt;"提供企业软件和云服务的科技公司，参与技术顾问委员会。"&lt;SEP&gt;"提供数据库和云计算服务的公司，参与核心平台开发。"</data>
+      <data key="d2">chunk-cba09d57ff8275745c258f9de65d2c98&lt;SEP&gt;chunk-79ebedba5bee0c573f149c25d78a1942&lt;SEP&gt;chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec&lt;SEP&gt;chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;SECURITY IMPLEMENTATION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"安全实施确保项目及其数据的保护和安全性。"</data>
+      <data key="d2">chunk-93ea0bf89196da59a1e7badc694bf166</data>
+    </node>
+    <node id="&quot;用户体验&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"电子商务平台关注用户体验，以提供优质的在线购物体验。"</data>
+      <data key="d2">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;JPMORGAN CHASE&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"JPMorgan Chase 是一家全球领先的金融服务公司，参与资金延迟问题的缓解。"&lt;SEP&gt;"一家全球金融服务公司，提供多种金融产品和服务。"&lt;SEP&gt;"大型国际银行，参与支付系统集成。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50&lt;SEP&gt;chunk-db547804bc208bc132bc0b6ac7276e7c&lt;SEP&gt;chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </node>
+    <node id="&quot;STRATEGIC PARTNERSHIP AGREEMENTS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"制定与主要零售商的战略伙伴关系的正式协议。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;市场整合&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"该项目将整合多个市场，以便于电子商务交易的顺利进行。"</data>
+      <data key="d2">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </node>
+    <node id="&quot;IBM&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"IBM, an organization providing expertise in system integration and security solutions."&lt;SEP&gt;"国际商业机器公司，专注于计算机硬件、软件和云计算服务。"&lt;SEP&gt;"国际商业机器公司，主要提供计算机技术与服务。"&lt;SEP&gt;"国际商业机器公司，是参与技术顾问委员会的科技公司。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50&lt;SEP&gt;chunk-97573e3b5e50dc3464b2030ac93dd312&lt;SEP&gt;chunk-cba09d57ff8275745c258f9de65d2c98&lt;SEP&gt;chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;Q2 2024&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指的是2024年第二季度，预计进行多个项目活动。"</data>
+      <data key="d2">chunk-93ea0bf89196da59a1e7badc694bf166</data>
+    </node>
+    <node id="&quot;技术创新&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"电子商务平台致力于通过技术创新来推动行业发展。"</data>
+      <data key="d2">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;DEVELOPMENT PHASE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目开发阶段，涵盖多个子阶段与参与者。"</data>
+      <data key="d2">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </node>
+    <node id="&quot;TECHNOLOGY VENDOR CONTRACTS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与技术供应商签订合同的活动，确保相关许可的获取。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;支付系统整合&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"该项目将整合多种支付系统，为用户提供便捷的支付方式。"</data>
+      <data key="d2">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </node>
+    <node id="&quot;硬件优化&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"过程，通过改进计算机硬件性能来提升整体系统的效率。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;SENIOR VICE PRESIDENT OF ENGINEERING&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"负责技术顾问委员会的领导的高管职位。"</data>
+      <data key="d2">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;DEVELOPMENT&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"表示整体开发过程，包括技术、伙伴关系、基础设施和安全方面的工作。"</data>
+      <data key="d2">chunk-93ea0bf89196da59a1e7badc694bf166</data>
+    </node>
+    <node id="&quot;数字包容&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目的目标之一是促进数字包容，使更多用户能够参与电子商务。"</data>
+      <data key="d2">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;DEVELOPMENT PARTNERS&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"所有开发伙伴，为项目开发提供支持和资源。"</data>
+      <data key="d2">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </node>
+    <node id="&quot;LICENSES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"获取技术使用许可的活动，涉及参与的技术公司。"</data>
+      <data key="d2">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </node>
+    <node id="&quot;物流网络整合&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"该项目将整合物流网络，以提高配送效率和客户满意度。"</data>
+      <data key="d2">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </node>
+    <node id="&quot;FEDERAL TRADE COMMISSION (FTC)&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责消费者保护和反垄断合规的联邦机构。"</data>
+      <data key="d2">chunk-f08b676ecabc0c1981fe1140a7ce9f4f</data>
+    </node>
+    <node id="&quot;数字体验平台&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"用于创建、管理和优化数字内容和用户互动的综合性平台。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;技术顾问委员会&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"由多家科技公司的技术领导组成的委员会。"</data>
+      <data key="d2">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;AWS CHIEF TECHNOLOGY OFFICER&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"AWS首席技术官，负责AWS的技术方向和创新。"</data>
+      <data key="d2">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </node>
+    <node id="&quot;经济增长&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目的实施被视为推动经济增长的一种方式。"</data>
+      <data key="d2">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </node>
+    <node id="&quot;FTC DIRECTOR OF CONSUMER PROTECTION&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责消费者保护的联邦贸易委员会主任。"</data>
+      <data key="d2">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </node>
+    <node id="&quot;MVP PLATFORM&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"最小可行产品（MVP）平台的开发，包含核心功能以供测试和反馈。"</data>
+      <data key="d2">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </node>
+    <node id="&quot;全球客户&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"该项目的终端用户，为来自全球的客户提供服务。"</data>
+      <data key="d2">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </node>
+    <node id="&quot;未知组织&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"涉及的各方，尚未明确的组织或人员。"</data>
+      <data key="d2">chunk-1b61feb638f6042fc844bffea4762fec</data>
+    </node>
+    <node id="&quot;电子商务企业&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"从事电子商务交易的企业或组织，能够通过全球平台进行商品和服务的买卖。"</data>
+      <data key="d2">chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;META技术领导&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"Meta公司的技术管理团队的领导。"</data>
+      <data key="d2">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;STRIPE CHIEF EXECUTIVE OFFICER&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Stripe首席执行官，负责Stripe的经营和战略。"</data>
+      <data key="d2">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </node>
+    <node id="&quot;FEDEX&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"FedEx是一家全球物流和快递服务公司，参与市场扩展策略。"&lt;SEP&gt;"一家快递服务公司，参与项目启动会议，帮助确定物流需求。"&lt;SEP&gt;"联邦快递，一家全球物流公司，负责供应链管理和配送。"</data>
+      <data key="d2">chunk-56fe17249b2b45eca7038bbc20f52c33&lt;SEP&gt;chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;合规监督会议&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"由FTC消费者保护主任主导，EDPB、SEC和FCC的代表参与，旨在进行合规监督的会议。"</data>
+      <data key="d2">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </node>
+    <node id="&quot;INTEGRATED PAYMENT PROCESSING SYSTEM&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"集成支付处理系统，允许不同支付方式的连接与操作。"</data>
+      <data key="d2">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </node>
+    <node id="&quot;技术开发团队&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责项目技术实现和平台开发的团队。"</data>
+      <data key="d2">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </node>
+    <node id="&quot;创意工具&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"用于帮助创作者设计和制作数字内容的软件工具和应用。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;APPLE技术领导&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"Apple公司的技术管理团队的领导。"</data>
+      <data key="d2">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;代表所有主要利益相关者群体的成员&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"来自各个主要利益相关者群体的代表，参与决策和建议。"</data>
+      <data key="d2">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </node>
+    <node id="&quot;WALMART&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Walmart是一家大型零售公司，参与市场扩展策略。"&lt;SEP&gt;"全球最大的零售商之一，提供各种商品和服务。"&lt;SEP&gt;"沃尔玛，一家全球零售连锁公司，缓解供应链中断。"</data>
+      <data key="d2">chunk-56fe17249b2b45eca7038bbc20f52c33&lt;SEP&gt;chunk-d6d89e7bc697c55477af8d6a8d72fd50&lt;SEP&gt;chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </node>
+    <node id="&quot;项目启动会议&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"主要启动会议，制定项目章程和初始范围，以便项目顺利推进。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </node>
+    <node id="&quot;COMPLIANCE OVERSIGHT&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"关于合规监督的会议，涉及多个监管机构的代表参与。"</data>
+      <data key="d2">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </node>
+    <node id="&quot;市场调研&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"该项目包含市场调研，以了解不同地区用户的需求和偏好。"</data>
+      <data key="d2">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </node>
+    <node id="&quot;物流与配送服务&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责商品运输和交付的服务提供商，为电子商务平台的订单履行提供支持。"</data>
+      <data key="d2">chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;ORACLE技术领导&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"Oracle公司的技术管理团队的领导。"</data>
+      <data key="d2">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;指导委员会&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"一个由AWS首席技术官担任主席、Stripe首席执行官担任副主席的指导委员会，成员由主要利益相关者代表组成，旨在指导技术战略和决策。"</data>
+      <data key="d2">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </node>
+    <node id="&quot;市场风险分析&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"分析市场风险的事件，涉及竞争、客户采纳和供应链中断。"</data>
+      <data key="d2">chunk-56fe17249b2b45eca7038bbc20f52c33</data>
+    </node>
+    <node id="&quot;技术栈选择会议&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"会议上确定技术架构及平台决策，确保技术选择符合项目需求。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </node>
+    <node id="&quot;LEAD&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"负责合规监督的领导角色，通常由FTC消费者保护主任担任。"</data>
+      <data key="d2">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </node>
+    <node id="&quot;人工智能&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"一种技术领域，涉及机器学习和智能系统的开发与应用。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;IBM技术领导&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"IBM公司的技术管理团队的领导。"</data>
+      <data key="d2">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </node>
+    <node id="&quot;指导委员会的所有成员&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"指导委员会的所有成员，包括来自技术、金融、和其他主要行业的代表。"</data>
+      <data key="d2">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </node>
+    <node id="&quot;市场风险&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"包括竞争、客户采纳和供应链中断等多种市场风险的整体事件。"</data>
+      <data key="d2">chunk-56fe17249b2b45eca7038bbc20f52c33</data>
+    </node>
+    <node id="&quot;合规评估会议&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"会议对项目进行法务合规审查，确保遵守必要的法律要求。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </node>
+    <node id="&quot;MEMBERS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"合规监督会议的成员，包括来自EDPB、SEC、FCC的代表。"</data>
+      <data key="d2">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </node>
+    <node id="&quot;FINANCIAL REGULATIONS AND REPORTING&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"SEC的工作重点是金融监管和报告要求。"</data>
+      <data key="d2">chunk-f08b676ecabc0c1981fe1140a7ce9f4f</data>
+    </node>
+    <node id="&quot;IBM CORPORATION&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家专注于人工智能和机器学习技术的公司，致力于提供先进的解决方案。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;FTC&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"美国联邦贸易委员会，负责保护消费者权益和防止商业欺诈和不正当竞争。"&lt;SEP&gt;"联邦贸易委员会，参与合规评估会议，确保项目遵守法律要求。"&lt;SEP&gt;"联邦贸易委员会，负责保护消费者权益、促进竞争的美国联邦机构。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-2d46e952e474f749f4fcdccb7fb0d511&lt;SEP&gt;chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </node>
+    <node id="&quot;AWS公司&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"亚马逊网络服务（AWS），提供云计算平台和服务。"</data>
+      <data key="d2">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </node>
+    <node id="&quot;竞争&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"市场中的竞争动态，影响企业战略和客户选择。"</data>
+      <data key="d2">chunk-56fe17249b2b45eca7038bbc20f52c33</data>
+    </node>
+    <node id="&quot;项目启动阶段&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目启动阶段的整体描述，包括会议和活动的安排与执行。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </node>
+    <node id="&quot;REPRESENTATIVES FROM EDPB&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"来自欧洲数据保护委员会的代表，参与合规监督会议。"</data>
+      <data key="d2">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </node>
+    <node id="&quot;参与者&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"参与项目的关键利益相关者。"</data>
+      <data key="d2">chunk-1b61feb638f6042fc844bffea4762fec</data>
+    </node>
+    <node id="&quot;公司&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"公司在市场扩张、功能增强、性能优化和战略规划方面的利益相关者。"</data>
+      <data key="d2">chunk-101e1d884539fe1bcd408772987c595a</data>
+    </node>
+    <node id="&quot;EDPB&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"欧洲数据保护委员会，参与合规评估会议，提供合规反馈。"&lt;SEP&gt;"欧洲数据保护委员会，负责数据保护和隐私事务的监管机构。"&lt;SEP&gt;"欧洲数据保护委员会，负责监督GDPR的实施。"&lt;SEP&gt;"欧洲数据保护委员会，负责确保数据隐私和保护个人数据。"</data>
+      <data key="d2">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2&lt;SEP&gt;chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-2d46e952e474f749f4fcdccb7fb0d511&lt;SEP&gt;chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </node>
+    <node id="&quot;STRIPE公司&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Stripe公司，提供在线支付处理服务，专注于互联网支付。"</data>
+      <data key="d2">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </node>
+    <node id="&quot;客户采纳&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"客户对产品或服务的采纳程度，影响市场需求和企业成功。"</data>
+      <data key="d2">chunk-56fe17249b2b45eca7038bbc20f52c33</data>
+    </node>
+    <node id="&quot;项目章程&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"为项目制定的正式文件，定义了项目的目的、目标和范围。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </node>
+    <node id="&quot;REPRESENTATIVES FROM SEC&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"来自美国证券交易委员会的代表，参与合规监督会议。"</data>
+      <data key="d2">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </node>
+    <node id="&quot;地区&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"与项目相关的地理区域或地点。"</data>
+      <data key="d2">chunk-1b61feb638f6042fc844bffea4762fec</data>
+    </node>
+    <node id="&quot;性能优化&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指的是提高企业或产品性能的策略和计划。"</data>
+      <data key="d2">chunk-101e1d884539fe1bcd408772987c595a</data>
+    </node>
+    <node id="&quot;SEC&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"美国证券交易委员会，负责保护投资者和维护证券市场的监管机构。"&lt;SEP&gt;"美国证券交易委员会，负责监管证券市场并保护投资者利益。"&lt;SEP&gt;"证券交易委员会，参与合规评估会议，确保项目的合规性。"</data>
+      <data key="d2">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2&lt;SEP&gt;chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-2d46e952e474f749f4fcdccb7fb0d511</data>
+    </node>
+    <node id="&quot;技术发展与创新的策略&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指导委员会确定技术发展与创新的战略方向，以满足市场需求。"</data>
+      <data key="d2">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </node>
+    <node id="&quot;供应链中断&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"导致产品交付延迟或成本增加的供应链问题。"</data>
+      <data key="d2">chunk-56fe17249b2b45eca7038bbc20f52c33</data>
+    </node>
+    <node id="&quot;初步范围定义&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"在项目启动会议中定义的项目初步范围，包括项目的初步目标和可实现的成果。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </node>
+    <node id="&quot;REPRESENTATIVES FROM FCC&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"来自联邦通信委员会的代表，参与合规监督会议。"</data>
+      <data key="d2">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </node>
+    <node id="&quot;技术架构&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"为项目选择和决定的技术架构，以支持整体项目实施。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </node>
+    <node id="&quot;进度报告&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"定期更新项目状态，描述进展和面临的挑战。"</data>
+      <data key="d2">chunk-1b61feb638f6042fc844bffea4762fec</data>
+    </node>
+    <node id="&quot;团队&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责实施市场扩张、功能增强、性能优化和战略规划的团队。"</data>
+      <data key="d2">chunk-101e1d884539fe1bcd408772987c595a</data>
+    </node>
+    <node id="&quot;FCC&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"美国联邦通信委员会，负责监管通信行业，包括广播、卫星和电信。"&lt;SEP&gt;"联邦通信委员会，参与合规评估会议，提供通信法规意见。"&lt;SEP&gt;"联邦通信委员会，监管通信行业的机构。"</data>
+      <data key="d2">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2&lt;SEP&gt;chunk-04f7e8298c1dd6663fb3a3958e0d4ac6&lt;SEP&gt;chunk-2d46e952e474f749f4fcdccb7fb0d511</data>
+    </node>
+    <node id="&quot;PLATFORM UPTIME&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"平台在运行时间方面表现卓越，达到99.9%的可用性。"</data>
+      <data key="d2">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </node>
+    <node id="&quot;DEPARTMENT OF BIODIVERSITY, CONSERVATION AND ATTRACTIONS (DBCA)&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责生物多样性、保护和吸引的部门，包括海洋和沿海生态系统的保护。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;BETA TESTING LAUNCH&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Beta测试启动，旨在收集用户反馈和质量保证报告。"</data>
+      <data key="d2">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </node>
+    <node id="&quot;项目计划表&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目的具体时间线和关键里程碑的记录。"</data>
+      <data key="d2">chunk-1b61feb638f6042fc844bffea4762fec</data>
+    </node>
+    <node id="&quot;投资者&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"对公司未来业绩和扩展战略感兴趣的投资者。"</data>
+      <data key="d2">chunk-101e1d884539fe1bcd408772987c595a</data>
+    </node>
+    <node id="&quot;DIGITAL RIGHTS FOUNDATION&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一个关注数字权利和互联网自由的组织。"&lt;SEP&gt;"数字权利基金会，关注数据隐私问题和个人权益保护。"&lt;SEP&gt;"致力于隐私和数字权利保护的机构。"</data>
+      <data key="d2">chunk-edabade6d4b8f39f8ca22a50127fe891&lt;SEP&gt;chunk-2d46e952e474f749f4fcdccb7fb0d511&lt;SEP&gt;chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </node>
+    <node id="&quot;TRANSACTION PROCESSING&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"交易处理能力达到每秒100万笔。"</data>
+      <data key="d2">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </node>
+    <node id="&quot;CAPL&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"Chevron Australia Pty Ltd (CAPL)，澳大利亚最大的天然气项目之一Gorgon Gas Development的运营商，位于西澳大利亚西北海岸。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;平台决策&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"就技术栈所用的平台进行的决策。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </node>
+    <node id="&quot;SECURITY AUDIT COMPLETION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"安全审计完成，确保参与方的安全合规认证。"</data>
+      <data key="d2">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </node>
+    <node id="&quot;CISCO SYSTEMS&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家提供网络基础设施和安全解决方案的公司，专注于提高网络安全性。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;监管风险&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"政府机构提供指导，帮助管理合规性违规、法律争议和数据隐私问题。"</data>
+      <data key="d2">chunk-2d46e952e474f749f4fcdccb7fb0d511</data>
+    </node>
+    <node id="&quot;GLOBAL COVERAGE&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"全球覆盖范围超过150个国家。"</data>
+      <data key="d2">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </node>
+    <node id="&quot;BARROW ISLAND MARINE PARK&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一个参与海洋和沿海生态系统保护的海洋公园。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;合规路线图&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"为确保项目遵循所有适用法律法规而制定的遵从性计划。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </node>
+    <node id="&quot;OCTOBER 1, 2024&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Beta测试启动的具体日期。"</data>
+      <data key="d2">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </node>
+    <node id="&quot;FEDERAL COMMUNICATIONS COMMISSION (FCC)&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责电信法规的联邦机构。"</data>
+      <data key="d2">chunk-f08b676ecabc0c1981fe1140a7ce9f4f</data>
+    </node>
+    <node id="&quot;客户&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"使用公司产品或服务的客户在市场扩张和功能增强中受到影响。"</data>
+      <data key="d2">chunk-101e1d884539fe1bcd408772987c595a</data>
+    </node>
+    <node id="&quot;COMPLIANCE VIOLATIONS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"合规性违规，是指未遵守法律或法规的行为，可能导致法律责任。"</data>
+      <data key="d2">chunk-2d46e952e474f749f4fcdccb7fb0d511</data>
+    </node>
+    <node id="&quot;MULTI-LANGUAGE SUPPORT&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"支持超过25种语言。"</data>
+      <data key="d2">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </node>
+    <node id="&quot;BARROW ISLAND NATURE RESERVE&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一个有助于生态保护的自然保护区。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;法律要求&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与项目相关的法律合规要求，包括规章制度与监管机构的指导原则。"</data>
+      <data key="d2">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </node>
+    <node id="&quot;OCTOBER 15, 2024&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"安全审计完成的具体日期。"</data>
+      <data key="d2">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </node>
+    <node id="&quot;ADOBE INC.&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家提供创意工具和数字体验平台的公司，推动数字内容的创造和管理。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;LEGAL DISPUTES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"法律争议，涉及当事人之间因法律问题产生的分歧，需通过法律途径解决。"</data>
+      <data key="d2">chunk-2d46e952e474f749f4fcdccb7fb0d511</data>
+    </node>
+    <node id="&quot;PLATFORM&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"平台提供99.9%的可用性，具备出色的技术成就。"</data>
+      <data key="d2">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </node>
+    <node id="&quot;NATIONAL LIGHT POLLUTION GUIDELINES FOR WILDLIFE&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"旨在减轻光污染对野生动物影响的指南。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;关键利益相关者&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"与项目相关的关键利益相关者，包括参与合作和决策的人或组织。"</data>
+      <data key="d2">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </node>
+    <node id="&quot;NOVEMBER 15, 2024&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"生产部署的具体日期。"</data>
+      <data key="d2">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </node>
+    <node id="&quot;战略规划&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"描述了涉及长远目标和路径的总体计划。"</data>
+      <data key="d2">chunk-101e1d884539fe1bcd408772987c595a</data>
+    </node>
+    <node id="&quot;网络安全技术&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"保护电子商务平台不受网络攻击和安全威胁的技术。"</data>
+      <data key="d2">chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;DATA PRIVACY ISSUES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"数据隐私问题，涉及个人数据的收集、使用和保护，通常受到法律保护。"</data>
+      <data key="d2">chunk-2d46e952e474f749f4fcdccb7fb0d511</data>
+    </node>
+    <node id="&quot;UPTIME&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"平台的运行时间表现卓越，维持在99.9%的可用性。"</data>
+      <data key="d2">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </node>
+    <node id="&quot;MARINE AND COASTAL ECOSYSTEM PROTECTION ENGAGEMENT&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"CAPL与DBCA进行了接触，DBCA通过遵守国家光污染指南和解决生态及泄漏应对问题提供指导。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;项目&quot;%(有待进一步定义。或使用具体项目名称）&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与项目相关的重要事件或活动。"</data>
+      <data key="d2">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </node>
+    <node id="&quot;用户反馈和质量保证报告&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"建议和质量保证的具体成果，源于Beta测试。"</data>
+      <data key="d2">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </node>
+    <node id="&quot;2025年第一季度&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指的是2025年第一季度内各种战略活动的实施时间框架。"</data>
+      <data key="d2">chunk-101e1d884539fe1bcd408772987c595a</data>
+    </node>
+    <node id="&quot;市场营销策略&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"优化电子商务平台用户获取和客户保留的活动和策略。"</data>
+      <data key="d2">chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;WALMART INC.&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家从事零售业务的公司，专注于供应链整合和合作。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;AVAILABILITY&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"平台在可用性方面达到了99.9%。"</data>
+      <data key="d2">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </node>
+    <node id="&quot;DBCA PROVIDED GUIDANCE ON ECOLOGICALLY IMPORTANT AREAS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"DBCA提供关于保护生态重要区域的指导，包括巴罗岛海洋公园、巴罗岛自然保护区和野生动物。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;政府机构&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责政策制定和监管与项目相关的各个方面的政府机构。"</data>
+      <data key="d2">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </node>
+    <node id="&quot;安全合规认证&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"通过安全审计获得的合规认证。"</data>
+      <data key="d2">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </node>
+    <node id="&quot;GUIDELINES FOR OIL SPILL CONCERNS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"CAPL被建议保护巴罗岛海洋公园、巴罗岛自然保护区，以及野生动物的指南。"</data>
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </node>
+    <node id="&quot;非政府组织&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"促进环境保护和社区参与的非政府组织。"</data>
+      <data key="d2">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </node>
+    <node id="&quot;INTEL CORPORATION&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家专注于硬件优化和性能调优的公司，提供高效能的计算技术。"</data>
+      <data key="d2">chunk-3b838a6bc2e6505aaf42446410cbdd05</data>
+    </node>
+    <node id="&quot;用户体验设计&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"为增强用户与产品交互的体验而进行的设计工作。"&lt;SEP&gt;"提升消费者在电子商务平台上的访问和购物体验的设计过程。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8&lt;SEP&gt;chunk-a708164c05eb7c711daafa805d6d5d3c</data>
+    </node>
+    <node id="&quot;TARGET CORPORATION&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一家提供全渠道零售的公司，致力于与其他市场伙伴合作。"</data>
+      <data key="d2">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </node>
+    <node id="&quot;TRANSACTION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"每秒处理的交易数达到了100万笔，显示出卓越的性能。"</data>
+      <data key="d2">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </node>
+    <node id="&quot;在线平台&quot;">
+      <data key="d0">"PROJECT"</data>
+      <data key="d1">"即将推出的在线平台，涉及Beta测试与生产部署。"</data>
+      <data key="d2">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </node>
+    <node id="&quot;CONSUMER PROTECTION POLICIES&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与消费者权益相关的政策，可能会通过社区顾问委员会进行修改和促进。"</data>
+      <data key="d2">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </node>
+    <node id="&quot;PROJECT LAUNCH&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"项目启动包含了多个关键环节，如生产和市场准备。"</data>
+      <data key="d2">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </node>
+    <node id="&quot;APPLE INC.&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责移动应用开发和iOS平台集成的公司。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;ORACLE CORPORATION&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"提供数据库管理和企业解决方案的公司。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;Q4 2024&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"计划在2024年第四季度实施一系列重要的活动，包括产品部署和市场发布。"</data>
+      <data key="d2">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </node>
+    <node id="&quot;COMMUNITY ADVISORY COUNCIL LEAD&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"社区顾问委员会的负责人，负责领导和协调委员会活动。"</data>
+      <data key="d2">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </node>
+    <node id="&quot;$50 BILLION IN ECONOMIC ACTIVITY&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"通过经济活动产生的500亿美元，显示出经济增长的潜力。"</data>
+      <data key="d2">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </node>
+    <node id="&quot;PERFORMANCE MONITORING&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"对产品性能的监控和评估，以确保满足市场需求。"</data>
+      <data key="d2">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </node>
+    <node id="&quot;CONSUMERS&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"被社区顾问委员会代表的消费者，他们的权益和需求受到关注。"</data>
+      <data key="d2">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </node>
+    <node id="&quot;MARKET LAUNCH&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"产品在市场上的正式发布，标志着进入销售阶段。"</data>
+      <data key="d2">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </node>
+    <node id="&quot;COMMUNITY ADVISORY COUNCIL MEMBERS&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"社区顾问委员会的成员，包括来自不同行业的代表，以促进消费者权益。"</data>
+      <data key="d2">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </node>
+    <node id="&quot;ENVIRONMENTAL SUSTAINABILITY&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"碳中和运营的环境可持续性。"</data>
+      <data key="d2">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </node>
+    <node id="&quot;ADVISORY RECOMMENDATIONS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"社区顾问委员会讨论并向有关部门提交的关于消费者权益的建议。"</data>
+      <data key="d2">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </node>
+    <node id="&quot;STAKEHOLDERS&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"参与项目的各方利益相关者，包括投资者、客户和团队成员。"</data>
+      <data key="d2">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </node>
+    <node id="&quot;开发工具整合&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"整合不同公司的开发工具和平台，以提升合作效率。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;开发团队项目&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"一个开发团队项目，涉及多个公司共同合作，包括Google、Meta、Apple和Oracle。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;META PLATFORMS INC.&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责社交媒体集成和营销工具的公司。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;DIGITAL INCLUSION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"为服务不足的市场提供接入。"</data>
+      <data key="d2">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </node>
+    <node id="&quot;DATABASE MANAGEMENT AND ENTERPRISE SOLUTIONS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"由Oracle Corporation提供的数据库管理和企业解决方案。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;GOOGLE LLC&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"负责前端开发和用户体验设计的公司。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;MOBILE APP DEVELOPMENT AND IOS PLATFORM INTEGRATION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"由Apple Inc.负责的移动应用开发和iOS平台集成。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;SOCIAL MEDIA INTEGRATION AND MARKETING TOOLS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"由Meta Platforms Inc.负责的社交媒体和营销工具的整合工作。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;STAKEHOLDER REPORTING&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"向利益相关者汇报项目进展和成果。"</data>
+      <data key="d2">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </node>
+    <node id="&quot;ECONOMIC GROWTH&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"经济活动产生500亿美元的增长。"</data>
+      <data key="d2">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </node>
+    <node id="&quot;市场适应性&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"旨在使产品符合市场需求和用户偏好的活动。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;JOB CREATION&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"创建10000个新职位的社会影响事件。"</data>
+      <data key="d2">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </node>
+    <node id="&quot;技术集成&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"不同技术和平台之间的整合工作，以提高系统的整体性能。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;BETTER BUSINESS BUREAU&quot;">
+      <data key="d0">"STAKEHOLDER"</data>
+      <data key="d1">"一个致力于促进诚实商业实践和保护消费者权益的组织。"&lt;SEP&gt;"关注商业道德和客户服务标准的组织。"&lt;SEP&gt;"商业消费者保护组织，分析竞争和业务信誉。"&lt;SEP&gt;"更好的商业局，旨在促进市场信任和消费者保护的非营利组织。"</data>
+      <data key="d2">chunk-56fe17249b2b45eca7038bbc20f52c33&lt;SEP&gt;chunk-97573e3b5e50dc3464b2030ac93dd312&lt;SEP&gt;chunk-edabade6d4b8f39f8ca22a50127fe891&lt;SEP&gt;chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </node>
+    <node id="&quot;10,000 NEW POSITIONS&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"创建的1万个新职位，反映了社会影响的积极面。"</data>
+      <data key="d2">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </node>
+    <node id="&quot;FRONTEND DEVELOPMENT AND USER EXPERIENCE DESIGN&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"与用户体验相关的开发任务，由Google LLC负责。"</data>
+      <data key="d2">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </node>
+    <node id="&quot;NOPSEMA&quot;">
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+      <data key="d1">"NOPSEMA负责将Dorado Development Offshore Project Proposal发布以供公众评论。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;SANTOS&quot;">
+      <data key="d2">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+      <data key="d1">"Santos作为提案的运营商，负责执行该开发项目并进行公众咨询。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;绩效监测&quot;">
+      <data key="d2">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+      <data key="d1">"AWS参与提供系统性能指标和优化过程。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;BETA TESTING COMPLETED SUCCESSFULLY&quot;">
+      <data key="d2">chunk-8b9abec9c924810f3d4fb203308da930</data>
+      <data key="d1">"Beta测试作为Phase 2的成功指标之一，显示项目的有效性。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;SECURITY AUDIT PASSED&quot;">
+      <data key="d2">chunk-8b9abec9c924810f3d4fb203308da930</data>
+      <data key="d1">"安全审计作为Phase 2的成功指标之一，确保项目的安全性。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;PERFORMANCE BENCHMARKS MET&quot;">
+      <data key="d2">chunk-8b9abec9c924810f3d4fb203308da930</data>
+      <data key="d1">"性能基准作为Phase 2的成功指标之一，表明项目达到了预期性能。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;USER FEEDBACK INCORPORATED&quot;">
+      <data key="d2">chunk-8b9abec9c924810f3d4fb203308da930</data>
+      <data key="d1">"用户反馈作为Phase 2的成功指标之一，确保了用户需求被充分考虑。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;绩效报告&quot;">
+      <data key="d2">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+      <data key="d1">"在年度审核中，各参与者分享其绩效报告。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <edge source="&quot;ACCESS FOR UNDERSERVED MARKETS&quot;" target="&quot;DIGITAL INCLUSION&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"为服务不足的市场提供的接入是数字包容性的一部分。"</data>
+      <data key="d5">"服务不足市场, 数字包容性"</data>
+      <data key="d6">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </edge>
+    <edge source="&quot;ACCESS FOR UNDERSERVED MARKETS&quot;" target="&quot;10,000 NEW POSITIONS&quot;">
+      <data key="d3">11.0</data>
+      <data key="d4">"新职位的创建促进了对服务不足市场的接入。"&lt;SEP&gt;"服务不足市场的接入推进了就业机会的创造。"</data>
+      <data key="d5">"市场接入, 就业机会"&lt;SEP&gt;"新职位, 市场接入"</data>
+      <data key="d6">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </edge>
+    <edge source="&quot;PERFORMANCE&quot;" target="&quot;TRANSACTION&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"高性能交易处理能力支持大量交易并提升用户体验。"</data>
+      <data key="d5">"用户体验，性能提升，交易能力"</data>
+      <data key="d6">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </edge>
+    <edge source="&quot;DORADO DEVELOPMENT OFFSHORE PROJECT PROPOSAL&quot;" target="&quot;NOPSEMA&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"NOPSEMA负责将Dorado Development Offshore Project Proposal发布以供公众评论。"</data>
+      <data key="d5">"提案发布，监督，公众参与"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;DORADO DEVELOPMENT OFFSHORE PROJECT PROPOSAL&quot;" target="&quot;PUBLIC COMMENTS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Dorado Development Offshore Project Proposal收到了公众的评论，为理解其影响提供了重要信息。"</data>
+      <data key="d5">"公众反馈，开发影响，项目评估"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;DORADO DEVELOPMENT OFFSHORE PROJECT PROPOSAL&quot;" target="&quot;SANTOS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Santos作为提案的运营商，负责执行该开发项目并进行公众咨询。"</data>
+      <data key="d5">"项目运营，公众咨询，反馈回应"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;地方社区&quot;" target="&quot;公众咨询&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"地方社区成员在公众咨询活动中表达他们对项目的关切和意见。"</data>
+      <data key="d5">"公众参与，意见表达，社区参与"</data>
+      <data key="d6">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </edge>
+    <edge source="&quot;PHASE 2 SUCCESS METRICS&quot;" target="&quot;BETA TESTING COMPLETED SUCCESSFULLY&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Beta测试作为Phase 2的成功指标之一，显示项目的有效性。"</data>
+      <data key="d5">"成功指标, Beta测试"</data>
+      <data key="d6">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </edge>
+    <edge source="&quot;PHASE 2 SUCCESS METRICS&quot;" target="&quot;SECURITY AUDIT PASSED&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"安全审计作为Phase 2的成功指标之一，确保项目的安全性。"</data>
+      <data key="d5">"成功指标, 安全审计"</data>
+      <data key="d6">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </edge>
+    <edge source="&quot;PHASE 2 SUCCESS METRICS&quot;" target="&quot;PERFORMANCE BENCHMARKS MET&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"性能基准作为Phase 2的成功指标之一，表明项目达到了预期性能。"</data>
+      <data key="d5">"成功指标, 性能基准"</data>
+      <data key="d6">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </edge>
+    <edge source="&quot;PHASE 2 SUCCESS METRICS&quot;" target="&quot;USER FEEDBACK INCORPORATED&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"用户反馈作为Phase 2的成功指标之一，确保了用户需求被充分考虑。"</data>
+      <data key="d5">"成功指标, 用户反馈"</data>
+      <data key="d6">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </edge>
+    <edge source="&quot;PHASE 2 SUCCESS METRICS&quot;" target="&quot;BETA TESTING&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Beta测试是评估Phase 2成功的重要事件。"</data>
+      <data key="d5">"成功指标, Beta测试"</data>
+      <data key="d6">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </edge>
+    <edge source="&quot;PHASE 2 SUCCESS METRICS&quot;" target="&quot;SECURITY AUDIT&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"安全审计是Phase 2成功的关键事件，确认了项目的安全性。"</data>
+      <data key="d5">"成功指标, 安全审计"</data>
+      <data key="d6">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </edge>
+    <edge source="&quot;PHASE 2 SUCCESS METRICS&quot;" target="&quot;PERFORMANCE BENCHMARKS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"性能基准是验证Phase 2成功的重要方法，确保产品性能达标。"</data>
+      <data key="d5">"成功指标, 性能基准"</data>
+      <data key="d6">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </edge>
+    <edge source="&quot;PHASE 2 SUCCESS METRICS&quot;" target="&quot;USER FEEDBACK&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"用户反馈是提高Phase 2成功率的重要信息来源，使产品更符合用户需求。"</data>
+      <data key="d5">"成功指标, 用户反馈"</data>
+      <data key="d6">chunk-8b9abec9c924810f3d4fb203308da930</data>
+    </edge>
+    <edge source="&quot;CARBON-NEUTRAL OPERATIONS&quot;" target="&quot;ENVIRONMENTAL SUSTAINABILITY&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"碳中和操作措施支持了环境可持续性的目标。"</data>
+      <data key="d5">"碳中和, 环境可持续性"</data>
+      <data key="d6">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </edge>
+    <edge source="&quot;CARBON-NEUTRAL OPERATIONS&quot;" target="&quot;$50 BILLION IN ECONOMIC ACTIVITY&quot;">
+      <data key="d3">6.0</data>
+      <data key="d4">"经济活动的增长与碳中和操作目标相辅相成。"</data>
+      <data key="d5">"经济增长, 碳中和"</data>
+      <data key="d6">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </edge>
+    <edge source="&quot;COVERAGE&quot;" target="&quot;LANGUAGES&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"全球覆盖范围内支持的多种语言增强了用户的互动和满意度。"</data>
+      <data key="d5">"用户互动，语言满足，全球服务"</data>
+      <data key="d6">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </edge>
+    <edge source="&quot;行业协会&quot;" target="&quot;环境影响评估&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"行业协会参与环境影响评估，为行业标准和实践提供专业意见。"</data>
+      <data key="d5">"行业标准，专业建议，影响评估"</data>
+      <data key="d6">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </edge>
+    <edge source="&quot;FOUNDATION&quot;" target="&quot;Q1 2024发起和规划项目&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Foundation参与项目的发起和规划，并负责利益相关者对齐、技术选择和法规评估。"</data>
+      <data key="d5">"项目启动、利益相关者对齐、项目规划"</data>
+      <data key="d6">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </edge>
+    <edge source="&quot;PUBLIC COMMENTS&quot;" target="&quot;CONSULTATION SUMMARY&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"公众评论总结指出没有反对意见，Santos在回应反馈中加强了沟通。"</data>
+      <data key="d5">"公众反馈，沟通，加强互动"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;生态环境&quot;" target="&quot;环境影响评估&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"生态环境在环境影响评估过程中被考虑，以确保可持续发展。"</data>
+      <data key="d5">"可持续发展，生态保护，环境管理"</data>
+      <data key="d6">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </edge>
+    <edge source="&quot;项目&quot;" target="&quot;利益相关者&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"项目的成功需要所有利益相关者的参与和协作，确保利益相关者的需求被整合。"</data>
+      <data key="d5">"利益相关者参与、项目协作、需求整合"</data>
+      <data key="d6">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </edge>
+    <edge source="&quot;项目&quot;" target="&quot;技术选择&quot;">
+      <data key="d3">16.0</data>
+      <data key="d4">"在项目实施中，技术选择影响项目的效果和成功。"&lt;SEP&gt;"项目的顺利实施依赖于适当的技术选择，以满足其目标和需求。"</data>
+      <data key="d5">"技术选择、项目实施、需求满足"&lt;SEP&gt;"项目效果、技术影响、成功因素"</data>
+      <data key="d6">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </edge>
+    <edge source="&quot;项目&quot;" target="&quot;法规评估&quot;">
+      <data key="d3">18.0</data>
+      <data key="d4">"法规评估确保项目符合所有法律要求，避免潜在法律问题。"&lt;SEP&gt;"项目需要经过法律和法规的评估，以确保遵循相关法律要求。"</data>
+      <data key="d5">"合规管理、法律风险、项目管控"&lt;SEP&gt;"法规遵循、项目合规、法律评估"</data>
+      <data key="d6">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </edge>
+    <edge source="&quot;项目&quot;" target="&quot;利益相关者对齐&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目的成功实施需要利益相关者对齐，确保各方目标一致。"</data>
+      <data key="d5">"利益相关者协调、项目成功、目标一致"</data>
+      <data key="d6">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </edge>
+    <edge source="&quot;JPMORGAN CHASE &amp; CO.&quot;" target="&quot;银行服务和金融基础设施&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"JPMorgan Chase &amp; Co.是提供银行服务和金融基础设施的主要参与者。"</data>
+      <data key="d5">"金融服务, 银行合作"</data>
+      <data key="d6">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </edge>
+    <edge source="&quot;CONSULTATION SUMMARY&quot;" target="&quot;SANTOS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Santos在公众评论期间的反馈响应加强了与公众的信任关系。"</data>
+      <data key="d5">"反馈响应，信任建立，互动"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;咨询会议&quot;" target="&quot;政府机构&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"政府机构参与咨询会议以获取项目反馈并向利益相关者提供信息."</data>
+      <data key="d5">"政策反馈，参与决策，沟通"</data>
+      <data key="d6">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </edge>
+    <edge source="&quot;咨询会议&quot;" target="&quot;非政府组织&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"非政府组织出席咨询会议以表达生态保护方面的看法。"</data>
+      <data key="d5">"环境保护，利益代表，参与"</data>
+      <data key="d6">chunk-e0d894f5dcc4bc6b248c0eef28d98f2b</data>
+    </edge>
+    <edge source="&quot;利益相关者&quot;" target="&quot;利益相关者对齐&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"保持利益相关者之间的对齐，以便在项目中有效沟通和决策。"</data>
+      <data key="d5">"沟通、决策、利益相关者协调"</data>
+      <data key="d6">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </edge>
+    <edge source="&quot;GOLDMAN SACHS GROUP&quot;" target="&quot;投资银行和资本市场&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Goldman Sachs Group专注于投资银行和资本市场。"</data>
+      <data key="d5">"投资银行, 资本市场"</data>
+      <data key="d6">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </edge>
+    <edge source="&quot;AWS&quot;" target="&quot;项目启动会议&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"AWS 参与了项目启动会议，制定了项目章程和初步范围。"</data>
+      <data key="d5">"会议参与, 项目管理"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;AWS&quot;" target="&quot;绩效监测&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"AWS参与提供系统性能指标和优化过程。"</data>
+      <data key="d5">"系统优化, 性能指标, 云服务"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;AWS&quot;" target="&quot;TECHNICAL RISKS IN SYSTEM INTEGRATION&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"AWS addresses scalability challenges as part of the discussion on technical risks."</data>
+      <data key="d5">"scalability, cloud infrastructure, stakeholder solutions"</data>
+      <data key="d6">chunk-cba09d57ff8275745c258f9de65d2c98</data>
+    </edge>
+    <edge source="&quot;AWS&quot;" target="&quot;系统性能监测&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"AWS参与系统的性能监测与优化工作，提供云计算支持。"</data>
+      <data key="d5">"性能监测, 云计算, 优化"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;AWS&quot;" target="&quot;所有利益相关者的年度审查与规划&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在年度审查与规划会议中，AWS参与讨论所有投资者的表现。"</data>
+      <data key="d5">"年度评估, 策略规划, 利益相关者参与"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;技术选择&quot;" target="&quot;法规评估&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"技术选择需要考虑法律法规，以确保所选技术满足合规要求。"</data>
+      <data key="d5">"技术合规、法规遵循、技术评估"</data>
+      <data key="d6">chunk-e6a6deffc6559fbf9f621627a349c35e</data>
+    </edge>
+    <edge source="&quot;VISA INC.&quot;" target="&quot;支付网络和交易处理&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Visa Inc.涉及支付网络和交易处理服务。"</data>
+      <data key="d5">"支付服务, 交易处理"</data>
+      <data key="d6">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </edge>
+    <edge source="&quot;CISCO&quot;" target="&quot;TECHNOLOGY PROCUREMENT (MAY 15, 2024)&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"思科与供应商良好沟通，参与技术采购合作。"</data>
+      <data key="d5">"网络技术，采购谈判，合作契约"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;CISCO&quot;" target="&quot;TECHNICAL RISKS IN SYSTEM INTEGRATION&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Cisco manages security vulnerabilities mentioned in the context of technical risks."</data>
+      <data key="d5">"security management, risk mitigation, stakeholder solutions"</data>
+      <data key="d6">chunk-cba09d57ff8275745c258f9de65d2c98</data>
+    </edge>
+    <edge source="&quot;CISCO&quot;" target="&quot;SECURITY AUDIT COMPLETION&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"思科公司参与安全审计，以确保其安全合规性."</data>
+      <data key="d5">"安全合规，审计参与，信息安全"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;资金延迟问题的缓解&quot;" target="&quot;JPMORGAN CHASE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"JPMorgan Chase 参与减轻资金延迟问题的努力。"</data>
+      <data key="d5">"资金延迟, 财务评估"</data>
+      <data key="d6">chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </edge>
+    <edge source="&quot;资金延迟问题的缓解&quot;" target="&quot;GOLDMAN SACHS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Goldman Sachs 参与减轻资金延迟问题的努力。"</data>
+      <data key="d5">"资金延迟, 财务评估"</data>
+      <data key="d6">chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </edge>
+    <edge source="&quot;MASTERCARD INCORPORATED&quot;" target="&quot;全球支付技术解决方案&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Mastercard Incorporated专注于全球支付技术解决方案。"</data>
+      <data key="d5">"支付技术, 全球服务"</data>
+      <data key="d6">chunk-985fe4b9e25699c2e98e05e91be6d745</data>
+    </edge>
+    <edge source="&quot;TECHNICAL RISKS IN SYSTEM INTEGRATION&quot;" target="&quot;IBM&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"IBM is providing expertise to mitigate system integration complexity in the context of technical risks."</data>
+      <data key="d5">"system integration, risk mitigation, stakeholder expertise"</data>
+      <data key="d6">chunk-cba09d57ff8275745c258f9de65d2c98</data>
+    </edge>
+    <edge source="&quot;TECHNICAL RISKS IN SYSTEM INTEGRATION&quot;" target="&quot;ORACLE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Oracle contributes its expertise to mitigate system integration complexity alongside IBM."</data>
+      <data key="d5">"system integration, risk mitigation, stakeholder expertise"</data>
+      <data key="d6">chunk-cba09d57ff8275745c258f9de65d2c98</data>
+    </edge>
+    <edge source="&quot;PLATFORM MVP&quot;" target="&quot;核心功能测试&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"平台的最低可行产品完成后，进行了核心功能的测试和验证。"</data>
+      <data key="d5">"项目开发, 功能验证"</data>
+      <data key="d6">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </edge>
+    <edge source="&quot;成本超支的控制&quot;" target="&quot;MICROSOFT&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Microsoft 通过项目管理来控制成本超支。"</data>
+      <data key="d5">"项目管理, 财务控制"</data>
+      <data key="d6">chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </edge>
+    <edge source="&quot;核心功能测试&quot;" target="&quot;初始合作伙伴关系&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"核心功能的测试和验证为建立初始合作伙伴关系提供了基础。"</data>
+      <data key="d5">"功能验证, 合作建立"</data>
+      <data key="d6">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </edge>
+    <edge source="&quot;收入预测的验证&quot;" target="&quot;VISA&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Visa 提供市场数据以验证收入预测。"</data>
+      <data key="d5">"收入预测, 市场数据"</data>
+      <data key="d6">chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </edge>
+    <edge source="&quot;收入预测的验证&quot;" target="&quot;MASTERCARD&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Mastercard 提供市场数据以验证收入预测。"</data>
+      <data key="d5">"收入预测, 市场数据"</data>
+      <data key="d6">chunk-db547804bc208bc132bc0b6ac7276e7c</data>
+    </edge>
+    <edge source="&quot;CONSUMER REPORTS EXECUTIVE DIRECTOR&quot;" target="&quot;COMMUNITY ADVISORY COUNCIL&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"领导社区顾问委员会，制定与消费者权益相关的政策和建议。"</data>
+      <data key="d5">"领导角色, 消费者权益, 政策制定"</data>
+      <data key="d6">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </edge>
+    <edge source="&quot;CONSUMER REPORTS&quot;" target="&quot;DIGITAL RIGHTS FOUNDATION&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Consumer Reports advocates for product safety and this aligns with the Digital Rights Foundation's focus on protecting consumer privacy rights."</data>
+      <data key="d5">"产品安全, 隐私权保护"</data>
+      <data key="d6">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </edge>
+    <edge source="&quot;CONSUMER REPORTS&quot;" target="&quot;BETTER BUSINESS BUREAU&quot;">
+      <data key="d3">6.0</data>
+      <data key="d4">"Better Business Bureau focuses on business ethics, which is complemented by Consumer Reports' advocacy for product quality."</data>
+      <data key="d5">"商业道德, 产品质量"</data>
+      <data key="d6">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </edge>
+    <edge source="&quot;CONSUMER REPORTS&quot;" target="&quot;PRODUCTION DEPLOYMENT&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"消费者报告关注平台上线后的用户体验与反馈。"</data>
+      <data key="d5">"用户体验，平台上线，测试反馈 "</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;CONSUMER REPORTS&quot;" target="&quot;市场风险分析&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"消费者报告分析市场竞争，提供相关数据和报告."</data>
+      <data key="d5">"市场竞争, 数据分析"</data>
+      <data key="d6">chunk-56fe17249b2b45eca7038bbc20f52c33</data>
+    </edge>
+    <edge source="&quot;CONSUMER REPORTS&quot;" target="&quot;BETA TESTING LAUNCH&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"消费者报告参与Beta测试，以收集用户反馈和质量保证报告."</data>
+      <data key="d5">"用户反馈，质量保证，测试参与"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;初始合作伙伴关系&quot;" target="&quot;监管合规&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"初始合作伙伴关系的建立有助于确保监管合规。"</data>
+      <data key="d5">"合规性, 合作重要性"</data>
+      <data key="d6">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </edge>
+    <edge source="&quot;COMMUNITY ADVISORY COUNCIL&quot;" target="&quot;CONSUMER PROTECTION POLICIES&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"委员会对有关消费者权益的政策提出的建议可能影响未来的政策制定。"</data>
+      <data key="d5">"政策制定, 权益倡导, 影响力"</data>
+      <data key="d6">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </edge>
+    <edge source="&quot;COMMUNITY ADVISORY COUNCIL&quot;" target="&quot;ADVISORY RECOMMENDATIONS&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"社区顾问委员会提交的建议旨在改善消费者权益保护。"</data>
+      <data key="d5">"建议提供, 消费者保护, 政策倡导"</data>
+      <data key="d6">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </edge>
+    <edge source="&quot;COMMUNITY ADVISORY COUNCIL&quot;" target="&quot;CONSUMERS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"消费者的权益通过委员会的工作得到代表和关注。"</data>
+      <data key="d5">"消费者代表, 权益维护, 组织支持"</data>
+      <data key="d6">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </edge>
+    <edge source="&quot;COMMUNITY ADVISORY COUNCIL&quot;" target="&quot;COMMUNITY ADVISORY COUNCIL MEMBERS&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"作为成员参与社区顾问委员会，提供多方面的意见和建议。"</data>
+      <data key="d5">"合作参与, 集体智慧, 消费者意见"</data>
+      <data key="d6">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </edge>
+    <edge source="&quot;COMMUNITY ADVISORY COUNCIL&quot;" target="&quot;COMMUNITY ADVISORY COUNCIL LEAD&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"领导和协调社区顾问委员会的活动，制定消费政策。"</data>
+      <data key="d5">"领导角色, 消费者权益, 政策制定"</data>
+      <data key="d6">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </edge>
+    <edge source="&quot;COMMUNITY ADVISORY COUNCIL&quot;" target="&quot;DIGITAL RIGHTS FOUNDATION&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"参与社区顾问委员会，侧重于数字权利相关问题的建议。"</data>
+      <data key="d5">"数字权利, 组织参与, 建议提供"</data>
+      <data key="d6">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </edge>
+    <edge source="&quot;COMMUNITY ADVISORY COUNCIL&quot;" target="&quot;BETTER BUSINESS BUREAU&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"参与社区顾问委员会，为消费者权益提供建议和意见。"</data>
+      <data key="d5">"消费者权益, 组织参与, 建议提供"</data>
+      <data key="d6">chunk-edabade6d4b8f39f8ca22a50127fe891</data>
+    </edge>
+    <edge source="&quot;ELECTRONIC FRONTIER FOUNDATION&quot;" target="&quot;DIGITAL RIGHTS FOUNDATION&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Both organizations advocate for rights in the digital realm, emphasizing privacy and freedom of expression."</data>
+      <data key="d5">"数字权利, 互联网自由"</data>
+      <data key="d6">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </edge>
+    <edge source="&quot;ELECTRONIC FRONTIER FOUNDATION&quot;" target="&quot;市场风险分析&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"电子前沿基金会监控客户采纳情况，为市场分析提供数据。"</data>
+      <data key="d5">"客户采纳, 数据监控"</data>
+      <data key="d6">chunk-56fe17249b2b45eca7038bbc20f52c33</data>
+    </edge>
+    <edge source="&quot;COMMUNITY STAKEHOLDERS&quot;" target="&quot;产品质量和安全倡导&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"社区利益相关者群体致力于倡导产品的质量与安全。"</data>
+      <data key="d5">"社会关注, 产品安全倡导"</data>
+      <data key="d6">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </edge>
+    <edge source="&quot;COMMUNITY STAKEHOLDERS&quot;" target="&quot;商业道德和客户服务标准&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"社区利益相关者群体关注商业道德，推动客户服务标准的提升。"</data>
+      <data key="d5">"社会关注, 商业道德"</data>
+      <data key="d6">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </edge>
+    <edge source="&quot;COMMUNITY STAKEHOLDERS&quot;" target="&quot;隐私和数字权利保护&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"社区利益相关者群体参与隐私和数字权利的保护活动。"</data>
+      <data key="d5">"社会关注, 数字权利"</data>
+      <data key="d6">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </edge>
+    <edge source="&quot;COMMUNITY STAKEHOLDERS&quot;" target="&quot;互联网自由和公民自由&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"社区利益相关者群体支持互联网自由和公民自由的倡导。"</data>
+      <data key="d5">"社会关注, 互联网自由"</data>
+      <data key="d6">chunk-279f4eee66313b9dff9535ab2defd9a9</data>
+    </edge>
+    <edge source="&quot;MICROSOFT&quot;" target="&quot;绩效监测&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Microsoft提供对系统性能的监测和改进建议。"</data>
+      <data key="d5">"性能监测, 软件支持, 系统优化"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;MICROSOFT&quot;" target="&quot;项目启动会议&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Microsoft 参与了项目启动会议，提供技术支持。"</data>
+      <data key="d5">"会议参与, 技术支持"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;MICROSOFT&quot;" target="&quot;系统性能监测&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Microsoft致力于系统的性能监测与优化，确保软件兼容性和效率。"</data>
+      <data key="d5">"性能监测, 软件效率, 优化"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;MICROSOFT&quot;" target="&quot;所有利益相关者的年度审查与规划&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在年度审查与规划会议中，Microsoft参与讨论未来的业务方向。"</data>
+      <data key="d5">"年度评估, 策略规划, 利益相关者参与"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;PHASE 1&quot;" target="&quot;成功指标&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"项目第一阶段的成功指标包括所有关键活动的完成。"</data>
+      <data key="d5">"项目管理, 成功评估"</data>
+      <data key="d6">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </edge>
+    <edge source="&quot;INTEL&quot;" target="&quot;所有利益相关者的年度审查与规划&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在年度审查与规划会议中，Intel参与讨论公司的未来发展。"</data>
+      <data key="d5">"年度评估, 策略规划, 利益相关者参与"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;INTEL&quot;" target="&quot;TECHNOLOGY PROCUREMENT (MAY 15, 2024)&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"英特尔参与采购会议，以提供其产品和服务。"</data>
+      <data key="d5">"技术供应，合作协议，产品采购"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;INTEL&quot;" target="&quot;绩效监测&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Intel为系统优化提供硬件支持和建议。"</data>
+      <data key="d5">"硬件支持, 性能优化, 技术支持"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;INTEL&quot;" target="&quot;系统性能监测&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Intel提供硬件支持，参与系统性能监测与优化。"</data>
+      <data key="d5">"硬件支持, 性能监测, 优化"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;成功指标&quot;" target="&quot;平台的最低可行产品（MVP）&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"成功指标的一部分是平台的最低可行产品按计划完成。"</data>
+      <data key="d5">"项目成果, 时间管理"</data>
+      <data key="d6">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </edge>
+    <edge source="&quot;成功指标&quot;" target="&quot;核心功能&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"成功指标中包括对核心功能的测试和验证。"</data>
+      <data key="d5">"功能评估, 项目成果"</data>
+      <data key="d6">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </edge>
+    <edge source="&quot;成功指标&quot;" target="&quot;合作伙伴关系&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"成功指标的一个要素是建立初始合作伙伴关系。"</data>
+      <data key="d5">"合作建立, 项目成功"</data>
+      <data key="d6">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </edge>
+    <edge source="&quot;成功指标&quot;" target="&quot;监管机构&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"确保监管合规是成功指标的一部分。"</data>
+      <data key="d5">"监管合规, 项目管理"</data>
+      <data key="d6">chunk-3615e542ee31cbb3646925fbcce45f21</data>
+    </edge>
+    <edge source="&quot;部门生态保护与自然资源部（DBCA）&quot;" target="&quot;海洋污染避免倡议&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"DBCA参与和支持海洋污染减少策略的倡议。"</data>
+      <data key="d5">"生态保护、政策倡导"</data>
+      <data key="d6">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </edge>
+    <edge source="&quot;BETA TESTING AND VALIDATION&quot;" target="&quot;PERFORMANCE OPTIMIZATION&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在验证过程中进行的性能优化是必要的，以确保系统的高效运行。"</data>
+      <data key="d5">"测试流程、性能提升"</data>
+      <data key="d6">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </edge>
+    <edge source="&quot;TARGET&quot;" target="&quot;所有利益相关者的年度审查与规划&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在年度审查与规划会议中，Target评估其业务战略和市场表现。"</data>
+      <data key="d5">"年度评估, 战略评估, 利益相关者参与"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;TARGET&quot;" target="&quot;市场扩展策略&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Target参与讨论其国际市场扩展计划。"</data>
+      <data key="d5">"市场扩展, 国际计划, 零售战略"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;TARGET&quot;" target="&quot;市场扩展&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Target参与市场扩展，制定国际业务策略。"</data>
+      <data key="d5">"市场扩展, 国际策略, 零售"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;TARGET&quot;" target="&quot;PARTNERSHIP NEGOTIATIONS (APRIL 20, 2024)&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Target积极参与战略合作伙伴关系谈判，以增强市场竞争力。"</data>
+      <data key="d5">"合作谈判，战略联盟，零售合作"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;塑料污染倡导组织&quot;" target="&quot;海洋污染避免倡议&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"塑料污染倡导组织发起了海洋污染避免倡议，促进塑料减少。"</data>
+      <data key="d5">"倡导、环保活动"</data>
+      <data key="d6">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </edge>
+    <edge source="&quot;市场合作伙伴&quot;" target="&quot;HOME DEPOT INC.&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Home Depot与其他市场伙伴的合作增强了其在家居改善领域的竞争力。"</data>
+      <data key="d5">"市场合作, 家居改善"</data>
+      <data key="d6">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </edge>
+    <edge source="&quot;市场合作伙伴&quot;" target="&quot;COSTCO WHOLESALE&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Costco的会员制零售模式与其他零售商的合作有助于共同发展。"</data>
+      <data key="d5">"会员制, 合作发展"</data>
+      <data key="d6">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </edge>
+    <edge source="&quot;市场合作伙伴&quot;" target="&quot;TARGET CORPORATION&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Target与合作伙伴之间的全渠道合作促进了零售业务的拓展。"</data>
+      <data key="d5">"全渠道合作, 零售发展"</data>
+      <data key="d6">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </edge>
+    <edge source="&quot;市场合作伙伴&quot;" target="&quot;利益相关者管理&quot;">
+      <data key="d3">6.0</data>
+      <data key="d4">"市场合作伙伴与项目建立关系，参与利益相关者管理。"</data>
+      <data key="d5">"商业合作，市场关系，项目参与"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;市场合作伙伴&quot;" target="&quot;WALMART INC.&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Walmart与其他零售商之间的合作促进了供应链整合。"</data>
+      <data key="d5">"零售合作, 供应链整合"</data>
+      <data key="d6">chunk-d0356fcfb19b1599f1bcb9a9ce04eb98</data>
+    </edge>
+    <edge source="&quot;PERFORMANCE OPTIMIZATION&quot;" target="&quot;SECURITY AUDITING&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"在进行性能优化后，进行安全审计以确保系统在性能提升的同时不出现安全隐患。"</data>
+      <data key="d5">"安全保障、性能评估"</data>
+      <data key="d6">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </edge>
+    <edge source="&quot;COSTCO&quot;" target="&quot;所有利益相关者的年度审查与规划&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在年度审查与规划会议中，Costco作为利益相关者参与讨论努力和策略。"</data>
+      <data key="d5">"年度评估, 策略规划, 利益相关者参与"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;COSTCO&quot;" target="&quot;市场扩展策略&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Costco制定国际市场进入策略，关注会员制商店的影响力。"</data>
+      <data key="d5">"市场扩展, 国际策略, 会员制零售"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;COSTCO&quot;" target="&quot;PARTNERSHIP NEGOTIATIONS (APRIL 20, 2024)&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Costco参与和其他零售商的战略伙伴关系谈判，目的是达成协议。"</data>
+      <data key="d5">"商业合作，战略谈判，零售伙伴关系"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;COSTCO&quot;" target="&quot;市场扩展&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Costco参与市场扩展活动，关注国际市场的进入策略。"</data>
+      <data key="d5">"市场扩展, 国际策略, 会员制"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;当地渔民&quot;" target="&quot;参与海洋生态保护活动&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"当地渔民参与海洋生态保护活动以维护其渔业资源。"</data>
+      <data key="d5">"渔业、生态保护"</data>
+      <data key="d6">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </edge>
+    <edge source="&quot;成功标准&quot;" target="&quot;用户体验&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"成功标准包括提升用户体验的重要性。"</data>
+      <data key="d5">"用户满意度，成功评估，体验重要性"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;成功标准&quot;" target="&quot;全球电子商务平台项目&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"项目的成功将通过一系列标准进行衡量。"</data>
+      <data key="d5">"成功评估，项目成就，绩效标准"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;SECURITY AUDITING&quot;" target="&quot;USER ACCEPTANCE TESTING&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"安全审计确保用户在接受测试时，系统未存在已知安全问题。"</data>
+      <data key="d5">"安全性、用户体验"</data>
+      <data key="d6">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </edge>
+    <edge source="&quot;所有利益相关者的年度审查与规划&quot;" target="&quot;FEDEX&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在年度审查与规划会议中，FedEx讨论市场策略和表现。"</data>
+      <data key="d5">"年度评估, 市场策略, 利益相关者参与"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;所有利益相关者的年度审查与规划&quot;" target="&quot;WALMART&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在年度审查与规划会议中，Walmart分析其在市场中的表现。"</data>
+      <data key="d5">"年度评估, 市场分析, 利益相关者参与"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;所有利益相关者的年度审查与规划&quot;" target="&quot;绩效报告&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"在年度审核中，各参与者分享其绩效报告。"</data>
+      <data key="d5">"绩效评估, 利益相关者参与, 年度报告"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;所有利益相关者的年度审查与规划&quot;" target="&quot;未来路线图&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"在年度审核中，所有利益相关者共同规划未来的方向和战略。"</data>
+      <data key="d5">"战略规划, 展望未来, 利益相关者参与"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;所有利益相关者的年度审查与规划&quot;" target="&quot;ORACLE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在年度审查与规划会议中，Oracle参与讨论战略目标。"</data>
+      <data key="d5">"年度评估, 策略规划, 利益相关者参与"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;海洋污染避免倡议&quot;" target="&quot;恢复海洋生态计划&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"该倡议支持实施恢复受污染影响的海洋生态的计划。"</data>
+      <data key="d5">"生态恢复、环境保护"</data>
+      <data key="d6">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </edge>
+    <edge source="&quot;AMAZON WEB SERVICES (AWS)&quot;" target="&quot;项目赞助商&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"AWS是项目的云基础设施提供商，为其提供技术支持。"</data>
+      <data key="d5">"战略合作,云基础设施,技术支持"</data>
+      <data key="d6">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </edge>
+    <edge source="&quot;系统性能监测&quot;" target="&quot;ORACLE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Oracle参与系统的性能监测，提供数据库和云服务支持。"</data>
+      <data key="d5">"性能监测, 数据库支持, 云服务"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;GOLDMAN SACHS&quot;" target="&quot;FUNDING AGREEMENT SIGNING (APRIL 5, 2024)&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Goldman Sachs参与资金协议签署，涉及金融结构和投资条款的建立。"</data>
+      <data key="d5">"资金协议，投资条款，金融协作"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;参与海洋生态保护活动&quot;" target="&quot;恢复海洋生态计划&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"各方通过海洋生态保护活动参与到恢复计划中。"</data>
+      <data key="d5">"生态恢复、合作行动"</data>
+      <data key="d6">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </edge>
+    <edge source="&quot;STRIPE INC.&quot;" target="&quot;项目赞助商&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Stripe为项目提供付款处理和金融技术支持。"</data>
+      <data key="d5">"支付处理,金融技术,合作关系"</data>
+      <data key="d6">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </edge>
+    <edge source="&quot;Q3 2024&quot;" target="&quot;TESTING&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"在2024年第三季度进行的测试活动将涵盖多项测试流程。"</data>
+      <data key="d5">"时间节点、测试阶段"</data>
+      <data key="d6">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </edge>
+    <edge source="&quot;市场扩展&quot;" target="&quot;FEDEX&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"FedEx参与市场扩展活动，制定国际市场进入策略。"</data>
+      <data key="d5">"市场扩展, 国际策略, 物流"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;市场扩展&quot;" target="&quot;WALMART&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Walmart参与市场扩展活动，致力于进入国际市场。"</data>
+      <data key="d5">"市场扩展, 国际市场, 零售"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;HOME DEPOT&quot;" target="&quot;PARTNERSHIP NEGOTIATIONS (APRIL 20, 2024)&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Home Depot参与战略合作谈判，以促进商业增长。"</data>
+      <data key="d5">"合作讨论，战略伙伴关系，零售合作"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;恢复海洋生态计划&quot;" target="&quot;社区海洋清理活动&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"清理活动为恢复计划提供基础和数据支持。"</data>
+      <data key="d5">"生态恢复、文化参与"</data>
+      <data key="d6">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </edge>
+    <edge source="&quot;FEDEX CORPORATION&quot;" target="&quot;项目赞助商&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"FedEx为项目提供全球物流和运输服务。"</data>
+      <data key="d5">"物流,运输服务,全球合作"</data>
+      <data key="d6">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </edge>
+    <edge source="&quot;TESTING&quot;" target="&quot;PERFORMANCE TESTING&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在测试过程中，性能测试是必不可少的环节，以确保系统有效运行。"</data>
+      <data key="d5">"全面测试、性能监控"</data>
+      <data key="d6">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </edge>
+    <edge source="&quot;TESTING&quot;" target="&quot;SYSTEM FUNCTIONALITY TESTING&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"功能测试是系统整体测试的一部分，用以验证所有模块正常运作。"</data>
+      <data key="d5">"功能验证、测试流程"</data>
+      <data key="d6">chunk-8dbd61f698fd8c1cf9a99c283d6b54b5</data>
+    </edge>
+    <edge source="&quot;ADOBE&quot;" target="&quot;TECHNOLOGY PROCUREMENT (MAY 15, 2024)&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Adobe在技术采购会议中参与，以提供创意软件支持。"</data>
+      <data key="d5">"软件采购，技术合作，创意服务"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;关于降低海洋塑料污染的政策会议&quot;" target="&quot;国际海洋保护组织&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"该组织参与会议以推动海洋保护政策的制定。"</data>
+      <data key="d5">"政策推动、国际合作"</data>
+      <data key="d6">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </edge>
+    <edge source="&quot;PHASE 3 SUCCESS METRICS&quot;" target="&quot;PHASE 3 SUCCESS METRICS&quot;">
+      <data key="d3">5.0</data>
+      <data key="d4">"评估项目成功的各项指标之间存在直接关系，目的是确保项目的有效实施和持续改进。"</data>
+      <data key="d5">"项目成功, 验证指标, 利益相关者满意度"</data>
+      <data key="d6">chunk-e62250158ce2defe2fc3abc5250b270c</data>
+    </edge>
+    <edge source="&quot;PHASE 3 SUCCESS METRICS&quot;" target="&quot;STAKEHOLDER SATISFACTION&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"维持利益相关者的满意度是项目成功的重要组成部分。"</data>
+      <data key="d5">"利益相关者关系, 满意度, 项目成功"</data>
+      <data key="d6">chunk-e62250158ce2defe2fc3abc5250b270c</data>
+    </edge>
+    <edge source="&quot;PHASE 3 SUCCESS METRICS&quot;" target="&quot;MARKET EXPANSION&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"市场扩展的启动表明项目在扩大市场份额方面的成功。"</data>
+      <data key="d5">"市场扩展, 成功评价, 项目发展"</data>
+      <data key="d6">chunk-e62250158ce2defe2fc3abc5250b270c</data>
+    </edge>
+    <edge source="&quot;PHASE 3 SUCCESS METRICS&quot;" target="&quot;PRODUCTION DEPLOYMENT&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"成功的生产部署是评估项目成功的重要指标之一。"</data>
+      <data key="d5">"项目评估, 生产部署, 成功指标"</data>
+      <data key="d6">chunk-e62250158ce2defe2fc3abc5250b270c</data>
+    </edge>
+    <edge source="&quot;PHASE 3 SUCCESS METRICS&quot;" target="&quot;REVENUE TARGETS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"收入目标的达成是验证项目财务成功的重要标准。"</data>
+      <data key="d5">"财务成功, 收入目标, 项目评估"</data>
+      <data key="d6">chunk-e62250158ce2defe2fc3abc5250b270c</data>
+    </edge>
+    <edge source="&quot;MICROSOFT CORPORATION&quot;" target="&quot;项目赞助商&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Microsoft提供企业软件和云服务支持。"</data>
+      <data key="d5">"企业软件,云服务,技术支持"</data>
+      <data key="d6">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </edge>
+    <edge source="&quot;市场扩展策略&quot;" target="&quot;FEDEX&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"FedEx参与制定市场扩展策略，关注国际市场的物流运作。"</data>
+      <data key="d5">"市场扩展, 物流策略, 国际战略"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;市场扩展策略&quot;" target="&quot;WALMART&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Walmart致力于通过市场扩展进入国际市场，进行业务布局。"</data>
+      <data key="d5">"市场扩展, 国际布局, 零售策略"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;FUNDING AGREEMENT SIGNING (APRIL 5, 2024)&quot;" target="&quot;JPMORGAN CHASE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"JPMorgan Chase参与资金协议签署，与其他金融机构和支付公司协调投资条款."</data>
+      <data key="d5">"资金协议，投资协调，金融服务"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;FUNDING AGREEMENT SIGNING (APRIL 5, 2024)&quot;" target="&quot;VISA&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Visa参与资金协议的签署，致力于与金融机构共同合作。"</data>
+      <data key="d5">"支付解决方案，金融合作，投资协议"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;FUNDING AGREEMENT SIGNING (APRIL 5, 2024)&quot;" target="&quot;MASTERCARD&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Mastercard参与资金协议文件的签署，协调金融结构。"</data>
+      <data key="d5">"支付技术，金融合作，资助协议"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;PRODUCTION DEPLOYMENT&quot;" target="&quot;BETA TESTING LAUNCH&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Beta测试的反馈为生产部署提供支持和参考。"</data>
+      <data key="d5">"测试反馈，平台启动，改进支持"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;PRODUCTION DEPLOYMENT&quot;" target="&quot;SECURITY AUDIT COMPLETION&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"经过安全审计的合规性对生产部署至关重要。"</data>
+      <data key="d5">"安全认证，平台上线，合规保障"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;PRODUCTION DEPLOYMENT&quot;" target="&quot;BETTER BUSINESS BUREAU&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"更好的商业局重视平台的消费者反馈与信任建立。"</data>
+      <data key="d5">"消费者信任，反馈机制，市场监督 "</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;PRODUCTION DEPLOYMENT&quot;" target="&quot;Q4 2024&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"在2024年第四季度，计划进行产品部署，这是项目计划的一部分。"</data>
+      <data key="d5">"时间框架, 项目进展, 部署计划"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;PRODUCTION DEPLOYMENT&quot;" target="&quot;在线平台&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"生产部署是在线平台的正式推出，所有利益相关者都参与其中。"</data>
+      <data key="d5">"平台推出，利益相关者参与，生产准备"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;PRODUCTION DEPLOYMENT&quot;" target="&quot;MARKET LAUNCH&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"产品部署是市场发布的前提，标志着准备阶段的完成。"</data>
+      <data key="d5">"产品发布, 准备工作, 发布阶段"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;PRODUCTION DEPLOYMENT&quot;" target="&quot;用户反馈和质量保证报告&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"用户反馈将影响生产部署后的改进过程。"</data>
+      <data key="d5">"反馈实施，平台优化，用户体验"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;PRODUCTION DEPLOYMENT&quot;" target="&quot;PROJECT LAUNCH&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"产品部署是项目启动的重要阶段，标志着项目的正式实施。"</data>
+      <data key="d5">"项目阶段, 启动计划, 部署过程"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;项目赞助商&quot;" target="&quot;全球物流合作伙伴&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目赞助商包含了FedEx作为物流合作伙伴。"</data>
+      <data key="d5">"物流合作,项目赞助"</data>
+      <data key="d6">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </edge>
+    <edge source="&quot;项目赞助商&quot;" target="&quot;企业软件和云服务提供商&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目赞助商包含了Microsoft作为企业软件和云服务的支持者。"</data>
+      <data key="d5">"企业软件,云服务合作"</data>
+      <data key="d6">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </edge>
+    <edge source="&quot;项目赞助商&quot;" target="&quot;支付处理合作伙伴&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目赞助商包含了Stripe作为支付处理的合作伙伴。"</data>
+      <data key="d5">"支付处理,项目合作"</data>
+      <data key="d6">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </edge>
+    <edge source="&quot;项目赞助商&quot;" target="&quot;云基础设施提供商&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目赞助商包含了AWS作为云基础设施的提供者。"</data>
+      <data key="d5">"云基础设施,项目合作"</data>
+      <data key="d6">chunk-0ff3e4fb1735266f4c2c2577f11b812f</data>
+    </edge>
+    <edge source="&quot;PARTNERSHIP NEGOTIATIONS (APRIL 20, 2024)&quot;" target="&quot;WALMART&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Walmart参与与其他零售商的战略伙伴关系谈判。"</data>
+      <data key="d5">"战略伙伴关系，商业合作，零售"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;环保志愿者团队&quot;" target="&quot;社区海洋清理活动&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"志愿者团队参与组织和实施海洋清理活动。"</data>
+      <data key="d5">"志愿活动、环境保护"</data>
+      <data key="d6">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台项目&quot;" target="&quot;用户体验&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"项目致力于提升用户体验以增强客户满意度。"</data>
+      <data key="d5">"用户满意，体验提升，在线购物"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台项目&quot;" target="&quot;技术创新&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目强调通过技术创新来提升其市场竞争力。"</data>
+      <data key="d5">"技术驱动，市场竞争，创新实施"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台项目&quot;" target="&quot;数字包容&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"项目的目标之一是促进数字包容，使更多用户能享有电子商务的便利。"</data>
+      <data key="d5">"数字接入，用户参与，包容性"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台项目&quot;" target="&quot;经济增长&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目希望通过电子商务平台的实施来推动经济增长。"</data>
+      <data key="d5">"经济发展，商业促进，增长目标"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台项目&quot;" target="&quot;风险缓解&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目中实施风险缓解策略，以确保顺利完成。"</data>
+      <data key="d5">"风险管理，项目保障，实施策略"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台项目&quot;" target="&quot;利益相关者管理&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"项目强调有效的利益相关者管理，以协调各方的需求和期望。"</data>
+      <data key="d5">"利益相关者协调，沟通管理，项目执行"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台项目&quot;" target="&quot;安全标准&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"项目确保平台符合最高的安全标准，以保护用户和交易的安全。"</data>
+      <data key="d5">"安全保障，用户保护，交易安全"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;TECHNOLOGY PROCUREMENT (MAY 15, 2024)&quot;" target="&quot;IBM&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"IBM参与技术采购，旨在与其他技术公司建立合同。"</data>
+      <data key="d5">"技术采购，合同协议，技术合作"</data>
+      <data key="d6">chunk-d6d89e7bc697c55477af8d6a8d72fd50</data>
+    </edge>
+    <edge source="&quot;技术领导者&quot;" target="&quot;利益相关者管理&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"在项目中，科技公司参与利益相关者管理与合作。"</data>
+      <data key="d5">"利益相关者合作，科技参与，项目互动"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;DEVELOPMENT ENVIRONMENT SETUP&quot;" target="&quot;DEVELOPMENT PARTNERS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"所有开发伙伴参与开发环境设置，确保基础设施和工具的准备。"</data>
+      <data key="d5">"资源提供, 环境设置"</data>
+      <data key="d6">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </edge>
+    <edge source="&quot;海洋生物学家&quot;" target="&quot;海洋生态系统保护计划&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"海洋生物学家为该计划提供科学数据和建议。"</data>
+      <data key="d5">"科学支持、生态保护"</data>
+      <data key="d6">chunk-260c74e87f0567e95b627c34f49347e1</data>
+    </edge>
+    <edge source="&quot;金融机构&quot;" target="&quot;利益相关者管理&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"金融机构作为利益相关者，在项目中结合资金支持与管理。"</data>
+      <data key="d5">"投资支持，金融协调，项目融资"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;PAYMENT SYSTEM INTEGRATION&quot;" target="&quot;JPMORGAN CHASE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"JPMorgan Chase参与支付系统集成，提供银行服务支持。"</data>
+      <data key="d5">"银行服务, 系统集成"</data>
+      <data key="d6">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </edge>
+    <edge source="&quot;PAYMENT SYSTEM INTEGRATION&quot;" target="&quot;DEVELOPMENT PARTNERS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"开发伙伴协作集成支付系统，确保支付处理的顺利进行。"</data>
+      <data key="d5">"系统集成, 协作"</data>
+      <data key="d6">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </edge>
+    <edge source="&quot;PAYMENT SYSTEM INTEGRATION&quot;" target="&quot;MASTERCARD&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Mastercard参与支付系统集成，提供支付解决方案。"</data>
+      <data key="d5">"支付解决方案, 系统集成"</data>
+      <data key="d6">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </edge>
+    <edge source="&quot;PAYMENT SYSTEM INTEGRATION&quot;" target="&quot;STRIPE&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Stripe参与支付系统集成，为项目提供支付处理技术。"</data>
+      <data key="d5">"支付技术, 系统集成"</data>
+      <data key="d6">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </edge>
+    <edge source="&quot;PAYMENT SYSTEM INTEGRATION&quot;" target="&quot;VISA&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Visa在支付系统集成中提供支付处理网络。"</data>
+      <data key="d5">"支付网络, 系统集成"</data>
+      <data key="d6">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </edge>
+    <edge source="&quot;GOOGLE&quot;" target="&quot;技术栈选择会议&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Google 参与了技术栈选择会议，做出平台决策。"</data>
+      <data key="d5">"技术选择, 会议参与"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;GOOGLE&quot;" target="&quot;CORE PLATFORM DEVELOPMENT&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Google参与核心平台开发，提供技术支持和解决方案。"</data>
+      <data key="d5">"技术合作, 平台开发"</data>
+      <data key="d6">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </edge>
+    <edge source="&quot;监管机构&quot;" target="&quot;利益相关者管理&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"监管机构参与确保项目合规，为利益相关者管理提供指导。"</data>
+      <data key="d5">"合规监督，法律指导，项目管理"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;GOOGLE SENIOR VICE PRESIDENT OF ENGINEERING&quot;" target="&quot;TECHNICAL ADVISORY BOARD&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Google高管领导技术顾问委员会，负责整体方向和管理。"</data>
+      <data key="d5">"领导, 管理, 技术策划"</data>
+      <data key="d6">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台&quot;" target="&quot;多语言支持&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目致力于提供多语言支持，以满足国际客户的需求。"</data>
+      <data key="d5">"语言支持, 国际化"</data>
+      <data key="d6">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台&quot;" target="&quot;多种货币支持&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"该项目旨在支持多种货币以便于各个地区客户的支付流程。"</data>
+      <data key="d5">"金融支持, 货币整合"</data>
+      <data key="d6">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台&quot;" target="&quot;区域合规要求&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"为了遵循法律法规，该项目将确保整合各地区的合规要求。"</data>
+      <data key="d5">"合规性, 法律遵循"</data>
+      <data key="d6">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台&quot;" target="&quot;市场整合&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"项目将集成多个市场，以增强电子商务平台的业务覆盖范围。"</data>
+      <data key="d5">"市场扩展, 商业整合"</data>
+      <data key="d6">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台&quot;" target="&quot;支付系统整合&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"整合多种支付系统，以便满足不同地区客户的需求。"</data>
+      <data key="d5">"支付便利性, 系统兼容"</data>
+      <data key="d6">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台&quot;" target="&quot;物流网络整合&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"为了提高配送效率，该项目将整合物流服务。"</data>
+      <data key="d5">"物流优化, 客户体验"</data>
+      <data key="d6">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台&quot;" target="&quot;全球客户&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"终端用户将受益于该电子商务平台的多种服务和功能。"</data>
+      <data key="d5">"客户服务, 用户体验"</data>
+      <data key="d6">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台&quot;" target="&quot;技术开发团队&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"技术开发团队负责为该项目提供技术支持和开发。"</data>
+      <data key="d5">"技术实施, 项目开发"</data>
+      <data key="d6">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </edge>
+    <edge source="&quot;全球电子商务平台&quot;" target="&quot;市场调研&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"市场调研将为项目提供用户需求的数据支持，帮助项目更好地满足市场需求。"</data>
+      <data key="d5">"需求分析, 市场适应性"</data>
+      <data key="d6">chunk-36c982c66386bbdd13b51531e858aaae</data>
+    </edge>
+    <edge source="&quot;TECHNICAL ADVISORY BOARD&quot;" target="&quot;IBM&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"IBM的技术领导在技术顾问委员会中贡献技术见解。"</data>
+      <data key="d5">"见解, 技术贡献"</data>
+      <data key="d6">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </edge>
+    <edge source="&quot;TECHNICAL ADVISORY BOARD&quot;" target="&quot;ORACLE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Oracle的技术领导参与技术顾问委员会，推动技术创新。"</data>
+      <data key="d5">"技术创新, 驱动"</data>
+      <data key="d6">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </edge>
+    <edge source="&quot;TECHNICAL ADVISORY BOARD&quot;" target="&quot;APPLE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Apple的技术领导在技术顾问委员会中提供指导和建议。"</data>
+      <data key="d5">"指导, 技术建议"</data>
+      <data key="d6">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </edge>
+    <edge source="&quot;TECHNICAL ADVISORY BOARD&quot;" target="&quot;META&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Meta的技术领导在技术顾问委员会中分享专业知识和经验。"</data>
+      <data key="d5">"技术交流, 专业知识分享"</data>
+      <data key="d6">chunk-121b7cc4e2d55f73165615b7bcb17a8d</data>
+    </edge>
+    <edge source="&quot;CORE PLATFORM DEVELOPMENT&quot;" target="&quot;DEVELOPMENT PARTNERS&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"开发伙伴参与核心平台开发，共同推出最小可行产品。"</data>
+      <data key="d5">"产品开发, 合作"</data>
+      <data key="d6">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </edge>
+    <edge source="&quot;CORE PLATFORM DEVELOPMENT&quot;" target="&quot;META&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Meta参与核心平台开发，贡献社交媒体解决方案。"</data>
+      <data key="d5">"技术合作, 平台开发"</data>
+      <data key="d6">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </edge>
+    <edge source="&quot;CORE PLATFORM DEVELOPMENT&quot;" target="&quot;APPLE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Apple在核心平台开发中提供消费电子技术和解决方案。"</data>
+      <data key="d5">"技术合作, 平台开发"</data>
+      <data key="d6">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </edge>
+    <edge source="&quot;CORE PLATFORM DEVELOPMENT&quot;" target="&quot;ORACLE&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Oracle负责核心平台开发中数据库和云计算部分。"</data>
+      <data key="d5">"技术合作, 数据管理"</data>
+      <data key="d6">chunk-0ecfbf4d76fbfe60f04f702dc8fe16ec</data>
+    </edge>
+    <edge source="&quot;STRIPE&quot;" target="&quot;项目启动会议&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Stripe 参与了项目启动会议，提供项目支持。"</data>
+      <data key="d5">"会议参与, 项目管理"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;META&quot;" target="&quot;技术栈选择会议&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Meta 参与了技术栈选择会议，支持技术架构决策。"</data>
+      <data key="d5">"技术选择, 会议参与"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;APPLE&quot;" target="&quot;技术栈选择会议&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Apple 参与了技术栈选择会议，作出技术架构的决策。"</data>
+      <data key="d5">"技术选择, 会议参与"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;安全标准&quot;" target="&quot;经济增长&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"安全标准的维护对经济增长至关重要，确保用户信任。"</data>
+      <data key="d5">"经济安全，信任建设，增长保障"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;ORACLE&quot;" target="&quot;绩效监测&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"Oracle为系统性能监测提供数据库性能分析。"</data>
+      <data key="d5">"数据库分析, 性能监测, 系统优化"</data>
+      <data key="d6">chunk-79ebedba5bee0c573f149c25d78a1942</data>
+    </edge>
+    <edge source="&quot;ORACLE&quot;" target="&quot;技术栈选择会议&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Oracle 参与了技术栈选择会议，支持技术架构的决定。"</data>
+      <data key="d5">"技术选择, 会议参与"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;用户体验&quot;" target="&quot;数字包容&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"良好的用户体验支持数字包容，确保所有用户都能参与。"</data>
+      <data key="d5">"用户参与，体验优化，数字平等"</data>
+      <data key="d6">chunk-3c1b0ef351d07194870d137613a15e2e</data>
+    </edge>
+    <edge source="&quot;IBM&quot;" target="&quot;SECURITY AUDIT COMPLETION&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"国际商业机器公司参与安全审计，以确保其安全合规性."</data>
+      <data key="d5">"安全合规，审计参与，信息安全"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;AWS CHIEF TECHNOLOGY OFFICER&quot;" target="&quot;指导委员会&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"AWS首席技术官作为主席，负责指导委员会的技术决策。"</data>
+      <data key="d5">"技术领导, 决策指导"</data>
+      <data key="d6">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </edge>
+    <edge source="&quot;FTC DIRECTOR OF CONSUMER PROTECTION&quot;" target="&quot;合规监督会议&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"FTC消费者保护主任主导合规监督的会议，确保各方协作。"</data>
+      <data key="d5">"合规监督，协调，监管"</data>
+      <data key="d6">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </edge>
+    <edge source="&quot;STRIPE CHIEF EXECUTIVE OFFICER&quot;" target="&quot;指导委员会&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Stripe首席执行官作为副主席，参与指导委员会的决策和战略方向。"</data>
+      <data key="d5">"领导角色, 战略决策"</data>
+      <data key="d6">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </edge>
+    <edge source="&quot;FEDEX&quot;" target="&quot;项目启动会议&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"FedEx 参与了项目启动会议，帮助确定项目的物流需求。"</data>
+      <data key="d5">"会议参与, 物流支持"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;FEDEX&quot;" target="&quot;市场风险分析&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"联邦快递在供应链管理中发挥重要角色，缓解潜在中断风险."</data>
+      <data key="d5">"供应链管理, 风险缓解"</data>
+      <data key="d6">chunk-56fe17249b2b45eca7038bbc20f52c33</data>
+    </edge>
+    <edge source="&quot;合规监督会议&quot;" target="&quot;EDPB&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"EDPB的代表参与合规监督会议，提供数据保护相关的见解。"</data>
+      <data key="d5">"合规合作，数据保护，监管讨论"</data>
+      <data key="d6">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </edge>
+    <edge source="&quot;合规监督会议&quot;" target="&quot;SEC&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"SEC的成员参与合规监督会议，分享证券市场监管的视角。"</data>
+      <data key="d5">"合规合作，证券市场，监管讨论"</data>
+      <data key="d6">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </edge>
+    <edge source="&quot;合规监督会议&quot;" target="&quot;FCC&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"FCC的成员参与合规监督会议，为通讯行业的合规提供见解。"</data>
+      <data key="d5">"合规合作，通讯行业，监管讨论"</data>
+      <data key="d6">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </edge>
+    <edge source="&quot;合规监督会议&quot;" target="&quot;REPRESENTATIVES FROM EDPB&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"EDPB代表参与会议以进行合规讨论。"</data>
+      <data key="d5">"合规讨论，监管合作，跨机构协调"</data>
+      <data key="d6">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </edge>
+    <edge source="&quot;合规监督会议&quot;" target="&quot;REPRESENTATIVES FROM SEC&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"SEC代表参与会议以分享证券市场监管的见解。"</data>
+      <data key="d5">"合规讨论，证券市场，监管合作"</data>
+      <data key="d6">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </edge>
+    <edge source="&quot;合规监督会议&quot;" target="&quot;REPRESENTATIVES FROM FCC&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"FCC代表参与会议以提供通讯行业的合规反馈。"</data>
+      <data key="d5">"合规讨论，通讯行业，监管合作"</data>
+      <data key="d6">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </edge>
+    <edge source="&quot;合规监督会议&quot;" target="&quot;LEAD&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"领导合规监督会议的人负责推动议程和会议的开展。"</data>
+      <data key="d5">"会议领导，组织协调"</data>
+      <data key="d6">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </edge>
+    <edge source="&quot;合规监督会议&quot;" target="&quot;MEMBERS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"成员积极参与合规监督的讨论与决策。"</data>
+      <data key="d5">"团队合作，决策参与"</data>
+      <data key="d6">chunk-c5fcca27f9cf5c99934f0f4e9ea2b2b2</data>
+    </edge>
+    <edge source="&quot;代表所有主要利益相关者群体的成员&quot;" target="&quot;指导委员会&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"所有主要利益相关者的代表组成指导委员会，参与决策。"</data>
+      <data key="d5">"利益相关者代表, 决策参与"</data>
+      <data key="d6">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </edge>
+    <edge source="&quot;WALMART&quot;" target="&quot;市场风险分析&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"沃尔玛通过强大的零售网络缓解供应链中断风险."</data>
+      <data key="d5">"供应链中断, 风险管理"</data>
+      <data key="d6">chunk-56fe17249b2b45eca7038bbc20f52c33</data>
+    </edge>
+    <edge source="&quot;项目启动会议&quot;" target="&quot;项目章程&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"通过项目启动会议制定项目章程，明确了项目的目的和范围。"</data>
+      <data key="d5">"项目管理, 章程制定"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;项目启动会议&quot;" target="&quot;初步范围定义&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"在项目启动会议中，参与者共同定义了项目的初步范围。"</data>
+      <data key="d5">"范围定义, 会议参与"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;指导委员会&quot;" target="&quot;STRIPE公司&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Stripe作为金融科技代表，参与指导委员会的金融服务战略。"</data>
+      <data key="d5">"金融科技, 战略合作"</data>
+      <data key="d6">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </edge>
+    <edge source="&quot;指导委员会&quot;" target="&quot;AWS公司&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"AWS参与指导委员会，提供技术支持和专业建议。"</data>
+      <data key="d5">"技术合作, 资源分享"</data>
+      <data key="d6">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </edge>
+    <edge source="&quot;指导委员会&quot;" target="&quot;指导委员会的所有成员&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"所有成员共同参与指导委员会的运作，确保各方声音被听到。"</data>
+      <data key="d5">"成员参与, 决策协作"</data>
+      <data key="d6">chunk-81bd0c03d22d57c1d80d259492f25482</data>
+    </edge>
+    <edge source="&quot;市场风险分析&quot;" target="&quot;BETTER BUSINESS BUREAU&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"商业消费者保护组织分析竞争并提供业务信誉数据."</data>
+      <data key="d5">"市场竞争, 商业信誉"</data>
+      <data key="d6">chunk-56fe17249b2b45eca7038bbc20f52c33</data>
+    </edge>
+    <edge source="&quot;技术栈选择会议&quot;" target="&quot;技术架构&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"技术栈选择会议的结果直接影响了最终确定的技术架构。"</data>
+      <data key="d5">"技术选择, 架构决策"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;技术栈选择会议&quot;" target="&quot;平台决策&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"技术栈选择会议上对平台的决策有助于确定所需的平台。"</data>
+      <data key="d5">"平台选择, 会议参与"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;合规评估会议&quot;" target="&quot;合规路线图&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"合规评估会议的目的是为项目制定合规路线图。"</data>
+      <data key="d5">"合规管理, 项目遵循"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;合规评估会议&quot;" target="&quot;法律要求&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"合规评估会议旨在确保项目遵循所有相关的法律要求。"</data>
+      <data key="d5">"合规审查, 法律遵循"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;合规评估会议&quot;" target="&quot;FTC&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"FTC 参与了合规评估会议，以确保项目遵从法律要求。"</data>
+      <data key="d5">"合规审查, 法律支持"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;合规评估会议&quot;" target="&quot;EDPB&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"EDPB 提供合规反馈，确保项目遵循数据保护的法规。"</data>
+      <data key="d5">"合规审查, 数据保护"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;合规评估会议&quot;" target="&quot;SEC&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"SEC 参与合规评估会议，确保项目遵循证券法规。"</data>
+      <data key="d5">"合规审查, 证券法规"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;合规评估会议&quot;" target="&quot;FCC&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"FCC 提供通信法规意见，确保项目满足必要的合规要求。"</data>
+      <data key="d5">"合规审查, 通信法规"</data>
+      <data key="d6">chunk-04f7e8298c1dd6663fb3a3958e0d4ac6</data>
+    </edge>
+    <edge source="&quot;FTC&quot;" target="&quot;监管风险&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"FTC 提供指导以预防合规性违规问题。"</data>
+      <data key="d5">"合规性指导, 风险管理"</data>
+      <data key="d6">chunk-2d46e952e474f749f4fcdccb7fb0d511</data>
+    </edge>
+    <edge source="&quot;FTC&quot;" target="&quot;SECURITY AUDIT COMPLETION&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"联邦贸易委员会检查与认证以保护消费者安全和权益."</data>
+      <data key="d5">"消费者保护，合规审计，安全认证"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;EDPB&quot;" target="&quot;监管风险&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"EDPB 提供数据隐私保护的指导，以应对相关问题。"</data>
+      <data key="d5">"数据隐私, 合规性指导"</data>
+      <data key="d6">chunk-2d46e952e474f749f4fcdccb7fb0d511</data>
+    </edge>
+    <edge source="&quot;EDPB&quot;" target="&quot;SECURITY AUDIT COMPLETION&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"欧洲数据保护委员会确认数据处理的合规性。"</data>
+      <data key="d5">"数据保护，合规审计，隐私保障"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;SEC&quot;" target="&quot;监管风险&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"SEC 通过监管确保法律争议的管理。"</data>
+      <data key="d5">"法律争议, 监督管理"</data>
+      <data key="d6">chunk-2d46e952e474f749f4fcdccb7fb0d511</data>
+    </edge>
+    <edge source="&quot;FCC&quot;" target="&quot;监管风险&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"FCC 负责监管以管理与通信相关的法律争议。"</data>
+      <data key="d5">"通信监管, 法律管理"</data>
+      <data key="d6">chunk-2d46e952e474f749f4fcdccb7fb0d511</data>
+    </edge>
+    <edge source="&quot;PLATFORM UPTIME&quot;" target="&quot;GLOBAL COVERAGE&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"高可用性平台在全球范围内提供服务。"</data>
+      <data key="d5">"全球服务，平台覆盖，可靠性"</data>
+      <data key="d6">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </edge>
+    <edge source="&quot;PLATFORM UPTIME&quot;" target="&quot;TRANSACTION PROCESSING&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"高可用性平台支持高交易处理能力。"</data>
+      <data key="d5">"高可用性，交易处理，平台性能"</data>
+      <data key="d6">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </edge>
+    <edge source="&quot;DEPARTMENT OF BIODIVERSITY, CONSERVATION AND ATTRACTIONS (DBCA)&quot;" target="&quot;MARINE AND COASTAL ECOSYSTEM PROTECTION ENGAGEMENT&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"DBCA提供海洋和沿海生态系统保护的咨询。"</data>
+      <data key="d5">"咨询提供，生态保护，指导"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;DEPARTMENT OF BIODIVERSITY, CONSERVATION AND ATTRACTIONS (DBCA)&quot;" target="&quot;DBCA PROVIDED GUIDANCE ON ECOLOGICALLY IMPORTANT AREAS&quot;">
+      <data key="d3">27.0</data>
+      <data key="d4">"提供关于生态重要区域的指导。"</data>
+      <data key="d5">"指导文件，咨询，生态管理"&lt;SEP&gt;"指导，生态保护，利益相关者支持"&lt;SEP&gt;"指导，生态识别，生态保护"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;BETA TESTING LAUNCH&quot;" target="&quot;用户反馈和质量保证报告&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Beta测试的结果是收集用户反馈和质量保证报告。"</data>
+      <data key="d5">"测试结果，反馈报告，质量保证"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;BETA TESTING LAUNCH&quot;" target="&quot;BETTER BUSINESS BUREAU&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"更好的商业局参与Beta测试，帮助确保用户体验和反馈."</data>
+      <data key="d5">"用户体验，反馈收集，商业信任"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;DIGITAL RIGHTS FOUNDATION&quot;" target="&quot;监管风险&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"数字权利基金会处理数据隐私问题并提供相应指导。"</data>
+      <data key="d5">"数据隐私, 权益保护"</data>
+      <data key="d6">chunk-2d46e952e474f749f4fcdccb7fb0d511</data>
+    </edge>
+    <edge source="&quot;TRANSACTION PROCESSING&quot;" target="&quot;GLOBAL COVERAGE&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"高交易处理能力使平台能够支持全球范围内的操作。"</data>
+      <data key="d5">"交易效率，全球操作，平台能力"</data>
+      <data key="d6">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </edge>
+    <edge source="&quot;CAPL&quot;" target="&quot;MARINE AND COASTAL ECOSYSTEM PROTECTION ENGAGEMENT&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"CAPL寻求DBCA对海洋和沿海生态系统保护的咨询。"</data>
+      <data key="d5">"咨询请求，海洋保护，生态管理"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;CAPL&quot;" target="&quot;GUIDELINES FOR OIL SPILL CONCERNS&quot;">
+      <data key="d3">24.0</data>
+      <data key="d4">"计划通过指导保护海洋和沿海生态系统实施的措施。"</data>
+      <data key="d5">"油泄漏管理，生态保护，规划"&lt;SEP&gt;"泄漏应对，海洋生态保护，安全规划"&lt;SEP&gt;"生态规划，环境安全，遵循指南"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;SECURITY AUDIT COMPLETION&quot;" target="&quot;安全合规认证&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"安全审计的完成结果是获得安全合规性认证。"</data>
+      <data key="d5">"审计结果，合规性认证，信息安全"</data>
+      <data key="d6">chunk-97573e3b5e50dc3464b2030ac93dd312</data>
+    </edge>
+    <edge source="&quot;GLOBAL COVERAGE&quot;" target="&quot;MULTI-LANGUAGE SUPPORT&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"全球覆盖支持多语言功能以满足不同用户需求。"</data>
+      <data key="d5">"语言支持，用户需求，全球服务"</data>
+      <data key="d6">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </edge>
+    <edge source="&quot;BARROW ISLAND MARINE PARK&quot;" target="&quot;DBCA PROVIDED GUIDANCE ON ECOLOGICALLY IMPORTANT AREAS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"巴罗岛海洋公园被列为提议运营范围内的生态重要区域。"</data>
+      <data key="d5">"海洋保护，生态重要性，生态重要性"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;BARROW ISLAND MARINE PARK&quot;" target="&quot;GUIDELINES FOR OIL SPILL CONCERNS&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"巴罗岛海洋公园被列为保护措施。"</data>
+      <data key="d5">"海洋公园，计划保护，生态措施"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;BARROW ISLAND NATURE RESERVE&quot;" target="&quot;DBCA PROVIDED GUIDANCE ON ECOLOGICALLY IMPORTANT AREAS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"巴罗岛自然保护区被列为提议运营范围内的生态重要区域。"</data>
+      <data key="d5">"自然保护，生态保护，生态重要性"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;BARROW ISLAND NATURE RESERVE&quot;" target="&quot;GUIDELINES FOR OIL SPILL CONCERNS&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"巴罗岛自然保护区被列为保护措施。"</data>
+      <data key="d5">"自然保护，计划保护，环境规划"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;PLATFORM&quot;" target="&quot;UPTIME&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"平台提供99.9%的可用性，确保高可靠性。"</data>
+      <data key="d5">"高可靠性，系统稳定，性能"</data>
+      <data key="d6">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </edge>
+    <edge source="&quot;PLATFORM&quot;" target="&quot;AVAILABILITY&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"平台的可用性标准维持在99.9%，增强用户信任。"</data>
+      <data key="d5">"用户信任，服务质量，可用性"</data>
+      <data key="d6">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </edge>
+    <edge source="&quot;NATIONAL LIGHT POLLUTION GUIDELINES FOR WILDLIFE&quot;" target="&quot;GUIDELINES FOR OIL SPILL CONCERNS&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"国家光污染指南被用于实施保护措施。"</data>
+      <data key="d5">"野生动物指南，生态遵守，保护"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;NATIONAL LIGHT POLLUTION GUIDELINES FOR WILDLIFE&quot;" target="&quot;DBCA PROVIDED GUIDANCE ON ECOLOGICALLY IMPORTANT AREAS&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"国家光污染指南被列为重要的指导文件。"</data>
+      <data key="d5">"光污染，野生动物保护，指南利用"</data>
+      <data key="d6">chunk-e4dc73d45b909488c2cfdee683d3fe57</data>
+    </edge>
+    <edge source="&quot;UPTIME&quot;" target="&quot;AVAILABILITY&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"高运行时间确保平台的可用性稳定。"</data>
+      <data key="d5">"可用性，时间管理，服务持续性"</data>
+      <data key="d6">chunk-9a4202628c003ca4ab70a5106825fef1</data>
+    </edge>
+    <edge source="&quot;PROJECT LAUNCH&quot;" target="&quot;PERFORMANCE MONITORING&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"性能监控是项目启动后必不可少的环节，以评估产品效果。"</data>
+      <data key="d5">"效果评估, 项目监控, 关键环节"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;PROJECT LAUNCH&quot;" target="&quot;MARKET LAUNCH&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"市场发布是项目启动后必要的后续步骤，确保产品在线上线前符合市场需求。"</data>
+      <data key="d5">"发布流程, 项目后续, 市场要求"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;APPLE INC.&quot;" target="&quot;开发团队项目&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Apple在项目中负责移动应用开发和iOS平台的集成，以确保兼容性。"</data>
+      <data key="d5">"移动应用开发，iOS集成，团队合作"</data>
+      <data key="d6">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </edge>
+    <edge source="&quot;APPLE INC.&quot;" target="&quot;MOBILE APP DEVELOPMENT AND IOS PLATFORM INTEGRATION&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Apple负责开发移动应用并与iOS平台的集成，确保产品兼容性。"</data>
+      <data key="d5">"移动应用，iOS，集成"</data>
+      <data key="d6">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </edge>
+    <edge source="&quot;ORACLE CORPORATION&quot;" target="&quot;DATABASE MANAGEMENT AND ENTERPRISE SOLUTIONS&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Oracle提供数据库管理和企业解决方案，支持整个项目的顺利运行。"</data>
+      <data key="d5">"数据库管理，企业解决方案，支持"</data>
+      <data key="d6">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </edge>
+    <edge source="&quot;ORACLE CORPORATION&quot;" target="&quot;开发团队项目&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Oracle在项目中提供数据库管理和企业解决方案，以支持平台的操作。"</data>
+      <data key="d5">"数据库管理，企业解决方案，团队合作"</data>
+      <data key="d6">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </edge>
+    <edge source="&quot;Q4 2024&quot;" target="&quot;MARKET LAUNCH&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"市场发布是在2024年第四季度进行的，为产品的正式发行做准备。"</data>
+      <data key="d5">"时间框架, 产品发布, 项目实施"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;Q4 2024&quot;" target="&quot;PERFORMANCE MONITORING&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"计划在2024年第四季度进行的性能监控，以确保产品的成功表现。"</data>
+      <data key="d5">"时间框架, 性能监控, 项目计划"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;Q4 2024&quot;" target="&quot;STAKEHOLDER REPORTING&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"在2024年第四季度，利益相关者报告是关键的沟通环节。"</data>
+      <data key="d5">"时间框架, 沟通计划, 利益相关者关系"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;$50 BILLION IN ECONOMIC ACTIVITY&quot;" target="&quot;ECONOMIC GROWTH&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"经济活动产生的500亿美元是经济增长的直接体现。"</data>
+      <data key="d5">"经济活动, 经济增长"</data>
+      <data key="d6">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </edge>
+    <edge source="&quot;PERFORMANCE MONITORING&quot;" target="&quot;STAKEHOLDER REPORTING&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"对性能监控的结果进行报告，以便向利益相关者展示产品状态。"</data>
+      <data key="d5">"结果报告, 利益相关者沟通, 性能评估"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;PERFORMANCE MONITORING&quot;" target="&quot;MARKET LAUNCH&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"在市场发布后，需要进行产品性能监控以确保成功。"</data>
+      <data key="d5">"产品监控, 市场表现, 成功评估"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;MARKET LAUNCH&quot;" target="&quot;STAKEHOLDERS&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"利益相关者在市场发布过程中发挥着关键的作用，获得其反馈与支持至关重要。"</data>
+      <data key="d5">"利益相关者参与, 产品反馈, 市场支持"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;ENVIRONMENTAL SUSTAINABILITY&quot;" target="&quot;ECONOMIC GROWTH&quot;">
+      <data key="d3">6.0</data>
+      <data key="d4">"经济增长与环境可持续性战略相结合。"</data>
+      <data key="d5">"经济与环境, 可持续发展"</data>
+      <data key="d6">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </edge>
+    <edge source="&quot;ENVIRONMENTAL SUSTAINABILITY&quot;" target="&quot;JOB CREATION&quot;">
+      <data key="d3">5.0</data>
+      <data key="d4">"新职位的创造有助于实现环境可持续目标。"</data>
+      <data key="d5">"就业与环境可持续性"</data>
+      <data key="d6">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </edge>
+    <edge source="&quot;STAKEHOLDERS&quot;" target="&quot;STAKEHOLDER REPORTING&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"利益相关者报告旨在保持与利益相关者的透明沟通，报告项目进展。"</data>
+      <data key="d5">"沟通透明, 进展报告, 利益相关者互动"</data>
+      <data key="d6">chunk-543c279e807aa913a815a7d9d712ed7f</data>
+    </edge>
+    <edge source="&quot;开发工具整合&quot;" target="&quot;FRONTEND DEVELOPMENT AND USER EXPERIENCE DESIGN&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"用户体验设计与开发工具的整合相辅相成，提高产品效果。"</data>
+      <data key="d5">"整合，用户体验，工具"</data>
+      <data key="d6">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </edge>
+    <edge source="&quot;开发团队项目&quot;" target="&quot;GOOGLE LLC&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Google在项目中负责前端开发和用户体验设计，贡献其专业技能。"</data>
+      <data key="d5">"前端开发，用户体验，团队合作"</data>
+      <data key="d6">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </edge>
+    <edge source="&quot;开发团队项目&quot;" target="&quot;META PLATFORMS INC.&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"Meta在项目中负责社交媒体集成和营销工具，确保产品的市场适应性。"</data>
+      <data key="d5">"社交媒体，市场工具，团队合作"</data>
+      <data key="d6">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </edge>
+    <edge source="&quot;META PLATFORMS INC.&quot;" target="&quot;SOCIAL MEDIA INTEGRATION AND MARKETING TOOLS&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Meta负责整合社交媒体及营销工具，帮助提升产品的市场接受度。"</data>
+      <data key="d5">"社交媒体，整合，营销"</data>
+      <data key="d6">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </edge>
+    <edge source="&quot;DIGITAL INCLUSION&quot;" target="&quot;ECONOMIC GROWTH&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"经济增长的同时推动了数字包容性的发展。"</data>
+      <data key="d5">"经济发展, 数字包容性"</data>
+      <data key="d6">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </edge>
+    <edge source="&quot;DIGITAL INCLUSION&quot;" target="&quot;JOB CREATION&quot;">
+      <data key="d3">5.0</data>
+      <data key="d4">"新职位的创建也支持了数字包容性的提高。"</data>
+      <data key="d5">"就业与数字包容性"</data>
+      <data key="d6">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </edge>
+    <edge source="&quot;GOOGLE LLC&quot;" target="&quot;FRONTEND DEVELOPMENT AND USER EXPERIENCE DESIGN&quot;">
+      <data key="d3">9.0</data>
+      <data key="d4">"Google负责前端开发和用户体验设计，提升产品的易用性。"</data>
+      <data key="d5">"用户体验，前端开发，设计"</data>
+      <data key="d6">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </edge>
+    <edge source="&quot;MOBILE APP DEVELOPMENT AND IOS PLATFORM INTEGRATION&quot;" target="&quot;技术集成&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"移动应用与技术平台的集成为用户带来更好的体验。"</data>
+      <data key="d5">"应用，平台，用户体验"</data>
+      <data key="d6">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </edge>
+    <edge source="&quot;SOCIAL MEDIA INTEGRATION AND MARKETING TOOLS&quot;" target="&quot;市场适应性&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"社交媒体整合和营销工具的使用可以提高产品的市场适应性。"</data>
+      <data key="d5">"市场适应性，社交媒体，工具"</data>
+      <data key="d6">chunk-de901737cc786c8ad4727fd1186308f8</data>
+    </edge>
+    <edge source="&quot;ECONOMIC GROWTH&quot;" target="&quot;JOB CREATION&quot;">
+      <data key="d3">8.0</data>
+      <data key="d4">"新职位的创建直接促进了经济的增长。"</data>
+      <data key="d5">"就业创造, 经济增长"</data>
+      <data key="d6">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </edge>
+    <edge source="&quot;JOB CREATION&quot;" target="&quot;10,000 NEW POSITIONS&quot;">
+      <data key="d3">7.0</data>
+      <data key="d4">"新职位的创建是社会影响的一部分，显著提高了就业机会。"</data>
+      <data key="d5">"社会影响, 就业机会"</data>
+      <data key="d6">chunk-30c9b693c720e70db28b856d7d8b5459</data>
+    </edge>
+  </graph>
+</graphml>

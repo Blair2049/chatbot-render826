@@ -1,0 +1,16 @@
+⚠️  警告: 无法导入API密钥配置
+🚀 初始化 Stakeholder Management Chatbot Web 界面...
+❌ 初始化错误: OPENAI_API_KEY 环境变量未设置。请在部署时设置此环境变量。
+
+🔧 解决方案:
+1. 在Render控制台中设置环境变量
+2. 变量名: OPENAI_API_KEY
+3. 变量值: 您的完整OpenAI API密钥
+4. 确保密钥格式正确（以'sk-'开头）
+5. 重新部署服务
+Traceback (most recent call last):
+  File "/Users/blairzhang/Desktop/Demo/730.1kg/chatbot_web.py", line 2004, in <module>
+    initialize_rag()
+  File "/Users/blairzhang/Desktop/Demo/730.1kg/chatbot_web.py", line 286, in initialize_rag
+    raise ValueError("OPENAI_API_KEY 环境变量未设置。请在部署时设置此环境变量。")
+ValueError: OPENAI_API_KEY 环境变量未设置。请在部署时设置此环境变量。

@@ -1,0 +1,3214 @@
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xi 
+100 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision at 
+the FPU location. ........................................................................................................................................ 98 
+10 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision at the 
+FPU location. 99 
+50 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision at the 
+FPU location. 100 
+100 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision at 
+the FPU location. ...................................................................................................................................... 101 
+above 10 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+at the FPU location. .................................................................................................................................. 102 
+above 50 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel collision 
+at the FPU location. .................................................................................................................................. 103 
+above 100 g/m2 resulting from an instantaneous surface release of marine diesel after a vessel 
+collision at the FPU location. .................................................................................................................... 104 
+resulting from an instantaneous surface release of marine diesel after a vessel collision at the FPU 
+location. 106 
+above 500 ppb resulting from an instantaneous surface release of marine diesel after a vessel 
+collision at the FPU location. .................................................................................................................... 107 
+500 ppb resulting from an instantaneous surface release of marine diesel after a vessel collision at the 
+FPU location. 108 
+or above 500 ppb resulting from an instantaneous surface release of marine diesel after a vessel 
+collision at the FPU location. .................................................................................................................... 109 
+for an instantaneous surface release of marine diesel after a vessel collision at the FPU location. 
+Transect locations are shown in Figure 3.1. ............................................................................................. 110 
+above 500 ppb resulting from an instantaneous surface release of marine diesel after a vessel 
+collision at the FPU location. .................................................................................................................... 112 
+concentrations at or above 500 ppb resulting from an instantaneous surface release of marine diesel 
+after a vessel collision at the FPU location. .............................................................................................. 113 
+--- Page 753 ---
+REPORT 
+ 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xii 
+concentrations at or above 500 ppb resulting from an instantaneous surface release of marine diesel 
+after a vessel collision at the FPU location. .............................................................................................. 114 
+hydrocarbon concentrations at or above 500 ppb resulting from an instantaneous surface release of 
+marine diesel after a vessel collision at the FPU location. ....................................................................... 115 
+hydrocarbon concentrations for an instantaneous surface release of marine diesel after a vessel 
+collision at the FPU location. Transect locations are shown in Figure 3.1. .............................................. 116 
+dissolved aromatic hydrocarbon and shoreline oil threshold concentrations, resulting from an 
+instantaneous surface release of marine diesel after a vessel collision outside Mermaid Sound, for the 
+replicate simulation where entrained oil at the 500 ppb threshold is forecast to reach the greatest 
+distance in a south-westerly direction from the release site. .................................................................... 118 
+dissolved aromatic hydrocarbon and shoreline oil threshold concentrations, resulting from an 
+instantaneous surface release of marine diesel after a vessel collision outside Mermaid Sound, for the 
+replicate simulation where entrained oil at the 500 ppb threshold is forecast to cover the greatest total 
+area over the course of a simulation. ....................................................................................................... 119 
+dissolved aromatic hydrocarbon and shoreline oil threshold concentrations, resulting from an 
+instantaneous surface release of marine diesel after a vessel collision within Montebello Marine Park, 
+for the replicate simulation where entrained oil at the 500 ppb threshold is forecast to reach the 
+greatest distance in a south-westerly direction from the release site. ...................................................... 120 
+dissolved aromatic hydrocarbon and shoreline oil threshold concentrations, resulting from an 
+instantaneous surface release of marine diesel after a vessel collision within Montebello Marine Park, 
+for the replicate simulation where entrained oil at the 500 ppb threshold is forecast to cover the 
+greatest total area over the course of a simulation. ................................................................................. 121 
+dissolved aromatic hydrocarbon and shoreline oil threshold concentrations, resulting from an 
+instantaneous surface release of marine diesel after a vessel collision at the FPU location, for the 
+replicate simulation where entrained oil at the 500 ppb threshold is forecast to reach the greatest 
+distance in a south-westerly direction from the release site. .................................................................... 122 
+dissolved aromatic hydrocarbon and shoreline oil threshold concentrations, resulting from an 
+instantaneous surface release of marine diesel after a vessel collision at the FPU location, for the 
+replicate simulation where entrained oil at the 500 ppb threshold is forecast to cover the greatest total 
+area over the course of a simulation. ....................................................................................................... 123 
+--- Page 754 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xiii 
+EXECUTIVE SUMMARY 
+RPS was commissioned by Advisian Pty Ltd (Advisian), on behalf of Woodside Energy Ltd (Woodside), to 
+undertake a quantitative spill risk assessment of three hydrocarbon spill scenarios related to the Scarborough 
+Project. 
+The Scarborough gas resource, located in Commonwealth waters approximately 375 km off the Burrup 
+Peninsula, forms part of the Greater Scarborough gas fields, comprising the Scarborough, North Scarborough, 
+Thebe and Jupiter gas fields. 
+As Operator of the Greater Scarborough gas fields, Woodside is proposing to develop the gas resource 
+through new offshore facilities. These will be connected to the mainland through an approximately 430 km 
+trunkline. 
+The Scarborough gas field consists of gas which is classified as ‘dry’ with only trace levels of condensate, and 
+as such a loss of well control event will not have a significant liquid component. As such, the exposure from 
+an unplanned hydrocarbon release is based on a release of marine diesel oil (MDO) from a vessel. 
+The assessment focused on the risk of exposure to hydrocarbons for surrounding resources and sensitive 
+receptors if defined spill scenarios were to occur. The main objectives of the study were to provide an 
+assessment, through stochastic spill modelling, of the probabilities of oil contact (at greater than defined 
+minimum concentrations), the potential concentrations that might be involved, and the minimum state of 
+weathering of the oil in case of a release of hydrocarbons. 
+Woodside identified three hydrocarbon spill scenarios for investigation. Each scenario was modelled in a 
+stochastic manner and assessed over an annual period in this study. 
+Oil spill modelling was undertaken using a three-dimensional oil spill trajectory and weathering model, SIMAP 
+(Spill Impact Mapping and Analysis Program), which is designed to simulate the transport, spreading and 
+weathering of specific oil types under the influence of changing meteorological and oceanographic forces. 
+The main findings of this study are as follows: 
+Metocean Influences 
+• 
+Tidal flows will have a significant influence on the trajectory of any oil spilled at the modelled release sites, 
+irrespective of the seasonal conditions. 
+• 
+Large-scale drift currents will have a significant influence on the trajectory of any oil spilled at the modelled 
+release sites, irrespective of the seasonal conditions. The prevailing drift currents will determine the 
+trajectory of oil that is entrained beneath the water surface. 
+• 
+Interactions with the prevailing wind will provide additional variation in the trajectory of spilled oil. 
+• 
+Due to the location of the hypothetical spill site and the dominance of tidal flows, the coastal areas 
+predicted to be most likely to be impacted by spilled oil are those bordering Mermaid Sound and its 
+numerous passages. 
+Oil Characteristics and Weathering Behaviour 
+• 
+Marine diesel is a mixture of volatile and persistent hydrocarbons with low percentages of highly volatile 
+and residual components. If exposed to the atmosphere, around 41% of the mass would be expected to 
+evaporate in around 24 hours, another 54% within a few days, and the remaining 5% would be expected 
+--- Page 755 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xiv 
+to persist in the marine environment until decayed. The influence of entrainment will regulate the degree 
+of mass retention in the environment. 
+• 
+During the surface release, floating oil will be susceptible to entrainment into the wave-mixed layer under 
+typical wind conditions. Evaporation rates will be significant, given the moderate proportion of volatile 
+compounds in the oil (41%). The low-volatility fraction of the oil (54%) will take longer durations of the 
+order of days to evaporate, and the residual fraction of 5% is expected to persist in the environment until 
+degradation processes occur. Considering the spill volume, there is a low potential for dissolution of 
+soluble aromatic compounds. 
+Summary of Stochastic Assessment Results 
+Scenario 1: Short-Term (Instantaneous) Surface Release of Marine 
+Diesel after a Vessel Collision outside Mermaid Sound 
+• 
+Floating oil at concentrations equal to or greater than the 10 g/m2, 50 g/m2 and 100 g/m2 thresholds could 
+potentially be found up to 29 km, 21 km and 18 km from the spill site, respectively. 
+• 
+The Dampier Archipelago shoreline receptor is predicted to be contacted by floating oil concentrations at 
+the 10 g/m2 threshold with a probability of 2% and a minimum time to contact of 27 hours. 
+• 
+Potential for accumulation of oil on shorelines is predicted to be low, with a maximum accumulated volume 
+and concentration of 3 m3 and 156 g/m2, respectively, forecast at the Dampier Archipelago. 
+• 
+Entrained oil at concentrations equal to or greater than the 500 ppb threshold is predicted to be found up 
+to around 163 km from the spill site. 
+• 
+The Dampier MP and Dampier Archipelago receptors are predicted to receive entrained oil concentrations 
+at the 500 ppb threshold with probabilities of 44% and 23%, respectively. 
+• 
+The maximum entrained oil concentration forecast for any receptor is predicted as 10.9 ppm within the 
+Dampier Archipelago. 
+• 
+Dissolved aromatic hydrocarbons at concentrations equal to or greater than the 500 ppb threshold are 
+predicted to be found up to around 34 km from the spill site. 
+• 
+The Dampier MP is predicted to receive dissolved aromatic hydrocarbon concentrations at the 500 ppb 
+threshold with a probability of 2%. 
+• 
+The maximum dissolved aromatic hydrocarbon concentration forecast for any receptor is predicted as 
+635 ppb within the Dampier MP. 
+Scenario 2: Short-Term (Instantaneous) Surface Release of Marine 
+Diesel after a Vessel Collision within Montebello Marine Park 
+• 
+Floating oil at concentrations equal to or greater than the 10 g/m2, 50 g/m2 and 100 g/m2 thresholds could 
+potentially be found up to 39 km, 36 km and 33 km from the spill site, respectively. 
+• 
+Given that the spill location lies within the Montebello MP receptor area, floating oil at concentrations 
+equal to or greater than 100 g/m2 are forecast with a probability of 100% and a minimum time to contact 
+of less than 1 hour. 
+• 
+Potential for accumulation of oil on shorelines is predicted to be low, with a maximum accumulated volume 
+and concentration of <1 m3 and 1 g/m2, respectively, forecast at Barrow Island. 
+--- Page 756 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page xv 
+• 
+Entrained oil at concentrations equal to or greater than the 500 ppb threshold is predicted to be found up 
+to around 308 km from the spill site. 
+• 
+The Montebello MP and Muiron Islands MMA-WHA receptors are predicted to receive entrained oil 
+concentrations at the 500 ppb threshold with probabilities of 70% and 7%, respectively. 
+• 
+The maximum entrained oil concentration forecast for any receptor is predicted as 157.0 ppm within the 
+Montebello MP. 
+• 
+Dissolved aromatic hydrocarbons at concentrations equal to or greater than the 500 ppb threshold are 
+predicted to be found up to around 85 km from the spill site. 
+• 
+The Montebello MP is predicted to receive dissolved aromatic hydrocarbon concentrations at the 500 ppb 
+threshold with a probability of 2%. 
+• 
+The maximum dissolved aromatic hydrocarbon concentration forecast for any receptor is predicted as 
+2.0 ppm within the Montebello MP. 
+Scenario 3: Short-Term (Instantaneous) Surface Release of Marine 
+Diesel after a Vessel Collision at the FPU Location 
+• 
+Floating oil at concentrations equal to or greater than the 10 g/m2, 50 g/m2 and 100 g/m2 thresholds could 
+potentially be found up to 113 km, 60 km and 58 km from the spill site, respectively. 
+• 
+No shoreline receptors are predicted to be contacted by floating oil concentrations at any of the assessed 
+thresholds. 
+• 
+No accumulation of oil on shorelines is predicted. 
+• 
+Entrained oil at concentrations equal to or greater than the 500 ppb threshold is predicted to be found up 
+to around 476 km from the spill site. 
+• 
+The Gascoyne MP receptor is predicted to receive entrained oil concentrations at the 500 ppb threshold 
+with a probability of 8%. 
+• 
+The maximum entrained oil concentration forecast for any receptor is predicted as 7.2 ppm within the 
+Gascoyne MP. 
+• 
+Dissolved aromatic hydrocarbons at concentrations equal to or greater than the 500 ppb threshold are 
+predicted to be found up to around 74 km from the spill site. 
+• 
+No receptors are predicted to receive dissolved aromatic hydrocarbon concentrations at the 500 ppb 
+threshold. 
+• 
+The maximum dissolved aromatic hydrocarbon concentration forecast for any receptor is predicted as 
+462 ppb within the Gascoyne MP. 
+ 
+--- Page 757 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 1 
+1 
+INTRODUCTION 
+1.1 
+Background 
+RPS was commissioned by Advisian Pty Ltd (Advisian), on behalf of Woodside Energy Ltd (Woodside), to 
+undertake a quantitative spill risk assessment of three hydrocarbon spill scenarios related to the Scarborough 
+Project. 
+The Scarborough gas resource, located in Commonwealth waters approximately 375 km off the Burrup 
+Peninsula, forms part of the Greater Scarborough gas fields, comprising the Scarborough, North Scarborough, 
+Thebe and Jupiter gas fields. 
+As Operator of the Greater Scarborough gas fields, Woodside is proposing to develop the gas resource 
+through new offshore facilities. These will be connected to the mainland through an approximately 430 km 
+trunkline. 
+The Scarborough gas field consists of gas which is classified as ‘dry’ with only trace levels of condensate, and 
+as such a loss of well control event will not have a significant liquid component. As such, the exposure from 
+an unplanned hydrocarbon release is based on a release of marine diesel oil (MDO) from a vessel. 
+The assessment focused on the risk of exposure to hydrocarbons for surrounding resources and sensitive 
+receptors if defined spill scenarios were to occur. The main objectives of the study were to provide an 
+assessment, through stochastic spill modelling, of the probabilities of oil contact (at greater than defined 
+minimum concentrations), the potential concentrations that might be involved, and the minimum state of 
+weathering of the oil in case of a release of hydrocarbons. 
+Woodside identified three hydrocarbon spill scenarios for investigation (Advisian, 2019). Each scenario was 
+modelled in a stochastic manner and assessed over an annual period in this study. 
+The regional context of the spill location for each assessed scenario is shown in Figure 1.1. 
+The details of the scenarios assessed in this study are summarised in Table 1.1 and listed here: 
+• 
+Scenario 1: A short-term (instantaneous) surface release of 2,000 m3 of marine diesel, representing loss 
+of vessel fuel tank integrity after a collision outside Mermaid Sound (20° 21' 3.28" S, 116° 42' 5.58" E). 
+• 
+Scenario 2: A short-term (instantaneous) surface release of 2,000 m3 of marine diesel, representing loss 
+of vessel fuel tank integrity after a collision within Montebello Marine Park (MP) (20° 03' 1.44" S, 
+115° 31' 35.04" E). 
+• 
+Scenario 3: A short-term (instantaneous) surface release of 2,000 m3 of marine diesel, representing loss 
+of vessel fuel tank integrity after a collision at the FPU location (19° 53' 54.72" S, 113° 14' 19.56" E). 
+ 
+--- Page 758 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 2 
+ 
+Locations of the modelled hydrocarbon spill scenario release sites. 
+ 
+--- Page 759 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 3 
+1.2 
+Stochastic Modelling of Spill Scenarios 
+Oil spill modelling was undertaken using a three-dimensional oil spill trajectory and weathering model, SIMAP 
+(Spill Impact Mapping and Analysis Program), which is designed to simulate the transport, spreading and 
+weathering of specific oil types under the influence of changing meteorological and oceanographic forces. 
+The SIMAP model simulates both surface and subsurface releases and uses the unique physical and chemical 
+properties of an oil type to calculate rates of evaporation and viscosity change, including the tendency to form 
+oil-in-water emulsions. Moreover, the unique transport and dispersion of surface slicks and in-water 
+components (entrained and dissolved) are modelled separately. Thus, the model can be used to understand 
+the wider potential consequences of a spill, including direct contact to slick oil for surface features and exposure 
+to entrained and dissolved oil for organisms in the water column. 
+To define trends and variations in the potential outcomes of a given scenario, a stochastic modelling scheme 
+was followed in this study, whereby SIMAP was applied to repeatedly simulate the defined spill scenarios using 
+different samples of current and wind data selected randomly from an historic time-series of wind and current 
+data representative of the study area. Results of the replicate simulations were then statistically analysed and 
+mapped to define contours of risk around the release point. 
+For this purpose, a long-term archive of spatially-variable wind and current data covering the North West Shelf 
+of Australia and spanning 10 years (2006-2015, inclusive) was assembled. Current patterns accounted for 
+temporal and spatial variations in large-scale drift currents over the outer shelf waters (typically >200 m depth) 
+together with tidal and wind-driven currents. Modelling was carried out using current and wind data sampled 
+from the data archive to quantify annualised risks of contact at surrounding locations. 
+Each simulation was run for the duration of the specified spill, plus a further period after the cessation of 
+discharge to allow a sufficient time period for oil concentrations to decrease below the threshold concentrations 
+applied in the analysis. It is expected that remnant floating oil, which may be present at low thresholds at the 
+end of each simulation, would represent highly weathered and degraded products. 
+It is important to note that the modelling results presented in this document relate to the predicted outcomes 
+once defined spill events have occurred. The probability of the spill scenarios occurring is not considered. The 
+results should therefore be viewed as a guide to the likely outcomes should the spill scenarios occur. 
+Furthermore, the results are presented in terms of statistical probability maps, based on many simulations 
+under different conditions. Different locations within the potential zone of influence would be affected under 
+each different time-series of environmental forces. Consequently, these contours for the potential zone of 
+influence will cover a larger area than the area that is likely to be affected during any one single spill event. 
+The contours should therefore be judged as contours of probability and not representations of the area swept 
+by individual spill slicks. 
+Risk estimates were calculated from the multiple replicate simulations for each assessed scenario, including 
+the probability of contact, the minimum time to contact, and the potential concentrations that might be involved. 
+The results of the stochastic modelling are presented in Section 3. 
+ 
+ 
+--- Page 760 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 4 
+Summary of the hydrocarbon spill scenarios assessed in a stochastic manner in this 
+study. 
+Scenario 
+Description 
+Oil Type 
+Spilled 
+Volume 
+(m3) 
+Release 
+Coordinates 
+Release 
+Depth 
+(m BMSL) 
+Spill Duration 
+Simulation 
+Duration 
+Period 
+1 
+Loss of vessel fuel tank 
+integrity after a collision 
+outside Mermaid Sound 
+Marine Diesel 
+2,000 
+20° 21' 03.28" 
+S 
+116° 42' 05.58
+" E 
+0 
+Instantaneous 
+42 days 
+Annual 
+2 
+Loss of vessel fuel tank 
+integrity after a collision 
+within Montebello 
+Marine Park (MP) 
+Marine Diesel 
+2,000 
+20° 03' 01.44" 
+S 
+115° 31' 35.04
+" E 
+0 
+Instantaneous 
+42 days 
+Annual 
+3 
+Loss of vessel fuel tank 
+integrity after a collision 
+at the FPU location 
+Marine Diesel 
+2,000 
+19° 53' 54.72" 
+S 
+113° 14' 19.56
+" E 
+0 
+Instantaneous 
+42 days 
+Annual 
+ 
+1.3 
+Deterministic Analysis of Spill Scenarios 
+After assessing the stochastic modelling outcomes for all scenarios, Woodside determined there was a 
+requirement for additional model outputs to be provided for selected replicate simulations of each scenario in 
+order to contextualise the stochastic contours. 
+The results of the deterministic analysis are presented in Section 4. 
+1.4 
+Report Structure 
+The far-field computational models, risk assessment methodology, environmental data used as input to the 
+models, environmental threshold trigger levels defined for the assessment and characteristics of the oil type 
+used in the modelling of the defined scenarios are described in detail in Section 2. 
+Contour figures and tabulated results showing risk estimates for the receptors nominated by Woodside, 
+produced for defined floating oil, entrained oil and dissolved aromatic hydrocarbon threshold concentrations, 
+are presented in Section 3 to summarise the stochastic modelling outcomes. 
+Spatial figures for floating oil, entrained oil, dissolved aromatic hydrocarbons and shoreline oil are presented 
+in Section 4 to summarise the outcomes of the deterministic analysis and modelling. 
+The overall findings of the study are summarised in Section 5. 
+ 
+--- Page 761 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 5 
+2 
+MODELLING METHODOLOGY 
+2.1 
+Description of the SIMAP Model 
+The spill modelling was carried out using a purpose-developed oil spill trajectory and fates model, SIMAP (Spill 
+Impact Mapping and Assessment Program). This model is designed to simulate the transport and weathering 
+processes that affect the outcomes of hydrocarbon spills to the sea, accounting for the specific oil type, spill 
+scenario, and prevailing wind and current patterns. 
+SIMAP is an evolution of the US EPA Natural Resource Damage Assessment model (French & Rines, 1997; 
+French, 1998; French et al., 1999) and is designed to simulate the fate and effects of spilled oils and fuels for 
+both the surface slick and the three-dimensional plume that is generated in the water column. SIMAP includes 
+algorithms to account for both physical transport and weathering processes. The latter are important for 
+accounting for the partitioning of the spilled mass over time between the water surface (surface slick), water 
+column (entrained oil and dissolved compounds), atmosphere (evaporated compounds) and land (stranded 
+oil). The model also accounts for the interaction between weathering and transport processes. 
+The physical transport algorithms calculate transport and spreading by physical forces, including surface 
+tension, gravity and wind and current forces for both surface slicks and oil within the water column. The fates 
+algorithms calculate all of the weathering processes known to be important for oil spilled to marine waters. 
+These include droplet and slick formation, entrainment by wave action, emulsification, dissolution of soluble 
+components, sedimentation, evaporation, bacterial and photo-chemical decay and shoreline interactions. 
+These algorithms account for the specific oil type being considered. 
+Evaporation rates vary over space and time dependent on the prevailing sea temperatures, wind and current 
+speeds, the surface area of the slick and entrained droplets that are exposed to the atmosphere as well as the 
+state of weathering of the oil. Evaporation rates will decrease over time, depending on the calculated rate of 
+loss of the more volatile compounds. By this process, the model can differentiate between the fates of different 
+oil types. 
+Entrainment, dissolution and emulsification rates are correlated to wave energy, which is accounted for by 
+estimating wave heights from the sustained wind speed, direction and fetch (i.e. distance downwind from land 
+barriers) at different locations in the domain. Dissolution rates are dependent upon the proportion of soluble, 
+short-chained hydrocarbon compounds, and the surface area at the oil/water interface of slicks. Dissolution 
+rates are also strongly affected by the level of turbulence. For example, dissolution rates will be relatively high 
+at the site of the release for a deep-sea discharge at high pressure. 
+In contrast, the release of hydrocarbons onto the water surface will not generate high concentrations of soluble 
+compounds. However, subsequent exposure of the surface slick to breaking waves will enhance entrainment 
+of oil into the upper water column as oil droplets, which will enhance dissolution of the soluble components. 
+Because the compounds that have high solubility also have high volatility, the processes of evaporation and 
+dissolution will be in dynamic competition with the balance dictated by the nature of the release and the weather 
+conditions that affect the oil after release. The SIMAP weathering algorithms include terms to represent these 
+dynamic processes. Technical descriptions of the algorithms used in SIMAP and validations against real spill 
+events are provided in French (1998), French et al. (1999) and French-McCay (2004). 
+Input specifications for oil types include the density, viscosity, pour-point, distillation curve (volume of oil 
+distilled off versus temperature) and the aromatic/aliphatic component ratios within given boiling point ranges. 
+The model calculates a distribution of the oil by mass into the following components: 
+• 
+Surface-bound or floating oil. 
+• 
+Entrained oil (non-dissolved oil droplets that are physically entrained by wave action). 
+--- Page 762 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 6 
+• 
+Dissolved hydrocarbons (principally the aromatic and short-chained aliphatic compounds). 
+• 
+Evaporated hydrocarbons. 
+• 
+Sedimented hydrocarbons. 
+• 
+Decayed hydrocarbons. 
+2.2 
+Calculation of Exposure Risks 
+The stochastic model within SIMAP performs a large number of simulations for a given spill site, randomly 
+varying the spill time for each simulation. The model uses the spill time to select samples of current and wind 
+data from a long time-series of wind and current data for the area. Hence, the transport and weathering of 
+each slick will be subject to a different sample of wind and current conditions. 
+This stochastic sampling approach provides an objective measure of the possible outcomes of a spill, because 
+environmental conditions will be selected at a rate that is proportional to the frequency that these conditions 
+occur over the study region. More simulations will tend to use the most commonly occurring conditions, while 
+conditions that are more unusual will be represented less frequently. 
+During each simulation, the SIMAP model records the location (by latitude, longitude and depth) of each of the 
+particles (representing a given mass of oil) on or in the water column, at regular time steps. For any particles 
+that contact a shoreline, the model records the accumulation of oil mass that arrives on each section of 
+shoreline over time, less any mass that is lost to evaporation and/or subsequent removal by current and wind 
+forces. 
+The collective records from all simulations are then analysed by dividing the study region into a three-
+dimensional grid. For oil particles that are classified as being at the water surface (floating oil), the sum of the 
+mass in all oil particles (including accounting for spreading and dispersion effects) located within a grid cell, 
+divided by the area of the cell provides estimates of the concentration of oil in that grid cell, at each time step. 
+For entrained and dissolved oil particles, concentrations are calculated at each time step by summing the mass 
+of particles within a grid cell and dividing by the volume of the grid cell. 
+The concentrations of oil calculated for each grid cell, at each time step, are then analysed to determine 
+whether concentration estimates exceed defined threshold concentrations over time. 
+Risks are then summarised as follows: 
+• 
+The probability of exposure to a location is calculated by dividing the number of spill simulations where 
+any instantaneous contact occurred above a specified threshold at that location by the total number of 
+replicate spill simulations. For example, if contact occurred at a location (above a specified threshold) 
+during 21 out of 100 simulations, a probability of exposure of 21% is indicated. 
+• 
+The minimum potential time to a shoreline location is calculated by the shortest time over which oil at a 
+concentration above a particular threshold was calculated to travel from the source to the location in any 
+of the replicate simulations. 
+• 
+The maximum potential concentration of oil predicted for each shoreline section is the greatest mass per 
+m2 of shoreline calculated to strand at any location within that section during any of the replicate 
+simulations. 
+• 
+The average of the maximum concentrations of oil predicted to potentially accumulate on each shoreline 
+section is calculated by determining the greatest mass per m2 of shoreline during each replicate simulation 
+and calculating an average of these estimates across the simulations. Note that this statistic has been 
+previously referred to as the “mean expected maximum” in earlier reports. 
+--- Page 763 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 7 
+• 
+Similar treatments are undertaken for entrained oil and dissolved aromatic hydrocarbons. 
+Thus, the minimum time to shoreline and the maximum potential concentration estimates indicate the worst 
+potential outcome of the modelled spill scenario for each section of shoreline. However, the average over the 
+replicates presents an average of the potential outcomes, in terms of oil that could strand. 
+Note also that results quoted for sections of shoreline or shoal are derived for any individual location within 
+that section or shoal, as a conservative estimate. Locations will represent shoreline lengths of the order of 
+~1 km, while sections or regions will represent shorelines spanning tens to hundreds of kilometres and we do 
+not imply that the maximum potential concentrations quoted will occur over the full extent of each section. We 
+therefore warn against multiplying the maximum concentration estimates by the full area of the section because 
+this will greatly overestimate the total volume expected on that section. 
+The maximum entrained hydrocarbon and maximum dissolved aromatic hydrocarbon concentration are 
+calculated for water locations surrounding each defined shoreline (see Section 3.1). These zones are defined 
+to provide a buffer area around shallow (<10 m) habitats to allow for spatial errors in model forecasts. The 
+greatest calculated value at any time step during any replicate simulation is listed. These values therefore 
+represent worst-case localised estimates (within a grid cell). The averages over all replicate values represent 
+a central tendency of these simulated worst-case estimates. 
+2.3 
+Inputs to the Risk Assessment 
+2.3.1 Current Data 
+2.3.1.1 Background 
+The area of interest for this study is typified by strong tidal flows over the shallower regions, particularly along 
+the inshore region of the North West Shelf and among the island groups stretching from the Dampier 
+Archipelago to the North West Cape. However, the offshore regions with water depths exceeding 100-200 m 
+experience significant large-scale drift currents. These drift currents can be relatively strong (1-2 knots) and 
+complex, manifesting as a series of eddies, meandering currents and connecting flows. These offshore drift 
+currents also tend to persist longer (days to weeks) than tidal current flows (hours between reversals) and thus 
+will have greater influence upon the net trajectory of slicks over time scales exceeding a few hours. 
+Wind shear on the water surface also generates local-scale currents that can persist for extended periods 
+(hours to days) and result in long trajectories. Hence, the current-induced transport of oil can be variably 
+affected by combinations of tidal, wind-induced and density-induced drift currents. Depending on their local 
+influence, it is critical to consider all these potential advective mechanisms to rigorously understand patterns 
+of potential transport from a given spill location. 
+To appropriately allow for temporal and spatial variation in the current field, spill modelling requires the current 
+speed and direction over a spatial grid covering the potential migration of oil. As measured current data is not 
+available for simultaneous periods over a network of locations covering the wide area of this study, the analysis 
+relied upon hindcasts of the circulation generated by numerical modelling. Estimates of the net currents were 
+derived by combining predictions of the drift currents, available from mesoscale ocean models, with estimates 
+of the tidal currents generated by an RPS model set up for the study area. 
+2.3.1.2 Mesoscale Circulation Model 
+Representation of the drift currents that affect the area were available from the output of the BRAN (Bluelink 
+ReANalysis; Oke et al., 2008, 2009; Schiller et al., 2008) ocean model, which is sponsored by the Australian 
+Government through the Commonwealth Bureau of Meteorology (BoM), Royal Australian Navy, and 
+--- Page 764 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 8 
+Commonwealth Scientific and Industrial Research Organisation (CSIRO). BRAN is a data-assimilative, three-
+dimensional ocean model that has been run as a hindcast for many periods and is now used for ocean 
+forecasting (Schiller et al., 2008). 
+The BRAN predictions for drift currents are produced at a horizontal spatial resolution of approximately 0.1° 
+over the region, at a frequency of once per day, averaged over the 24-hour period. Hence, the BRAN model 
+data provides estimates of mesoscale circulation with horizontal resolution suitable to resolve eddies of a few 
+tens of kilometres’ diameter, as well as connecting stream currents of similar spatial scale. Drift currents that 
+are represented over the inner shelf waters in the BRAN data are principally attributable to wind induced drift. 
+There are several versions of the BRAN database available. The latest BRAN simulation spans the period of 
+January 1994 to August 2016. From this database, time series of current speed and direction were extracted 
+for all points in the model domain for the years 2006-2015 (inclusive). The data was assumed to be a suitably 
+representative sample of the current conditions over the study area for future years. 
+points closest to the spill locations for Scenarios 1 to 3. Note that the convention for defining current direction 
+is the direction towards which the current flows. 
+The current data indicates higher average current speeds are characteristic of the May to September period, 
+with the highest average speeds (0.26 m/s) occurring at the Scenario 3 spill site in September. Lower average 
+current speeds at the release locations are more common during the February to April period, with lowest 
+average speeds (0.04 m/s) occurring at the Scenario 1 spill site in April. Peak current speeds across all months 
+and sites are approximately 0.7 m/s. 
+Throughout the year, westerly currents are dominant at the Scenario 2 spill site and westerly/south-westerly 
+currents are dominant at the Scenario 3 spill site. Current directions at the Scenario 1 spill site are seasonal, 
+with north-easterly currents dominant between September and March, and south-westerly currents dominant 
+between April and August. 
+The extracted current data near the spill locations provides an insight into the expected initial behaviour of any 
+released oil due to the drift currents alone. Oil moving beyond the release sites, particularly towards the coast, 
+would be subject to considerable variation in the drift current regime. 
+ 
+ 
+--- Page 765 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 9 
+ 
+Monthly current distribution (2006-2015, inclusive) derived from the BRAN database near 
+to the Scenario 1 spill location. The colour key shows the current magnitude, the compass 
+direction provides the direction towards which the current is flowing, and the size of the 
+wedge gives the percentage of the record. 
+ 
+--- Page 766 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 10 
+ 
+Monthly current distribution (2006-2015, inclusive) derived from the BRAN database near 
+to the Scenario 2 spill location. The colour key shows the current magnitude, the compass 
+direction provides the direction towards which the current is flowing, and the size of the 
+wedge gives the percentage of the record. 
+ 
+--- Page 767 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 11 
+ 
+Monthly current distribution (2006-2015, inclusive) derived from the BRAN database near 
+to the Scenario 3 spill location. The colour key shows the current magnitude, the compass 
+direction provides the direction towards which the current is flowing, and the size of the 
+wedge gives the percentage of the record. 
+ 
+--- Page 768 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 12 
+2.3.1.3 Tidal Circulation Model 
+As the BRAN model does not include tidal forcing, and because the data is only available at a daily frequency, 
+a tidal model was developed for the study region using RPS’ three-dimensional hydrodynamic model, 
+HYDROMAP. 
+The model formulations and output (current speed, direction and sea level) of this model have been validated 
+through field measurements around the world for more than 25 years (Isaji & Spaulding, 1984, 1986; Isaji et 
+al., 2001; Zigic et al., 2003). HYDROMAP current data has also been widely used as input to forecasts and 
+hindcasts of oil spill migrations in Australian waters. This modelling system forms part of the National Marine 
+Oil Spill Contingency Plan for the Australian Maritime Safety Authority (AMSA, 2002). 
+HYDROMAP simulates the flow of ocean currents within a model region due to forcing by astronomical tides, 
+wind stress and bottom friction. The model employs a sophisticated dynamically nested-gridding strategy, 
+supporting up to six levels of spatial resolution within a single domain. This allows for higher resolution of 
+currents within areas of greater bathymetric and coastline complexity, or of particular interest to a study. 
+The numerical solution methodology of HYDROMAP follows that of Davies (1977a, 1977b) with further 
+developments for model efficiency by Owen (1980) and Gordon (1982). A more detailed presentation of the 
+model can be found in Isaji & Spaulding (1984). 
+A HYDROMAP model was established over a domain that extended approximately 3,300 km east-west by 
+3,100 km north-south over the eastern Indian Ocean. The grid extends beyond Eucla in the south and beyond 
+Bathurst Island in the north (Figure 2.4). 
+Four layers of sub-gridding were applied to provide variable resolution throughout the domain. The resolution 
+at the primary level was 15 km. The finer levels were defined by subdividing these cells into 4, 16 and 64 cells, 
+resulting in resolutions of 7.5 km, 3.75 km and 1.88 km. The finer grids were allocated in a step-wise fashion 
+to areas where higher resolution of circulation patterns was required to resolve flows through channels, around 
+shorelines or over more complex bathymetry. Approximately 98,600 cells were used to define the region. 
+Bathymetric data used to define the three-dimensional shape of the study domain was extracted from the 
+CMAP electronic chart database and supplemented where necessary with manual digitisation of chart data 
+supplied by the Australian Hydrographic Office. Depths in the domain ranged from shallow intertidal areas 
+through to approximately 7,200 m. 
+Ocean boundary data for the HYDROMAP model was obtained from the TOPEX/Poseidon global tidal 
+database (TPXO7.2) of satellite-measured altimetry data, which provided estimates of tidal amplitudes and 
+phases for the eight dominant tidal constituents (designated as K2, S2, M2, N2, K1, P1, O1 and Q1) at a horizontal 
+scale of approximately 0.25°. Using the tidal data, sea surface heights are firstly calculated along the open 
+boundaries at each time step in the model. 
+The TOPEX/Poseidon satellite data is produced, and quality controlled by the US National Atmospheric and 
+Space Agency (NASA). The satellites, equipped with two highly accurate altimeters capable of taking sea level 
+measurements accurate to less than ±5 cm, measured oceanic surface elevations (and the resultant tides) for 
+over 13 years (1992-2005). In total, these satellites carried out more than 62,000 orbits of the planet. The 
+TOPEX/Poseidon tidal data has been widely used amongst the oceanographic community, being the subject 
+of more than 2,100 research publications (e.g. Andersen, 1995; Ludicone et al., 1998; Matsumoto et al., 2000; 
+Kostianoy et al., 2003; Yaremchuk & Tangdong, 2004; Qiu & Chen, 2010). As such, the TOPEX/Poseidon tidal 
+data is considered suitably accurate for this study. 
+For the purpose of verification of the tidal predictions, the model output was compared against independent 
+predictions of tides using the XTide database (Flater, 1998). The XTide database contains harmonic tidal 
+--- Page 769 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 13 
+constituents derived from measured water level data at locations around the world. Of more than 40 tidal 
+stations within the HYDROMAP model domain, ten were used for comparison. 
+Water level time series for these locations are shown in Figure 2.5 for a one-month period (January 2005). All 
+comparisons show that the model produces a very good match to the known tidal behaviour for a wide range 
+of tidal amplitudes and clearly represents the varying diurnal and semi-diurnal nature of the tidal signal. 
+The model skill was further evaluated through a comparison of the predicted and observed tidal constituents, 
+derived from an analysis of model-predicted time-series at each location. A scatter plot of the observed and 
+modelled amplitude (top) and phase (bottom) of the five dominant tidal constituents (S2, M2, N2, K1 and O1) is 
+presented in Figure 2.6. The red line on each plot shows the 1:1 line, which would indicate a perfect match 
+between the modelled and observed data. Note that the data is generally closely aligned to the 1:1 line 
+demonstrating the high quality of the model performance. 
+data points closest to the spill locations for Scenarios 1 to 3. Note that the convention for defining current 
+direction is the direction towards which the current flows. 
+The current data indicates cyclical tidal flow directions along an east-west axis at the Scenario 1 site, an east-
+southeast/west-northwest axis at the Scenario 2 site, and a northeast-southwest axis at the Scenario 3 site. 
+Maximum speeds at the Scenario 1 and 2 sites are in the range 0.5-0.6 m/s, with peak speeds at the Scenario 
+3 site being around 0.09 m/s. 
+The extracted current data near the spill locations provides an insight into the expected initial behaviour of any 
+released oil due to the tidal currents alone. Oil moving beyond the release sites, particularly towards the coast, 
+would be subject to considerable variation in the tidal current regime. 
+ 
+ 
+--- Page 770 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 14 
+ 
+Hydrodynamic model grid (grey wire mesh) used to generate the tidal currents, showing 
+locations available for tidal comparisons (red labelled dots). The top panel shows the full 
+domain in context with the continental land mass, while the bottom panel shows a zoomed 
+subset near the spill locations. Higher-resolution areas are indicated by the denser mesh 
+zones. 
+ 
+ 
+--- Page 771 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 15 
+ 
+Comparisons between the predicted (blue line) and observed (red line) surface elevation 
+variations at ten locations in the tidal model domain for January 2005. 
+ 
+ 
+--- Page 772 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 16 
+ 
+Comparisons between modelled and observed tidal constituent amplitudes (top) and 
+phases (bottom) at all stations in the HYDROMAP model domain. The red line indicates a 
+1:1 correlation between the modelled and observed data. 
+ 
+ 
+--- Page 773 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 17 
+ 
+Monthly current distribution (2006-2015, inclusive) derived from the HYDROMAP database 
+near to the Scenario 1 spill location. The colour key shows the current magnitude, the 
+compass direction provides the direction towards which the current is flowing, and the 
+size of the wedge gives the percentage of the record. 
+ 
+--- Page 774 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 18 
+ 
+Monthly current distribution (2006-2015, inclusive) derived from the HYDROMAP database 
+near to the Scenario 2 spill location. The colour key shows the current magnitude, the 
+compass direction provides the direction towards which the current is flowing, and the 
+size of the wedge gives the percentage of the record. 
+ 
+--- Page 775 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 19 
+ 
+Monthly current distribution (2006-2015, inclusive) derived from the HYDROMAP database 
+near to the Scenario 3 spill location. The colour key shows the current magnitude, the 
+compass direction provides the direction towards which the current is flowing, and the 
+size of the wedge gives the percentage of the record. 
+ 
+--- Page 776 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 20 
+2.3.2 Wind Data 
+To account for the influence of the wind on surface-bound oil slicks, representation of the wind conditions was 
+provided by spatial wind fields sourced from the National Center for Environmental Prediction (NCEP), via the 
+National Oceanic and Atmospheric Administration (NOAA) and Cooperative Institute for Research in 
+Environmental Sciences (CIRES) Climate Diagnostics Center (CDC). The NCEP Climate Forecast System 
+Reanalysis (CFSR; Saha et al., 2010) is a fully-coupled, data-assimilative hindcast model representing the 
+interaction between the Earth’s oceans, land and atmosphere. The gridded data output, including surface 
+winds, is available at 0.25° resolution and 1-hourly time intervals. 
+Time series of wind speed and direction were extracted from the CFSR database for all nodes in the model 
+domain for the same temporal coverage as the current data (2006-2015, inclusive). The data was assumed to 
+be a suitably representative sample of the wind conditions over the study area for future years. 
+closest to the spill locations for Scenarios 1 to 3. Note that the convention for defining wind direction is the 
+direction from which the wind blows. 
+The wind data indicates similar trends in wind direction at the Scenario 1 and 2 spill locations, with 
+predominantly easterly directions between May and July, and westerly/south-westerly directions dominating in 
+the October to February period. At the Scenario 3 spill location, easterly/south-easterly directions are most 
+common between April and August, with southerly directions most prominent between September and March. 
+Average wind speeds across the year at the three spill locations vary in the range 5.9-6.5 m/s, with year-round 
+maximum speeds of 25.5-29.4 m/s. 
+The extracted wind data near the spill location suggests possible initial trajectories due to the wind acting on 
+surface slicks in the absence of any current effects. Note that the actual trajectories of surface slicks will be 
+the net result of a combination of the prevailing wind and current vectors acting at a given time and location. 
+ 
+ 
+--- Page 777 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 21 
+ 
+the Scenario 1 spill location. The colour key shows the wind magnitude, the compass 
+direction provides the direction from which the wind is blowing, and the size of the wedge 
+gives the percentage of the record. 
+ 
+--- Page 778 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 22 
+ 
+the Scenario 2 spill location. The colour key shows the wind magnitude, the compass 
+direction provides the direction from which the wind is blowing, and the size of the wedge 
+gives the percentage of the record. 
+ 
+--- Page 779 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 23 
+ 
+the Scenario 3 spill location. The colour key shows the wind magnitude, the compass 
+direction provides the direction from which the wind is blowing, and the size of the wedge 
+gives the percentage of the record. 
+ 
+--- Page 780 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 24 
+2.3.3 Water Temperature and Salinity Data 
+The World Ocean Atlas 2013 (WOA13) is provided by NOAA and is a hindcast model of the climatological 
+fields of in situ temperature, salinity, and a number of additional variables (NOAA, 2013a). WOA13 has a 0.25° 
+resolution and has standard depth levels ranging from the water surface to 5,500 m (Locarnini et al., 2013; 
+Zweng et al., 2013). Vertical profiles of sea temperature and salinity at the spill locations were retrieved from 
+a data point in the WOA13 database near the Scarborough Project (19° 53’ 54.60” S, 116° 14’ 19.68” E), with 
+monthly averages used as input to SIMAP. 
+period from May to September, surface mixing is evident over the upper 50-150 m of the water column (where 
+the depth is approximately 1,000 m at this location). In contrast, during the period from October to April, the 
+surface mixed layer is shallower, indicating stronger thermal stratification. The average temperature over the 
+upper 200 m of the water column varies between approximately 15-29 °C across the year, while the average 
+salinity over this depth range varies between approximately 34.6-35.8 PSU year-round. 
+2.3.4 Dispersion 
+A horizontal dispersion coefficient of 5 m2/s was used to account for dispersive processes acting at the surface 
+that are below the scale of resolution of the input current field, based on typical values for coastal waters 
+(Okubo, 1971). Dispersion rates within the water column (applicable for entrained and dissolved plumes of 
+hydrocarbons) were specified at 1 m2/s, based on empirical data for the dispersion of hydrocarbon plumes 
+over the North West Shelf (King & McAllister, 1998). 
+2.3.5 Replication 
+Multiple replicate simulations were completed for the defined scenarios to account for trends and variations in 
+the trajectory and weathering of spilled oil, with an even number of replicates completed using samples of 
+metocean data that commenced within each month. For Scenarios 1-3, a total of 100 replicate simulations 
+were run over an annual period. 
+ 
+ 
+--- Page 781 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 25 
+ 
+near the Scarborough Project (19° 53' 54.60" S, 113° 14' 19.68" E). Depth of 0 m is the 
+water surface. 
+ 
+--- Page 782 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 26 
+2.3.6 Contact Thresholds 
+2.3.6.1 Overview 
+The SIMAP model will track oil concentrations to very low levels. Hence, it is useful to define meaningful 
+threshold concentrations for the recording of contact by oil components and determining the probability of 
+exposure at a location (calculated from the number of replicate simulations in which this contact occurred). 
+The judgement of meaningful levels is complicated and will depend upon the mode of action, sensitivity of the 
+biota contacted, the duration of the contact and the particular toxicity of the compounds that are represented 
+in the oil. The latter factor is further complicated by the change in the composition of an oil type over time due 
+to weathering processes. Without specific testing of the oil types, at different states of weathering against a 
+wide range of the potential local receptors, such considerations are beyond the scope of this investigation. 
+For this case, thresholds for floating, entrained and dissolved aromatic hydrocarbons were specified by 
+Woodside for use in defining the potential zone of influence of the spill event. These thresholds are summarised 
+in Table 2.1 and discussed afterwards. 
+ 
+Summary of the thresholds applied in this study. 
+Floating Oil Concentration 
+(g/m2) 
+Shoreline Oil 
+Concentration (g/m2) 
+Entrained Oil 
+Concentration (ppb) 
+Dissolved Aromatic 
+Hydrocarbon 
+Concentration (ppb) 
+10 
+100 
+500 
+500 
+50 
+250 
+100 
+ 
+2.3.6.2 Floating Oil 
+Floating oil concentrations are relevant to describing the risks of oil coating emergent reefs, vegetation in the 
+littoral zone and shoreline habitats, as well as the risk to wildlife found on the water surface, such as marine 
+mammals, reptiles and birds. Floating oil is also visible at relatively low concentrations (> ~0.05 g/m2). Hence, 
+the area affected by visible oil, which might trigger social or economic impacts, will be larger than the area 
+where biological impacts might be expected. 
+Estimates for the minimal thickness of floating oil that might result in harm to seabirds through ingestion from 
+preening of contaminated feathers, or the loss of the thermal protection of their feathers, has been estimated 
+by different researchers at approximately 10 g/m2 (French-McCay, 2009) to 25 g/m2 (Koops et al., 2004). 
+Hence, the 10 g/m2 threshold is likely to be moderately conservative in terms of environmental harm for effects 
+on seabirds, for example. The lower threshold of 1 g/m2 is likely to be an indicator of where there is a visual 
+presence of an oil slick that may trigger social and economic impacts but where there is little potential for 
+environmental impact. 
+--- Page 783 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 27 
+It is important to note that real spill events generate surface slicks that break up into multiple patches separated 
+by areas of open water. Concentrations calculated and presented in this study represent necessary areal 
+averaging over discrete model cells, and therefore indicate the potential for both higher and lower relative 
+concentrations in the surrounding space. 
+2.3.6.3 Shoreline Oil 
+Shoreline oil concentrations are relevant to describing the risks of oil contact/stranding on shorelines and 
+beaches. French et al. (1996) and French-McCay (2009) have defined an oil exposure threshold of 100 g/m2 
+for shorebirds and wildlife (furbearing aquatic mammals and marine reptiles) on or along the shore, which is 
+based on studies for sub-lethal and lethal impacts. The 100 g/m2 threshold has been used in previous 
+environmental risk assessment studies (French-McCay et al., 2004, 2011, 2012; French-McCay, 2003; NOAA, 
+2013b). This threshold is also recommended in the Australian Maritime Safety Authority’s foreshore 
+assessment guide as the acceptable minimum thickness that does not inhibit the potential for recovery and is 
+best remediated by natural coastal processes alone (AMSA, 2015). The 250 g/m2 threshold is above the 
+minimum thresholds observed to cause ecological impact and would therefore be considered high exposure. 
+2.3.6.4 Entrained Oil 
+Oil can be entrained into the water column from surface slicks due to wind and wave-induced turbulence, or 
+be generated subsea by a pressurised discharge at depth. Entrained oil presents a number of possible 
+mechanisms for exerting exposure. The entrained oil droplets may contain soluble compounds and hence 
+have the potential to generate elevated concentrations of dissolved hydrocarbons (e.g. if mixed by breaking 
+waves against a shoreline). Physical and chemical effects of the entrained oil droplets have also been 
+demonstrated through direct contact with organisms; for example, through physical coating of gills and body 
+surfaces, or accidental ingestion (NRC, 2005). 
+A review of the concentrations of physically entrained oil that has been demonstrated to have harmful effects 
+in laboratory studies (NRC, 2005) showed wide variation depending on the test organisms and the initial oil 
+mixture. For mortality of molluscs, reported LC50 values range from 500 ppb to 2,000 ppb with 96-hour 
+exposure. Wider exposure sensitivities are displayed by species of crustaceans (100 ppb to 258,000 ppm) with 
+96-hour exposure, while marine fish larvae appear yet more sensitive with LC50 values as low as 45 ppb after 
+24-hour exposure. 
+As an indication of potential exposure, a threshold for concentrations of entrained oil was defined at 500 ppb. 
+This threshold is particularly relevant for short duration (acute) exposure to organisms or fixed habitats affected 
+by the dynamically-varying oil plume. A lower threshold, such as 10 ppb – which would be considered a 
+conservative estimate of the lowest concentration that may be harmful to sensitive marine organisms over 
+relatively long exposure times (tens of hours; French, 2000) – would be more meaningful for larvae and 
+organisms that might be entrained (and therefore moving) within the oil plumes. 
+2.3.6.5 Dissolved Aromatic Hydrocarbons 
+The mode of action of soluble hydrocarbons is a narcotic effect resulting from uptake into the tissues of 
+organisms. This effect is additive, increasing with exposure concentration or with time of exposure (French, 
+2000; NRC, 2005) For many oil mixtures, the concentration of aromatic hydrocarbons, and specifically the 
+polyaromatic hydrocarbons (PAHs), in the water-soluble fraction is the best predictor of the toxicity of the oil. 
+As an indication of potential exposure, a threshold for concentrations of dissolved aromatic hydrocarbons was 
+defined at 500 ppb. Because exposure times may be short (<1-2 hours) in the case of a slick passing over a 
+fixed habitat (such as a reef), due to fluctuations in the plume location with changing environmental conditions, 
+and because marine organisms can typically tolerate concentrations of toxic hydrocarbons that are two or more 
+--- Page 784 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 28 
+orders of magnitude higher over such short durations (Pace et al., 1995; French, 2000), the 500 ppb threshold 
+is likely to be indicative of potentially harmful exposure to fixed habitats over short exposure durations. 
+2.3.7 Oil Characteristics 
+2.3.7.1 Overview 
+Characteristics of marine diesel are summarised in Table 2.2. 
+ 
+Characteristics of the oil type used in the modelling of Scenarios 1-3. 
+Oil Type 
+Density 
+(g/cm3) 
+Viscosity 
+(cP) 
+Component 
+Volatile 
+(%) 
+Semi-Volatile 
+(%) 
+Low 
+Volatility 
+(%) 
+Residual 
+(%) 
+Aromatics 
+(%) 
+Boiling point 
+(°C) 
+<180 
+C4 to C10 
+180 - 265 
+C11 to C15 
+265 - 380 
+C16 to C20 
+>380 
+>C20 
+Of whole oil 
+<380 BP 
+Marine Diesel 
+0.829 
+at 25 °C 
+4.000 
+at 25 °C 
+% of total 
+6.0 
+34.6 
+54.4 
+5.0 
+3.0 
+% aromatics 
+1.8 
+1.0 
+0.2 
+- 
+- 
+ 
+The boiling points are dictated by the length of the carbon chains, with the longer and more complex 
+compounds having a higher boiling point, and therefore lower volatility and evaporation rate. 
+The aromatic components within the volatile to low-volatility range are also soluble (with decreasing solubility 
+following decreasing volatility) and will dissolve across the oil-water interface. The rate of dissolution will 
+increase with increase in surface area. Hence, dissolution rates will be higher under discharge conditions that 
+generate smaller oil droplets. 
+Atmospheric weathering will commence if and when oil droplets float to the water surface. Typical evaporation 
+times once the hydrocarbons reach the surface and are exposed to the atmosphere are: 
+• 
+Up to 12 hours for the C4 to C10 compounds (or less than 180 °C BP); 
+• 
+Up to 24 hours for the C11 to C15 compounds (180-265 °C BP); 
+• 
+Several days for the C16 to C20 compounds (265-380 °C BP); and 
+• 
+Not applicable for the residual compounds (BP > 380 °C), which will resist evaporation, persist in the 
+marine environment for longer periods, and be subject to relatively slow degradation. 
+The actual fate of released oil in the marine environment will depend greatly on the amount of oil that reaches 
+the surface, either through the initial release or by rising after discharge in the water column. 
+2.3.7.2 Marine Diesel 
+Marine diesel is a mixture of volatile and persistent hydrocarbons with low proportions of highly volatile and 
+residual components. In general, about 6% of the oil mass should evaporate within the first 12 hours 
+(BP < 180 °C); a further 35% should evaporate within the first 24 hours (180 °C < BP < 265 °C); and a further 
+54% should evaporate over several days (265 °C < BP < 380 °C). Approximately 5% of the oil is shown to be 
+persistent. The aromatic content of the oil is approximately 3%. 
+If released in the marine environment and in contact with the atmosphere (i.e. surface spill), approximately 
+41% by mass of this oil is predicted to evaporate over the first couple of days depending upon the prevailing 
+--- Page 785 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 29 
+conditions, with further evaporation slowing over time. The heavier (low volatility) components of the oil have 
+a tendency to entrain into the upper water column due to wind-generated waves, but can subsequently 
+resurface if wind-waves abate. Therefore, the heavier components of this oil can remain entrained or on the 
+sea surface for an extended period, with associated potential for dissolution of the soluble aromatic fraction. 
+2.3.8 Weathering Characteristics 
+2.3.8.1 Overview 
+A series of model weather tests were conducted to illustrate the potential behaviour of marine diesel when 
+exposed to idealised and representative environmental conditions: 
+• 
+Instantaneous release (1-hour discharge) onto the water surface at a discharge rate of 50 m3/hr under 
+calm wind conditions (constant 5 knots), assuming low seasonal water temperature (27 °C) and average 
+air temperature (25 °C). Slick also subject to ambient tidal and drift currents. 
+• 
+Instantaneous release (1-hour discharge) onto the water surface at a discharge rate of 50 m3/hr under 
+variable wind conditions (4-19 knots, drawn from representative data files), assuming low seasonal water 
+temperature (27 °C) and average air temperature (25 °C). Slick also subject to ambient tidal and drift 
+currents. 
+The first case is indicative of cumulative weathering rates under calm conditions that would not generate 
+entrainment, while the second case may represent conditions that could cause a minor degree of entrainment. 
+Both scenarios provide examples of potential behaviour during periods of a spill event, once the oil reaches 
+the surface. 
+2.3.8.2 Marine Diesel 
+The mass balance forecast for the constant-wind case (Figure 2.14) for marine diesel shows that approximately 
+45% of the oil is predicted to evaporate within 24 hours. Under these calm conditions the majority of the 
+remaining oil on the water surface will weather at a slower rate due to being comprised of the longer-chain 
+compounds with higher boiling points. Evaporation of the residual compounds will slow significantly, and they 
+will then be subject to more gradual decay through biological and photochemical processes. 
+Under the variable-wind case (Figure 2.15), where the winds are of greater strength, entrainment of marine 
+diesel into the water column is indicated to be significant. Approximately 24 hours after the spill, around 45% 
+of the oil mass is forecast to have entrained and a further 35% is forecast to have evaporated, leaving only a 
+small proportion of the oil floating on the water surface (<1%). The residual compounds will tend to remain 
+entrained beneath the surface under conditions that generate wind waves (approximately >6 m/s). 
+The increased level of entrainment in the variable-wind case will result in a higher percentage of biological and 
+photochemical degradation, where the decay of the floating slicks and oil droplets in the water column occurs 
+at an approximate rate of 1.8% per day with an accumulated total of ~13% after 7 days, in comparison to a 
+rate of ~0.2% per day and an accumulated total of 1.5% after 7 days in the constant-wind case. Given the 
+large proportion of entrained oil and the tendency for it to remain mixed in the water column, the remaining 
+hydrocarbons will decay and/or evaporate over time scales of several weeks to a few months. This long 
+weathering duration will extend the area of potential effect, requiring the break-up and dispersion of the slicks 
+and droplets to reduce concentrations below the thresholds considered in this study. 
+ 
+ 
+--- Page 786 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 30 
+ 
+the weathering of marine diesel spilled onto the water surface as a one-off release (50 m3 
+over 1 hour) and subject to a constant 5 kn (2.6 m/s) wind at 27 °C water temperature and 
+25 °C air temperature. 
+ 
+--- Page 787 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 31 
+ 
+the weathering of marine diesel spilled onto the water surface as a one-off release (50 m3 
+over 1 hour) and subject to variable wind at 27 °C water temperature and 25 °C air 
+temperature. 
+--- Page 788 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 32 
+3 
+STOCHASTIC ASSESSMENT RESULTS 
+3.1 
+Overview 
+Predictions for the probability of contact and time to contact by oil concentrations equalling or exceeding 
+defined thresholds for floating oil, entrained oil and dissolved aromatic hydrocarbons are provided in the 
+following sections to summarise the results of the annualised stochastic modelling. 
+Contour maps present estimates for the annualised probability of contact by instantaneous concentrations of 
+at least the defined minimum threshold concentrations (10 g/m2, 50 g/m2 and 100 g/m2 for floating oil; 100 g/m2 
+and 250 g/m2 for shoreline oil; 500 ppb for entrained oil and dissolved aromatic hydrocarbons) for at least one 
+time step. These contours summarise the outcomes for all replicate simulations commencing across the annual 
+period – a total of 200 replicate simulations for each assessed scenario. 
+Readers should note that the contour maps presented in this report do not represent the predicted coverage 
+of any one hydrocarbon spill or a depiction of a slick or plume at any particular instant in time. Rather, the 
+contours are a composite of a large number of theoretical slick paths, integrated over the full duration of the 
+simulations relevant to the assessed scenario. The contour maps should be treated as indications of the 
+probability of exposure at defined concentrations, for individual locations, at some point in time after the defined 
+spill commences, given the trends and variations in metocean conditions that occur around the study area. 
+Locations with higher probability ratings were exposed during a greater number of spill simulations, indicating 
+that the combination of the prevailing wind and current conditions are more likely to result in contact to these 
+locations if the spill scenario were to occur in the future. The areas outside of the lowest-percentage contour 
+indicate that contact will be less likely under the range of prevailing conditions for this region than areas falling 
+within higher probability contours. It is important to note that the probabilities are derived from the samples of 
+data used in the modelling. Therefore, locations that are not calculated to receive exposure at threshold 
+concentrations or greater in any of the replicate simulations might possibly be contacted if very unusual 
+conditions were to occur. Hence, we do not attribute a probability of nil to areas beyond the lowest probability 
+contour. 
+that were defined by Woodside. All sensitive receptors historically considered for Woodside spill risk 
+assessments were included in the analysis, with those outlined here being the receptors shown to be at risk 
+of contact for each assessed scenario. 
+The probability estimates for contact by floating oil that are presented in the tables summarise the probability 
+that oil will arrive at shorelines as floating films at the specified threshold concentration or greater for at least 
+one time step (1 hour). 
+The minimum time estimates shown in the tables present the shortest time for any oil to drift from the source 
+to any part of the sensitive receptor, relative to the commencement of the spill. These times then indicate the 
+minimum weathering time for oil that might make contact with the resource. 
+The mean and maximum shoreline concentrations indicate the concentrations forecast to potentially 
+accumulate over time on any discrete part of a shoreline (calculated for individual portions of 0.8 km length). 
+Accumulated concentrations are calculated by summing the mass of oil that arrives at any concentration 
+(including < threshold) over time at a model cell and subtracting any mass lost through evaporation and 
+washing off, where relevant. 
+The maximum local accumulated concentration in the worst replicate spill is the greatest accumulation 
+predicted for any point on the shoreline during any replicate simulation, and thus represents an extreme 
+--- Page 789 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 33 
+estimate. The maximum local accumulated concentration averaged over all replicate spills is the greatest 
+concentration calculated for any point on the shoreline after averaging over all replicate simulations. 
+Note that it is possible that oil films arriving at concentrations that are less than the threshold may accumulate 
+over the course of a spill event to result in concentrations that apparently exceed the threshold. Hence, the 
+mean expected and maximum concentrations of accumulated oil can exceed the threshold applied to the 
+probability calculations for the arrival of floating oil even where no instantaneous exceedances above threshold 
+are predicted. It is important to understand that the two parameters (floating concentration and shoreline 
+concentration) are quite distinct, calculated in different ways and representative of alternative outcomes. The 
+floating probability estimates and the shoreline accumulative estimates should therefore be treated as 
+independent estimators of different exposure outcomes, and not directly compared. 
+For the entrained and dissolved components, the tabulated results summarise interrogations of cells 
+representing the water surrounding the sensitive receptor shorelines (or submerged features), with individual 
+buffer zones. Buffer zones were defined with consideration of the bathymetry bordering each receptor, natural 
+boundaries, or sensible legislative boundaries. 
+The modelling for each assessed scenario assumed no mitigation efforts are undertaken to collect or otherwise 
+affect the natural transport and weathering of the oil. 
+The predicted outcomes based on the modelling results are discussed in the following sections in terms of 
+floating, entrained and dissolved aromatic hydrocarbons. Discussion is based around the outcomes of 
+stochastic risk contours. Plots of the Zones of Consequence (ZoCs) and minimum time to exceedance of 
+concentration thresholds are presented for the assessed thresholds. 
+dissolved aromatic hydrocarbon concentrations in the water column were extracted for each assessed 
+scenario. 
+ 
+--- Page 790 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 34 
+ 
+Locations of cross-sections, over a varying latitude (dashed line) and longitude (solid line), along which the distributions of maximum 
+entrained oil and dissolved aromatic hydrocarbon concentrations were extracted for each spill scenario in this study.
+--- Page 791 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 35 
+3.2 
+Scenario 1: Short-Term (Instantaneous) Surface Release 
+of Marine Diesel after a Vessel Collision outside Mermaid 
+Sound 
+3.2.1 Discussion of Results 
+3.2.1.1 Overview 
+This scenario investigated the probability of exposure to surrounding regions by oil resulting from a short-term 
+(instantaneous) surface release of 2,000 m3 of marine diesel outside Mermaid Sound during operations at any 
+time of year, with no mitigation measures applied. 
+Considering the discharge characteristics, the properties of the oil and its expected weathering behaviour, 
+floating oil will be susceptible to entrainment into the wave-mixed layer under typical wind conditions. 
+Evaporation rates will be significant, given the moderate proportion of volatile compounds in the oil (41%). The 
+low-volatility fraction of the oil (54%) will take longer durations of the order of days to evaporate, and the 
+residual fraction of 5% is expected to persist in the environment until degradation processes occur. Considering 
+the spill volume, there is a low potential for dissolution of soluble aromatic compounds. 
+3.2.1.2 Floating and Shoreline Oil 
+The probability contour figures for floating oil indicate that concentrations equal to or greater than the 10 g/m2, 
+50 g/m2 and 100 g/m2 thresholds could potentially be found, in the form of slicks, up to 29 km, 21 km and 
+18 km from the spill site, respectively (Figure 3.2, Figure 3.3 and Figure 3.4). 
+The Dampier Archipelago shoreline receptor is predicted to be contacted by floating oil concentrations at the 
+10 g/m2 threshold with a probability of 2% and a minimum time to contact of 27 hours (Table 3.1). Probabilities 
+of floating oil contact at the 50 g/m2 and 100 g/m2 thresholds are forecast to be equal to or less than 1% for 
+other shoreline receptors. 
+Potential for accumulation of oil on shorelines is predicted to be low, with a maximum accumulated volume of 
+3 m3 and a maximum local accumulated concentration on shorelines of 156 g/m2 forecast at the Dampier 
+Archipelago (Table 3.1). 
+The forecast annualised minimum times to contact, ZoC and smoothed ZoC for floating oil at or above the 
+10 g/m2, 50 g/m2 and 100 g/m2 threshold concentrations are depicted in Figure 3.5 to Figure 3.7, Figure 3.8 to 
+3.2.1.3 Entrained Oil 
+Entrained oil at concentrations equal to or greater than the 500 ppb threshold is predicted to be found up to 
+around 163 km from the spill site (Figure 3.15). 
+The Dampier MP and Dampier Archipelago receptors are predicted to receive entrained oil concentrations at 
+the 500 ppb threshold with probabilities of 44% and 23%, respectively (Table 3.2). The maximum entrained oil 
+concentration is forecast as 10.9 ppm within the Dampier Archipelago. 
+The forecast annualised minimum times to contact, ZoC and smoothed ZoC for entrained oil at or above the 
+500 ppb threshold concentration are depicted in Figure 3.16, Figure 3.17 and Figure 3.18, respectively. 
+The cross-sectional transects of maximum entrained oil concentrations in the vicinity of the release site show 
+that concentrations above 25,000 ppb are expected to extend from the sea surface to depths of around 20 m 
+(Figure 3.19). 
+--- Page 792 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 36 
+3.2.1.4 Dissolved Aromatic Hydrocarbons 
+Dissolved aromatic hydrocarbons at concentrations equal to or greater than the 500 ppb threshold are 
+predicted to be found up to around 34 km from the spill site (Figure 3.20). 
+The Dampier MP receptor is predicted to receive dissolved aromatic hydrocarbon concentrations at the 
+500 ppb threshold with a probability of 2% (Table 3.3). The maximum dissolved aromatic hydrocarbon 
+concentration is forecast as 635 ppb within the Dampier MP. 
+The forecast annualised minimum times to contact, ZoC and smoothed ZoC for dissolved aromatic 
+hydrocarbons at or above the 500 ppb threshold concentration are depicted in Figure 3.21, Figure 3.22 and 
+The cross-sectional transects of maximum dissolved aromatic hydrocarbon concentrations in the vicinity of the 
+release site show that concentrations above 1,000 ppb are expected to extend from the sea surface to depths 
+of around 20 m (Figure 3.24). 
+ 
+--- Page 793 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 37 
+3.2.2 Results Tables and Figures 
+3.2.2.1 Floating and Shoreline Oil 
+Expected annualised floating and shoreline oil outcomes at sensitive receptors resulting from an instantaneous surface release of marine diesel after a vessel collision outside Mermaid Sound. 
+Receptor 
+Probability (%) 
+of floating oil 
+concentration 
+≥10 g/m2 
+Probability (%) 
+of floating oil 
+concentration 
+≥50 g/m2 
+Probability (%) 
+of floating oil 
+concentration 
+≥100 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+floating oil at 
+≥10 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+floating oil at 
+≥50 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+floating oil at 
+≥100 g/m2 
+Probability (%) 
+of shoreline oil 
+concentration 
+≥100 g/m2 
+Probability (%) 
+of shoreline oil 
+concentration 
+≥250 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+shoreline oil at 
+≥100 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+shoreline oil at 
+≥250 g/m2 
+Maximum local 
+accumulated 
+concentration 
+(g/m2) averaged 
+over all 
+replicate 
+simulations 
+Maximum local 
+accumulated 
+concentration 
+(g/m2) in the 
+worst replicate 
+simulation 
+Maximum 
+accumulated 
+volume (m3) 
+along this 
+shoreline, 
+averaged over 
+all replicate 
+simulations 
+Maximum 
+accumulated 
+volume (m3) 
+along this 
+shoreline, in the 
+worst replicate 
+simulation 
+Barrow Island 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+4.6 
+<1 
+<1 
+Dampier Archipelago 
+2 
+1 
+<1 
+27 
+42 
+NC 
+1 
+<1 
+53 
+NC 
+2.8 
+156 
+<1 
+3 
+Glomar Shoals* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Montebello Islands 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+4.2 
+<1 
+<1 
+Muiron Islands MMA-WHA 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+3.4 
+<1 
+<1 
+Ningaloo Coast North WHA 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+1.5 
+<1 
+<1 
+Ningaloo RUZ* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Pilbara - Middle Pilbara - Islands & 
+Shoreline 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+4.3 
+<1 
+<1 
+Pilbara - Northern Pilbara - Islands 
+& Shoreline 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+NC 
+NC 
+<1 
+<1 
+Pilbara Islands - Southern Island 
+Group 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+0.3 
+7 
+<1 
+<1 
+Rankin Bank* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Lowendal Islands 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+2 
+<1 
+<1 
+Montebello MP* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Montebello State Marine Park 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+4.2 
+<1 
+<1 
+Muiron Islands 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+3.4 
+<1 
+<1 
+Dampier MP* 
+2 
+<1 
+<1 
+37 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Eighty Mile Beach MP* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Gascoyne MP* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+WA Coastline 
+3 
+1 
+<1 
+26 
+43 
+NC 
+1 
+<1 
+53 
+NC 
+2.8 
+156 
+<1 
+3 
+NC: No contact to receptor predicted for specified threshold. NA: Not applicable. 
+* Floating oil will not accumulate on submerged features and at open ocean locations. 
+ 
+--- Page 794 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 38 
+ 
+Predicted annualised probability of floating oil concentrations at or above 10 g/m2 resulting from an instantaneous surface release of marine 
+diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 795 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 39 
+ 
+Predicted annualised probability of floating oil concentrations at or above 50 g/m2 resulting from an instantaneous surface release of marine 
+diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 796 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 40 
+ 
+Predicted annualised probability of floating oil concentrations at or above 100 g/m2 resulting from an instantaneous surface release of marine 
+diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 797 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 41 
+ 
+Predicted annualised minimum times to contact by floating oil concentrations at or above 10 g/m2 resulting from an instantaneous surface 
+release of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 798 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 42 
+ 
+Predicted annualised minimum times to contact by floating oil concentrations at or above 50 g/m2 resulting from an instantaneous surface 
+release of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 799 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 43 
+ 
+Predicted annualised minimum times to contact by floating oil concentrations at or above 100 g/m2 resulting from an instantaneous surface 
+release of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 800 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 44 
+ 
+Predicted annualised Zone of Consequence of floating oil concentrations at or above 10 g/m2 resulting from an instantaneous surface release 
+of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 801 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 45 
+ 
+Predicted annualised Zone of Consequence of floating oil concentrations at or above 50 g/m2 resulting from an instantaneous surface release 
+of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 802 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 46 
+ 
+of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 803 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 47 
+ 
+surface release of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 804 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 48 
+ 
+surface release of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 805 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 49 
+ 
+surface release of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 806 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 50 
+ 
+diesel after a vessel collision outside Mermaid Sound. 
+--- Page 807 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 51 
+3.2.2.2 Entrained Oil 
+Expected annualised entrained oil outcomes at sensitive receptors resulting from an 
+instantaneous surface release of marine diesel after a vessel collision outside Mermaid 
+Sound. 
+Receptor 
+Probability (%) of 
+entrained oil 
+concentration ≥500 ppb 
+Minimum time to 
+receptor (hours) for 
+entrained oil at 
+≥500 ppb 
+Maximum entrained oil 
+concentration (ppb) 
+averaged over all 
+replicate simulations 
+Maximum entrained oil 
+concentration (ppb), at 
+any depth, in the worst 
+replicate simulation 
+Barrow Island 
+<1 
+NC 
+6 
+72 
+Dampier Archipelago 
+23 
+15 
+583 
+10,911 
+Glomar Shoals* 
+<1 
+NC 
+3 
+3 
+Montebello Islands 
+<1 
+NC 
+15 
+235 
+Muiron Islands MMA-
+WHA 
+<1 
+NC 
+9 
+185 
+Ningaloo Coast North 
+WHA 
+<1 
+NC 
+4 
+70 
+Ningaloo RUZ 
+<1 
+NC 
+4 
+70 
+Pilbara - Middle Pilbara - 
+Islands & Shoreline 
+<1 
+NC 
+14 
+150 
+Pilbara - Northern Pilbara 
+- Islands & Shoreline 
+<1 
+NC 
+3 
+79 
+Pilbara Islands - 
+Southern Island Group 
+<1 
+NC 
+15 
+192 
+Rankin Bank* 
+<1 
+NC 
+<1 
+13 
+Lowendal Islands 
+<1 
+NC 
+4 
+66 
+Montebello MP 
+1 
+433 
+30 
+822 
+Montebello State Marine 
+Park 
+<1 
+NC 
+16 
+263 
+Muiron Islands 
+<1 
+NC 
+9 
+172 
+Dampier MP 
+44 
+20 
+1,215 
+10,407 
+Eighty Mile Beach MP 
+<1 
+NC 
+6 
+161 
+Gascoyne MP 
+<1 
+NC 
+4 
+222 
+WA Coastline 
+23 
+15 
+583 
+6,832 
+NC: No contact to receptor predicted for specified threshold. 
+* Probabilities and maximum concentrations calculated at depth of submerged feature. 
+ 
+--- Page 808 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 52 
+ 
+diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 809 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 53 
+ 
+release of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 810 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 54 
+ 
+release of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 811 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 55 
+ 
+surface release of marine diesel after a vessel collision outside Mermaid Sound. 
+--- Page 812 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 56 
+ 
+for an instantaneous surface release of marine diesel after a vessel collision outside 
+Mermaid Sound. Transect locations are shown in Figure 3.1. 
+ 
+ 
+--- Page 813 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 57 
+3.2.2.3 Dissolved Aromatic Hydrocarbons 
+Expected annualised dissolved aromatic hydrocarbon outcomes at sensitive receptors 
+resulting from an instantaneous surface release of marine diesel after a vessel collision 
+outside Mermaid Sound. 
+Receptor 
+Probability (%) of dissolved 
+aromatic hydrocarbon 
+concentration ≥500 ppb 
+Maximum dissolved aromatic 
+hydrocarbon concentration 
+(ppb) averaged over all 
+replicate simulations 
+Maximum dissolved aromatic 
+hydrocarbon concentration 
+(ppb), at any depth, in the 
+worst replicate simulation 
+Barrow Island 
+<1 
+<1 
+<1 
+Dampier Archipelago 
+<1 
+27 
+366 
+Glomar Shoals* 
+<1 
+NC 
+NC 
+Montebello Islands 
+<1 
+<1 
+<1 
+Muiron Islands MMA-WHA 
+<1 
+NC 
+NC 
+Ningaloo Coast North WHA 
+<1 
+NC 
+NC 
+Ningaloo RUZ 
+<1 
+NC 
+NC 
+Pilbara - Middle Pilbara - 
+Islands & Shoreline 
+<1 
+<1 
+<1 
+Pilbara - Northern Pilbara - 
+Islands & Shoreline 
+<1 
+<1 
+<1 
+Pilbara Islands - Southern 
+Island Group 
+<1 
+NC 
+NC 
+Rankin Bank* 
+<1 
+<1 
+NC 
+Lowendal Islands 
+<1 
+<1 
+<1 
+Montebello MP 
+<1 
+<1 
+7 
+Montebello State Marine Park 
+<1 
+<1 
+<1 
+Muiron Islands 
+<1 
+NC 
+NC 
+Dampier MP 
+2 
+41 
+635 
+Eighty Mile Beach MP 
+<1 
+NC 
+NC 
+Gascoyne MP 
+<1 
+NC 
+NC 
+WA Coastline 
+<1 
+27 
+366 
+NC: No contact to receptor predicted for specified threshold. 
+* Probabilities and maximum concentrations calculated at depth of submerged feature. 
+ 
+--- Page 814 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 58 
+ 
+surface release of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 815 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 59 
+ 
+instantaneous surface release of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 816 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 60 
+ 
+instantaneous surface release of marine diesel after a vessel collision outside Mermaid Sound. 
+ 
+--- Page 817 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 61 
+ 
+an instantaneous surface release of marine diesel after a vessel collision outside Mermaid Sound. 
+--- Page 818 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 62 
+ 
+hydrocarbon concentrations for an instantaneous surface release of marine diesel after a 
+vessel collision outside Mermaid Sound. Transect locations are shown in Figure 3.1. 
+ 
+ 
+--- Page 819 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 63 
+3.3 
+Scenario 2: Short-Term (Instantaneous) Surface Release 
+of Marine Diesel after a Vessel Collision within 
+Montebello Marine Park 
+3.3.1 Discussion of Results 
+3.3.1.1 Overview 
+This scenario investigated the probability of exposure to surrounding regions by oil resulting from a short-term 
+(instantaneous) surface release of 2,000 m3 of marine diesel within the Montebello Marine Park during 
+operations at any time of year, with no mitigation measures applied. 
+Considering the discharge characteristics, the properties of the oil and its expected weathering behaviour, 
+floating oil will be susceptible to entrainment into the wave-mixed layer under typical wind conditions. 
+Evaporation rates will be significant, given the moderate proportion of volatile compounds in the oil (41%). The 
+low-volatility fraction of the oil (54%) will take longer durations of the order of days to evaporate, and the 
+residual fraction of 5% is expected to persist in the environment until degradation processes occur. Considering 
+the spill volume, there is a low potential for dissolution of soluble aromatic compounds. 
+3.3.1.2 Floating and Shoreline Oil 
+The probability contour figures for floating oil indicate that concentrations equal to or greater than the 10 g/m2, 
+50 g/m2 and 100 g/m2 thresholds could potentially be found, in the form of slicks, up to 39 km, 36 km and 
+33 km from the spill site, respectively (Figure 3.25, Figure 3.26 and Figure 3.27). 
+Given that the spill location lies within the Montebello MP receptor area, floating oil at concentrations equal to 
+or greater than 100 g/m2 are forecast with a probability of 100% and a minimum time to contact of less than 
+1 hour (Table 3.4). Probabilities of floating oil contact at the 10 g/m2 threshold are forecast to be less than 1% 
+for all other shoreline receptors. 
+Potential for accumulation of oil on shorelines is predicted to be low, with a maximum accumulated volume of 
+<1 m3 and a maximum local accumulated concentration on shorelines of 11 g/m2 forecast at Barrow Island 
+(Table 3.4). 
+The forecast annualised minimum times to contact, ZoC and smoothed ZoC for floating oil at or above the 
+10 g/m2, 50 g/m2 and 100 g/m2 threshold concentrations are depicted in Figure 3.28 to Figure 3.30, Figure 
+3.31 to Figure 3.33 and Figure 3.34 to Figure 3.36, respectively. 
+3.3.1.3 Entrained Oil 
+Entrained oil at concentrations equal to or greater than the 500 ppb threshold is predicted to be found up to 
+around 308 km from the spill site (Figure 3.37). 
+The Montebello MP and Muiron Islands MMA-WHA receptors are predicted to receive entrained oil 
+concentrations at the 500 ppb threshold with probabilities of 70% and 7%, respectively (Table 3.5). The 
+maximum entrained oil concentration is forecast as 157.0 ppm within the Montebello MP. 
+The forecast annualised minimum times to contact, ZoC and smoothed ZoC for entrained oil at or above the 
+500 ppb threshold concentration are depicted in Figure 3.38, Figure 3.39 and Figure 3.40, respectively. 
+The cross-sectional transects of maximum entrained oil concentrations in the vicinity of the release site show 
+that concentrations above 25,000 ppb are expected to extend from the sea surface to depths of around 15 m 
+(Figure 3.41). 
+--- Page 820 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 64 
+3.3.1.4 Dissolved Aromatic Hydrocarbons 
+Dissolved aromatic hydrocarbons at concentrations equal to or greater than the 500 ppb threshold are 
+predicted to be found up to around 85 km from the spill site (Figure 3.42). 
+The Montebello MP receptor is predicted to receive dissolved aromatic hydrocarbon concentrations at the 
+500 ppb threshold with a probability of 9% (Table 3.6). The maximum dissolved aromatic hydrocarbon 
+concentration is forecast as 2.0 ppm within the Montebello MP. 
+The forecast annualised minimum times to contact, ZoC and smoothed ZoC for dissolved aromatic 
+hydrocarbons at or above the 500 ppb threshold concentration are depicted in Figure 3.43, Figure 3.44 and 
+The cross-sectional transects of maximum dissolved aromatic hydrocarbon concentrations in the vicinity of the 
+release site show that concentrations above 1,000 ppb are expected to extend from the sea surface to depths 
+of around 15 m (Figure 3.46). 
+ 
+--- Page 821 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 65 
+3.3.2 Results Tables and Figures 
+3.3.2.1 Floating and Shoreline Oil 
+Expected annualised floating and shoreline oil outcomes at sensitive receptors resulting from an instantaneous surface release of marine diesel after a vessel collision within Montebello Marine Park. 
+Receptor 
+Probability (%) 
+of floating oil 
+concentration 
+≥10 g/m2 
+Probability (%) 
+of floating oil 
+concentration 
+≥50 g/m2 
+Probability (%) 
+of floating oil 
+concentration 
+≥100 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+floating oil at 
+≥10 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+floating oil at 
+≥50 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+floating oil at 
+≥100 g/m2 
+Probability (%) 
+of shoreline oil 
+concentration 
+≥100 g/m2 
+Probability (%) 
+of shoreline oil 
+concentration 
+≥250 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+shoreline oil at 
+≥100 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+shoreline oil at 
+≥250 g/m2 
+Maximum local 
+accumulated 
+concentration 
+(g/m2) averaged 
+over all 
+replicate 
+simulations 
+Maximum local 
+accumulated 
+concentration 
+(g/m2) in the 
+worst replicate 
+simulation 
+Maximum 
+accumulated 
+volume (m3) 
+along this 
+shoreline, 
+averaged over 
+all replicate 
+simulations 
+Maximum 
+accumulated 
+volume (m3) 
+along this 
+shoreline, in the 
+worst replicate 
+simulation 
+Argo-Rowley Terrace MP* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Barrow Island 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+0.1 
+11 
+<1 
+<1 
+Glomar Shoals* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Montebello Islands 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+4.1 
+<1 
+<1 
+Muiron Islands MMA-WHA 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+7.1 
+<1 
+<1 
+Ningaloo Coast Middle 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+NC 
+NC 
+NC 
+NC 
+Ningaloo Coast Middle WHA 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+NC 
+NC 
+NC 
+NC 
+Ningaloo Coast North 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+7 
+<1 
+<1 
+Ningaloo Coast North WHA 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+7 
+<1 
+<1 
+Ningaloo Coast South WHA 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+NC 
+NC 
+NC 
+NC 
+Ningaloo RUZ* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Pilbara Islands - Southern Island 
+Group 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+1.7 
+<1 
+<1 
+Rankin Bank* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Shark Bay Open Ocean Coast 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+NC 
+NC 
+NC 
+NC 
+Shark Bay WHA 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+NC 
+NC 
+NC 
+NC 
+Bernier & Dorre Islands 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+NC 
+NC 
+NC 
+NC 
+Lowendal Islands 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+NC 
+NC 
+NC 
+NC 
+Montebello MP* 
+100 
+100 
+100 
+1 
+1 
+1 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Montebello State Marine Park 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+4.1 
+<1 
+<1 
+Muiron Islands 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+<0.1 
+7.1 
+<1 
+<1 
+Gascoyne MP* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+WA Coastline 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+0.1 
+11 
+<1 
+<1 
+NC: No contact to receptor predicted for specified threshold. NA: Not applicable. 
+* Floating oil will not accumulate on submerged features and at open ocean locations. 
+ 
+--- Page 822 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 66 
+ 
+diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 823 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 67 
+ 
+diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 824 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 68 
+ 
+diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 825 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 69 
+ 
+release of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 826 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 70 
+ 
+release of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 827 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 71 
+ 
+release of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 828 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 72 
+ 
+of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 829 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 73 
+ 
+of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 830 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 74 
+ 
+of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 831 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 75 
+ 
+surface release of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 832 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 76 
+ 
+surface release of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 833 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 77 
+ 
+surface release of marine diesel after a vessel collision within Montebello Marine Park. 
+--- Page 834 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 78 
+3.3.2.2 Entrained Oil 
+Expected annualised entrained oil outcomes at sensitive receptors resulting from an 
+instantaneous surface release of marine diesel after a vessel collision within Montebello 
+Marine Park. 
+Receptor 
+Probability (%) of 
+entrained oil 
+concentration ≥500 ppb 
+Minimum time to 
+receptor (hours) for 
+entrained oil at 
+≥500 ppb 
+Maximum entrained oil 
+concentration (ppb) 
+averaged over all 
+replicate simulations 
+Maximum entrained oil 
+concentration (ppb), at 
+any depth, in the worst 
+replicate simulation 
+Argo-Rowley Terrace MP 
+<1 
+NC 
+2 
+109 
+Barrow Island 
+1 
+88 
+55 
+4,225 
+Glomar Shoals* 
+<1 
+389 
+9 
+8 
+Montebello Islands 
+2 
+212 
+28 
+963 
+Muiron Islands MMA-
+WHA 
+7 
+183 
+100 
+2,392 
+Ningaloo Coast Middle 
+<1 
+NC 
+3 
+228 
+Ningaloo Coast Middle 
+WHA 
+<1 
+NC 
+7 
+472 
+Ningaloo Coast North 
+1 
+314 
+24 
+690 
+Ningaloo Coast North 
+WHA 
+4 
+223 
+66 
+2,438 
+Ningaloo Coast South 
+WHA 
+<1 
+NC 
+<1 
+51 
+Ningaloo RUZ 
+4 
+223 
+66 
+2,438 
+Pilbara Islands - 
+Southern Island Group 
+2 
+171 
+45 
+2,536 
+Rankin Bank* 
+<1 
+101 
+78 
+193 
+Shark Bay Open Ocean 
+Coast 
+<1 
+NC 
+2 
+153 
+Shark Bay WHA 
+<1 
+NC 
+2 
+153 
+Bernier & Dorre Islands 
+<1 
+NC 
+2 
+156 
+Lowendal Islands 
+1 
+164 
+8 
+639 
+Montebello MP 
+70 
+1 
+14,381 
+156,954 
+Montebello State Marine 
+Park 
+4 
+85 
+95 
+4,577 
+Muiron Islands 
+5 
+185 
+78 
+1,676 
+Gascoyne MP 
+2 
+339 
+36 
+836 
+WA Coastline 
+5 
+93 
+71 
+3,381 
+NC: No contact to receptor predicted for specified threshold. 
+* Probabilities and maximum concentrations calculated at depth of submerged feature. 
+ 
+--- Page 835 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 79 
+ 
+diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 836 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 80 
+ 
+release of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 837 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 81 
+ 
+release of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 838 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 82 
+ 
+surface release of marine diesel after a vessel collision within Montebello Marine Park. 
+--- Page 839 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 83 
+ 
+for an instantaneous surface release of marine diesel after a vessel collision within 
+Montebello Marine Park. Transect locations are shown in Figure 3.1. 
+ 
+ 
+--- Page 840 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 84 
+3.3.2.3 Dissolved Aromatic Hydrocarbons 
+Expected annualised dissolved aromatic hydrocarbon outcomes at sensitive receptors 
+resulting from an instantaneous surface release of marine diesel after a vessel collision 
+within Montebello Marine Park. 
+Receptor 
+Probability (%) of dissolved 
+aromatic hydrocarbon 
+concentration ≥500 ppb 
+Maximum dissolved aromatic 
+hydrocarbon concentration 
+(ppb) averaged over all 
+replicate simulations 
+Maximum dissolved aromatic 
+hydrocarbon concentration 
+(ppb), at any depth, in the 
+worst replicate simulation 
+Argo-Rowley Terrace MP 
+<1 
+NC 
+NC 
+Barrow Island 
+<1 
+3 
+200 
+Glomar Shoals* 
+<1 
+<1 
+<1 
+Montebello Islands 
+<1 
+<1 
+56 
+Muiron Islands MMA-WHA 
+<1 
+<1 
+29 
+Ningaloo Coast Middle 
+<1 
+<1 
+2 
+Ningaloo Coast Middle WHA 
+<1 
+<1 
+2 
+Ningaloo Coast North 
+<1 
+<1 
+10 
+Ningaloo Coast North WHA 
+<1 
+<1 
+47 
+Ningaloo Coast South WHA 
+<1 
+<1 
+<1 
+Ningaloo RUZ 
+<1 
+<1 
+47 
+Pilbara Islands - Southern 
+Island Group 
+<1 
+<1 
+25 
+Rankin Bank* 
+<1 
+2 
+69 
+Shark Bay Open Ocean Coast 
+<1 
+NC 
+NC 
+Shark Bay WHA 
+<1 
+NC 
+NC 
+Bernier & Dorre Islands 
+<1 
+NC 
+NC 
+Lowendal Islands 
+<1 
+<1 
+3 
+Montebello MP 
+9 
+154 
+1,990 
+Montebello State Marine Park 
+<1 
+2 
+108 
+Muiron Islands 
+<1 
+<1 
+26 
+Gascoyne MP 
+<1 
+<1 
+23 
+WA Coastline 
+<1 
+<1 
+97 
+NC: No contact to receptor predicted for specified threshold. 
+* Probabilities and maximum concentrations calculated at depth of submerged feature. 
+ 
+--- Page 841 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 85 
+ 
+surface release of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 842 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 86 
+ 
+instantaneous surface release of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 843 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 87 
+ 
+instantaneous surface release of marine diesel after a vessel collision within Montebello Marine Park. 
+ 
+--- Page 844 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 88 
+ 
+an instantaneous surface release of marine diesel after a vessel collision within Montebello Marine Park.
+--- Page 845 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 89 
+ 
+hydrocarbon concentrations for an instantaneous surface release of marine diesel after a 
+vessel collision within Montebello Marine Park. Transect locations are shown in Figure 
+3.1. 
+ 
+ 
+--- Page 846 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 90 
+3.4 
+Scenario 3: Short-Term (Instantaneous) Surface Release 
+of Marine Diesel after a Vessel Collision at the FPU 
+Location 
+3.4.1 Discussion of Results 
+3.4.1.1 Overview 
+This scenario investigated the probability of exposure to surrounding regions by oil resulting from a short-term 
+(instantaneous) surface release of 2,000 m3 of marine diesel at the FPU location during operations at any time 
+of year, with no mitigation measures applied. 
+Considering the discharge characteristics, the properties of the oil and its expected weathering behaviour, 
+floating oil will be susceptible to entrainment into the wave-mixed layer under typical wind conditions. 
+Evaporation rates will be significant, given the moderate proportion of volatile compounds in the oil (41%). The 
+low-volatility fraction of the oil (54%) will take longer durations of the order of days to evaporate, and the 
+residual fraction of 5% is expected to persist in the environment until degradation processes occur. Considering 
+the spill volume, there is a low potential for dissolution of soluble aromatic compounds. 
+3.4.1.2 Floating and Shoreline Oil 
+The probability contour figures for floating oil indicate that concentrations equal to or greater than the 10 g/m2, 
+50 g/m2 and 100 g/m2 thresholds could potentially be found, in the form of slicks, up to 113 km, 60 km and 
+58 km from the spill site, respectively (Figure 3.47, Figure 3.48 and Figure 3.49). 
+No shoreline receptors are predicted to be contacted by floating oil concentrations at any of the assessed 
+thresholds (Table 3.7). Floating oil at the 10 g/m2 threshold is predicted to arrive at the surface waters of the 
+Gascoyne MP receptor with a probability of 1% after 64 hours. 
+No accumulation of oil on shorelines is predicted (Table 3.7). 
+The forecast annualised minimum times to contact, ZoC and smoothed ZoC for floating oil at or above the 
+10 g/m2, 50 g/m2 and 100 g/m2 threshold concentrations are depicted in Figure 3.50 to Figure 3.52, Figure 
+3.53 to Figure 3.55 and Figure 3.56 to Figure 3.58, respectively. 
+3.4.1.3 Entrained Oil 
+Entrained oil at concentrations equal to or greater than the 500 ppb threshold is predicted to be found up to 
+around 476 km from the spill site (Figure 3.59). 
+The Gascoyne MP is predicted to receive entrained oil concentrations at the 500 ppb threshold with a 
+probability of 8% (Table 3.8). The maximum entrained oil concentration is forecast as 7.2 ppm within the 
+Gascoyne MP. 
+The forecast annualised minimum times to contact, ZoC and smoothed ZoC for entrained oil at or above the 
+500 ppb threshold concentration are depicted in Figure 3.60, Figure 3.61 and Figure 3.62, respectively. 
+The cross-sectional transects of maximum entrained oil concentrations in the vicinity of the release site show 
+that concentrations above 25,000 ppb are expected to extend from the sea surface to depths of around 15 m 
+(Figure 3.63). 
+--- Page 847 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 91 
+3.4.1.4 Dissolved Aromatic Hydrocarbons 
+Dissolved aromatic hydrocarbons at concentrations equal to or greater than the 500 ppb threshold are 
+predicted to be found up to around 74 km from the spill site (Figure 3.64). 
+No receptors are predicted to receive dissolved aromatic hydrocarbon concentrations at the 500 ppb threshold 
+(Table 3.9). The maximum dissolved aromatic hydrocarbon concentration is forecast as 462 ppb within the 
+Gascoyne MP. 
+The forecast annualised minimum times to contact, ZoC and smoothed ZoC for dissolved aromatic 
+hydrocarbons at or above the 500 ppb threshold concentration are depicted in Figure 3.65, Figure 3.66 and 
+The cross-sectional transects of maximum dissolved aromatic hydrocarbon concentrations in the vicinity of the 
+release site show that concentrations above 1,000 ppb are expected to extend from the sea surface to depths 
+of around 15 m (Figure 3.68). 
+ 
+--- Page 848 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 92 
+3.4.2 Results Tables and Figures 
+3.4.2.1 Floating and Shoreline Oil 
+Expected annualised floating and shoreline oil outcomes at sensitive receptors resulting from an instantaneous surface release of marine diesel after a vessel collision at the FPU location. 
+Receptor 
+Probability (%) 
+of floating oil 
+concentration 
+≥10 g/m2 
+Probability (%) 
+of floating oil 
+concentration 
+≥50 g/m2 
+Probability (%) 
+of floating oil 
+concentration 
+≥100 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+floating oil at 
+≥10 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+floating oil at 
+≥50 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+floating oil at 
+≥100 g/m2 
+Probability (%) 
+of shoreline oil 
+concentration 
+≥100 g/m2 
+Probability (%) 
+of shoreline oil 
+concentration 
+≥250 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+shoreline oil at 
+≥100 g/m2 
+Minimum time 
+to receptor 
+(hours) for 
+shoreline oil at 
+≥250 g/m2 
+Maximum local 
+accumulated 
+concentration 
+(g/m2) averaged 
+over all 
+replicate 
+simulations 
+Maximum local 
+accumulated 
+concentration 
+(g/m2) in the 
+worst replicate 
+simulation 
+Maximum 
+accumulated 
+volume (m3) 
+along this 
+shoreline, 
+averaged over 
+all replicate 
+simulations 
+Maximum 
+accumulated 
+volume (m3) 
+along this 
+shoreline, in the 
+worst replicate 
+simulation 
+Ningaloo Coast North WHA 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+<1 
+<1 
+NC 
+NC 
+NC 
+NC 
+NC 
+NC 
+Ningaloo RUZ* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Abrolhos Islands MP* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Carnarvon Canyon MP* 
+<1 
+<1 
+<1 
+NC 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+Gascoyne MP* 
+1 
+<1 
+<1 
+64 
+NC 
+NC 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NA 
+NC: No contact to receptor predicted for specified threshold. NA: Not applicable. 
+* Floating oil will not accumulate on submerged features and at open ocean locations. 
+ 
+--- Page 849 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 93 
+ 
+diesel after a vessel collision at the FPU location. 
+ 
+--- Page 850 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 94 
+ 
+diesel after a vessel collision at the FPU location. 
+ 
+--- Page 851 ---
+REPORT 
+MAW0764J  |  Woodside Scarborough Project – Quantitative Spill Risk Assessment  |  Rev 1  |  17 April 2019 
+www.rpsgroup.com/mst 
+Page 95 
+ 
+diesel after a vessel collision at the FPU location. 
+ 
+--- Page 852 ---
